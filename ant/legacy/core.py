@@ -47,6 +47,7 @@ class ReceptorCluster:
     start: int
     status: Status = Status.TMP
     w: tuple[int, ...] = field(init=False)
+    stable_at: int = -1  # skip only identical, unchanged repeat evaluations of F
     p: int = 0
     full: int = 0
     partial: int = 0
