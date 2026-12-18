@@ -1,0 +1,50 @@
+{
+  "zip_sha256": "73387579e566979d3efabe8093f7a51f389afeb2a9f674d9fdfd4b9c9da8b582",
+  "zip_comment": "776f003de661df60ff097da31229406d8e212039",
+  "root": "aboutbrain-master/Факторы в тексте/Факторы в тексте/",
+  "files": {
+    "Факторы в тексте.vbproj": {
+      "bytes": 8408,
+      "sha256": "8205db6fba080f60833f67c7cc9e6b8cfa8b3be2fce9e81b19e25397368ced4c"
+    },
+    "Form1.vb": {
+      "bytes": 8431,
+      "sha256": "f1025bd4787811f1a3b216cb50e4cc5a1dc3e5d066230d0fcb9a88d8735c6169"
+    },
+    "Info_source_txt.vb": {
+      "bytes": 2441,
+      "sha256": "0d97429ea9b909ab86a4a07d76923971c988dadad1427b2e3636910d32364355"
+    },
+    "Cortex_zone.vb": {
+      "bytes": 2833,
+      "sha256": "935025fe4be53fbb22bebff88588c4b61fdf13e2a7d5162581660c9b1d7712d9"
+    },
+    "Combinatorial_space.vb": {
+      "bytes": 29695,
+      "sha256": "0819515df91b72f429e20fe89adf456a11d5eb4d34118ee65bc1526312c714f4"
+    },
+    "Supervised_learning.vb": {
+      "bytes": 4848,
+      "sha256": "23d8b990a865ac777e4fa4b2e3e91d86b81f2861d64da598b427bf2c55f764f7"
+    },
+    "Unsupervised_learning.vb": {
+      "bytes": 7151,
+      "sha256": "e410c9f70935ee7b253c58b5917e5e38620128f117f7890e83d17864568af1cc"
+    },
+    "bin/Debug/text.txt": {
+      "bytes": 334575,
+      "sha256": "c6b0e9eb4c972b0e90901e6203f27fa07e6d0441a45c9f7a8cada8d673831f5d"
+    }
+  },
+  "corpus": {
+    "characters": 334575,
+    "decoder": "utf-8-sig/replace",
+    "replacement_offsets": [
+      52,
+      89,
+      144,
+      47603,
+      80035
+    ]
+  }
+}

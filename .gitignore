@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.coverage
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+artifacts/
+reference/
+*.zip
+*.exe
+*.dll
+*.pdb
+*.vtt
