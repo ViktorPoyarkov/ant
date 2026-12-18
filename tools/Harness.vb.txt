@@ -1,0 +1,44 @@
+' Test-only additions. No WinForms, resource files, or archived binaries.
+Friend Module Form1
+    Public Const N_Context As Integer = 10
+End Module
+
+Friend Module Program
+    Public Function Vector(value As Integer) As BitArray
+        Dim b As New BitArray(256)
+        For j As Integer = 0 To 25
+            b(j) = (value And (1 << j)) <> 0
+        Next
+        Return b
+    End Function
+
+    Sub Main()
+        System.Globalization.CultureInfo.CurrentCulture = System.Globalization.CultureInfo.InvariantCulture
+        Dim cs As New Combinatorial_space(256, 8, Combinatorial_space.Learning_mode.supervised)
+        cs.LoadTestLayout()
+        Dim y As BitArray = Vector(1)
+        Dim rows As New List(Of String)
+        For stepNo As Integer = 1 To 18
+            Dim x As BitArray = Vector(If(stepNo = 1, 1023, 975))
+            cs.activate_clasters(x, y)
+            cs.make_out_code_lvl(2)
+            cs.modify_clasters_F()
+            cs.consolidate_memory_sl()
+            cs.add_new_clusters(x, y)
+            cs.internal_time += 1
+            rows.Add(cs.TestRecord())
+        Next
+        Dim probe As New mem_recept_cluster(Vector(63), Vector(63), 6)
+        For Each k As Integer In New Integer() {15, 23, 59, 57, 31, 30}
+            probe.history_part_A_bin.Add(Vector(k))
+        Next
+        Dim vec As New List(Of String)
+        For Each value As Single In probe.F_main_iter()
+            vec.Add(BitConverter.ToInt32(BitConverter.GetBytes(value), 0).ToString())
+        Next
+        rows.Add("F|" & String.Join(",", vec))
+        Dim zero As Integer = 0
+        rows.Add("NUM|" & CInt(5 / 2).ToString() & "|" & Double.IsNaN(zero / zero).ToString())
+        System.IO.File.WriteAllLines("observed.txt", rows.ToArray())
+    End Sub
+End Module

@@ -1,0 +1,88 @@
+{
+  "seed": 42,
+  "results": [
+    {
+      "step": 0,
+      "state_sha256": "1f66fc2791e10507cb05eeb41594e5a6721ec42b73d4718e4c7018b4ff5c8e63",
+      "clusters": 0,
+      "by_status": {},
+      "legacy_n_perm": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 5637,
+      "tn": 45563,
+      "exact": 0,
+      "windows": 200,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "jaccard": 0.0,
+      "hamming": 0.11009765625,
+      "exact_rate": 0.0,
+      "target_density": 0.11009765625,
+      "output_density": 0.0,
+      "probe_sha256": "6453595b17980ae9c6f4fcbcdcfcd5b663883041e016f651f7219648ac5aacfd"
+    },
+    {
+      "step": 200,
+      "state_sha256": "43d83247f63737b0ad89c5f211a4aa21bfbf7a87d34742a350507373c40dc4b3",
+      "clusters": 119067,
+      "by_status": {
+        "tmp": 118462,
+        "permanent_1": 605
+      },
+      "legacy_n_perm": -51,
+      "tp": 0,
+      "fp": 0,
+      "fn": 5637,
+      "tn": 45563,
+      "exact": 0,
+      "windows": 200,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "jaccard": 0.0,
+      "hamming": 0.11009765625,
+      "exact_rate": 0.0,
+      "target_density": 0.11009765625,
+      "output_density": 0.0,
+      "probe_sha256": "6453595b17980ae9c6f4fcbcdcfcd5b663883041e016f651f7219648ac5aacfd"
+    },
+    {
+      "step": 1000,
+      "state_sha256": "beae2918cb078ce9c4a2685ee5c12e9601b3dcae0fadfb4c921e32a22e186739",
+      "clusters": 212485,
+      "by_status": {
+        "tmp": 194660,
+        "permanent_1": 15859,
+        "permanent_2": 1966
+      },
+      "legacy_n_perm": -1760,
+      "tp": 2524,
+      "fp": 0,
+      "fn": 3113,
+      "tn": 45563,
+      "exact": 1,
+      "windows": 200,
+      "precision": 1.0,
+      "recall": 0.44775589852758557,
+      "f1": 0.6185516480823429,
+      "jaccard": 0.44775589852758557,
+      "hamming": 0.06080078125,
+      "exact_rate": 0.005,
+      "target_density": 0.11009765625,
+      "output_density": 0.049296875,
+      "probe_sha256": "6453595b17980ae9c6f4fcbcdcfcd5b663883041e016f651f7219648ac5aacfd"
+    }
+  ],
+  "events": {
+    "created": 1214380,
+    "error_partial": 947709,
+    "error_full": 7667,
+    "short": 28749,
+    "pruned": 24602,
+    "promote_1": 21605,
+    "duplicate": 17770,
+    "promote_2": 2020
+  }
+}

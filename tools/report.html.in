@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANT · Проверка по 200 окнам</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f3;color:#152e3c;font:16px/1.45 system-ui,"Segoe UI",sans-serif}main{width:min(1120px,94%);margin:0 auto;padding:30px 0 28px}header,.flex,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{font-size:13px;font-weight:650;border-bottom:1px solid #c4d2d3;padding-bottom:14px;color:#385465}header b{font-size:19px;color:#05756c;letter-spacing:1px}h1{font-size:clamp(24px,3.6vw,40px);line-height:1.13;margin:23px 0 10px;letter-spacing:-.032em}p{margin:8px 0;color:#466071}strong{color:#132d3c}section{padding:20px 24px;border:1px solid #d5dfdd;border-radius:12px;background:white;margin-top:18px}h2{margin:0;font-size:20px;letter-spacing:-.02em}.nums{display:grid;grid-template-columns:repeat(4,1fr);margin:20px 0;gap:4px}.nums div{padding:4px 18px;border-left:2px solid #91bcb4}.nums span{display:block;font-size:13px;color:#466071}.nums b{font-size:clamp(23px,3.1vw,32px);letter-spacing:-.025em}.nums div:first-child{color:#007568}.buttons{display:flex;align-items:center;gap:7px;flex-wrap:wrap}button,select,input{accent-color:#05756c;font:inherit}button,select{border-radius:7px;border:1px solid #c6d3d5;background:#f7faf9;padding:7px 12px;font-weight:600;color:#173d4a;cursor:pointer;font-size:14px}button:hover{border-color:#008478;background:#ecf8f7}button:disabled{opacity:.4;cursor:default}button.jump{color:#006e63}input{width:100%;cursor:pointer;margin:15px 0 8px}select{background:#183d4a;color:white}#result{padding:10px 13px;background:#eff6f5;font-size:15px;color:#214451;margin:12px 0;border-radius:6px;min-height:42px}.legend{display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-size:13px;color:#435c6a}.legend span:before{display:inline-block;content:"";width:10px;height:10px;background:var(--c);border-radius:2px;margin-right:6px}.rows{display:grid;grid-template-columns:104px 1fr 45px;gap:7px 8px;align-items:center;margin-top:12px}.rows span{font-size:14px;font-weight:580}.rows b{text-align:right;font-variant-numeric:tabular-nums;font-size:14px}.axis{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;color:#607786;font-size:11px}.strip{border-radius:3px;background:#f0f3f5;height:31px;overflow:hidden;display:block;width:100%}.note{font-size:13px;color:#4f6a74}footer{font-size:13px;padding-top:16px;color:#45616e}.track{display:grid;grid-template-columns:repeat(50,1fr);gap:3px;margin:15px 0 12px}.track button{padding:0;border:1px solid transparent;border-radius:2px;height:19px;position:relative;min-width:0}.track button[aria-current=true]{outline:2px solid #192b3e;outline-offset:1px;z-index:1}.track button:hover{border:1px solid #132f3b}.scale{display:inline-block;width:112px;height:9px;background:linear-gradient(90deg,#e3ecea,#007369);border-radius:3px;margin:0 5px}.contrast{font-size:14px;max-width:870px}a{color:#006f65}
+@media(max-width:680px){main{padding-top:18px}.nums{grid-template-columns:repeat(2,1fr);gap:10px}.nums div{padding:0 10px}.nums span{font-size:12px}.rows{grid-template-columns:61px 1fr 24px;gap:6px 5px}.rows span,.rows b{font-size:12px}section{padding:14px 12px}.track{grid-template-columns:repeat(25,1fr)}h2{font-size:18px}.buttons{gap:5px}button,select{font-size:13px;padding:7px}#result{font-size:14px}.legend{gap:8px}header{font-size:12px}header b{font-size:16px}.strip{height:26px}}
+</style>
+<main>
+<header><div><b>ANT</b>　/　Контрольная модель N0</div><div>60 000 точек　·　seed 42　·　Python</div></header>
+<h1>Что модель восстановила после 1000 шагов</h1>
+<p>Проверка на 200 отложенных окнах текста. В каждом окне модель переводит 256-битный код в соседний контекст. Во время проверки память остаётся неизменной.</p>
+<div class="nums"><div><span>Найдено нужных единиц</span><b id="recall"></b></div><div><span>Лишние единицы</span><b id="fp"></b></div><div><span>Micro-F1</span><b id="f1"></b></div><div><span>Все 256 бит верны</span><b id="nexact"></b></div></div>
+<section>
+<div class="flex"><h2 id="win"></h2><div class="buttons">
+<button id="previous" aria-label="Предыдущее окно">←</button><button id="next" aria-label="Следующее окно">→</button>
+<button class="jump" id="exact">Точное совпадение</button>
+<select id="step" aria-label="Контрольный шаг"><option value="1">200 шагов</option><option selected value="2">1000 шагов</option></select></div></div>
+<input type="range" aria-label="Номер окна" id="slider" min="1" max="200" value="1">
+<div class="legend"><span style="--c:#008578">Найдено</span><span style="--c:#d57b25">Пропущено</span><span style="--c:#bd3e63">Лишнее</span></div>
+<div class="rows"><span></span><div class="axis"><div>0</div><div>64</div><div>128</div><div>192</div><div>255</div></div><b>Σ</b>
+<span>Вход</span><svg class="strip" id="input" aria-label="Биты входа"></svg><b id="nin"></b>
+<span>Цель</span><svg class="strip" id="goal" aria-label="Биты цели"></svg><b id="ngoal"></b>
+<span id="label"></span><svg class="strip" id="output" aria-label="Биты ответа"></svg><b id="nout"></b>
+<span>Сверка</span><svg class="strip" id="diff" aria-label="Разметка ответа"></svg><b></b></div>
+<div id="result" aria-live="polite"></div>
+<p class="note">Каждый штрих соответствует одному биту. Нумерация идёт слева направо от 0 до 255. Σ показывает число единиц в строке. При смене шага вход и цель сохраняются.</p>
+</section>
+<section>
+<div class="flex"><h2>Все окна после 1000 шагов</h2><div class="note">Полнота　0% <i class="scale"></i> 100%</div></div>
+<div id="track" class="track" role="group" aria-label="Выбрать окно для проверки"></div>
+<p class="note">Каждая ячейка открывает одно окно. Чем темнее цвет, тем больше целевых единиц нашла модель. Верхние показатели относятся ко всему набору после 1000 шагов.</p>
+</section>
+<p class="contrast" id="conclusion"></p>
+<footer><div>ANT / 0.2　·　Пилот с учителем　·　Сверка с VB ещё предстоит</div><a href="https://www.youtube.com/watch?v=rd5SDBsONMs&amp;t=2407s">Пример из лекции ↗</a></footer>
+</main>
+<script>
+"use strict";
+const {data,results}=/*DATA*/;
+const $=id=>document.getElementById(id);
+const fmt=(x,k)=>x.toFixed(k).replace(".",",");
+const res=results[2];
+const signals=data.map(row=>row.map(s=>BigInt(s)));
+const count=v=>v.toString(2).split("1").length-1;
+const pc=(n,d)=>fmt(100*n/Math.max(1,d),1)+"%";
+$("recall").textContent=pc(res.tp,res.tp+res.fn);
+$("f1").textContent=fmt(res.f1,4);
+$("fp").textContent=res.fp;
+$("nexact").textContent=res.exact+" / "+data.length;
+$("conclusion").textContent="После 200 шагов выход на всех окнах пуст. После 1000 шагов модель верно восстановила "+res.tp+" единицы из "+(res.tp+res.fn)+", пропустила "+res.fn+". По одному удачному окну нельзя оценить качество на всём наборе.";
+function draw(id, bits, color){
+ const el=$(id);
+ el.setAttribute("viewBox","0 0 256 10");
+ el.setAttribute("preserveAspectRatio","none");
+ let code="";
+ for(let i=0;i<256;i++){
+  if(i%16===0)code+='<rect x="'+i+'" width=".3" height="10" fill="#d5dee1"/>';
+  const flag=1n<<BigInt(i);
+  if(bits&flag)code+='<rect x="'+i+'" width=".96" height="10" fill="'+color(flag)+'"><title>Бит '+i+'</title></rect>';
+ }
+ el.innerHTML=code;
+}
+let index=0;
+function render(k){
+ index=k;
+ const part=Number($("step").value);
+ const [x,y]=signals[k],o=signals[k][2+part];
+ const tp=count(o&y),fp=count(o&~y),fn=count(y&~o);
+ $("slider").value=k+1;
+ $("previous").disabled=k===0;
+ $("next").disabled=k===signals.length-1;
+ $("win").textContent="Окно "+(k+1)+" из "+signals.length;
+ $("label").textContent="Шаг "+results[part].step;
+ draw("input",x,()=>"#456478");draw("goal",y,()=>"#173b51");draw("output",o,()=>"#008578");
+ draw("diff",o|y,f=>(f&o)?((f&y)?"#008578":"#bd3e63"):"#d57b25");
+ $("nin").textContent=count(x);$("ngoal").textContent=count(y);$("nout").textContent=count(o);
+ $("result").textContent="Найдено "+tp+" из "+count(y)+"　·　Пропущено "+fn+"　·　Лишних "+fp+"　·　Полнота "+pc(tp,count(y));
+ [...$("track").children].forEach((b,i)=>b.setAttribute("aria-current",String(i===k)));
+}
+signals.forEach((row,k)=>{
+ const b=document.createElement("button"),t=count(row[1]&row[4])/Math.max(1,count(row[1]));
+ b.style.backgroundColor="rgb("+[227-227*t,236-121*t,234-129*t].map(Math.round).join(",")+")";
+ b.title="Окно "+(k+1)+" · "+pc(count(row[1]&row[4]),count(row[1]));
+ b.setAttribute("aria-label",b.title);
+ b.onclick=()=>{$("step").value="2";render(k)};
+ $("track").appendChild(b);
+});
+$("previous").onclick=()=>render(index-1);
+$("next").onclick=()=>render(index+1);
+$("slider").oninput=e=>render(Number(e.target.value)-1);
+$("step").onchange=()=>render(index);
+$("exact").onclick=()=>{$("step").value="2";render(signals.findIndex(row=>row[1]===row[4]))};
+render(0);
+</script>
+</html>

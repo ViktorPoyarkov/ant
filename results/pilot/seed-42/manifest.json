@@ -1,0 +1,11 @@
+{
+  "status": "python-only",
+  "seconds": 26.05057156099997,
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "source_zip_sha256": "73387579e566979d3efabe8093f7a51f389afeb2a9f674d9fdfd4b9c9da8b582",
+  "layout_sha256": "56522d37e8af0b7bd6dcdd55b17f212f708422c2147aa77df0e081745b97849d",
+  "code_sha256": "5d5e62402db4079592a8a6ed1c4eab1a291c0703b71b812e8c9788bf46d494db",
+  "generator": "random.Random / sample without replacement",
+  "seed": 42
+}

@@ -1,0 +1,20 @@
+{
+  "name": "M3-pilot",
+  "points": 6000,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "steps": 1000,
+  "create_until": 1000,
+  "checkpoints": [
+    0,
+    200,
+    1000
+  ],
+  "validation_offset": 50000,
+  "validation_windows": 200,
+  "lvl": 2,
+  "seed": 43
+}

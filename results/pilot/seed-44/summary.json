@@ -1,0 +1,88 @@
+{
+  "seed": 44,
+  "results": [
+    {
+      "step": 0,
+      "state_sha256": "2ef74bf8eab5f95ae7b90783f6d27d2fb189d313e286bfb93de8782a820117d1",
+      "clusters": 0,
+      "by_status": {},
+      "legacy_n_perm": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 5661,
+      "tn": 45539,
+      "exact": 0,
+      "windows": 200,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "jaccard": 0.0,
+      "hamming": 0.11056640625,
+      "exact_rate": 0.0,
+      "target_density": 0.11056640625,
+      "output_density": 0.0,
+      "probe_sha256": "25f666467191e97ff1e8c47a6787ffa2e44d867535e84712bea00555ef417212"
+    },
+    {
+      "step": 200,
+      "state_sha256": "d44ac3560677ed0015d8966de68096c0f78613e5852b0af82ce951e866759953",
+      "clusters": 11843,
+      "by_status": {
+        "tmp": 11794,
+        "permanent_1": 49
+      },
+      "legacy_n_perm": -7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 5661,
+      "tn": 45539,
+      "exact": 0,
+      "windows": 200,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "jaccard": 0.0,
+      "hamming": 0.11056640625,
+      "exact_rate": 0.0,
+      "target_density": 0.11056640625,
+      "output_density": 0.0,
+      "probe_sha256": "25f666467191e97ff1e8c47a6787ffa2e44d867535e84712bea00555ef417212"
+    },
+    {
+      "step": 1000,
+      "state_sha256": "b2dd409344c6a7bd3e668af82c4404caf418a42ca9badba325d0cda25f1bb0a1",
+      "clusters": 21080,
+      "by_status": {
+        "permanent_2": 183,
+        "permanent_1": 1632,
+        "tmp": 19265
+      },
+      "legacy_n_perm": -184,
+      "tp": 118,
+      "fp": 0,
+      "fn": 5543,
+      "tn": 45539,
+      "exact": 0,
+      "windows": 200,
+      "precision": 1.0,
+      "recall": 0.020844373785550256,
+      "f1": 0.04083751514102786,
+      "jaccard": 0.020844373785550256,
+      "hamming": 0.10826171875,
+      "exact_rate": 0.0,
+      "target_density": 0.11056640625,
+      "output_density": 0.0023046875,
+      "probe_sha256": "25f666467191e97ff1e8c47a6787ffa2e44d867535e84712bea00555ef417212"
+    }
+  ],
+  "events": {
+    "created": 123195,
+    "error_partial": 96675,
+    "error_full": 766,
+    "pruned": 2529,
+    "short": 2980,
+    "promote_1": 2184,
+    "duplicate": 1694,
+    "promote_2": 185
+  }
+}
