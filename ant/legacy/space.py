@@ -187,6 +187,10 @@ class CombinatorialSpace:
     def snapshot(self) -> str:
         return json.dumps(list(self._records()), separators=(",", ":"))
 
+    def write_state(self, stream):
+        for record in self._records():
+            stream.write(json.dumps(record, separators=(",", ":")) + "\n")
+
     def fingerprint(self) -> str:
         h = hashlib.sha256()
         for record in self._records():
@@ -196,13 +200,23 @@ class CombinatorialSpace:
     @classmethod
     def restore(cls, snapshot: str):
         header, *records = json.loads(snapshot)
+        return cls._restore_records(header, records, [(r[0], r[1]) for r in records])
+
+    @classmethod
+    def read_state(cls, stream, layout):
+        records = map(json.loads, stream)
+        return cls._restore_records(next(records), records, layout)
+
+    @classmethod
+    def _restore_records(cls, header, records, layout):
         if header.pop("schema") != 1:
             raise ValueError("unknown snapshot format")
-        layout = [(r[0], r[1]) for r in records]
         obj = cls(layout, supervised=header["supervised"])
         for attr in ("time", "common_memory", "scores", "output", "next_uid", "n_perm"):
             setattr(obj, attr, header[attr])
-        for p, (_, out, potential, cross, memory) in zip(obj.points, records, strict=True):
+        for p, (field, out, potential, cross, memory) in zip(obj.points, records, strict=True):
+            if (p.field_mask, p.out_bit) != (field, out):
+                raise ValueError("state layout mismatch")
             p.potential, p.cross = potential, cross
             for data in memory:
                 w = tuple(data.pop("w"))

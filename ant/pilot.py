@@ -10,6 +10,7 @@ from pathlib import Path
 from time import perf_counter
 
 from .audit import load_archive
+from . import checkpoint
 from .legacy.core import WIDTH, Status
 from .legacy.space import CombinatorialSpace
 from .legacy.text import Source, interpret, random_layout
@@ -67,28 +68,68 @@ def validate(config, text_length):
         raise ValueError("checkpoints must cover the run and include 0")
 
 
-def run(config, text: str, seed: int, output_dir: Path, archive_sha: str):
+def run(config, text: str, seed: int, output_dir: Path, archive_sha: str, *,
+        checkpoint_every=0, resume=False):
     validate(config, len(text))
+    if checkpoint_every < 0:
+        raise ValueError("checkpoint interval must be nonnegative")
+    if not resume:
+        output_dir.mkdir(parents=True, exist_ok=False)
+    with checkpoint.run_lock(output_dir):
+        return _run(config, text, seed, output_dir, archive_sha, checkpoint_every, resume)
+
+
+def peak_rss_bytes():
+    if sys.platform == "linux":
+        from resource import getrusage, RUSAGE_SELF
+        return getrusage(RUSAGE_SELF).ru_maxrss * 1024
+    return 0
+
+
+def _run(config, text, seed, output_dir, archive_sha, checkpoint_every, resume):
     start = perf_counter()
-    output_dir.mkdir(parents=True, exist_ok=False)
-    dump(output_dir / "config.json", dict(config, seed=seed))
-    book, layout = random_layout(seed, config["points"])
-    layout_data = {"codebook": [[ch, i, hex(bits)] for (ch, i), bits in book.items()],
-                   "points": [[hex(bits), out] for bits, out in layout]}
-    dump(output_dir / "layout.json", layout_data)
-    layout_sha = hashlib.sha256((output_dir / "layout.json").read_bytes()).hexdigest()
-    space = CombinatorialSpace(layout)
+    config_data = dict(config, seed=seed)
+    config_sha = hashlib.sha256(json.dumps(config_data, sort_keys=True).encode()).hexdigest()
+    layout_path = output_dir / "layout.json"
+    if resume:
+        if json.loads((output_dir / "config.json").read_text(encoding="utf-8")) != config_data:
+            raise ValueError("resume configuration differs from the saved configuration")
+        layout_data = json.loads(layout_path.read_text(encoding="utf-8"))
+        book = {(ch, i): int(bits, 16) for ch, i, bits in layout_data["codebook"]}
+        layout = [(int(bits, 16), out) for bits, out in layout_data["points"]]
+    else:
+        dump(output_dir / "config.json", config_data)
+        book, layout = random_layout(seed, config["points"])
+        layout_data = {"codebook": [[ch, i, hex(bits)] for (ch, i), bits in book.items()],
+                       "points": [[hex(bits), out] for bits, out in layout]}
+        dump(layout_path, layout_data)
+    layout_sha = hashlib.sha256(layout_path.read_bytes()).hexdigest()
+    identity = {"config_sha256": config_sha, "archive_sha256": archive_sha, "layout_sha256": layout_sha}
     training = Source(text)
     validation = Source(text, offset=config["validation_offset"])
     pairs = [interpret(validation.step(), book)[:2] for _ in range(config["validation_windows"])]
     probe_sha = hashlib.sha256(json.dumps(pairs).encode()).hexdigest()
-    results = []
-    events = Counter()
-    with (output_dir / "metrics.csv").open("w", newline="", encoding="utf-8") as f, \
-            (output_dir / "events.jsonl").open("w", encoding="utf-8") as trace:
+    first, elapsed, previous_peak = 0, 0, 0
+    if resume:
+        saved, space = checkpoint.load(output_dir, identity, layout)
+        results, events = saved["results"], Counter(saved["events"])
+        first, elapsed = space.time + 1, saved["seconds"]
+        previous_peak = saved["peak_rss_bytes"]
+        checkpoint_every = checkpoint_every or saved["interval"]
+        for _ in range(space.time):
+            training.step()
+        if [training.offset, training.phase] != saved["cursor"]:
+            raise ValueError("checkpoint cursor disagrees with completed step")
+        dump(output_dir / "summary.json", dict(seed=seed, results=results, events=dict(events)))
+    else:
+        space, results, events = CombinatorialSpace(layout), [], Counter()
+    mode = "a" if resume else "w"
+    with (output_dir / "metrics.csv").open(mode, newline="", encoding="utf-8") as f, \
+            (output_dir / "events.jsonl").open(mode, encoding="utf-8") as trace:
         writer = csv.writer(f)
-        writer.writerow(["step", "create", "tp", "fp", "fn", "tn", "exact", "clusters", "created"])
-        for step in range(config["steps"] + 1):
+        if not resume:
+            writer.writerow(["step", "create", "tp", "fp", "fn", "tn", "exact", "clusters", "created"])
+        for step in range(first, config["steps"] + 1):
             if step:
                 source, target = interpret(training.step(), book)[:2]
                 create = step <= config["create_until"]
@@ -108,12 +149,23 @@ def run(config, text: str, seed: int, output_dir: Path, archive_sha: str):
                 results.append(row)
                 dump(output_dir / "summary.json", dict(seed=seed, results=results, events=dict(events)))
                 print(f"seed={seed} t={step:5d} F1={row['f1']:.5f} clusters={len(space.index)} "
-                      f"ready={row['by_status'].get(Status.P2.value,0)} wall={perf_counter()-start:.2f}s", flush=True)
+                      f"ready={row['by_status'].get(Status.P2.value,0)} rss_peak={peak_rss_bytes()} "
+                      f"wall={elapsed+perf_counter()-start:.2f}s", flush=True)
+            if checkpoint_every and (step % checkpoint_every == 0 or step in config["checkpoints"]):
+                checkpoint.save(output_dir, dict(
+                    identity=identity, results=results, events=dict(events),
+                    cursor=[training.offset, training.phase], interval=checkpoint_every,
+                    step=step, input_history=len(space.common_memory),
+                    activation_history=sum(len(c.diagnostic) for p in space.points for c in p.memory),
+                    seconds=elapsed + perf_counter()-start,
+                    peak_rss_bytes=max(previous_peak, peak_rss_bytes())), space, (f, trace))
+                print(f"saved step {step}, peak RSS {peak_rss_bytes()} bytes", flush=True)
     code_sha = hashlib.sha256()
     for path in sorted(Path(__file__).parent.rglob("*.py")):
         code_sha.update(path.read_bytes())
     dump(output_dir / "manifest.json", {
-        "status": "python-only", "seconds": perf_counter()-start, "python": sys.version,
+        "status": "python-only", "seconds": elapsed+perf_counter()-start, "python": sys.version,
+        "peak_rss_bytes": max(previous_peak, peak_rss_bytes()) or None,
         "platform": platform.platform(), "source_zip_sha256": archive_sha,
         "layout_sha256": layout_sha, "code_sha256": code_sha.hexdigest(),
         "generator": "random.Random / sample without replacement", "seed": seed})
@@ -126,11 +178,14 @@ def main():
     parser.add_argument("--config", type=Path, default=Path("configs/pilot.json"))
     parser.add_argument("--seed", type=int)
     parser.add_argument("--out", type=Path, default=Path("artifacts/pilot"))
+    parser.add_argument("--checkpoint-every", type=int, default=0)
+    parser.add_argument("--resume", action="store_true")
     options = parser.parse_args()
     config = json.loads(options.config.read_text(encoding="utf-8"))
     manifest, text = load_archive(options.archive)
     for seed in (config["seeds"] if options.seed is None else [options.seed]):
-        run(config, text, seed, options.out / f"seed-{seed}", manifest["zip_sha256"])
+        run(config, text, seed, options.out / f"seed-{seed}", manifest["zip_sha256"],
+            checkpoint_every=options.checkpoint_every, resume=options.resume)
 
 
 if __name__ == "__main__":

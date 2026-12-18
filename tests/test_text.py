@@ -3,6 +3,7 @@ from collections import Counter
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 from contextlib import redirect_stdout
 from io import StringIO
 
@@ -68,3 +69,30 @@ class TestText(unittest.TestCase):
             self.assertEqual(len((out/"metrics.csv").read_text().splitlines()), 25)
             with self.assertRaises(FileExistsError):
                 run(*args, out, "synthetic")
+
+    def test_resume_rolls_back_uncommitted_log_rows(self):
+        from ant.legacy.space import CombinatorialSpace
+
+        cfg = dict(steps=24, create_until=18, checkpoints=[0, 12, 24],
+                   points=120, validation_offset=125, validation_windows=5, lvl=2)
+        original_step = CombinatorialSpace.step_supervised
+
+        def interrupt(space, *args, **kwargs):
+            if space.time == 15:
+                raise InterruptedError()
+            return original_step(space, *args, **kwargs)
+
+        with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()):
+            full, resumed = (Path(tmp) / name for name in ("full", "resumed"))
+            args = (cfg, "abcde" * 30, 12)
+            expected = run(*args, full, "synthetic")
+            with patch.object(CombinatorialSpace, "step_supervised", interrupt):
+                with self.assertRaises(InterruptedError):
+                    run(*args, resumed, "synthetic", checkpoint_every=12)
+            with self.assertRaisesRegex(ValueError, "does not match"):
+                run(*args, resumed, "other-source", resume=True)
+            result = run(*args, resumed, "synthetic", resume=True)
+            self.assertEqual(expected, result)
+            for name in ("metrics.csv", "events.jsonl", "summary.json",
+                         "predictions-0.json", "predictions-12.json", "predictions-24.json"):
+                self.assertEqual((full / name).read_bytes(), (resumed / name).read_bytes())

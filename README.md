@@ -49,6 +49,15 @@ python -m tools.vb_parity ../aboutbrain-master.zip --sdk 8 --out artifacts/vb-ru
 
 На .NET SDK 8.0.134 совпали 60 строк, включая ручную трассу, отрицательный шаг, пограничные и числовые пробы и первые 30 текстовых окон. Запуск исходного интерфейса на .NET Framework 4.5.2 остаётся отдельной проверкой.
 
+### Длинный прогон M3-F
+
+```bash
+python -m ant.pilot reference/aboutbrain-master.zip --config configs/original.json --out artifacts/original --checkpoint-every 200
+python -m ant.pilot reference/aboutbrain-master.zip --config configs/original.json --out artifacts/original --resume
+```
+
+Контрольная точка хранит состояние модели, позицию потока, метрики, границы журналов, хеши конфигурации, карты и архива. При возобновлении строки после сохранённого шага записываются заново. На Linux прогон измеряет пиковый RSS процесса.
+
 ## Структура комплекта
 
 | Файлы | Назначение |
