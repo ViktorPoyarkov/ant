@@ -74,6 +74,7 @@ def plot(directory, output):
                      fontsize=10, color="#435B71")
     for ax in (rss, history):
         ax.set_xlabel("Шаг обучения", labelpad=8, color=ink)
+    output.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(output, dpi=145, metadata={"Date": None})
     plt.close(fig)
     if output.suffix == ".svg":

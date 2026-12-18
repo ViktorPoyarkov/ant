@@ -1,11 +1,13 @@
 from dataclasses import replace
 import json
 from pathlib import Path
+from statistics import fmean
 import unittest
 
 from ant.n2.cell import Cell, Rule
 from ant.n2.controls import Comparisons, DelayedN0, F
-from ant.n2.experiment import paired_interval, recovery, scores, stream
+from ant.n2.diagnose import replay
+from ant.n2.experiment import evaluate, paired_interval, recovery, scores, stream
 
 
 CONFIG = json.loads((Path(__file__).parents[1] / "configs/n2-pilot.json").read_text())
@@ -92,3 +94,17 @@ class TestProtocol(unittest.TestCase):
         self.assertIsNone(recovery([0] * 5, 0.1, 2, 3))
         interval = paired_interval([0.25] * 4, 100, 9)
         self.assertEqual((interval["low"], interval["high"]), (0.25, 0.25))
+
+    def test_replay_does_not_change_forecasts(self):
+        config = dict(CONFIG, phase_steps=80, start_window=10, end_window=50)
+        scores_by_model, phases = evaluate(config, 23, 0, "CBA", 0.2)
+        frames = list(replay(config, 23, "CBA"))
+        self.assertEqual(len(frames), 50)
+        self.assertEqual({r["inputs"] for r in frames}, {0, 1, 2})
+        self.assertTrue(all(r["inputs"] == 2 for r in frames if r["winner_has_pair"]))
+        for name in ("cell", "frequency", "frozen"):
+            end = next(r for r in scores_by_model
+                       if r["phase"] == 2 and r["window"] == "end" and r["model"] == name)
+            self.assertAlmostEqual(end["brier"], fmean(r[name] for r in frames))
+        for phase in phases:
+            self.assertEqual(phase["low_steps"] + phase["high_steps"] + phase["background_steps"], 80)
