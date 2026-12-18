@@ -1,0 +1,12 @@
+{
+  "status": "python-only",
+  "seconds": 5379.2077034018,
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "peak_rss_bytes": 524627968,
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+  "source_zip_sha256": "73387579e566979d3efabe8093f7a51f389afeb2a9f674d9fdfd4b9c9da8b582",
+  "layout_sha256": "f36a62ef7e94e5e7c152866128bb2f0c5626ee5f3f026397a2848dcfa4cf116b",
+  "code_sha256": "d48a9f99e660782b29d7f211a33c58f146b841e9e2e7d5aee4887207d88e2ca1",
+  "generator": "random.Random / sample without replacement",
+  "seed": 42
+}

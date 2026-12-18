@@ -1,3 +1,3 @@
-results/**/metrics.csv -text
+results/**/metrics.csv -text whitespace=trailing-space,cr-at-eol
 results/**/layout.json text eol=lf
 results/**/config.json text eol=lf

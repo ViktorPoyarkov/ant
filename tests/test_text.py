@@ -1,3 +1,4 @@
+import csv
 import json
 from collections import Counter
 from pathlib import Path
@@ -94,6 +95,10 @@ class TestText(unittest.TestCase):
                 run(*args, resumed, "other-source", resume=True)
             result = run(*args, resumed, "synthetic", resume=True)
             self.assertEqual(expected, result)
+            with (resumed / "resources.csv").open(newline="") as file:
+                samples = list(csv.DictReader(file))
+            self.assertEqual([int(s["step"]) for s in samples], [0, 12, 24])
+            self.assertEqual([int(s["input_history"]) for s in samples], [0, 12, 24])
             for name in ("metrics.csv", "events.jsonl", "summary.json",
                          "predictions-0.json", "predictions-12.json", "predictions-24.json"):
                 self.assertEqual((full / name).read_bytes(), (resumed / name).read_bytes())

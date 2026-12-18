@@ -106,6 +106,7 @@ def _run(config, text, seed, output_dir, archive_sha, checkpoint_every, resume):
     pairs = [interpret(validation.step(), book)[:2] for _ in range(config["validation_windows"])]
     probe_sha = hashlib.sha256(json.dumps(pairs).encode()).hexdigest()
     first, elapsed, previous_peak = 0, 0, 0
+    resources = []
     if resume:
         saved, space = checkpoint.load(output_dir, identity, layout)
         results, events = saved["results"], Counter(saved["events"])
@@ -116,6 +117,10 @@ def _run(config, text, seed, output_dir, archive_sha, checkpoint_every, resume):
             training.step()
         if [training.offset, training.phase] != saved["cursor"]:
             raise ValueError("checkpoint cursor disagrees with completed step")
+        resources = saved.get("resources", [])
+        if not resources and all(k in saved for k in checkpoint.RESOURCE_FIELDS):
+            resources.append({k: saved[k] for k in checkpoint.RESOURCE_FIELDS})
+        checkpoint.write_resources(output_dir, resources)
         dump(output_dir / "summary.json", dict(seed=seed, results=results, events=dict(events)))
     else:
         space, results, events = CombinatorialSpace(layout), [], Counter()
@@ -148,13 +153,16 @@ def _run(config, text, seed, output_dir, archive_sha, checkpoint_every, resume):
                       f"ready={row['by_status'].get(Status.P2.value,0)} rss_peak={peak_rss_bytes()} "
                       f"wall={elapsed+perf_counter()-start:.2f}s", flush=True)
             if checkpoint_every and (step % checkpoint_every == 0 or step in config["checkpoints"]):
+                sample = dict(step=step, input_history=len(space.common_memory),
+                              activation_history=sum(len(c.diagnostic) for p in space.points for c in p.memory),
+                              peak_rss_bytes=max(previous_peak, peak_rss_bytes()))
+                resources.append(sample)
                 checkpoint.save(output_dir, dict(
                     identity=identity, results=results, events=dict(events),
                     cursor=[training.offset, training.phase], interval=checkpoint_every,
-                    step=step, input_history=len(space.common_memory),
-                    activation_history=sum(len(c.diagnostic) for p in space.points for c in p.memory),
-                    seconds=elapsed + perf_counter()-start,
-                    peak_rss_bytes=max(previous_peak, peak_rss_bytes())), space, (f, trace))
+                    resources=resources, seconds=elapsed + perf_counter()-start, **sample),
+                    space, (f, trace))
+                checkpoint.write_resources(output_dir, resources)
                 print(f"saved step {step}, peak RSS {peak_rss_bytes()} bytes", flush=True)
     code_sha = hashlib.sha256()
     for path in sorted(Path(__file__).parent.rglob("*.py")):

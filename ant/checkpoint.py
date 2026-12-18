@@ -1,5 +1,6 @@
 """Atomic pilot checkpoints and recovery of append-only run logs."""
 from contextlib import contextmanager
+import csv
 import gzip
 import json
 import os
@@ -8,6 +9,16 @@ from .legacy.space import CombinatorialSpace
 
 STATE = "checkpoint.jsonl.gz"
 LOGS = ("metrics.csv", "events.jsonl")
+RESOURCE_FIELDS = ("step", "peak_rss_bytes", "input_history", "activation_history")
+
+
+def write_resources(directory, samples):
+    temp = directory / "resources.csv.tmp"
+    with temp.open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.DictWriter(stream, fieldnames=RESOURCE_FIELDS, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(samples)
+    os.replace(temp, directory / "resources.csv")
 
 
 @contextmanager
