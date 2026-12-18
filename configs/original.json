@@ -1,0 +1,11 @@
+{
+  "name": "M3-original-dimensions",
+  "points": 60000,
+  "seeds": [42],
+  "steps": 10000,
+  "create_until": 5000,
+  "checkpoints": [0, 200, 1000, 5000, 10000],
+  "validation_offset": 50000,
+  "validation_windows": 200,
+  "lvl": 2
+}
