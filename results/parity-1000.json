@@ -1,0 +1,81 @@
+{
+  "python": "3.12.3",
+  "sdk": "8.0.134",
+  "matched_rows": 1072,
+  "trace_sha256": "9b89b53a6b48d0e22a450f06455fe085bb3d073e5a11bcaab4b27357424b38d1",
+  "n0_windows": 1000,
+  "n0_first_positive": 297,
+  "states": [
+    {
+      "step": 200,
+      "tmp": 118462,
+      "permanent_1": 605,
+      "permanent_2": 0,
+      "legacy_n_perm": -51,
+      "cluster_records_sha256": "5006fbcc73589686e5151bc050b5389cc0a3ee387e96953dbd29745421a074f7"
+    },
+    {
+      "step": 1000,
+      "tmp": 194660,
+      "permanent_1": 15859,
+      "permanent_2": 1966,
+      "legacy_n_perm": -1760,
+      "cluster_records_sha256": "65c3951791c32bbafc74edc76dde4caa731f19c2cf154b9eba671354bb13a1e3"
+    }
+  ],
+  "n1_operations": 40,
+  "provenance": {
+    "vb": {
+      "bytes": 29695,
+      "sha256": "0819515df91b72f429e20fe89adf456a11d5eb4d34118ee65bc1526312c714f4"
+    },
+    "copied_lines": [
+      [
+        2,
+        163
+      ],
+      [
+        259,
+        861
+      ],
+      [
+        960,
+        1151
+      ]
+    ],
+    "target": "net8.0",
+    "text_sources": {
+      "Info_source_txt.vb": {
+        "bytes": 2441,
+        "sha256": "0d97429ea9b909ab86a4a07d76923971c988dadad1427b2e3636910d32364355"
+      },
+      "Form1.vb": {
+        "bytes": 8431,
+        "sha256": "f1025bd4787811f1a3b216cb50e4cc5a1dc3e5d066230d0fcb9a88d8735c6169",
+        "copied_lines": [
+          336,
+          414
+        ]
+      },
+      "Cortex_zone.vb": {
+        "bytes": 2833,
+        "sha256": "935025fe4be53fbb22bebff88588c4b61fdf13e2a7d5162581660c9b1d7712d9"
+      },
+      "Unsupervised_learning.vb": {
+        "bytes": 7151,
+        "sha256": "e410c9f70935ee7b253c58b5917e5e38620128f117f7890e83d17864568af1cc",
+        "copied_lines": [
+          106,
+          130
+        ]
+      }
+    },
+    "corpus": {
+      "bytes": 334575,
+      "sha256": "c6b0e9eb4c972b0e90901e6203f27fa07e6d0441a45c9f7a8cada8d673831f5d"
+    },
+    "windows": 1000,
+    "layout_sha256": "f36a62ef7e94e5e7c152866128bb2f0c5626ee5f3f026397a2848dcfa4cf116b",
+    "n1_layout_sha256": "13369759bcf355793ed4da7a71fb9719734e1216b94c19b9d09f9598e0661a6f"
+  }
+}
