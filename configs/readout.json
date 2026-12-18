@@ -1,0 +1,47 @@
+{
+  "name": "N2-readout-0.2",
+  "diagnostic_seeds": [
+    100,
+    129
+  ],
+  "pilot_seeds": [
+    300,
+    309
+  ],
+  "stationary_seeds": [
+    310,
+    319
+  ],
+  "confirm_seeds": [
+    400,
+    429
+  ],
+  "base": "configs/n2-confirm.json",
+  "memory": "configs/memory.json",
+  "readouts": [
+    "active",
+    "information",
+    "inhibition",
+    "gain"
+  ],
+  "support": 8,
+  "penalty": 16,
+  "max_bytes": 8192,
+  "selection": "mean_clean_ABA_CBA_end_B",
+  "memory_conditions": [
+    "small",
+    "load"
+  ],
+  "stress": {
+    "rare": {
+      "b_probability": 0.125,
+      "inversion": 0.05
+    },
+    "rate": {
+      "middle_probability": 0.75
+    },
+    "rate_null": {
+      "middle_probability": 0.5625
+    }
+  }
+}
