@@ -17,6 +17,12 @@ PAIRS = (("L-G", "P-G"), ("L-L", "P-L"), ("L-G", "L-L"), ("P-G", "P-L"))
 SEQUENCES = ("ABA", "CBA")
 
 
+def squared_error(probability, outcome):
+    # Some runtime pow implementations differ by one ulp on the same inputs.
+    residual = probability - outcome
+    return residual * residual
+
+
 def measure(cell, tape, length, window):
     errors = []
     rare, votes, unique = [], [], []
@@ -29,7 +35,7 @@ def measure(cell, tape, length, window):
             b_pair += BD in cell.masks
         answer = cell.forecast(frame.code, frame.proposals)
         target = frame.outcome
-        error = (answer.probability - target) ** 2
+        error = squared_error(answer.probability, target)
         errors.append(error)
         if in_b:
             b_votes += answer.votes
@@ -37,8 +43,8 @@ def measure(cell, tape, length, window):
             b_duplicates += answer.votes > answer.distinct
             if frame.code & BD == BD:
                 rare.append(error)
-                votes.append((answer.mean_vote - target) ** 2)
-                unique.append((answer.per_mask - target) ** 2)
+                votes.append(squared_error(answer.mean_vote, target))
+                unique.append(squared_error(answer.per_mask, target))
         cell.observe(target)
         if tick + 1 == 2 * length:
             # Occupancy is measured where the rare-event comparison ends.

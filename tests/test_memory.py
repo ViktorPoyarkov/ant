@@ -1,14 +1,19 @@
 """An explicit five-list reference for the compact FIFO representation."""
 from collections import defaultdict
+from hashlib import sha256
 import json
 from pathlib import Path
 from statistics import fmean
+from tempfile import TemporaryDirectory
 import unittest
 
 from ant.n2.cell import Cluster
+from ant.n2.experiment import write_csv
 from ant.n2.memory import Answer, CANCELLED, FieldMemory, POLICIES
-from ant.n2.memory_experiment import summarize, trial
+from ant.n2.memory_experiment import squared_error, summarize, trial
 from ant.n2.memory_stream import BD, layout, make_tape
+from ant.pilot import dump
+from tools.verify_memory import verify
 
 CONFIG = json.loads((Path(__file__).parents[1] / "configs/memory.json").read_text())
 
@@ -62,6 +67,9 @@ class FiveLists:
 
 
 class TestMemory(unittest.TestCase):
+    def test_vote_error_rounding_seed_223(self):
+        self.assertEqual(squared_error(1 - 0.772355775537015, 1), 0.5965334440053839)
+
     def test_every_tick_matches_five_lists(self):
         config = dict(CONFIG, phase_steps=140)
         visible, _, tape = make_tape(config, 701, "ABA", "load")
@@ -155,3 +163,20 @@ class TestMemory(unittest.TestCase):
         rows[1]["tape_sha256"] = "other"
         with self.assertRaises(ValueError):
             summarize(config, rows)
+
+    def test_verify_tables_rejects_inconsistent_occupancy(self):
+        config = dict(CONFIG, conditions=["load"], phase_steps=60, return_window=10,
+                      bootstrap_samples=100, seeds=[704])
+        rows, manifest = trial((config, "load", 704))
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp)
+            dump(path / "config.json", config)
+            digest = sha256((path / "config.json").read_bytes()).hexdigest()
+            dump(path / "summary.json", dict(config_sha256=digest, **summarize(config, rows)))
+            dump(path / "manifest.json", manifest)
+            write_csv(path / "metrics.csv", rows)
+            self.assertEqual(len(verify(path)[2]), 8)
+            rows[0]["slots_0"] = 26
+            write_csv(path / "metrics.csv", rows)
+            with self.assertRaisesRegex(ValueError, "occupancy"):
+                verify(path)
