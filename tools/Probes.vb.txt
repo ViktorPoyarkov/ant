@@ -31,6 +31,23 @@
                            N_cl_total.ToString(), String.Join(",", out_code_N)})
     End Function
 
+    Friend Function ActiveIndices() As String
+        Return String.Join(",", Enumerable.Range(0, N_points).Where(Function(i) points(i).A))
+    End Function
+
+    Friend Function StateRecord() As String
+        Dim totals(3) As Integer
+        For Each p In points
+            For Each c In p.memory
+                totals(CInt(c.status)) += 1
+            Next
+        Next
+        Dim digest = System.Security.Cryptography.SHA256.HashData(System.Text.Encoding.UTF8.GetBytes(TestRecord()))
+        Return String.Join("|", {"STATE", internal_time.ToString(), totals(0).ToString(),
+                           totals(1).ToString(), totals(2).ToString(), N_perm.ToString(),
+                           Convert.ToHexString(digest).ToLowerInvariant()})
+    End Function
+
     Friend Sub TraceBoundaries(rows As List(Of String))
         ReDim points(0)
         N_points = 1

@@ -43,31 +43,42 @@ Friend Module Program
         cs.internal_time += 1
     End Sub
 
+    Public Sub LoadBook(data As System.Text.Json.JsonElement, zone As Cortex_zone)
+        concepts_str_to_ID.Clear()
+        concepts_id_to_str.Clear()
+        concepts_id_to_bin.Clear()
+        For Each entry In data.EnumerateArray()
+            Dim key = entry(0).GetString() & ":" & entry(1).GetInt32().ToString()
+            Dim id = concepts_str_to_ID.Count
+            concepts_str_to_ID.Add(key, id)
+            concepts_id_to_str.Add(id, key)
+            concepts_id_to_bin.Add(id, HexVector(entry(2).GetString()))
+        Next
+        For Each c In zone.Cortex
+            For Each pair In concepts_str_to_ID
+                Dim nextPos = (Integer.Parse(pair.Key.Substring(2)) + c.context_ID) Mod N_Context
+                c.transforms.Add(pair.Value, concepts_str_to_ID(pair.Key.Substring(0, 2) & nextPos.ToString()))
+            Next
+        Next
+    End Sub
+
     Private Sub TraceText(rows As List(Of String))
         Using layout = System.Text.Json.JsonDocument.Parse(IO.File.ReadAllText("layout.json"))
-            For Each entry In layout.RootElement.GetProperty("codebook").EnumerateArray()
-                Dim key = entry(0).GetString() & ":" & entry(1).GetInt32().ToString()
-                Dim id = concepts_str_to_ID.Count
-                concepts_str_to_ID.Add(key, id)
-                concepts_id_to_str.Add(id, key)
-                concepts_id_to_bin.Add(id, HexVector(entry(2).GetString()))
-            Next
-            Dim input As New context(256, 32)
-            Dim target As New context(256, 32)
-            For Each pair In concepts_str_to_ID
-                input.transforms.Add(pair.Value, pair.Value)
-                Dim nextPos = (Integer.Parse(pair.Key.Substring(2)) + 1) Mod N_Context
-                target.transforms.Add(pair.Value, concepts_str_to_ID(pair.Key.Substring(0, 2) & nextPos.ToString()))
-            Next
+            Dim zone As New Cortex_zone(N_Context, 256, 8)
+            LoadBook(layout.RootElement.GetProperty("codebook"), zone)
+            Dim input = zone.Cortex(0)
+            Dim target = zone.Cortex(1)
             Dim reader As New Info_Sourse_TXT(N_Context)
             Dim cs As New Combinatorial_space(256, 8, Combinatorial_space.Learning_mode.supervised)
             cs.LoadExplicitLayout(layout.RootElement.GetProperty("points"))
-            For i As Integer = 1 To 30
+            Dim windows = Integer.Parse(IO.File.ReadAllText("windows.txt"))
+            For i As Integer = 1 To windows
                 reader.step_txt(5, 5)
                 input.make_interpretation(reader.ID_set)
                 target.make_interpretation(reader.ID_set)
                 StepSpace(cs, input.bin, target.bin)
                 rows.Add(cs.TestTextRecord(reader.txt, input.bin, target.bin))
+                If i = 200 OrElse (i = windows AndAlso windows > 30) Then rows.Add(cs.StateRecord())
             Next
         End Using
     End Sub
@@ -96,6 +107,10 @@ Friend Module Program
         Dim boundary As New Combinatorial_space(256, 8, Combinatorial_space.Learning_mode.supervised)
         boundary.TraceBoundaries(rows)
         If IO.File.Exists("layout.json") Then TraceText(rows)
+        If IO.File.Exists("n1_layout.json") Then
+            Dim n1 As New N1Probe()
+            n1.Trace(rows)
+        End If
         System.IO.File.WriteAllLines("observed.txt", rows.ToArray())
     End Sub
 End Module

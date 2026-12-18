@@ -1,0 +1,74 @@
+{
+  "state_sha256": "28abdba3fb054f500e7c0ef9ff72fd144b1c18367c5cc84e21af0e96c0a71118",
+  "source_zip_sha256": "73387579e566979d3efabe8093f7a51f389afeb2a9f674d9fdfd4b9c9da8b582",
+  "layout_sha256": "13369759bcf355793ed4da7a71fb9719734e1216b94c19b9d09f9598e0661a6f",
+  "clusters": 100045,
+  "by_status": {
+    "permanent_2": 94397,
+    "permanent_1": 5648
+  },
+  "empty_training": 3,
+  "distinct_training": 28,
+  "comparisons": {
+    "repeat": {
+      "pairs": 9,
+      "identical": 9,
+      "mean_jaccard": 1.0,
+      "mean_hamming_bits": 0,
+      "mean_hamming": 0.0,
+      "mean_active_points": 8.333333333333334,
+      "empty": 0,
+      "both_empty": 0,
+      "distinct_outputs": 9,
+      "constant": false
+    },
+    "shifted": {
+      "pairs": 9,
+      "identical": 9,
+      "mean_jaccard": 1.0,
+      "mean_hamming_bits": 0,
+      "mean_hamming": 0.0,
+      "mean_active_points": 8.333333333333334,
+      "empty": 0,
+      "both_empty": 0,
+      "distinct_outputs": 9,
+      "constant": false
+    },
+    "noisy": {
+      "pairs": 9,
+      "identical": 0,
+      "mean_jaccard": 0.20652552240787536,
+      "mean_hamming_bits": 14.222222222222221,
+      "mean_hamming": 0.14222222222222222,
+      "mean_active_points": 13.333333333333334,
+      "empty": 0,
+      "both_empty": 0,
+      "distinct_outputs": 9,
+      "constant": false
+    },
+    "unfamiliar": {
+      "pairs": 9,
+      "identical": 0,
+      "mean_jaccard": 0.031213489912676907,
+      "mean_hamming_bits": 22.666666666666668,
+      "mean_hamming": 0.22666666666666668,
+      "mean_active_points": 27.555555555555557,
+      "empty": 0,
+      "both_empty": 0,
+      "distinct_outputs": 9,
+      "constant": false
+    },
+    "permuted": {
+      "pairs": 9,
+      "identical": 0,
+      "mean_jaccard": 0.11377204585537919,
+      "mean_hamming_bits": 15.777777777777779,
+      "mean_hamming": 0.15777777777777777,
+      "mean_active_points": 13,
+      "empty": 0,
+      "both_empty": 0,
+      "distinct_outputs": 9,
+      "constant": false
+    }
+  }
+}

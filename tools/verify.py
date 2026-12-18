@@ -7,7 +7,7 @@ from pathlib import Path
 from statistics import mean, stdev
 
 from ant.audit import load_archive
-from ant.legacy.text import random_layout
+from ant.legacy.text import encode_layout, random_layout
 
 
 def read(path):
@@ -28,9 +28,7 @@ def checks(run_dir, text, digest):
     if (run_dir/"layout.json").is_file():
         binary = (run_dir/"layout.json").read_bytes()
     else:
-        book, layout = random_layout(meta["seed"], cfg["points"])
-        data = {"codebook": [[ch, i, hex(bits)] for (ch, i), bits in book.items()],
-                "points": [[hex(bits), out] for bits, out in layout]}
+        data = encode_layout(*random_layout(meta["seed"], cfg["points"]))
         binary = (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode()
     require(sha256(binary).hexdigest() == meta["layout_sha256"], "layout")
     book = {(c, pos): int(value, 16) for c, pos, value in json.loads(binary)["codebook"]}
@@ -77,6 +75,21 @@ def checks(run_dir, text, digest):
     with (run_dir/"metrics.csv").open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f))
     require(len(rows) == cfg["steps"], "number of training steps")
+    created = 0
+    for step, row in enumerate(rows, 1):
+        allow = step <= cfg["create_until"]
+        require(int(row["step"]) == step and int(row["create"]) == int(allow),
+                f"step or creation phase at {step}")
+        added = int(row["created"])
+        require(added >= 0 and (allow or added == 0), f"new clusters at {step}")
+        created += added
+        positives = code(5 * (step - 1), 1).bit_count()
+        tp, fp, fn, tn = (int(row[k]) for k in ("tp", "fp", "fn", "tn"))
+        require(min(tp, fp, fn, tn) >= 0 and tp + fn == positives and tn + fp == 256 - positives
+                and int(row["exact"]) == int(fp + fn == 0), f"training bits at {step}")
+    require(created == ev["created"], "total created")
+    for r in sample["results"][1:]:
+        require(int(rows[r["step"] - 1]["clusters"]) == r["clusters"], "checkpoint clusters")
     first = next((r["step"] for r in rows if int(r["tp"]) + int(r["fp"])), "none")
     print(run_dir, "verified", cfg["checkpoints"], "first positive training step", first)
     return cfg, sample["results"], demo
@@ -85,10 +98,17 @@ def checks(run_dir, text, digest):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("archive", type=Path)
-    p.add_argument("--root", type=Path, default=Path("results"))
+    source = p.add_mutually_exclusive_group()
+    source.add_argument("--root", type=Path, default=Path("results"))
+    source.add_argument("--run", type=Path, help="verify one supervised seed directory")
     p.add_argument("--html", type=Path)
     args = p.parse_args()
     manifest, text = load_archive(args.archive)
+    if args.run:
+        if args.html:
+            p.error("--html requires the pilot suite")
+        checks(args.run, text, manifest["zip_sha256"])
+        return
     scores, report = [], None
     for path in sorted(args.root.glob("*/*/summary.json")):
         cfg, res, data = checks(path.parent, text, manifest["zip_sha256"])

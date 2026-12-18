@@ -9,6 +9,7 @@ from io import StringIO
 
 from ant.legacy.text import Source, interpret, manual, random_layout
 from ant.pilot import counts, run, summarize, validate
+from tools.verify import checks
 
 
 class TestText(unittest.TestCase):
@@ -96,3 +97,16 @@ class TestText(unittest.TestCase):
             for name in ("metrics.csv", "events.jsonl", "summary.json",
                          "predictions-0.json", "predictions-12.json", "predictions-24.json"):
                 self.assertEqual((full / name).read_bytes(), (resumed / name).read_bytes())
+
+    def test_verify_transition_to_no_creation(self):
+        config = dict(steps=6, create_until=3, checkpoints=[0, 3, 6], points=12,
+                      validation_offset=30, validation_windows=1, lvl=2)
+        with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()):
+            out = Path(tmp) / "seed-1"
+            text = "abcde" * 7
+            run(config, text, 1, out, "source")
+            checks(out, text, "source")
+            path = out / "metrics.csv"
+            path.write_text(path.read_text().replace("\n4,0,", "\n4,1,"))
+            with self.assertRaisesRegex(ValueError, "creation phase at 4"):
+                checks(out, text, "source")

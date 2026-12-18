@@ -1,10 +1,21 @@
 import tempfile
 import unittest
 from pathlib import Path
-from tools.vb_parity import compare, expected
+from ant.legacy.text import random_layout
+from tools.vb_parity import compare, expected, n1_rows, text_rows
 
 
 class TestComparator(unittest.TestCase):
+    def test_extended_ordered_traces(self):
+        rows = list(text_rows("abcde" * 200, *random_layout(7, 10), windows=201))
+        self.assertTrue(rows[200].startswith("STATE|200|"))
+        self.assertTrue(rows[-1].startswith("STATE|201|"))
+        n1 = [line.split("|") for line in n1_rows("xYabc" * 20,
+                                                  *random_layout(42, 50, supervised=False))]
+        self.assertEqual([int(row[2]) for row in n1], list(range(1, 37)) + [36, 36, 36, 37])
+        self.assertEqual([row[8] for row in n1[4:34]], [n1[3][8]] * 30)
+        self.assertEqual(n1[-2][8], "")
+
     def test_python_side_of_probe(self):
         rows = list(expected())
         self.assertEqual(len(rows), 30)

@@ -13,11 +13,11 @@ from .audit import load_archive
 from . import checkpoint
 from .legacy.core import WIDTH, Status
 from .legacy.space import CombinatorialSpace
-from .legacy.text import Source, interpret, random_layout
+from .legacy.text import Source, decode_layout, encode_layout, interpret, random_layout
 
 
 def dump(path, obj):
-    path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def ratio(num, den):
@@ -94,15 +94,11 @@ def _run(config, text, seed, output_dir, archive_sha, checkpoint_every, resume):
     if resume:
         if json.loads((output_dir / "config.json").read_text(encoding="utf-8")) != config_data:
             raise ValueError("resume configuration differs from the saved configuration")
-        layout_data = json.loads(layout_path.read_text(encoding="utf-8"))
-        book = {(ch, i): int(bits, 16) for ch, i, bits in layout_data["codebook"]}
-        layout = [(int(bits, 16), out) for bits, out in layout_data["points"]]
+        book, layout = decode_layout(json.loads(layout_path.read_text(encoding="utf-8")))
     else:
         dump(output_dir / "config.json", config_data)
         book, layout = random_layout(seed, config["points"])
-        layout_data = {"codebook": [[ch, i, hex(bits)] for (ch, i), bits in book.items()],
-                       "points": [[hex(bits), out] for bits, out in layout]}
-        dump(layout_path, layout_data)
+        dump(layout_path, encode_layout(book, layout))
     layout_sha = hashlib.sha256(layout_path.read_bytes()).hexdigest()
     identity = {"config_sha256": config_sha, "archive_sha256": archive_sha, "layout_sha256": layout_sha}
     training = Source(text)

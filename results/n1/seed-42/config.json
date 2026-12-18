@@ -1,0 +1,9 @@
+{
+  "name": "M4-N1",
+  "seed": 42,
+  "points": 20000,
+  "steps": 30,
+  "control_offset": 50000,
+  "shift": 3,
+  "perturbation_seed": 314
+}

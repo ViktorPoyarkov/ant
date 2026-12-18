@@ -1,0 +1,42 @@
+' The original detect_best_context method is appended by the generator.
+Friend Class N1Probe
+    Private Const N_Frame As Integer = 5
+    Private ReadOnly Source_Text As New Info_Sourse_TXT(Form1.N_Context)
+    Private ReadOnly zone As New Cortex_zone(Form1.N_Context, 256, 8)
+    Private ReadOnly c_space As New Combinatorial_space(256, 8, Combinatorial_space.Learning_mode.unsupervised)
+
+    Public Sub Trace(rows As List(Of String))
+        Using layout = System.Text.Json.JsonDocument.Parse(IO.File.ReadAllText("n1_layout.json"))
+            Program.LoadBook(layout.RootElement.GetProperty("codebook"), zone)
+            c_space.LoadExplicitLayout(layout.RootElement.GetProperty("points"))
+        End Using
+        For i As Integer = 1 To 35
+            Source_Text.step_txt(N_Frame / 2, N_Frame)
+            RunStep(rows, If(i <= 4 OrElse i = 35, "stream", "batch"))
+        Next
+        For Each value As String In {"abcde", "_abcde", "AbCde", "", "abcde"}
+            Source_Text.text_to_info(value)
+            RunStep(rows, If(value = "abcde", "learn", "manual"))
+        Next
+    End Sub
+
+    Private Sub RunStep(rows As List(Of String), mode As String)
+        Dim selected As context = Nothing
+        detect_best_context(selected)
+        If mode <> "manual" Then c_space.add_new_clusters(selected.bin)
+        c_space.consolidate_memory_sl()
+        c_space.activate_clasters(selected.bin)
+        If mode <> "batch" Then c_space.make_out_code_unsl(selected.bin)
+        If mode <> "manual" Then c_space.internal_time += 1
+
+        Dim fields As New List(Of String) From {
+            "N1", mode, c_space.internal_time.ToString(), selected.context_ID.ToString(),
+            String.Join(",", zone.Cortex.Select(Function(c) c.A_part)),
+            Program.BitPositions(selected.bin), c_space.N_cl_total.ToString(),
+            c_space.N_perm.ToString(), Program.BitPositions(c_space.out_code)}
+        If mode <> "batch" Then
+            fields.AddRange({c_space.part_lvl.ToString(), c_space.top_lvl.ToString(),
+                             c_space.main_lvl.ToString(), c_space.ActiveIndices()})
+        End If
+        rows.Add(String.Join("|", fields))
+    End Sub

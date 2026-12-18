@@ -4,6 +4,7 @@ from enum import StrEnum
 from typing import Iterable
 
 WIDTH = 256
+UNSUPERVISED_WIDTH = 100
 FIELD_SIZE = 32
 MIN_CREATE = 6
 MIN_ACTIVE = 4
@@ -93,6 +94,12 @@ class Point:
         check_bits(self.field_mask, WIDTH)
         if self.field_mask.bit_count() != FIELD_SIZE:
             raise ValueError("point must have 32 unique receptors")
+
+    def overlap(self, x: int) -> int:
+        cross = (x & self.field_mask).bit_count()
+        if cross == FIELD_SIZE:
+            raise IndexError("VB calc_cross: NN(32) outside 0..31")
+        return cross
 
     def activate(self, x: int, target: int | None) -> int:
         correct = None if target is None else bool(target & (1 << self.out_bit))

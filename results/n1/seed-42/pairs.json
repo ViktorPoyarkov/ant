@@ -1,0 +1,659 @@
+[
+  {
+    "step": 3,
+    "control_offset": 50000,
+    "initial": {
+      "context": 0,
+      "output": "0x2000004030096e08c00002001",
+      "active_points": 16,
+      "main_level": 12,
+      "output_bits": 16
+    },
+    "comparisons": {
+      "repeat": {
+        "context": 0,
+        "output": "0x2000004030096e08c00002001",
+        "active_points": 16,
+        "main_level": 12,
+        "output_bits": 16,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "shifted": {
+        "context": 7,
+        "output": "0x2000004030096e08c00002001",
+        "active_points": 16,
+        "main_level": 12,
+        "output_bits": 16,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "noisy": {
+        "context": 0,
+        "output": "0x4020080200800400000",
+        "active_points": 6,
+        "main_level": 11,
+        "output_bits": 6,
+        "jaccard": 0.29411764705882354,
+        "hamming_bits": 12,
+        "hamming": 0.12,
+        "identical": false,
+        "both_empty": false
+      },
+      "unfamiliar": {
+        "context": 3,
+        "output": "0xc8084004000004200040004",
+        "active_points": 10,
+        "main_level": 8,
+        "output_bits": 10,
+        "jaccard": 0.04,
+        "hamming_bits": 24,
+        "hamming": 0.24,
+        "identical": false,
+        "both_empty": false
+      },
+      "permuted": {
+        "context": 2,
+        "output": "0x1884220010208c14400804",
+        "active_points": 18,
+        "main_level": 9,
+        "output_bits": 16,
+        "jaccard": 0.28,
+        "hamming_bits": 18,
+        "hamming": 0.18,
+        "identical": false,
+        "both_empty": false
+      }
+    }
+  },
+  {
+    "step": 8,
+    "control_offset": 50045,
+    "initial": {
+      "context": 6,
+      "output": "0x1000008210000008060100",
+      "active_points": 8,
+      "main_level": 12,
+      "output_bits": 8
+    },
+    "comparisons": {
+      "repeat": {
+        "context": 6,
+        "output": "0x1000008210000008060100",
+        "active_points": 8,
+        "main_level": 12,
+        "output_bits": 8,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "shifted": {
+        "context": 3,
+        "output": "0x1000008210000008060100",
+        "active_points": 8,
+        "main_level": 12,
+        "output_bits": 8,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "noisy": {
+        "context": 6,
+        "output": "0x8218004148041100",
+        "active_points": 11,
+        "main_level": 11,
+        "output_bits": 11,
+        "jaccard": 0.46153846153846156,
+        "hamming_bits": 7,
+        "hamming": 0.07,
+        "identical": false,
+        "both_empty": false
+      },
+      "unfamiliar": {
+        "context": 9,
+        "output": "0xffffbdd35ff3effe9bfd3f7bf",
+        "active_points": 178,
+        "main_level": 6,
+        "output_bits": 81,
+        "jaccard": 0.08536585365853659,
+        "hamming_bits": 75,
+        "hamming": 0.75,
+        "identical": false,
+        "both_empty": false
+      },
+      "permuted": {
+        "context": 6,
+        "output": "0x1800000088010204100042800",
+        "active_points": 11,
+        "main_level": 10,
+        "output_bits": 11,
+        "jaccard": 0.1875,
+        "hamming_bits": 13,
+        "hamming": 0.13,
+        "identical": false,
+        "both_empty": false
+      }
+    }
+  },
+  {
+    "step": 11,
+    "control_offset": 50060,
+    "initial": {
+      "context": 4,
+      "output": "0x100000e00004",
+      "active_points": 6,
+      "main_level": 12,
+      "output_bits": 5
+    },
+    "comparisons": {
+      "repeat": {
+        "context": 4,
+        "output": "0x100000e00004",
+        "active_points": 6,
+        "main_level": 12,
+        "output_bits": 5,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "shifted": {
+        "context": 1,
+        "output": "0x100000e00004",
+        "active_points": 6,
+        "main_level": 12,
+        "output_bits": 5,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "noisy": {
+        "context": 2,
+        "output": "0x21484016100320db228014201",
+        "active_points": 30,
+        "main_level": 7,
+        "output_bits": 25,
+        "jaccard": 0.0,
+        "hamming_bits": 30,
+        "hamming": 0.3,
+        "identical": false,
+        "both_empty": false
+      },
+      "unfamiliar": {
+        "context": 7,
+        "output": "0x1001812004010202001004023",
+        "active_points": 14,
+        "main_level": 7,
+        "output_bits": 14,
+        "jaccard": 0.0,
+        "hamming_bits": 19,
+        "hamming": 0.19,
+        "identical": false,
+        "both_empty": false
+      },
+      "permuted": {
+        "context": 3,
+        "output": "0x849480011480011028408000",
+        "active_points": 18,
+        "main_level": 7,
+        "output_bits": 16,
+        "jaccard": 0.05,
+        "hamming_bits": 19,
+        "hamming": 0.19,
+        "identical": false,
+        "both_empty": false
+      }
+    }
+  },
+  {
+    "step": 12,
+    "control_offset": 50085,
+    "initial": {
+      "context": 1,
+      "output": "0x80200800045008",
+      "active_points": 7,
+      "main_level": 12,
+      "output_bits": 7
+    },
+    "comparisons": {
+      "repeat": {
+        "context": 1,
+        "output": "0x80200800045008",
+        "active_points": 7,
+        "main_level": 12,
+        "output_bits": 7,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "shifted": {
+        "context": 8,
+        "output": "0x80200800045008",
+        "active_points": 7,
+        "main_level": 12,
+        "output_bits": 7,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "noisy": {
+        "context": 1,
+        "output": "0x21418808008820001164e4a08",
+        "active_points": 26,
+        "main_level": 10,
+        "output_bits": 22,
+        "jaccard": 0.16,
+        "hamming_bits": 21,
+        "hamming": 0.21,
+        "identical": false,
+        "both_empty": false
+      },
+      "unfamiliar": {
+        "context": 1,
+        "output": "0x48000000080001000000000",
+        "active_points": 4,
+        "main_level": 8,
+        "output_bits": 4,
+        "jaccard": 0.1,
+        "hamming_bits": 9,
+        "hamming": 0.09,
+        "identical": false,
+        "both_empty": false
+      },
+      "permuted": {
+        "context": 3,
+        "output": "0x140905080508802894dd4b14",
+        "active_points": 32,
+        "main_level": 7,
+        "output_bits": 28,
+        "jaccard": 0.09375,
+        "hamming_bits": 29,
+        "hamming": 0.29,
+        "identical": false,
+        "both_empty": false
+      }
+    }
+  },
+  {
+    "step": 13,
+    "control_offset": 50110,
+    "initial": {
+      "context": 1,
+      "output": "0x1600000020000300000840",
+      "active_points": 8,
+      "main_level": 12,
+      "output_bits": 8
+    },
+    "comparisons": {
+      "repeat": {
+        "context": 1,
+        "output": "0x1600000020000300000840",
+        "active_points": 8,
+        "main_level": 12,
+        "output_bits": 8,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "shifted": {
+        "context": 8,
+        "output": "0x1600000020000300000840",
+        "active_points": 8,
+        "main_level": 12,
+        "output_bits": 8,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "noisy": {
+        "context": 1,
+        "output": "0x80000010000000020840",
+        "active_points": 5,
+        "main_level": 11,
+        "output_bits": 5,
+        "jaccard": 0.18181818181818182,
+        "hamming_bits": 9,
+        "hamming": 0.09,
+        "identical": false,
+        "both_empty": false
+      },
+      "unfamiliar": {
+        "context": 2,
+        "output": "0x800000008040004400",
+        "active_points": 5,
+        "main_level": 7,
+        "output_bits": 5,
+        "jaccard": 0.0,
+        "hamming_bits": 13,
+        "hamming": 0.13,
+        "identical": false,
+        "both_empty": false
+      },
+      "permuted": {
+        "context": 2,
+        "output": "0x100900000040102080010401",
+        "active_points": 10,
+        "main_level": 9,
+        "output_bits": 10,
+        "jaccard": 0.0,
+        "hamming_bits": 18,
+        "hamming": 0.18,
+        "identical": false,
+        "both_empty": false
+      }
+    }
+  },
+  {
+    "step": 17,
+    "control_offset": 50120,
+    "initial": {
+      "context": 2,
+      "output": "0x200005000090000000040801",
+      "active_points": 8,
+      "main_level": 12,
+      "output_bits": 8
+    },
+    "comparisons": {
+      "repeat": {
+        "context": 2,
+        "output": "0x200005000090000000040801",
+        "active_points": 8,
+        "main_level": 12,
+        "output_bits": 8,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "shifted": {
+        "context": 9,
+        "output": "0x200005000090000000040801",
+        "active_points": 8,
+        "main_level": 12,
+        "output_bits": 8,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "noisy": {
+        "context": 2,
+        "output": "0x401000090001000400001",
+        "active_points": 7,
+        "main_level": 11,
+        "output_bits": 7,
+        "jaccard": 0.36363636363636365,
+        "hamming_bits": 7,
+        "hamming": 0.07,
+        "identical": false,
+        "both_empty": false
+      },
+      "unfamiliar": {
+        "context": 1,
+        "output": "0x10c0000211044000005612400",
+        "active_points": 15,
+        "main_level": 7,
+        "output_bits": 15,
+        "jaccard": 0.0,
+        "hamming_bits": 23,
+        "hamming": 0.23,
+        "identical": false,
+        "both_empty": false
+      },
+      "permuted": {
+        "context": 4,
+        "output": "0x80000002a00800014025800",
+        "active_points": 12,
+        "main_level": 8,
+        "output_bits": 11,
+        "jaccard": 0.05555555555555555,
+        "hamming_bits": 17,
+        "hamming": 0.17,
+        "identical": false,
+        "both_empty": false
+      }
+    }
+  },
+  {
+    "step": 18,
+    "control_offset": 50145,
+    "initial": {
+      "context": 2,
+      "output": "0x200002000090000084400804",
+      "active_points": 9,
+      "main_level": 12,
+      "output_bits": 9
+    },
+    "comparisons": {
+      "repeat": {
+        "context": 2,
+        "output": "0x200002000090000084400804",
+        "active_points": 9,
+        "main_level": 12,
+        "output_bits": 9,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "shifted": {
+        "context": 9,
+        "output": "0x200002000090000084400804",
+        "active_points": 9,
+        "main_level": 12,
+        "output_bits": 9,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "noisy": {
+        "context": 2,
+        "output": "0x2040000100000000400",
+        "active_points": 4,
+        "main_level": 11,
+        "output_bits": 4,
+        "jaccard": 0.08333333333333333,
+        "hamming_bits": 11,
+        "hamming": 0.11,
+        "identical": false,
+        "both_empty": false
+      },
+      "unfamiliar": {
+        "context": 0,
+        "output": "0x920800000000000000000000",
+        "active_points": 4,
+        "main_level": 8,
+        "output_bits": 4,
+        "jaccard": 0.0,
+        "hamming_bits": 13,
+        "hamming": 0.13,
+        "identical": false,
+        "both_empty": false
+      },
+      "permuted": {
+        "context": 1,
+        "output": "0x241800000010400000000104",
+        "active_points": 8,
+        "main_level": 11,
+        "output_bits": 8,
+        "jaccard": 0.21428571428571427,
+        "hamming_bits": 11,
+        "hamming": 0.11,
+        "identical": false,
+        "both_empty": false
+      }
+    }
+  },
+  {
+    "step": 22,
+    "control_offset": 50200,
+    "initial": {
+      "context": 7,
+      "output": "0x304080100020000000002000",
+      "active_points": 7,
+      "main_level": 13,
+      "output_bits": 7
+    },
+    "comparisons": {
+      "repeat": {
+        "context": 7,
+        "output": "0x304080100020000000002000",
+        "active_points": 7,
+        "main_level": 13,
+        "output_bits": 7,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "shifted": {
+        "context": 4,
+        "output": "0x304080100020000000002000",
+        "active_points": 7,
+        "main_level": 13,
+        "output_bits": 7,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "noisy": {
+        "context": 4,
+        "output": "0xc8082004800104000040e44",
+        "active_points": 16,
+        "main_level": 8,
+        "output_bits": 15,
+        "jaccard": 0.047619047619047616,
+        "hamming_bits": 20,
+        "hamming": 0.2,
+        "identical": false,
+        "both_empty": false
+      },
+      "unfamiliar": {
+        "context": 4,
+        "output": "0x1012040000000300000ac220",
+        "active_points": 12,
+        "main_level": 8,
+        "output_bits": 12,
+        "jaccard": 0.05555555555555555,
+        "hamming_bits": 17,
+        "hamming": 0.17,
+        "identical": false,
+        "both_empty": false
+      },
+      "permuted": {
+        "context": 7,
+        "output": "0x88048",
+        "active_points": 4,
+        "main_level": 10,
+        "output_bits": 4,
+        "jaccard": 0.0,
+        "hamming_bits": 11,
+        "hamming": 0.11,
+        "identical": false,
+        "both_empty": false
+      }
+    }
+  },
+  {
+    "step": 30,
+    "control_offset": 50260,
+    "initial": {
+      "context": 5,
+      "output": "0x8000010080010040000000",
+      "active_points": 6,
+      "main_level": 13,
+      "output_bits": 5
+    },
+    "comparisons": {
+      "repeat": {
+        "context": 5,
+        "output": "0x8000010080010040000000",
+        "active_points": 6,
+        "main_level": 13,
+        "output_bits": 5,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "shifted": {
+        "context": 2,
+        "output": "0x8000010080010040000000",
+        "active_points": 6,
+        "main_level": 13,
+        "output_bits": 5,
+        "jaccard": 1.0,
+        "hamming_bits": 0,
+        "hamming": 0.0,
+        "identical": true,
+        "both_empty": false
+      },
+      "noisy": {
+        "context": 5,
+        "output": "0xc088004050080c10004080010",
+        "active_points": 15,
+        "main_level": 11,
+        "output_bits": 14,
+        "jaccard": 0.26666666666666666,
+        "hamming_bits": 11,
+        "hamming": 0.11,
+        "identical": false,
+        "both_empty": false
+      },
+      "unfamiliar": {
+        "context": 5,
+        "output": "0x80000000101000404800",
+        "active_points": 6,
+        "main_level": 8,
+        "output_bits": 6,
+        "jaccard": 0.0,
+        "hamming_bits": 11,
+        "hamming": 0.11,
+        "identical": false,
+        "both_empty": false
+      },
+      "permuted": {
+        "context": 5,
+        "output": "0x800000090000000000000",
+        "active_points": 4,
+        "main_level": 10,
+        "output_bits": 3,
+        "jaccard": 0.14285714285714285,
+        "hamming_bits": 6,
+        "hamming": 0.06,
+        "identical": false,
+        "both_empty": false
+      }
+    }
+  }
+]

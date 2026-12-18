@@ -1,1 +1,2 @@
 results/**/metrics.csv -text
+results/**/layout.json text eol=lf

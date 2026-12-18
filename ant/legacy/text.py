@@ -3,9 +3,10 @@ from collections import deque
 from random import Random
 from string import ascii_lowercase
 
-from .core import FIELD_SIZE, WIDTH, mask
+from .core import FIELD_SIZE, UNSUPERVISED_WIDTH, WIDTH, mask
 
 CONTEXTS = 10
+FRAME = 5
 ALPHABET = "_" + ascii_lowercase
 
 
@@ -16,9 +17,9 @@ class Source:
         self.text = text
         self.offset = offset
         self.phase = offset % CONTEXTS
-        self.frame = deque(maxlen=5)
+        self.frame = deque(maxlen=FRAME)
 
-    def step(self, stride: int = 5) -> list[tuple[str, int]]:
+    def step(self, stride: int = FRAME) -> list[tuple[str, int]]:
         for _ in range(stride):
             ch = self.text[self.offset].lower()
             self.frame.append((ch if ch in ascii_lowercase else "_", self.phase))
@@ -37,12 +38,23 @@ def manual(text: str) -> list[tuple[str, int]]:
     return result
 
 
-def random_layout(seed: int, n_points: int):
+def random_layout(seed: int, n_points: int, *, supervised: bool = True):
     rng = Random(seed)
     book = {(ch, pos): mask(rng.sample(range(WIDTH), 8))
             for pos in range(CONTEXTS) for ch in ALPHABET}
     fields = [mask(rng.sample(range(WIDTH), FIELD_SIZE)) for _ in range(n_points)]
-    return book, [(field, rng.randrange(WIDTH)) for field in fields]
+    out_width = WIDTH if supervised else UNSUPERVISED_WIDTH
+    return book, [(field, rng.randrange(out_width)) for field in fields]
+
+
+def encode_layout(book, layout):
+    return {"codebook": [[ch, pos, hex(bits)] for (ch, pos), bits in book.items()],
+            "points": [[hex(bits), out] for bits, out in layout]}
+
+
+def decode_layout(data):
+    book = {(ch, pos): int(bits, 16) for ch, pos, bits in data["codebook"]}
+    return book, [(int(bits, 16), out) for bits, out in data["points"]]
 
 
 def interpret(frame, book) -> tuple[int, ...]:

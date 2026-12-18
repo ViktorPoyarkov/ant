@@ -6,7 +6,7 @@ from collections.abc import Iterable
 from dataclasses import dataclass, fields
 
 
-from .core import (FIELD_SIZE, MIN_ACTIVE, MIN_CREATE, WIDTH, Point, ReceptorCluster,
+from .core import (MIN_ACTIVE, MIN_CREATE, UNSUPERVISED_WIDTH, WIDTH, Point, ReceptorCluster,
                    Status, check_bits, positions)
 from .hebb import filter_f, kept_bits
 
@@ -31,7 +31,7 @@ def due(status: Status, n: int) -> bool:
 class CombinatorialSpace:
     def __init__(self, layout: Iterable[tuple[int, int]], *, supervised: bool = True):
         self.supervised = supervised
-        self.width = WIDTH if supervised else 100
+        self.width = WIDTH if supervised else UNSUPERVISED_WIDTH
         self.limit = 200 if supervised else 150
         self.points = [Point(*pair) for pair in layout]
         if not self.points or any(not 0 <= p.out_bit < self.width for p in self.points):
@@ -50,9 +50,7 @@ class CombinatorialSpace:
             check_bits(target, self.width)
         # VB calc_cross fills NN(0..31) before visiting any insertion.
         for point in self.points:
-            point.cross = (x & point.field_mask).bit_count()
-            if point.cross == FIELD_SIZE:
-                raise IndexError("VB calc_cross: NN(32) outside 0..31")
+            point.cross = point.overlap(x)
         before = len(self.index)
         for point in self.points:
             if point.cross < MIN_CREATE or len(point.memory) > self.limit:
