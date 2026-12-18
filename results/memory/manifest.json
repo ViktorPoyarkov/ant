@@ -1,0 +1,5042 @@
+[
+  {
+    "condition": "small",
+    "seed": 200,
+    "sequence": "ABA",
+    "tape_sha256": "c7e5734be49c5aa52cba94f24d49840b115347fbddc6a23a3b49ecc12ce3bf79",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 200,
+    "sequence": "CBA",
+    "tape_sha256": "b6d7ac335365213c437f1b6e1d016f54a424e3e510394cb0ee7d93f037a8a87d",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 201,
+    "sequence": "ABA",
+    "tape_sha256": "aa312ce1a9cb892e9ffdf9d9a46f93f965e761a5aa24c391c990cc5b5895da0f",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 201,
+    "sequence": "CBA",
+    "tape_sha256": "996de11d514b8ed0634fa5b7871b62f43ae5e01358de7c9ac78526b6cbe45825",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 202,
+    "sequence": "ABA",
+    "tape_sha256": "6aa914d0267c07c262a80a2db76fc2bcdf1ca40885d0095c5346311707af5c7c",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 202,
+    "sequence": "CBA",
+    "tape_sha256": "ad2a8532888d2f0afe93eeb3731884f22313f4b31717082553b2b42ab9e62937",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 203,
+    "sequence": "ABA",
+    "tape_sha256": "7d4ef31243005001cbdcbd159f14ff3d5f6d1298557f45b9ae5995b78098ffda",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 203,
+    "sequence": "CBA",
+    "tape_sha256": "e01e77faa2da990371ed7d6d44611c041bed7cbca7c940d9c6d47f3d9025da76",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 204,
+    "sequence": "ABA",
+    "tape_sha256": "c3a0cf99c567b5f8716ceb9bcb351d55842f71c4603e3e66ae5f07e15abf4918",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 204,
+    "sequence": "CBA",
+    "tape_sha256": "04ef339ec22bdf9a48d3bc3950f3e8506548dbf7eae54d64bc00522da7246339",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 205,
+    "sequence": "ABA",
+    "tape_sha256": "3c74199600a4e92d7f3e3bac1e50a3ef1a867c545867acf31762fc636d5a2ab5",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 205,
+    "sequence": "CBA",
+    "tape_sha256": "ac531f09dbd206d7c1d1837570acd192d6b549c7239a97e554646a5946835574",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 206,
+    "sequence": "ABA",
+    "tape_sha256": "5580f789ecc62d4f0787a5add071e58773461bf9b5f6a250a9a052fcaa846976",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 206,
+    "sequence": "CBA",
+    "tape_sha256": "5ed59d174e914ae9a5d4a1dfe444f886caa7501f764ac13feed6a336479c457c",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 207,
+    "sequence": "ABA",
+    "tape_sha256": "60095617ea648d0e259e12e8bbe1362b1dc6cfdd0b11d53b3f931ccfbfff5219",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 207,
+    "sequence": "CBA",
+    "tape_sha256": "019b1b42deff40d35a370fd29476b960f985cfc1762585dfe8a026f49c95bb5b",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 208,
+    "sequence": "ABA",
+    "tape_sha256": "65899426f764979e625843696e10260b46022b7873569d0890b197fea8ec6474",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 208,
+    "sequence": "CBA",
+    "tape_sha256": "01b6def8b2d56b3f0e72ae3557db568e80ae6eec5d4b9a14687fadbe73a4fd81",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 209,
+    "sequence": "ABA",
+    "tape_sha256": "9987bf19510fafce7d9e8c303195a03baa1743a9e319320e98e681aa53cab9f0",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 209,
+    "sequence": "CBA",
+    "tape_sha256": "aef7287d5846c4b6c872b21254b59b2f11d1f53308290be0e07137aa8d2709c8",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 210,
+    "sequence": "ABA",
+    "tape_sha256": "3b7e1532e93cbd22a9acf845fa85679bae953245b758e80fe9f395ed77114d65",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 210,
+    "sequence": "CBA",
+    "tape_sha256": "0dd2536c8a54378d77a13fad1227da4859b64647076db951b59d746d8ae33644",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 211,
+    "sequence": "ABA",
+    "tape_sha256": "768d533c02302bcf8c5b8686389db08febe9806cd152cb5ba31ad61b493c11bc",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 211,
+    "sequence": "CBA",
+    "tape_sha256": "2f116ff2b8288fbf66d44ab02637ba141e80270767f03e849c45fbdbb2b5ed23",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 212,
+    "sequence": "ABA",
+    "tape_sha256": "a8b9ca38d5ebdc7450071b630f8f65ad5dbe3b59b199787047b2b3bd71d07276",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 212,
+    "sequence": "CBA",
+    "tape_sha256": "c715680428907be7819449cdebceed8ca9e8ad7da908318ff4124b96687a56be",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 213,
+    "sequence": "ABA",
+    "tape_sha256": "8cf1425aa810dd934575809fc1d733f9a2e98432f7fdcf51ff9ded1912cfefe8",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 213,
+    "sequence": "CBA",
+    "tape_sha256": "3d567a5034561d852515ec7cadb7961933700549f65ae48d79d8ac4acdb94da6",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 214,
+    "sequence": "ABA",
+    "tape_sha256": "6761f508ce67aa19fe4aab90a9903149386f7d0fed0c960c3e5134a239f961d4",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 214,
+    "sequence": "CBA",
+    "tape_sha256": "a1aa2348e2eac7f3133cf14fd5b61e42a4d029c211bb932c74369e507e8043d9",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 215,
+    "sequence": "ABA",
+    "tape_sha256": "de245fc05c98906ccc70b5126d9492afc7523c362a8452cd62bc91e49e3c4c1f",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 215,
+    "sequence": "CBA",
+    "tape_sha256": "222ce96acbb3b51094069a72d6619b8f1fcc5620af8fbbbeab2967f6c2dfda4f",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 216,
+    "sequence": "ABA",
+    "tape_sha256": "d69a8e996e6b56a7b7809c45a89b52d55caf4fb7bc525c038ea01ed25ddcc251",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 216,
+    "sequence": "CBA",
+    "tape_sha256": "4e8ee5d49f5cab4f2ea756467a1e700c9fe3a4a03808d23f1ee7c748f3999962",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 217,
+    "sequence": "ABA",
+    "tape_sha256": "02ad9b8e9bf1023928f8ce64dd7b5732a31bf8c505b618aadeea8df9d53d0a7a",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 217,
+    "sequence": "CBA",
+    "tape_sha256": "88fb025049044da6aca81349b276f0da68e87ed4f054e4b26c212908699701c6",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 218,
+    "sequence": "ABA",
+    "tape_sha256": "5352d74d91f7d79d831f32aac7479d1a9accea0652b2e78a6128c806e061f99e",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 218,
+    "sequence": "CBA",
+    "tape_sha256": "e5c95b45d7f782d2f41b5b376f841b6e46b3de7da9659b4d883744a30c6184d0",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 219,
+    "sequence": "ABA",
+    "tape_sha256": "2e52527e716e8e42f533b2f4d5862f34bb416714d7b42858c13ffdd797df73c3",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 219,
+    "sequence": "CBA",
+    "tape_sha256": "96a170e44f971487e2b95d14d180d8ff9fc95449c967054469ee54dc308f61a4",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 220,
+    "sequence": "ABA",
+    "tape_sha256": "e433040635daa7955d206f4c9f251d87629a173690cd41764d12affa79a0de69",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 220,
+    "sequence": "CBA",
+    "tape_sha256": "6d8ef26fef637b9e5c99cce43f0c728ec93f4810b77f98c9394dac951e46e324",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 221,
+    "sequence": "ABA",
+    "tape_sha256": "79e4d73716391a0ad56915b3face2e7175045bb6201e137eee5448f7cb6eb0bc",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 221,
+    "sequence": "CBA",
+    "tape_sha256": "2b1ae427b2b47284c56de813bef23824c6b549a270ae00bd30a38b45818c60a2",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 222,
+    "sequence": "ABA",
+    "tape_sha256": "ca6898edc39295a882811dfc8edc5eb4d64d4d7567155d8bfb76e8ae9daeaeb9",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 222,
+    "sequence": "CBA",
+    "tape_sha256": "bf9ffc1ab38ea95ca1050e6c08ad7d23373c2476895444c0e29a865791717d53",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 223,
+    "sequence": "ABA",
+    "tape_sha256": "51ed61dbf263ce3711195176add70064fb83cffaa8c32f9cee8e5f4aeaab3bc2",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 223,
+    "sequence": "CBA",
+    "tape_sha256": "2c8d7ad92a346332bca900678a2f90169bb9977d83906796ad17d71257e4eb84",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 224,
+    "sequence": "ABA",
+    "tape_sha256": "772b8f2aae2d06136ebada03f16a078cc2e8ef04c373a77a52ec8c200ee2b76a",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 224,
+    "sequence": "CBA",
+    "tape_sha256": "682eee6d1ce45bd9f8edadef2eb7a56d273896e6ac3df5116eedc9bb4f038ef5",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 225,
+    "sequence": "ABA",
+    "tape_sha256": "b65b3f83f67a3a37cc8b582567b119debe319ffad613a3f6f6772900a1c3c391",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 225,
+    "sequence": "CBA",
+    "tape_sha256": "72187b1324c14bbcc62005bde797c5501b791f42663706ce6d2233b8e83ed2cb",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 226,
+    "sequence": "ABA",
+    "tape_sha256": "6b98413d39a8c0a636f0d0fc59ac4f6e243d6401eb3495c6d325492b88984905",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 226,
+    "sequence": "CBA",
+    "tape_sha256": "c9bfec5900d60ddbebc6b70b4078c7ff61ef2594ed76dff6589639ce7a6c0b94",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 227,
+    "sequence": "ABA",
+    "tape_sha256": "f82e51c86effd6766c3750e7dc5c51bebbc7ecc52ceba59fa75e5e2d8c1146b6",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 227,
+    "sequence": "CBA",
+    "tape_sha256": "69c8d1176e0c8c07700ff4e9b5d3501b502486c61b93b3f16603273f058d8e36",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 228,
+    "sequence": "ABA",
+    "tape_sha256": "e212fe99e8e41bdf09b4922fecd5b277121a7987cb4aa640f29e59cd3a8a9ea8",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 228,
+    "sequence": "CBA",
+    "tape_sha256": "30fc27efd3cecb4ba64560d241a858500842b0fa28c096bc572cb173e60d3997",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 229,
+    "sequence": "ABA",
+    "tape_sha256": "ba52d4dede431a293c48eb7fe298ceb08612481502d18bc81a47d5b92e2bd037",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "small",
+    "seed": 229,
+    "sequence": "CBA",
+    "tape_sha256": "5a0421230f41b1967572783ae5d9617b9b0e9e021db780a5fb064687b11af79d",
+    "visible_fields": 1,
+    "fields": [
+      175,
+      119,
+      221,
+      246,
+      249
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 200,
+    "sequence": "ABA",
+    "tape_sha256": "481bd23789992c61677354b2c527cd236254e42419367dd00602c5824a5c46a5",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 200,
+    "sequence": "CBA",
+    "tape_sha256": "4aceb81be831261c874d82f158366400b23a60d712424b9900750c71b7b19f52",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 201,
+    "sequence": "ABA",
+    "tape_sha256": "f0ab2571527c4286a387bc05e24c69dbc2502966594523cea664121d861437af",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 201,
+    "sequence": "CBA",
+    "tape_sha256": "9020b5727c26472be608bfd83b3f6462b003c6efede6424f304fce6c782c256b",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 202,
+    "sequence": "ABA",
+    "tape_sha256": "e93b728cb8467bec231e9266b076d6d2db443a4786bb19aa2f96afddbf4dde86",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 202,
+    "sequence": "CBA",
+    "tape_sha256": "4e845cfbbcbbad4de3038df4153101183c4380d177827e36b8ea2c10786a9155",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 203,
+    "sequence": "ABA",
+    "tape_sha256": "a42a05a71d1f00abc3b1636822f37a4d7b2144d128f07cf1ed5f049c28945244",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 203,
+    "sequence": "CBA",
+    "tape_sha256": "a71d8e8fbde7523231a29b35961aa718acce315bf043da82907b1bcf5f11d0f6",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 204,
+    "sequence": "ABA",
+    "tape_sha256": "6b921f2d93069a5439bb6728afc018258f0e93606c19216e617526759660e81f",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 204,
+    "sequence": "CBA",
+    "tape_sha256": "fd00104eb254e50e3061d44b14106eb008f6b20ac3e7fc16112132e28ea92236",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 205,
+    "sequence": "ABA",
+    "tape_sha256": "603217074e726fd23670592b7bf0e5a93f6787a12c919e57a859d895d6dd87fa",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 205,
+    "sequence": "CBA",
+    "tape_sha256": "36f622e34872d147877e0195b09bfa8acecd7ec4fdb2778f97d3c65687b82f58",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 206,
+    "sequence": "ABA",
+    "tape_sha256": "5146f7682b8afb8f034ed1a74ff5530d70388c5530767c9262e053a9d3e0798c",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 206,
+    "sequence": "CBA",
+    "tape_sha256": "7affcd21d18a1c0a0203c54da459c25447e1f0ce4853220f543263c9da9189f8",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 207,
+    "sequence": "ABA",
+    "tape_sha256": "23b1bbc45c632c283c73a8e15c04fe06aa4d3db03ff5e22ba90f8655a444aaf6",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 207,
+    "sequence": "CBA",
+    "tape_sha256": "d3f6ac931f64d06fe2712b2ddb4a697612a3938b6a0d17826dcd77477fea9440",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 208,
+    "sequence": "ABA",
+    "tape_sha256": "03467888f6f5b390d433149fd0a2d9e4d7c596ce9c25ab7a1409b97d559b95c2",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 208,
+    "sequence": "CBA",
+    "tape_sha256": "4679e1bdfa67841c402ecac2328b2037034544d31ac776f65673900634b52d41",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 209,
+    "sequence": "ABA",
+    "tape_sha256": "fc090e20e6ca630310addd472b08a5c75c3edb2e40f0cf002a5eae9e68f446b3",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 209,
+    "sequence": "CBA",
+    "tape_sha256": "fe8eff83a6a0b9a9f3747e699e0371d77e83b23d6ea27548319b2061a0aac7d6",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 210,
+    "sequence": "ABA",
+    "tape_sha256": "3b47d075ababc3e1a28d79f1ef6c393be8290bc19294cc06438492c73ea1e475",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 210,
+    "sequence": "CBA",
+    "tape_sha256": "2de97d13e41dc899405c8d35baa72c9200461567ea2c9b944c9317587f66c0d3",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 211,
+    "sequence": "ABA",
+    "tape_sha256": "8cfc2f2b68601493cbbd2a795070045decc2811579c5403ebb7823bba54d721c",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 211,
+    "sequence": "CBA",
+    "tape_sha256": "532958a9d0bba260fcb5306cc0c68ea4ac75eb3fdedac43ac1cdcbf269049937",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 212,
+    "sequence": "ABA",
+    "tape_sha256": "710ee6f6cc226272430aeffc15f42aebd8f8ad80ffc7ccf91653aee9f299694c",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 212,
+    "sequence": "CBA",
+    "tape_sha256": "0136ce5b6e045281c3db683e5be1e721d28886bd3e44dc16a49ba36772d74a2a",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 213,
+    "sequence": "ABA",
+    "tape_sha256": "ee8c92f93800406bc51cb48e668837d8b65f528eda174952d618d1d0bff887db",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 213,
+    "sequence": "CBA",
+    "tape_sha256": "0870b42313268a11028fea1c06947388072e39dc7dba4b741dec8995596d9911",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 214,
+    "sequence": "ABA",
+    "tape_sha256": "8db776755ea8a186f8742999fc8e5707c3350f8065ccbabf6561e960060b1783",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 214,
+    "sequence": "CBA",
+    "tape_sha256": "9617c6d8268c08afc8be0a575b80e1988732cd26d5e971c825c8ac2db53c3850",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 215,
+    "sequence": "ABA",
+    "tape_sha256": "a5e325828befe5a951b566100534ce6a0bfbc64c82764bb847cae713cdec23aa",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 215,
+    "sequence": "CBA",
+    "tape_sha256": "ee314a79e256dab1f86214e7c9f678b4fc205c99346b53d4a58c39120a2cef1c",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 216,
+    "sequence": "ABA",
+    "tape_sha256": "4a9d637a205ae298732955bd662daff441dcd92c98083c0dac1ec085c13edc20",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 216,
+    "sequence": "CBA",
+    "tape_sha256": "f8612a5dcc54951fd3a7f4d74fb7f5bfd16c17f5ddb18e51946c944fa7881629",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 217,
+    "sequence": "ABA",
+    "tape_sha256": "e234720576cf5dc835aa6e6c4d8a667ea8081fa143097962cbd6c396d2a777a5",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 217,
+    "sequence": "CBA",
+    "tape_sha256": "4c02204f2b2c86b4688236c13f6e7a7b864a8f4492cb8a709dde8e81f844bb3c",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 218,
+    "sequence": "ABA",
+    "tape_sha256": "c8b2693b5c2c0c6967bdfa19d4b234392a00f50dd41c54d5dd07ddda697f42ef",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 218,
+    "sequence": "CBA",
+    "tape_sha256": "361997107d60b8cf5784cdaf62a14455164122e8359f0df29f89f1152aeb962e",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 219,
+    "sequence": "ABA",
+    "tape_sha256": "ba6fba1de84070349edfc11040eab3b925c804d2647d2fb6e3647d644b81f236",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 219,
+    "sequence": "CBA",
+    "tape_sha256": "7df20e25433a76ea608c2fc3748e5392b7a9cd873442844e9625b571aecf4600",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 220,
+    "sequence": "ABA",
+    "tape_sha256": "a3df856da5c646104a9ce86c166f26c0c9b407d0dcbcec31359229215aa7b569",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 220,
+    "sequence": "CBA",
+    "tape_sha256": "f0cd34194df1264c83b28be3c0b2427a5f4e10b2a1aad5b1ae0d8043c9736e02",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 221,
+    "sequence": "ABA",
+    "tape_sha256": "d8f1ce6bebc6b08800e4759ab485e1c8e8cf2cde8674eb0abcc7132de7a6370b",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 221,
+    "sequence": "CBA",
+    "tape_sha256": "7dd22fe8c365d30c006449c8a060a9fc4bcf5bfb6c2247c712d41f2da4ebabf3",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 222,
+    "sequence": "ABA",
+    "tape_sha256": "e4e0debb3ee30bfeaea16dcf23e7283285b72021856d382c76ce335240aad5ea",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 222,
+    "sequence": "CBA",
+    "tape_sha256": "d2df36a4f4e0e042650b08c76b00b5b56db8f3402bc28dcd5ae6a2a7457a1a66",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 223,
+    "sequence": "ABA",
+    "tape_sha256": "0db40f690cf8967169587bad400accc78e30e246d8aa3fac47b6f83b2b9ec22f",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 223,
+    "sequence": "CBA",
+    "tape_sha256": "217bdf7c0f65f2dff5a5cee26dfe1c13622d21a6037ce75ff398fc1e8a1f9536",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 224,
+    "sequence": "ABA",
+    "tape_sha256": "5b1571ad5670136fe257a3b88f808d92c858d4532149b1f0062487c785daaa99",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 224,
+    "sequence": "CBA",
+    "tape_sha256": "ba565a96ce39d4834a321c28c3fac4db965889af325991d1b4ea2adbd47ae46c",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 225,
+    "sequence": "ABA",
+    "tape_sha256": "27e91948fec4ace904ceb0b19680613d100383c1249c4ee85dce5958ee762d53",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 225,
+    "sequence": "CBA",
+    "tape_sha256": "fae02913f06114f562bfeb0830488a4ceb950ba81ddbe293ac7cb1bcaab5862b",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 226,
+    "sequence": "ABA",
+    "tape_sha256": "242276e402f555026ed2932374dc06d6daa20e232f214c7d715acd6df45ddd51",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 226,
+    "sequence": "CBA",
+    "tape_sha256": "b714e797cec7ce0af2f1a35d525b7ef9f214b776858d0caad3c2860f98c12d64",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 227,
+    "sequence": "ABA",
+    "tape_sha256": "986d4958241915dae9c348434ab062fbf07d78bb4f9901af5a34925f08b6dfe0",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 227,
+    "sequence": "CBA",
+    "tape_sha256": "c8b8680708c15691a0a07b29fc715802d8c5d457cf7690446045368690f571be",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 228,
+    "sequence": "ABA",
+    "tape_sha256": "d3da1727ecfe2a7dd84291b6ccc409aadc9002ebd6d3d3110034c1507d25f76c",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 228,
+    "sequence": "CBA",
+    "tape_sha256": "3e5d8f78c51c03c6b2d7da3e3834709701afd0f4de62bc4cf7fcc00e437e0517",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 229,
+    "sequence": "ABA",
+    "tape_sha256": "118d7d94b177fe83df02524862e0c0c229fb385efc28387045c071c135d0b761",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "load",
+    "seed": 229,
+    "sequence": "CBA",
+    "tape_sha256": "80f58c5fbf1fad788edaa252cf4404becaf6d878b6c38fff2d106707716e7c51",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 200,
+    "sequence": "ABA",
+    "tape_sha256": "7cacbc7ea347dc90ab1878e0c1faea4d76b3268d030465deefe451ee98161cfb",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 200,
+    "sequence": "CBA",
+    "tape_sha256": "1e3e3c0b0b9b263f1948d472e7cf37c47ad58a93ca7408ad4779c87034c5ceb5",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 201,
+    "sequence": "ABA",
+    "tape_sha256": "ab63f14f011318732a9a8a5a67674a944470d7242b59edf116c8c3f2b43235e4",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      1,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 201,
+    "sequence": "CBA",
+    "tape_sha256": "5242419d9f1cb568c2347486ee9c136043b2dad47651d03972c7d23258592f8b",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      1,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 202,
+    "sequence": "ABA",
+    "tape_sha256": "b2d5f0df4920de0e23c7f6ac4769ee1e6da235d2f1ac6da5b6dc1c7d49edc191",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      1,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 202,
+    "sequence": "CBA",
+    "tape_sha256": "7cb995cc3b5512f51ac735c53c48240b7390584fe511b3de4c24062ffb5371aa",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      1,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 203,
+    "sequence": "ABA",
+    "tape_sha256": "6a925cc8bda7d803a11a61e5f0fd1bf247071ade92c78fb94e3b281666e6ec10",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 203,
+    "sequence": "CBA",
+    "tape_sha256": "4a7c8ddf51594f5a8121684f86c3b15056e9faaed2a082d413b5374ed3f6ec64",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 204,
+    "sequence": "ABA",
+    "tape_sha256": "e7744fb616d1b316f6a70060ae95eaa90d8daef209d80f9b3f20a4df2092bc3a",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 204,
+    "sequence": "CBA",
+    "tape_sha256": "26853d30875b214a587ec3b5e7e47db668b5d5b857d57ab7bf53a0446401c9af",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 205,
+    "sequence": "ABA",
+    "tape_sha256": "603217074e726fd23670592b7bf0e5a93f6787a12c919e57a859d895d6dd87fa",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 205,
+    "sequence": "CBA",
+    "tape_sha256": "36f622e34872d147877e0195b09bfa8acecd7ec4fdb2778f97d3c65687b82f58",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 206,
+    "sequence": "ABA",
+    "tape_sha256": "5146f7682b8afb8f034ed1a74ff5530d70388c5530767c9262e053a9d3e0798c",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 206,
+    "sequence": "CBA",
+    "tape_sha256": "7affcd21d18a1c0a0203c54da459c25447e1f0ce4853220f543263c9da9189f8",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 207,
+    "sequence": "ABA",
+    "tape_sha256": "9df72230237e0579bfdf2e76490b23517892bad1e00c5c62fb915f607591fd55",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      1,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 207,
+    "sequence": "CBA",
+    "tape_sha256": "b75078cccb19ddab6211d7c697ffaa5e187cbdabce7616b35811cf8db9096121",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      1,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 208,
+    "sequence": "ABA",
+    "tape_sha256": "70667ee15046c9b21ca8d8e6560f5f6923bec4d0997ddc45888fce34dae69e33",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      4,
+      1
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 208,
+    "sequence": "CBA",
+    "tape_sha256": "f557602e99d361d34e811982123725c586f67382541f2faece7688fb8f87159d",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      4,
+      1
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 209,
+    "sequence": "ABA",
+    "tape_sha256": "2e2d324a67ef40ba0cf5e2f52ace4082accba1bc29e3166c9f3d3f5b6790698b",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      4,
+      1
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 209,
+    "sequence": "CBA",
+    "tape_sha256": "8c3d33110c7cf21d60f1d63a8aa204fd30d909cdfd173b09b32dfdcd8c3e4426",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      4,
+      1
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 210,
+    "sequence": "ABA",
+    "tape_sha256": "adf9dd8bb3e5bd92572f47508db1df1b316372780df2d7e14cab36c7f0b78f11",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 210,
+    "sequence": "CBA",
+    "tape_sha256": "c87285803579c58a45e2f6f878db3b196afe5c95aac4e4b76be6a54c68fedd41",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 211,
+    "sequence": "ABA",
+    "tape_sha256": "8cfc2f2b68601493cbbd2a795070045decc2811579c5403ebb7823bba54d721c",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 211,
+    "sequence": "CBA",
+    "tape_sha256": "532958a9d0bba260fcb5306cc0c68ea4ac75eb3fdedac43ac1cdcbf269049937",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 212,
+    "sequence": "ABA",
+    "tape_sha256": "710ee6f6cc226272430aeffc15f42aebd8f8ad80ffc7ccf91653aee9f299694c",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 212,
+    "sequence": "CBA",
+    "tape_sha256": "0136ce5b6e045281c3db683e5be1e721d28886bd3e44dc16a49ba36772d74a2a",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 213,
+    "sequence": "ABA",
+    "tape_sha256": "ee8c92f93800406bc51cb48e668837d8b65f528eda174952d618d1d0bff887db",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 213,
+    "sequence": "CBA",
+    "tape_sha256": "0870b42313268a11028fea1c06947388072e39dc7dba4b741dec8995596d9911",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 214,
+    "sequence": "ABA",
+    "tape_sha256": "af621d5dc46615593669dae57588e870780269689b34a70ab59841007c0058d3",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 214,
+    "sequence": "CBA",
+    "tape_sha256": "217be3110b65f9e0415f39657a133b5616e64e1516b3f6cffadda544ae655e32",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 215,
+    "sequence": "ABA",
+    "tape_sha256": "9b17415890e8b06040501e16097e31bb20b4869c4a92098742a36c1886539c10",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      1,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 215,
+    "sequence": "CBA",
+    "tape_sha256": "e459e07db1b02ae59453eda0a097a4ea155a1fc98295cca1fd464cc195f6c4a3",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      1,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 216,
+    "sequence": "ABA",
+    "tape_sha256": "4a9d637a205ae298732955bd662daff441dcd92c98083c0dac1ec085c13edc20",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 216,
+    "sequence": "CBA",
+    "tape_sha256": "f8612a5dcc54951fd3a7f4d74fb7f5bfd16c17f5ddb18e51946c944fa7881629",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 217,
+    "sequence": "ABA",
+    "tape_sha256": "6c5a1682debd3a445f6b9c7e1a04bfe9abe64559ee3f238e1dbe6df54493b7b9",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 217,
+    "sequence": "CBA",
+    "tape_sha256": "c6a3faa1ea8929decd847e15dfc03a7ce7afa568463b9bafdd3cb042260075ff",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 218,
+    "sequence": "ABA",
+    "tape_sha256": "c8b2693b5c2c0c6967bdfa19d4b234392a00f50dd41c54d5dd07ddda697f42ef",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 218,
+    "sequence": "CBA",
+    "tape_sha256": "361997107d60b8cf5784cdaf62a14455164122e8359f0df29f89f1152aeb962e",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 219,
+    "sequence": "ABA",
+    "tape_sha256": "ba6fba1de84070349edfc11040eab3b925c804d2647d2fb6e3647d644b81f236",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 219,
+    "sequence": "CBA",
+    "tape_sha256": "7df20e25433a76ea608c2fc3748e5392b7a9cd873442844e9625b571aecf4600",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 220,
+    "sequence": "ABA",
+    "tape_sha256": "3587a3a0e826cf6e19d893020e9b6f5f3e2d6ed42cb55c67bc57e8c81278292c",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      1,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 220,
+    "sequence": "CBA",
+    "tape_sha256": "ef4d78164cf03874ac15dec67e84d02f10116d1ad373141fe3e29f288844e514",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      1,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 221,
+    "sequence": "ABA",
+    "tape_sha256": "eff9510734279b3db00db9c863a6b9fdc8bf374df2000dba3ef9716540c52cde",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      1,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 221,
+    "sequence": "CBA",
+    "tape_sha256": "b6109896a8242548332ed47784d99c21e65f1e19f513c2be74315bce4ec1ac90",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      1,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 222,
+    "sequence": "ABA",
+    "tape_sha256": "e3489fc2666a87a1d9def4fb44afc8341edb8fe30feebd10cb7576d6e66a994a",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      1,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 222,
+    "sequence": "CBA",
+    "tape_sha256": "e767368f94b201862e9937d8412f04be15351f7f576aca8706dae22c93ce0e3b",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      1,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 223,
+    "sequence": "ABA",
+    "tape_sha256": "e18f57bc10a1d3505c41bcaaa41fa4d2f09d6c28126f40444570f014ef98c489",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      4,
+      1
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 223,
+    "sequence": "CBA",
+    "tape_sha256": "6489d0a34b4b40b559b50ea06141bd391abb485dd79d6e7395980e2758d0ac5a",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      4,
+      1
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 224,
+    "sequence": "ABA",
+    "tape_sha256": "b4f0237912865a42b3c5d1098d78424a57dff7f056352693a0c6a42a9dbe3768",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      1,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 224,
+    "sequence": "CBA",
+    "tape_sha256": "9fb4b5b5e890df18c66eaac8b07416bee6d4ec740456699a48574a55d1b9f24d",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      1,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 225,
+    "sequence": "ABA",
+    "tape_sha256": "27e91948fec4ace904ceb0b19680613d100383c1249c4ee85dce5958ee762d53",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 225,
+    "sequence": "CBA",
+    "tape_sha256": "fae02913f06114f562bfeb0830488a4ceb950ba81ddbe293ac7cb1bcaab5862b",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 226,
+    "sequence": "ABA",
+    "tape_sha256": "ab72e3580786b432ec97afb76d7171eadf7e79573b4c749a05ed1c7b95234de1",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      4,
+      1
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 226,
+    "sequence": "CBA",
+    "tape_sha256": "cea2d14d5b1baa5f98738e983de56a42729e1c8fa24ed1c22e3d679f2ce25ce7",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      4,
+      1
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 227,
+    "sequence": "ABA",
+    "tape_sha256": "142f1677d82c7f2f7dafd3d1190bba7b2896617046c8d50a71f36a82d0b83df4",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 227,
+    "sequence": "CBA",
+    "tape_sha256": "42ce5ede8513164ede021708e043b4cf6cb03a9737aa7cb541aa59993f75b667",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 228,
+    "sequence": "ABA",
+    "tape_sha256": "b492e9a1b5c9683739fd367660105df2694895dcde20685425a27696f7940330",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      1,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 228,
+    "sequence": "CBA",
+    "tape_sha256": "f4f4bb1c48d177e50837191058ff7baa655a6cc41e4c4f90d7c18c625d21127f",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      1,
+      4
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 229,
+    "sequence": "ABA",
+    "tape_sha256": "082201a777bafad42b4af74c9711a239ae658e94d121b98a4151f6bb107d466a",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      4,
+      1
+    ]
+  },
+  {
+    "condition": "shuffle",
+    "seed": 229,
+    "sequence": "CBA",
+    "tape_sha256": "148b92513cde3059a41d021fe3a75f553e723c3321902ea3f41bc5219723995e",
+    "visible_fields": 1,
+    "fields": [
+      1839,
+      14547,
+      51564,
+      37558,
+      25817
+    ],
+    "weights": [
+      4,
+      4,
+      4,
+      4,
+      1
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 200,
+    "sequence": "ABA",
+    "tape_sha256": "2f9059c14eb666f70d39efedac3fd5d154c97aac112dc462e97600f64452649a",
+    "visible_fields": 1,
+    "fields": [
+      13114,
+      25389,
+      48225,
+      48178,
+      62664
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 200,
+    "sequence": "CBA",
+    "tape_sha256": "3074a7ee60643008dd0567bab4eb6712f3f7cca8887fd57d69341e894b4d3641",
+    "visible_fields": 1,
+    "fields": [
+      13114,
+      25389,
+      48225,
+      48178,
+      62664
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 201,
+    "sequence": "ABA",
+    "tape_sha256": "d7fbdff46a53e416434095b0a6490626a24d4adee1522b048d5b88b2d560993c",
+    "visible_fields": 2,
+    "fields": [
+      12659,
+      42889,
+      4539,
+      7526,
+      4703
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 201,
+    "sequence": "CBA",
+    "tape_sha256": "667ebf20f698bb3de9ade3722c3d30f97b9d68ba01a8a460455a650beea052ca",
+    "visible_fields": 2,
+    "fields": [
+      12659,
+      42889,
+      4539,
+      7526,
+      4703
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 202,
+    "sequence": "ABA",
+    "tape_sha256": "9f7ffe9e16e477935aec2617eae6118c8a58ad7fee963dd2f7acc1dff378b025",
+    "visible_fields": 0,
+    "fields": [
+      33653,
+      6128,
+      28860,
+      35957,
+      3261
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 202,
+    "sequence": "CBA",
+    "tape_sha256": "f30fcef10a4d86c00ba420f36e8b491df115b08b35de04d58eb189f16ae7894a",
+    "visible_fields": 0,
+    "fields": [
+      33653,
+      6128,
+      28860,
+      35957,
+      3261
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 203,
+    "sequence": "ABA",
+    "tape_sha256": "6908f480562a1fb5617a4dcea50c9458f4475873884f8cfeefc0f185bb2c9cfd",
+    "visible_fields": 1,
+    "fields": [
+      58140,
+      43550,
+      25817,
+      50092,
+      58454
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 203,
+    "sequence": "CBA",
+    "tape_sha256": "d9221f5a2bd77882919fd4be726d7a9619f82cfab7d08798741320a8ed3dadca",
+    "visible_fields": 1,
+    "fields": [
+      58140,
+      43550,
+      25817,
+      50092,
+      58454
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 204,
+    "sequence": "ABA",
+    "tape_sha256": "1f9aa5170f67ec941ac019769080bc83b408bf0d60915c952044ae69f3251980",
+    "visible_fields": 1,
+    "fields": [
+      40140,
+      4038,
+      46412,
+      9342,
+      30146
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 204,
+    "sequence": "CBA",
+    "tape_sha256": "58eee717c0ab1b02b94c43f237f4dd81f697181a1db274ba23d675fb4f73143d",
+    "visible_fields": 1,
+    "fields": [
+      40140,
+      4038,
+      46412,
+      9342,
+      30146
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 205,
+    "sequence": "ABA",
+    "tape_sha256": "99655a2d26b0277fb8fe29e2891e800ff861079f1b9bd323dc2b9ca73f231dfe",
+    "visible_fields": 2,
+    "fields": [
+      45651,
+      8698,
+      30885,
+      51658,
+      26284
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 205,
+    "sequence": "CBA",
+    "tape_sha256": "feff2db7ce227a9ca3f6d55b2040bd309ef1850924af95a4c3a6e0570ec2e1b6",
+    "visible_fields": 2,
+    "fields": [
+      45651,
+      8698,
+      30885,
+      51658,
+      26284
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 206,
+    "sequence": "ABA",
+    "tape_sha256": "ce5c43d1602edfdb6a86d18e4c6ef6b6d8e1005b3917acffe9144fd13fe9f3cc",
+    "visible_fields": 0,
+    "fields": [
+      4535,
+      8953,
+      22403,
+      43937,
+      12129
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 206,
+    "sequence": "CBA",
+    "tape_sha256": "6dfef92617e6aa766ef12481b16d6780b0282ec1c60c236fd9ea9f11378014af",
+    "visible_fields": 0,
+    "fields": [
+      4535,
+      8953,
+      22403,
+      43937,
+      12129
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 207,
+    "sequence": "ABA",
+    "tape_sha256": "9a0ada86a2b259e74e37d2f9e1d178e6a01427fdd6340f9b611fb19ea7ba37c0",
+    "visible_fields": 0,
+    "fields": [
+      7004,
+      40624,
+      30467,
+      19689,
+      18839
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 207,
+    "sequence": "CBA",
+    "tape_sha256": "80916a4635c60338c86bf4f01944e704e328fd974e4faa5866ab789bab6cadfe",
+    "visible_fields": 0,
+    "fields": [
+      7004,
+      40624,
+      30467,
+      19689,
+      18839
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 208,
+    "sequence": "ABA",
+    "tape_sha256": "9f18a4834265f053ab472d5fdc07daeab9b218d396854dee4f3a7a3d77308899",
+    "visible_fields": 0,
+    "fields": [
+      11449,
+      10675,
+      61973,
+      33255,
+      11941
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 208,
+    "sequence": "CBA",
+    "tape_sha256": "babffaf23c8d88aef970de47b065772d28ab740568a326e49bf115638b76a579",
+    "visible_fields": 0,
+    "fields": [
+      11449,
+      10675,
+      61973,
+      33255,
+      11941
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 209,
+    "sequence": "ABA",
+    "tape_sha256": "ba0fc7f5d3b7b60b4d7bc8c488ed594fd432cf27eb5cb84194169dff86c51668",
+    "visible_fields": 1,
+    "fields": [
+      41278,
+      62786,
+      44566,
+      15268,
+      45286
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 209,
+    "sequence": "CBA",
+    "tape_sha256": "572de450c8d7336bd2eec2b2a7aac6693f78a00fddeba36365dc98f74f16e1cc",
+    "visible_fields": 1,
+    "fields": [
+      41278,
+      62786,
+      44566,
+      15268,
+      45286
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 210,
+    "sequence": "ABA",
+    "tape_sha256": "1cc1ef744adc0a4457229c824f7f899f6d9757e481904b20bb7392a688cc7513",
+    "visible_fields": 1,
+    "fields": [
+      49625,
+      5861,
+      36179,
+      63041,
+      16991
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 210,
+    "sequence": "CBA",
+    "tape_sha256": "5ba70f555c891aa31f09e731d2ee47547ea8cf36dc01cee099c2009a2998fafe",
+    "visible_fields": 1,
+    "fields": [
+      49625,
+      5861,
+      36179,
+      63041,
+      16991
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 211,
+    "sequence": "ABA",
+    "tape_sha256": "fa894ed80459af5a592ea15b3a62fb0f1fe9409701d79d5111ac9339b739d49e",
+    "visible_fields": 2,
+    "fields": [
+      12764,
+      3262,
+      45143,
+      4797,
+      4911
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 211,
+    "sequence": "CBA",
+    "tape_sha256": "71c39da802c172cd6cbe2391b5cbc8ffaf39ff77148e306389e14c2c03443895",
+    "visible_fields": 2,
+    "fields": [
+      12764,
+      3262,
+      45143,
+      4797,
+      4911
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 212,
+    "sequence": "ABA",
+    "tape_sha256": "9ed186aaf77831120368b141dd9a3ffd11aa0fa9bf6ee6ded0fc14b624422364",
+    "visible_fields": 0,
+    "fields": [
+      46641,
+      7481,
+      11128,
+      56084,
+      11730
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 212,
+    "sequence": "CBA",
+    "tape_sha256": "8698dce1ef63232155aa0d18211d2d714367d3ae7bc4156cfeab002e0c8e9f1c",
+    "visible_fields": 0,
+    "fields": [
+      46641,
+      7481,
+      11128,
+      56084,
+      11730
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 213,
+    "sequence": "ABA",
+    "tape_sha256": "edc2d3c4a72bf9ef1bc03e74338e83a8dafddec8b3db56c80d566015439a8199",
+    "visible_fields": 1,
+    "fields": [
+      49971,
+      14694,
+      17355,
+      40168,
+      37773
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 213,
+    "sequence": "CBA",
+    "tape_sha256": "86bc2c869ccd475a41d9f6baa8e41a867a72e5a67419466776d80de19df6e5af",
+    "visible_fields": 1,
+    "fields": [
+      49971,
+      14694,
+      17355,
+      40168,
+      37773
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 214,
+    "sequence": "ABA",
+    "tape_sha256": "d9541eb5a6cc40ef8cd0c6ecbf45705f29eb329304974785f55e32f7ed16ed9e",
+    "visible_fields": 2,
+    "fields": [
+      30594,
+      12894,
+      41716,
+      41150,
+      40784
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 214,
+    "sequence": "CBA",
+    "tape_sha256": "718db3bca9340b239476b80f8e96656178141fbc2207eb758e169ddf240a1123",
+    "visible_fields": 2,
+    "fields": [
+      30594,
+      12894,
+      41716,
+      41150,
+      40784
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 215,
+    "sequence": "ABA",
+    "tape_sha256": "c4e469ed4bdbdfe4fd5cf57878887a202d1582199b1895b014ba393ec40b5199",
+    "visible_fields": 1,
+    "fields": [
+      59025,
+      20922,
+      40101,
+      57689,
+      23237
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 215,
+    "sequence": "CBA",
+    "tape_sha256": "32826fbd18e2a0fe2f16f0fc61f48b32b40f4bb5f9a6bda1c41664b30231e973",
+    "visible_fields": 1,
+    "fields": [
+      59025,
+      20922,
+      40101,
+      57689,
+      23237
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 216,
+    "sequence": "ABA",
+    "tape_sha256": "b1dbde97e6a0e0d5f66dc06741cc7109747ef35a29c5c514f745e929819e6eef",
+    "visible_fields": 2,
+    "fields": [
+      7770,
+      52428,
+      45891,
+      58666,
+      60165
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 216,
+    "sequence": "CBA",
+    "tape_sha256": "eb44bb513add3527d60d5c32e4d6986204398ce209c132b9100c28f5d039e20a",
+    "visible_fields": 2,
+    "fields": [
+      7770,
+      52428,
+      45891,
+      58666,
+      60165
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 217,
+    "sequence": "ABA",
+    "tape_sha256": "d64025346066df546fe3be3de3b78ee63eb3cd195eeb51a08b3dd870102bc2b2",
+    "visible_fields": 0,
+    "fields": [
+      19186,
+      33523,
+      61765,
+      28354,
+      46380
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 217,
+    "sequence": "CBA",
+    "tape_sha256": "46b8b282c77d6cf7ef3d61213c8382611f3aa5ca32818221bd8ed772ac7a6bbf",
+    "visible_fields": 0,
+    "fields": [
+      19186,
+      33523,
+      61765,
+      28354,
+      46380
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 218,
+    "sequence": "ABA",
+    "tape_sha256": "c54b1944c608582bd5390e68769de5f409049ff421f9030a057b3c40a05f7c00",
+    "visible_fields": 1,
+    "fields": [
+      24145,
+      9615,
+      36321,
+      41953,
+      38700
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 218,
+    "sequence": "CBA",
+    "tape_sha256": "e99026669d8029cb224684f1f8d44472f24ab8e7e090674b619def1e0b04d8c8",
+    "visible_fields": 1,
+    "fields": [
+      24145,
+      9615,
+      36321,
+      41953,
+      38700
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 219,
+    "sequence": "ABA",
+    "tape_sha256": "e5fb35a5837aea8995381b41dc6a01d350b9d2bdef85e0c9991ffd40c23c1e26",
+    "visible_fields": 1,
+    "fields": [
+      47877,
+      18402,
+      4958,
+      49719,
+      52517
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 219,
+    "sequence": "CBA",
+    "tape_sha256": "d429123eeb091dc1bf5a754f9814ad30f2fe274512c538f74f5868e4dd4fd91c",
+    "visible_fields": 1,
+    "fields": [
+      47877,
+      18402,
+      4958,
+      49719,
+      52517
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 220,
+    "sequence": "ABA",
+    "tape_sha256": "cf657a41b6c7f313e5b1d389140436e7ac2551a0928c6b42fa49d9bd2a93c3f3",
+    "visible_fields": 0,
+    "fields": [
+      43826,
+      43366,
+      35692,
+      25785,
+      54153
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 220,
+    "sequence": "CBA",
+    "tape_sha256": "aed77dba62b4946fe64f1b594909708a86462941a280df1afc3ba731498b30d8",
+    "visible_fields": 0,
+    "fields": [
+      43826,
+      43366,
+      35692,
+      25785,
+      54153
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 221,
+    "sequence": "ABA",
+    "tape_sha256": "697ce34e6c85f321eeff99d540bb80c3b31e63afc5ad4a723721915419afe7e9",
+    "visible_fields": 1,
+    "fields": [
+      52378,
+      52050,
+      61959,
+      33270,
+      10200
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 221,
+    "sequence": "CBA",
+    "tape_sha256": "efb6ed7cb65e7f647029a21e72e74a01b5356930a02bf45b33e1468a1f1cd3b2",
+    "visible_fields": 1,
+    "fields": [
+      52378,
+      52050,
+      61959,
+      33270,
+      10200
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 222,
+    "sequence": "ABA",
+    "tape_sha256": "582fa69842681025f7e94fcb37789d3b7837a1d8a2af9e265498395003d19b0d",
+    "visible_fields": 4,
+    "fields": [
+      57530,
+      7833,
+      11915,
+      26779,
+      20110
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 222,
+    "sequence": "CBA",
+    "tape_sha256": "146d6055afca30517a131ea1120e792bfecf3ec135cd9d1dc4d4f8f4784792f5",
+    "visible_fields": 4,
+    "fields": [
+      57530,
+      7833,
+      11915,
+      26779,
+      20110
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 223,
+    "sequence": "ABA",
+    "tape_sha256": "f73e5a200e35aec9efab8c3042ff791b4364b5fff7c4bf2648b276f40f713cc1",
+    "visible_fields": 2,
+    "fields": [
+      28890,
+      15242,
+      3956,
+      9075,
+      47404
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 223,
+    "sequence": "CBA",
+    "tape_sha256": "abcd0dfeb397dc180aacb5b063396a73ea53427f9425f7b6cb5218ead9633be4",
+    "visible_fields": 2,
+    "fields": [
+      28890,
+      15242,
+      3956,
+      9075,
+      47404
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 224,
+    "sequence": "ABA",
+    "tape_sha256": "45da5e245ab9fb0b2a046d78765266078e9743e00a29a22ff3a111cb3bca17f9",
+    "visible_fields": 1,
+    "fields": [
+      58992,
+      28440,
+      47716,
+      51138,
+      3930
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 224,
+    "sequence": "CBA",
+    "tape_sha256": "36f113518198d55d792f773bda8b1333a80c142668630933d71e7f609812efb0",
+    "visible_fields": 1,
+    "fields": [
+      58992,
+      28440,
+      47716,
+      51138,
+      3930
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 225,
+    "sequence": "ABA",
+    "tape_sha256": "1c94e0f74f2251b309e0f330cb63fefe673e6329edaca7377f1d4a63fbd89c5d",
+    "visible_fields": 3,
+    "fields": [
+      29354,
+      2430,
+      22087,
+      33530,
+      16200
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 225,
+    "sequence": "CBA",
+    "tape_sha256": "a68dcc807cc7c5d275857fd7444f026f3ed556c7dc80558ace9e687e9e3ffc52",
+    "visible_fields": 3,
+    "fields": [
+      29354,
+      2430,
+      22087,
+      33530,
+      16200
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 226,
+    "sequence": "ABA",
+    "tape_sha256": "c2fee97de1d0b5f552e0974fe21a0bd4128ae185d92effb68872d5ecfe319a58",
+    "visible_fields": 1,
+    "fields": [
+      27980,
+      28257,
+      54819,
+      12971,
+      53938
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 226,
+    "sequence": "CBA",
+    "tape_sha256": "4cf52cbdb6794421a8b22856e380b728124927e1300233c44c8aa1f39820aedb",
+    "visible_fields": 1,
+    "fields": [
+      27980,
+      28257,
+      54819,
+      12971,
+      53938
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 227,
+    "sequence": "ABA",
+    "tape_sha256": "d94e7e9fa297ef5e642a5198ddae0675f1b2b91d98741d0f4b1ce552cf9cda23",
+    "visible_fields": 0,
+    "fields": [
+      61620,
+      9587,
+      44696,
+      39708,
+      4981
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 227,
+    "sequence": "CBA",
+    "tape_sha256": "8563b7cee519269da3c556a6f3f6524f15b3f79cb0ec6863e9361bc448b65164",
+    "visible_fields": 0,
+    "fields": [
+      61620,
+      9587,
+      44696,
+      39708,
+      4981
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 228,
+    "sequence": "ABA",
+    "tape_sha256": "83fda329956314a36de140a94d3cc7492dc7c192910e7f822c29e80eae8abc28",
+    "visible_fields": 3,
+    "fields": [
+      35023,
+      14192,
+      27034,
+      45722,
+      40469
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 228,
+    "sequence": "CBA",
+    "tape_sha256": "4bc884c5621262b12bfae6bff822eca8c4e8f6e8b49aff43e883066e75aa039a",
+    "visible_fields": 3,
+    "fields": [
+      35023,
+      14192,
+      27034,
+      45722,
+      40469
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 229,
+    "sequence": "ABA",
+    "tape_sha256": "b8adab98eb9fce9cf5855788055b7ed1ee7ec0947df3e328d374fb8eddf1a53d",
+    "visible_fields": 2,
+    "fields": [
+      41182,
+      21734,
+      45717,
+      55528,
+      30219
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "condition": "random",
+    "seed": 229,
+    "sequence": "CBA",
+    "tape_sha256": "a767adae15420a1738a77e250db768d0eb7a54be7065b8ef8b2f0acef1a5b6a1",
+    "visible_fields": 2,
+    "fields": [
+      41182,
+      21734,
+      45717,
+      55528,
+      30219
+    ],
+    "weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ]
+  }
+]
