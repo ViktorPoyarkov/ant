@@ -15,6 +15,82 @@
         Next
     End Sub
 
+    Friend Sub LoadExplicitLayout(entries As System.Text.Json.JsonElement)
+        N_points = entries.GetArrayLength()
+        ReDim points(N_points - 1)
+        For i As Integer = 0 To N_points - 1
+            points(i) = New point(256, 32)
+            points(i).bin = Program.HexVector(entries(i)(0).GetString())
+            points(i).out_bit = entries(i)(1).GetInt32()
+        Next
+    End Sub
+
+    Friend Function TestTextRecord(frame As String, x As BitArray, y As BitArray) As String
+        Return String.Join("|", {"TEXT", internal_time.ToString(), frame, Program.BitPositions(x),
+                           Program.BitPositions(y), Program.BitPositions(out_code),
+                           N_cl_total.ToString(), String.Join(",", out_code_N)})
+    End Function
+
+    Friend Sub TraceBoundaries(rows As List(Of String))
+        ReDim points(0)
+        N_points = 1
+        points(0) = New point(256, 32)
+        points(0).out_bit = 0
+        For i As Integer = 0 To 31
+            points(0).bin(i) = True
+        Next
+        Dim p = points(0)
+        For Each label In New String() {"equal", "full", "partial"}
+            p.memory.Clear()
+            out_code_set_of_hashs(0).Clear()
+            N_cl_total = 0
+            add_new_clusters(Program.Vector(63), Program.Vector(1))
+            Dim c = p.memory(0)
+            c.N_activate = 20
+            c.N_activate_part = 30
+            c.N_error_complit = If(label = "full", 2, 1)
+            c.N_error_part = If(label = "partial", 10, 9)
+            consolidate_memory_sl()
+            rows.Add($"ERROR|{label}|{p.memory.Count}")
+        Next
+
+        add_new_clusters(Program.Vector(63), Program.Vector(1))
+        Dim probe = p.memory(0)
+        activate_clasters(Program.Vector(15), Program.Vector(0))
+        rows.Add($"HISTORY|{probe.N_learn}|{probe.N_activate}|{probe.N_error_part}|{Program.SmallMask(probe.history_part_A_bin(0))}")
+        probe.status = status_type.permanent_2
+        probe.N_learn = 16
+        probe.history_part_A_bin.Clear()
+        For i As Integer = 1 To 16
+            probe.history_part_A_bin.Add(Program.Vector(15))
+        Next
+        For attempt As Integer = 1 To 2
+            Dim before = probe.bits_set.Sum(Function(i) 1 << i)
+            modify_clasters_F()
+            rows.Add($"REPEAT|{attempt}|{before}|{probe.bits_set.Sum(Function(i) 1 << i)}|{probe.N_learn}")
+        Next
+
+        p.memory.Clear()
+        out_code_set_of_hashs(0).Clear()
+        N_cl_total = 0
+        add_new_clusters(Program.Vector(63), Program.Vector(1))
+        add_new_clusters(Program.Vector(207), Program.Vector(1))
+        Dim first = p.memory(0)
+        Dim second = p.memory(1)
+        For Each c In {first, second}
+            c.N_learn = 6
+            For i As Integer = 1 To 6
+                c.history_part_A_bin.Add(Program.Vector(15))
+            Next
+        Next
+        modify_clasters_F()
+        rows.Add($"DUPLICATE|{p.memory.Count}|{first.status}|{second.bits_set.Sum(Function(i) 1 << i)}")
+        Dim count = p.memory.Count
+        add_new_clusters(Program.Vector(63), Program.Vector(1))
+        add_new_clusters(Program.Vector(207), Program.Vector(1))
+        rows.Add($"INDEX|{p.memory.Count - count}|{out_code_set_of_hashs(0).Count}")
+    End Sub
+
     Friend Function TestRecord() As String
         Dim cells As New List(Of String)
         For i As Integer = 0 To N_points - 1

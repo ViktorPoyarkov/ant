@@ -1,6 +1,9 @@
 ' Test-only additions. No WinForms, resource files, or archived binaries.
 Friend Module Form1
     Public Const N_Context As Integer = 10
+    Public ReadOnly concepts_str_to_ID As New Dictionary(Of String, Integer)
+    Public ReadOnly concepts_id_to_str As New Dictionary(Of Integer, String)
+    Public ReadOnly concepts_id_to_bin As New Dictionary(Of Integer, BitArray)
 End Module
 
 Friend Module Program
@@ -12,20 +15,71 @@ Friend Module Program
         Return b
     End Function
 
+    Public Function HexVector(value As String) As BitArray
+        Dim bits As New BitArray(256)
+        For i As Integer = 0 To value.Length - 3
+            Dim digit As Integer = Convert.ToInt32(value.Substring(value.Length - i - 1, 1), 16)
+            For j As Integer = 0 To 3
+                bits(4 * i + j) = (digit And (1 << j)) <> 0
+            Next
+        Next
+        Return bits
+    End Function
+
+    Public Function BitPositions(bits As BitArray) As String
+        Return String.Join(",", Enumerable.Range(0, bits.Length).Where(Function(i) bits(i)))
+    End Function
+
+    Public Function SmallMask(bits As BitArray) As Integer
+        Return Enumerable.Range(0, 26).Where(Function(i) bits(i)).Sum(Function(i) 1 << i)
+    End Function
+
+    Private Sub StepSpace(cs As Combinatorial_space, x As BitArray, y As BitArray)
+        cs.activate_clasters(x, y)
+        cs.make_out_code_lvl(2)
+        cs.modify_clasters_F()
+        cs.consolidate_memory_sl()
+        cs.add_new_clusters(x, y)
+        cs.internal_time += 1
+    End Sub
+
+    Private Sub TraceText(rows As List(Of String))
+        Using layout = System.Text.Json.JsonDocument.Parse(IO.File.ReadAllText("layout.json"))
+            For Each entry In layout.RootElement.GetProperty("codebook").EnumerateArray()
+                Dim key = entry(0).GetString() & ":" & entry(1).GetInt32().ToString()
+                Dim id = concepts_str_to_ID.Count
+                concepts_str_to_ID.Add(key, id)
+                concepts_id_to_str.Add(id, key)
+                concepts_id_to_bin.Add(id, HexVector(entry(2).GetString()))
+            Next
+            Dim input As New context(256, 32)
+            Dim target As New context(256, 32)
+            For Each pair In concepts_str_to_ID
+                input.transforms.Add(pair.Value, pair.Value)
+                Dim nextPos = (Integer.Parse(pair.Key.Substring(2)) + 1) Mod N_Context
+                target.transforms.Add(pair.Value, concepts_str_to_ID(pair.Key.Substring(0, 2) & nextPos.ToString()))
+            Next
+            Dim reader As New Info_Sourse_TXT(N_Context)
+            Dim cs As New Combinatorial_space(256, 8, Combinatorial_space.Learning_mode.supervised)
+            cs.LoadExplicitLayout(layout.RootElement.GetProperty("points"))
+            For i As Integer = 1 To 30
+                reader.step_txt(5, 5)
+                input.make_interpretation(reader.ID_set)
+                target.make_interpretation(reader.ID_set)
+                StepSpace(cs, input.bin, target.bin)
+                rows.Add(cs.TestTextRecord(reader.txt, input.bin, target.bin))
+            Next
+        End Using
+    End Sub
+
     Sub Main()
         System.Globalization.CultureInfo.CurrentCulture = System.Globalization.CultureInfo.InvariantCulture
         Dim cs As New Combinatorial_space(256, 8, Combinatorial_space.Learning_mode.supervised)
         cs.LoadTestLayout()
-        Dim y As BitArray = Vector(1)
         Dim rows As New List(Of String)
-        For stepNo As Integer = 1 To 18
-            Dim x As BitArray = Vector(If(stepNo = 1, 1023, 975))
-            cs.activate_clasters(x, y)
-            cs.make_out_code_lvl(2)
-            cs.modify_clasters_F()
-            cs.consolidate_memory_sl()
-            cs.add_new_clusters(x, y)
-            cs.internal_time += 1
+        For stepNo As Integer = 1 To 20
+            Dim x As BitArray = Vector(If(stepNo = 1 OrElse stepNo = 20, 1023, 975))
+            StepSpace(cs, x, Vector(If(stepNo = 19, 0, 1)))
             rows.Add(cs.TestRecord())
         Next
         Dim probe As New mem_recept_cluster(Vector(63), Vector(63), 6)
@@ -39,6 +93,9 @@ Friend Module Program
         rows.Add("F|" & String.Join(",", vec))
         Dim zero As Integer = 0
         rows.Add("NUM|" & CInt(5 / 2).ToString() & "|" & Double.IsNaN(zero / zero).ToString())
+        Dim boundary As New Combinatorial_space(256, 8, Combinatorial_space.Learning_mode.supervised)
+        boundary.TraceBoundaries(rows)
+        If IO.File.Exists("layout.json") Then TraceText(rows)
         System.IO.File.WriteAllLines("observed.txt", rows.ToArray())
     End Sub
 End Module

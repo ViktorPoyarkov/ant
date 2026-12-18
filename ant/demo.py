@@ -14,11 +14,14 @@ def demo_space():
                                for k in (0, 4, 10, 16, 20)])
 
 
-def run_demo():
+def run_demo(*, check_removal=False):
     s = demo_space()
-    for x in [1023] + [BOTH] * 17:
-        result = s.step_supervised(x, 1, trace=True)
-        yield {"step": s.time, "x": x, "target": 1, **asdict(result),
+    steps = [(1023, 1)] + [(BOTH, 1)] * 17
+    if check_removal:
+        steps.extend([(BOTH, 0), (1023, 1)])
+    for x, target in steps:
+        result = s.step_supervised(x, target, trace=True)
+        yield {"step": s.time, "x": x, "target": target, **asdict(result),
                "score": s.scores[0], "fingerprint": s.fingerprint(),
                "clusters": [{"point": i, "uid": c.uid, "bits": positions(c.bits),
                              "p": c.p, "n_learn": c.n_learn, "state": c.status,
