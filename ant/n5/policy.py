@@ -13,6 +13,7 @@ class Policy:
     mode: str
     count: bool = False
     reader_count: bool = False
+    second_hint: bool = False
 
     @property
     def dynamic(self):

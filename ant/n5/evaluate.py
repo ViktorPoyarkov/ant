@@ -111,11 +111,17 @@ def intervention(frames, messages, links, policy, tables, stable, activity, stre
 
 def evaluate(cfg, seed, stream, frames, links, policy, trajectory):
     roles, stable, trace = trajectory
+    def emit(frame, priority):
+        if policy.second_hint:
+            # OR of the first slot and the remaining positive cue in slot two.
+            return tuple((x.pos, y.pos) for x, y in frame.cues)
+        return core.emit(frame, priority, policy.mode)
+
     calibration = frames[core.TRAIN:-core.TEST]
     test = frames[-core.TEST:]
-    first = [core.emit(f, roles, policy.mode) for f in calibration]
+    first = [emit(f, roles) for f in calibration]
     activity = [sum((x | y).bit_count() for x, y in site) for site in zip(*first, strict=True)]
-    outgoing = [core.emit(f, roles, policy.mode) for f in test]
+    outgoing = [emit(f, roles) for f in test]
     pulses = sum((x | y).bit_count() for row in outgoing for x, y in row)
     tables, occupied = calibrate([(f, inputs(m, links, policy))
                                   for f, m in zip(calibration, first, strict=True)])
@@ -124,7 +130,7 @@ def evaluate(cfg, seed, stream, frames, links, policy, trajectory):
     if len(set(roles)) > 1:
         for perm in permutations(cfg, seed):
             moved = tuple(roles[i] for i in perm)
-            blocks = [(f, inputs(core.emit(f, moved, policy.mode), links, policy))
+            blocks = [(f, inputs(emit(f, moved), links, policy))
                       for f in frames[core.TRAIN:]]
             fresh, _ = calibrate(blocks[:core.CALIBRATION])
             shuffled.append(fmean(score(blocks[-core.TEST:], fresh)))
