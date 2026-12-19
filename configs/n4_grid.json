@@ -1,0 +1,30 @@
+{
+  "name": "ANT-N4-grid-v1",
+  "seeds": [800, 815],
+  "sides": [2, 8, 32],
+  "train": 384,
+  "prime": 8,
+  "test": 128,
+  "dx": 1.0,
+  "dt": 1.0,
+  "diffusion": 0.0625,
+  "decay": 0.75,
+  "detect": 0.0625,
+  "threshold": 0.5,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 41705,
+  "selector": "filter",
+  "cell": {
+    "capacity": 128,
+    "reserve": 16,
+    "review": 8,
+    "recent": 96,
+    "validation": 32,
+    "expire": 3072,
+    "promote_after": 64,
+    "quality": 0.028,
+    "wake": 0.015,
+    "prune_after": 48,
+    "drop_margin": 0.005
+  }
+}
