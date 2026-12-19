@@ -1,0 +1,90 @@
+{
+  "ratio": 1.33561650316873,
+  "beta": 0.667808251584365,
+  "cases": {
+    "clear": {
+      "scaled_brier": 0.004970493821269945,
+      "scaled_place": 4.53607514933423e-05,
+      "hybrid": {
+        "switches_per_cell": 5.708125,
+        "flip_per_review": 0.4990978128332927,
+        "balance": 0.0010729166666666708,
+        "stable_cells": 304,
+        "stable_with_switch": 300,
+        "unchanged": 4
+      },
+      "hybrid0": {
+        "switches_per_cell": 4.875,
+        "flip_per_review": 0.4260885408164038,
+        "balance": 0.026104166666666664,
+        "stable_cells": 509,
+        "stable_with_switch": 482,
+        "unchanged": 27
+      },
+      "inertia": {
+        "switches_per_cell": 5.776875,
+        "flip_per_review": 0.5048645400553604,
+        "balance": 0.0009270833333333377,
+        "stable_cells": 322,
+        "stable_with_switch": 317,
+        "unchanged": 5
+      }
+    },
+    "mixed": {
+      "scaled_brier": 0.07115460570924069,
+      "scaled_place": 8.992925606349147e-05,
+      "hybrid": {
+        "switches_per_cell": 5.6859375,
+        "flip_per_review": 0.49693595368932153,
+        "balance": -0.012281249999999997,
+        "stable_cells": 352,
+        "stable_with_switch": 348,
+        "unchanged": 4
+      },
+      "hybrid0": {
+        "switches_per_cell": 5.635625,
+        "flip_per_review": 0.49247822953329723,
+        "balance": -0.010937499999999998,
+        "stable_cells": 324,
+        "stable_with_switch": 321,
+        "unchanged": 3
+      },
+      "inertia": {
+        "switches_per_cell": 5.776875,
+        "flip_per_review": 0.5048645400553604,
+        "balance": 0.0009270833333333377,
+        "stable_cells": 322,
+        "stable_with_switch": 317,
+        "unchanged": 5
+      }
+    },
+    "null": {
+      "scaled_brier": 0.255619667910914,
+      "scaled_place": -5.307188713984945e-06,
+      "hybrid": {
+        "switches_per_cell": 5.7271875,
+        "flip_per_review": 0.5006187295500731,
+        "balance": -0.0008020833333333298,
+        "stable_cells": 305,
+        "stable_with_switch": 302,
+        "unchanged": 3
+      },
+      "hybrid0": {
+        "switches_per_cell": 5.724375,
+        "flip_per_review": 0.5002925837069108,
+        "balance": 0.0020937500000000027,
+        "stable_cells": 316,
+        "stable_with_switch": 312,
+        "unchanged": 4
+      },
+      "inertia": {
+        "switches_per_cell": 5.776875,
+        "flip_per_review": 0.5048645400553604,
+        "balance": 0.0009270833333333377,
+        "stable_cells": 322,
+        "stable_with_switch": 317,
+        "unchanged": 5
+      }
+    }
+  }
+}
