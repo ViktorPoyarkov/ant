@@ -1,0 +1,28 @@
+{
+  "replay": {
+    "grids": 16,
+    "hits": 18,
+    "expected": 9.142857142857142,
+    "match": {
+      "mean": 0.0703125,
+      "low": 0.04287109375,
+      "high": 0.1015625
+    },
+    "random_low": 4,
+    "random_high": 15,
+    "at_least": 0.005900749151190372
+  },
+  "fresh": {
+    "grids": 128,
+    "hits": 76,
+    "expected": 73.14285714285714,
+    "match": {
+      "mean": 0.037109375,
+      "low": 0.02880859375,
+      "high": 0.0458984375
+    },
+    "random_low": 56,
+    "random_high": 91,
+    "at_least": 0.38864655654551244
+  }
+}

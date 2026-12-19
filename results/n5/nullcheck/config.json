@@ -1,0 +1,15 @@
+{
+  "name": "ANT-0.3-A3-eight-null-followup",
+  "seeds": [
+    2900,
+    3027
+  ],
+  "replay": [
+    2700,
+    2715
+  ],
+  "base": "configs/n5/eight.json",
+  "source": "7fe463a0cf70023a8f21fa85da3d13a751414ce920784e0c9ba8ce3e5b55ad9a",
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 530754
+}

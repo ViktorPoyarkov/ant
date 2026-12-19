@@ -82,6 +82,19 @@ python -m ant.n5multi.experiment run artifacts/repeat-multi --workers 4
 python -m ant.n5multi.experiment verify results/n5/multi --compare artifacts/repeat-multi
 ```
 
+## N5-A3 · восемь каналов
+
+При выборе из восьми целей датчики нашли обе предсказуемые цели на 256 из 256 позиций в чистой среде и 255 из 256 при искажениях. Получатель смог использовать один импульс без номера цели. [Протокол](docs/n5/eight_protocol.md) · [Результат и проверка на новых случайных целях](docs/n5/eight_results.md).
+
+```bash
+python -m ant.n5eight.experiment verify results/n5/eight
+python -m ant.n5null.experiment verify results/n5/nullcheck
+python -m ant.n5eight.experiment run artifacts/repeat-eight --workers 4
+python -m ant.n5null.experiment run artifacts/repeat-nullcheck --workers 4
+python -m ant.n5eight.experiment verify results/n5/eight --compare artifacts/repeat-eight
+python -m ant.n5null.experiment verify results/n5/nullcheck --compare artifacts/repeat-nullcheck
+```
+
 ## N4 · контакт и два локальных поля
 
 В [парном опыте](docs/n4_pair_protocol.md) проверяем задержку, разрыв, перестановку импульсов, воспроизведение записи и независимую цель. На [решётках](docs/n4_grid_protocol.md) сравниваем одинаковые начальные клетки после разного локального опыта. Вклад групп проверяем отключением источников и блокировкой отдельных входов.
