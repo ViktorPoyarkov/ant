@@ -4,11 +4,9 @@
 
 ## Текущая точка
 
-A0 и A1 воспроизведены на Windows и Linux. [A2](docs/n5/a2_results.md) и [C1](docs/n5/c1_results.md) закрыты с отрицательными совместными решениями. Контакт полезен, надёжное закрепление редкого AC и устойчивая специализация не установлены.
+A0 и A1 воспроизведены на Windows и Linux. [A2](docs/n5/a2_results.md) и [C1](docs/n5/c1_results.md) закрыты с отрицательными совместными решениями. [A3, две маски](docs/n5/multi_results.md) завершён на обеих машинах, код `b155951`. Полные серии не повторять.
 
-Два независимых расчёта A3 на Windows и Linux. [Два прогноза и один выход](docs/n5/sensors_protocol.md) — код `69d0dd6`, пакет `ant.n5sensor.experiment`, каталог `artifacts/n5-sensors-v1`. Проверить три условия до выбора из восьми каналов. [Две маски](docs/n5/multi_protocol.md) — протокол `b9d0ed7`, пакет `ant.n5multi.experiment`, каталог `artifacts/n5-multi-v1`.
-
-Сначала сверить процессы, число файлов seeds, наличие complete.json и журналы на сервере. Не дублировать серии. Для прерванных серий `python -m ПАКЕТ run КАТАЛОГ --resume --workers 4`, для готовых `python -m ПАКЕТ verify КАТАЛОГ`. Сравнить результаты на обеих машинах, опубликовать отчёты. Сохранить неизменными ant/n5, ant/n5c, ant/n5sensor, ant/n5multi и ant/n5run.py, их хеши сверяются при повторе.
+Продолжается [A3, сенсоры и передача](docs/n5/sensors_protocol.md), код `69d0dd6`, пакет `ant.n5sensor.experiment`, каталог `artifacts/n5-sensors-v1`. Проверить процессы, число файлов seeds, наличие complete.json и журнал на сервере. Для прерванного расчёта `python -m ant.n5sensor.experiment run artifacts/n5-sensors-v1 --resume --workers 4`, для готового `python -m ant.n5sensor.experiment verify artifacts/n5-sensors-v1`. Сравнить результаты на обеих машинах и проверить три условия до выбора из восьми каналов. Сохранить неизменными ant/n5, ant/n5c, ant/n5sensor, ant/n5multi и ant/n5run.py, их хеши сверяются при повторе.
 
 ## Как возобновить
 

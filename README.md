@@ -62,6 +62,16 @@ python -m ant.n5c.experiment verify results/n5/c1 --compare artifacts/repeat-c1
 
 Для прерванной серии добавьте `--resume` к команде `run`. Завершённые серии защищены от перезаписи.
 
+## N5-A3 · две маски для одной цели
+
+На BD ИЛИ AH совместное чтение двух масок дало Brier 0,000048 против 0,140344 для одной. Для XOR с общим рецептором закрепление первой маски ограничило результат. [Протокол](docs/n5/multi_protocol.md) · [Отчёт и границы переноса](docs/n5/multi_results.md).
+
+```bash
+python -m ant.n5multi.experiment verify results/n5/multi
+python -m ant.n5multi.experiment run artifacts/repeat-multi --workers 4
+python -m ant.n5multi.experiment verify results/n5/multi --compare artifacts/repeat-multi
+```
+
 ## N4 · контакт и два локальных поля
 
 В [парном опыте](docs/n4_pair_protocol.md) проверяем задержку, разрыв, перестановку импульсов, воспроизведение записи и независимую цель. На [решётках](docs/n4_grid_protocol.md) сравниваем одинаковые начальные клетки после разного локального опыта. Вклад групп проверяем отключением источников и блокировкой отдельных входов.
