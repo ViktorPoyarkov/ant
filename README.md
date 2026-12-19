@@ -105,6 +105,20 @@ python -m ant.n5field.experiment run artifacts/repeat-transport --workers 4
 python -m ant.n5field.experiment verify results/n5/transport --compare artifacts/repeat-transport
 ```
 
+## N5-B · замена клетки
+
+После обнуления памяти на решётке 4×4 точность новой клетки вернулась в допуск 0,01 Brier. В паре граница интервала превысила допуск. [Протокол](docs/n5/repair_protocol.md) · [Состояние соседей и цена переобучения](docs/n5/repair_results.md).
+
+![Замена клетки и точность сети](results/n5/repair/trajectory.svg)
+
+```bash
+python -m ant.n5repair.experiment verify results/n5/repair
+python -m ant.n5repair.experiment run artifacts/repeat-repair --workers 4
+python -m ant.n5repair.experiment verify results/n5/repair --compare artifacts/repeat-repair
+```
+
+Построить график можно с Matplotlib командой `python -m tools.plot_n5_repair artifacts/trajectory.svg`.
+
 ## N4 · контакт и два локальных поля
 
 В [парном опыте](docs/n4_pair_protocol.md) проверяем задержку, разрыв, перестановку импульсов, воспроизведение записи и независимую цель. На [решётках](docs/n4_grid_protocol.md) сравниваем одинаковые начальные клетки после разного локального опыта. Вклад групп проверяем отключением источников и блокировкой отдельных входов.
