@@ -1,0 +1,60 @@
+{
+  "name": "ANT-N3-0.2",
+  "phase_steps": 2000,
+  "pilot": [
+    500,
+    507
+  ],
+  "confirm": [
+    600,
+    629
+  ],
+  "pilot_cases": [
+    "clean_ABA",
+    "clean_CBA",
+    "rare_ABA",
+    "random"
+  ],
+  "cases": [
+    "clean_ABA",
+    "clean_CBA",
+    "noise_ABA",
+    "rare_ABA",
+    "rare_CBA",
+    "random",
+    "balanced",
+    "rate_null",
+    "multi"
+  ],
+  "selectors": [
+    "filter",
+    "frequency",
+    "loss"
+  ],
+  "ablations": [
+    "no_creation",
+    "no_pruning",
+    "no_forgetting",
+    "no_consolidation",
+    "no_protection"
+  ],
+  "start_window": 100,
+  "end_window": 500,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 20261219,
+  "max_bytes": 8192,
+  "matching_age": 256,
+  "cell": {
+    "capacity": 128,
+    "reserve": 16,
+    "review": 8,
+    "recent": 96,
+    "validation": 32,
+    "expire": 3072,
+    "promote_after": 64,
+    "quality": 0.028,
+    "wake": 0.015,
+    "prune_after": 48,
+    "drop_margin": 0.005
+  }
+}
