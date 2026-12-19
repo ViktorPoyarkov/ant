@@ -1,5 +1,13 @@
 # ANT · Adaptive Neural Tissue
 
+**[Итоги ANT 0.3](docs/n5/summary.md).** На 8×8 обе полезные цели из восьми найдены на 1 024 из 1 024 позиций чистой среды. Получатель извлёк информацию из импульса без номера цели. Пространственная специализация не подтверждена. Сверить опубликованные результаты можно командой `python -m tools.verify_n5`.
+
+```bash
+python -m ant.n5scale.experiment verify results/n5/scale
+python -m ant.n5scale.experiment run artifacts/repeat-scale --workers 4
+python -m ant.n5scale.experiment verify results/n5/scale --compare artifacts/repeat-scale
+```
+
 **План 0.3 · N5.** В независимой серии на 200 решётках 4×4 сообщение соседа снизило ошибку Brier с 0,062841 до 0,005058. Гибкая передача уже давала 0,005308. Сопоставимые пары устойчивых ролей нашлись в 9% сетей при требовании 80%. [План 0.3](ANT_IMPLEMENTATION_PLAN_v0.3.md) · [Протокол](docs/n5/a2_protocol.md) · [Результаты A2](docs/n5/a2_results.md).
 
 **База 0.2.** Python-порт режимов с учителем (N0) и без учителя (N1) из «Факторы в тексте» по предоставленному снимку Алексея Редозубова. В эксперименте N2 одна клетка прогнозирует следующий бит локального сигнала.

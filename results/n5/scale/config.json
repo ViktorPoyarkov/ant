@@ -1,0 +1,54 @@
+{
+  "name": "ANT-0.3-A3-side8",
+  "domain": "n5-side8-v1",
+  "a2_source": "5c4a3fc76531e7b175e62d46604a2e1ce1feb7f62c22d6832df3a280b6f14644",
+  "seeds": [
+    3200,
+    3215
+  ],
+  "side": 8,
+  "conditions": [
+    "clear25",
+    "noisy25",
+    "null25"
+  ],
+  "width": 128,
+  "train": 24,
+  "calibration": 6,
+  "test": 8,
+  "probes": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "min_hits": 7,
+  "contrast": 0.75,
+  "permutations": 8,
+  "beta": 0.5,
+  "erasure": 0.25,
+  "flip": 0.125,
+  "positive": 0.5,
+  "strong": 0.125,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 530757,
+  "policy": {
+    "capacity": 128,
+    "reserve": 16,
+    "review": 8,
+    "recent": 96,
+    "validation": 32,
+    "expire": 3072,
+    "promote_after": 64,
+    "quality": 0.028,
+    "wake": 0.015,
+    "prune_after": 48,
+    "drop_margin": 0.005
+  },
+  "sensor_source": "0a12c47b7536861c225b3da1187330500662f581dd39db6362c4b88b9c205669",
+  "eight_source": "7fe463a0cf70023a8f21fa85da3d13a751414ce920784e0c9ba8ce3e5b55ad9a"
+}
