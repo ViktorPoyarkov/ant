@@ -1,0 +1,35 @@
+{
+  "name": "ANT-0.3-A3-eight",
+  "domain": "a3-eight-v1",
+  "seeds": [
+    2700,
+    2715
+  ],
+  "a2_source": "5c4a3fc76531e7b175e62d46604a2e1ce1feb7f62c22d6832df3a280b6f14644",
+  "sensor_source": "0a12c47b7536861c225b3da1187330500662f581dd39db6362c4b88b9c205669",
+  "side": 4,
+  "conditions": [
+    "clear25",
+    "noisy25",
+    "null25"
+  ],
+  "erasure": 0.25,
+  "flip": 0.125,
+  "positive": 0.5,
+  "strong": 0.125,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 530753,
+  "policy": {
+    "capacity": 128,
+    "reserve": 16,
+    "review": 8,
+    "recent": 96,
+    "validation": 32,
+    "expire": 3072,
+    "promote_after": 64,
+    "quality": 0.028,
+    "wake": 0.015,
+    "prune_after": 48,
+    "drop_margin": 0.005
+  }
+}
