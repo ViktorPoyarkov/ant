@@ -95,6 +95,16 @@ python -m ant.n5eight.experiment verify results/n5/eight --compare artifacts/rep
 python -m ant.n5null.experiment verify results/n5/nullcheck --compare artifacts/repeat-nullcheck
 ```
 
+## N5-A3 · распространение сигнала
+
+На закрытой решётке 4×4 проверены задержка, дальность, насыщение, порог и цена активной ретрансляции. [Протокол](docs/n5/transport_protocol.md) · [Когда поле можно заменить логическим ИЛИ](docs/n5/transport_results.md).
+
+```bash
+python -m ant.n5field.experiment verify results/n5/transport
+python -m ant.n5field.experiment run artifacts/repeat-transport --workers 4
+python -m ant.n5field.experiment verify results/n5/transport --compare artifacts/repeat-transport
+```
+
 ## N4 · контакт и два локальных поля
 
 В [парном опыте](docs/n4_pair_protocol.md) проверяем задержку, разрыв, перестановку импульсов, воспроизведение записи и независимую цель. На [решётках](docs/n4_grid_protocol.md) сравниваем одинаковые начальные клетки после разного локального опыта. Вклад групп проверяем отключением источников и блокировкой отдельных входов.

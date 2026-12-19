@@ -1,0 +1,463 @@
+{
+  "impulse": {
+    "0.00390625": {
+      "direct": {
+        "reached": 2,
+        "distance": 1,
+        "first_by_site": [
+          0,
+          1,
+          null,
+          null,
+          1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "pulses": 1,
+        "peak_by_distance": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "passive": {
+        "reached": 5,
+        "distance": 2,
+        "first_by_site": [
+          0,
+          2,
+          3,
+          null,
+          2,
+          3,
+          null,
+          null,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "pulses": 1,
+        "peak_by_distance": [
+          1.0,
+          0.0625,
+          0.0078125,
+          0.000732421875,
+          9.1552734375e-05,
+          9.5367431640625e-06,
+          1.1920928955078125e-06
+        ]
+      },
+      "relay": {
+        "reached": 15,
+        "distance": 6,
+        "first_by_site": [
+          0,
+          2,
+          3,
+          5,
+          2,
+          3,
+          5,
+          6,
+          3,
+          5,
+          6,
+          8,
+          5,
+          6,
+          8,
+          9
+        ],
+        "pulses": 16,
+        "peak_by_distance": [
+          1.0,
+          1.01171875,
+          1.12646484375,
+          1.0127296447753906,
+          1.1268996000289917,
+          1.0138160064816475,
+          1.1289321917574853
+        ]
+      }
+    },
+    "0.0625": {
+      "direct": {
+        "reached": 2,
+        "distance": 1,
+        "first_by_site": [
+          0,
+          1,
+          null,
+          null,
+          1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "pulses": 1,
+        "peak_by_distance": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "passive": {
+        "reached": 2,
+        "distance": 1,
+        "first_by_site": [
+          0,
+          2,
+          null,
+          null,
+          2,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "pulses": 1,
+        "peak_by_distance": [
+          1.0,
+          0.0625,
+          0.0078125,
+          0.000732421875,
+          9.1552734375e-05,
+          9.5367431640625e-06,
+          1.1920928955078125e-06
+        ]
+      },
+      "relay": {
+        "reached": 15,
+        "distance": 6,
+        "first_by_site": [
+          0,
+          2,
+          4,
+          6,
+          2,
+          4,
+          6,
+          8,
+          4,
+          6,
+          8,
+          10,
+          6,
+          8,
+          10,
+          12
+        ],
+        "pulses": 16,
+        "peak_by_distance": [
+          1.0,
+          1.01171875,
+          1.008270263671875,
+          1.0120949745178223,
+          1.016406923532486,
+          1.0127223211238743,
+          1.0245533350158667
+        ]
+      }
+    },
+    "0.125": {
+      "direct": {
+        "reached": 2,
+        "distance": 1,
+        "first_by_site": [
+          0,
+          1,
+          null,
+          null,
+          1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "pulses": 1,
+        "peak_by_distance": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "passive": {
+        "reached": 0,
+        "distance": 0,
+        "first_by_site": [
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "pulses": 1,
+        "peak_by_distance": [
+          1.0,
+          0.0625,
+          0.0078125,
+          0.000732421875,
+          9.1552734375e-05,
+          9.5367431640625e-06,
+          1.1920928955078125e-06
+        ]
+      },
+      "relay": {
+        "reached": 0,
+        "distance": 0,
+        "first_by_site": [
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "pulses": 1,
+        "peak_by_distance": [
+          1.0,
+          0.0625,
+          0.0078125,
+          0.000732421875,
+          9.1552734375e-05,
+          9.5367431640625e-06,
+          1.1920928955078125e-06
+        ]
+      }
+    }
+  },
+  "streams": {
+    "p10_n4_0.00390625": {
+      "occupancy": 0.25328826904296875,
+      "collisions": 0.03392369092345378,
+      "peak": 0.14966386606871582,
+      "samples": 131072,
+      "extra": 14176,
+      "missed": 0,
+      "with_self_errors": 14176
+    },
+    "p10_n4_0.0625": {
+      "occupancy": 0.14513397216796875,
+      "collisions": 0.03392369092345378,
+      "peak": 0.14966386606871582,
+      "samples": 131072,
+      "extra": 0,
+      "missed": 0,
+      "with_self_errors": 0
+    },
+    "p10_n4_0.125": {
+      "occupancy": 0.00492095947265625,
+      "collisions": 0.03392369092345378,
+      "peak": 0.14966386606871582,
+      "samples": 131072,
+      "extra": 0,
+      "missed": 18378,
+      "with_self_errors": 18378
+    },
+    "p10_all_0.00390625": {
+      "occupancy": 0.7746086120605469,
+      "collisions": 0.11033592706136165,
+      "peak": 1.2742171323631903,
+      "samples": 262144,
+      "extra": 131892,
+      "missed": 0,
+      "with_self_errors": 112620
+    },
+    "p10_all_0.0625": {
+      "occupancy": 0.3971748352050781,
+      "collisions": 0.11033592706136165,
+      "peak": 1.2742171323631903,
+      "samples": 262144,
+      "extra": 32950,
+      "missed": 0,
+      "with_self_errors": 13678
+    },
+    "p10_all_0.125": {
+      "occupancy": 0.16087722778320312,
+      "collisions": 0.11033592706136165,
+      "peak": 1.2742171323631903,
+      "samples": 262144,
+      "extra": 24167,
+      "missed": 53161,
+      "with_self_errors": 58056
+    },
+    "p50_n4_0.00390625": {
+      "occupancy": 0.8636474609375,
+      "collisions": 0.19851348207557562,
+      "peak": 0.1526572481696223,
+      "samples": 131072,
+      "extra": 31599,
+      "missed": 0,
+      "with_self_errors": 31599
+    },
+    "p50_n4_0.0625": {
+      "occupancy": 0.6225662231445312,
+      "collisions": 0.19851348207557562,
+      "peak": 0.1526572481696223,
+      "samples": 131072,
+      "extra": 0,
+      "missed": 0,
+      "with_self_errors": 0
+    },
+    "p50_n4_0.125": {
+      "occupancy": 0.1235809326171875,
+      "collisions": 0.19851348207557562,
+      "peak": 0.1526572481696223,
+      "samples": 131072,
+      "extra": 0,
+      "missed": 65403,
+      "with_self_errors": 65403
+    },
+    "p50_all_0.00390625": {
+      "occupancy": 0.9984779357910156,
+      "collisions": 0.5640068978542278,
+      "peak": 1.3305132138098563,
+      "samples": 262144,
+      "extra": 36766,
+      "missed": 0,
+      "with_self_errors": 18378
+    },
+    "p50_all_0.0625": {
+      "occupancy": 0.9625244140625,
+      "collisions": 0.5640068978542278,
+      "peak": 1.3305132138098563,
+      "samples": 262144,
+      "extra": 27341,
+      "missed": 0,
+      "with_self_errors": 8953
+    },
+    "p50_all_0.125": {
+      "occupancy": 0.842559814453125,
+      "collisions": 0.5640068978542278,
+      "peak": 1.3305132138098563,
+      "samples": 262144,
+      "extra": 22623,
+      "missed": 26730,
+      "with_self_errors": 30965
+    },
+    "p90_n4_0.00390625": {
+      "occupancy": 0.9961318969726562,
+      "collisions": 0.4289524280337378,
+      "peak": 0.1527962531870081,
+      "samples": 131072,
+      "extra": 6900,
+      "missed": 0,
+      "with_self_errors": 6900
+    },
+    "p90_n4_0.0625": {
+      "occupancy": 0.9434890747070312,
+      "collisions": 0.4289524280337378,
+      "peak": 0.1527962531870081,
+      "samples": 131072,
+      "extra": 0,
+      "missed": 0,
+      "with_self_errors": 0
+    },
+    "p90_n4_0.125": {
+      "occupancy": 0.40471649169921875,
+      "collisions": 0.4289524280337378,
+      "peak": 0.1527962531870081,
+      "samples": 131072,
+      "extra": 0,
+      "missed": 70618,
+      "with_self_errors": 70618
+    },
+    "p90_all_0.00390625": {
+      "occupancy": 0.9989051818847656,
+      "collisions": 0.9404679920089037,
+      "peak": 1.3333331847513392,
+      "samples": 262144,
+      "extra": 1022,
+      "missed": 0,
+      "with_self_errors": 82
+    },
+    "p90_all_0.0625": {
+      "occupancy": 0.9989051818847656,
+      "collisions": 0.9404679920089037,
+      "peak": 1.3333331847513392,
+      "samples": 262144,
+      "extra": 1022,
+      "missed": 0,
+      "with_self_errors": 82
+    },
+    "p90_all_0.125": {
+      "occupancy": 0.9988174438476562,
+      "collisions": 0.9404679920089037,
+      "peak": 1.3333331847513392,
+      "samples": 262144,
+      "extra": 1010,
+      "missed": 11,
+      "with_self_errors": 81
+    }
+  },
+  "exact_n4": true
+}
