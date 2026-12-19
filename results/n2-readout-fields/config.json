@@ -1,0 +1,270 @@
+{
+  "name": "N2-readout-0.2",
+  "diagnostic_seeds": [
+    100,
+    129
+  ],
+  "pilot_seeds": [
+    300,
+    309
+  ],
+  "stationary_seeds": [
+    310,
+    319
+  ],
+  "confirm_seeds": [
+    400,
+    429
+  ],
+  "base": {
+    "name": "N2-confirm-0.2",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129
+    ],
+    "stationary_seeds": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "phases": [
+      "ABA",
+      "CBA",
+      "000"
+    ],
+    "phase_steps": 2000,
+    "noise": [
+      0.0,
+      0.05,
+      0.1
+    ],
+    "cell": {
+      "capacity": 128,
+      "max_order": 4,
+      "min_support": 8,
+      "shrinkage": 16,
+      "proposals": 2,
+      "score": "n/(n+shrinkage)*(p-p0)^2",
+      "eviction": "fifo"
+    },
+    "logistic_rate": 0.1,
+    "pair_decay": 0.95,
+    "start_window": 100,
+    "end_window": 500,
+    "recovery_window": 100,
+    "recovery_consecutive": 3,
+    "recovery_margin": 0.02,
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 20261218
+  },
+  "memory": {
+    "name": "N2-memory-0.2",
+    "seeds": [
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229
+    ],
+    "phase_steps": 2000,
+    "return_window": 100,
+    "b_probability": 0.125,
+    "inversion": 0.05,
+    "proposal_weights": [
+      1,
+      4,
+      4,
+      4,
+      4
+    ],
+    "small": [
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "load": [
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        9,
+        10
+      ],
+      [
+        0,
+        1,
+        4,
+        6,
+        7,
+        11,
+        12,
+        13
+      ],
+      [
+        2,
+        3,
+        5,
+        6,
+        8,
+        11,
+        14,
+        15
+      ],
+      [
+        1,
+        2,
+        4,
+        5,
+        7,
+        9,
+        12,
+        15
+      ],
+      [
+        0,
+        3,
+        4,
+        6,
+        7,
+        10,
+        13,
+        14
+      ]
+    ],
+    "conditions": [
+      "small",
+      "load",
+      "shuffle",
+      "random"
+    ],
+    "state_limit_bytes": 8192,
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 20261219
+  },
+  "readouts": [
+    "active",
+    "information",
+    "inhibition",
+    "gain"
+  ],
+  "support": 8,
+  "penalty": 16,
+  "max_bytes": 8192,
+  "selection": "mean_clean_ABA_CBA_end_B",
+  "memory_conditions": [
+    "small",
+    "load"
+  ],
+  "stress": {
+    "rare": {
+      "b_probability": 0.125,
+      "inversion": 0.05
+    },
+    "rate": {
+      "middle_probability": 0.75
+    },
+    "rate_null": {
+      "middle_probability": 0.5625
+    }
+  }
+}

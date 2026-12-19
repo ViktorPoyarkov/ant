@@ -2,7 +2,7 @@
 
 **Версия 0.2.** Python-порт режимов с учителем (N0) и без учителя (N1) из «Факторы в тексте» по предоставленному снимку Алексея Редозубова. В эксперименте N2 одна клетка прогнозирует следующий бит локального сигнала.
 
-**Текущий этап — N2.** После смены правила клетка опережает замороженную копию. На 30 новых seed преимущество перед частотой сигнала по Brier не подтвердилось. Условие перехода к N3 остаётся открытым. [Протокол](docs/n2_protocol.md) · [Измерения и разбор ошибки](docs/n2_results.md).
+**N2.1–N2.5 завершены. Критерий перехода к N3 выполнен.** В независимой серии на 30 новых seed правило `gain` опередило онлайн-частоту и замороженную копию на обоих чистых потоках. В конце B в ABA Brier снизился с 0,1871 до 0,0259 по сравнению с исходным ответом. На редких событиях ошибка выросла. [Протокол](docs/readout_protocol.md) · [Результаты и ограничения](docs/readout_results.md).
 
 В [опыте с пятью участками](docs/memory_results.md) квоты по 25 мест снизили ошибку на редких событиях по сравнению с общим пулом из 125 мест. Эффект заметен при нагрузке, когда участок с нужной парой получает мало предложений. На восьми входах при общем запрете дубликатов преимущество не установлено.
 
@@ -105,7 +105,30 @@ python -m ant.n1 ../aboutbrain-master.zip --config configs/n1.json --out artifac
 
 Во всех пяти условиях получено по девять разных непустых кодов. Кольцевой сдвиг переставляет десять интерпретаций. При единственном максимуме выбранный вход поэтому сохраняется. Это проверка механизма выбора контекста на одной карте и перекрывающихся окнах. [Сводка](results/n1/seed-42/evaluation.json) · [Парные ответы](results/n1/seed-42/pairs.json) · [Рост памяти](results/n1/seed-42/training.json).
 
-## N2 · прогноз следующего бита
+## N2.1–N2.5 · прогноз по активации и молчанию кластера
+
+Клетка оценивает частоту будущей единицы отдельно для двух состояний каждой маски. После получения исхода она сравнивает ошибку условного прогноза с ошибкой фона. Для ответа `gain` выбирается кластер с наибольшим положительным выигрышем с поправкой на число наблюдений. [Выбор по пилоту](docs/readout_selection.md) зафиксирован перед независимой серией.
+
+![Прогноз после активации одного и двух входов, ошибки на шуме и редких событиях](results/n2-readout-confirm/effect.svg)
+
+Для пересчёта интервалов и проверки всех опубликованных таблиц N2.1–N2.5 выполните `python -m tools.verify_readout`. Для полного повтора используйте новые каталоги. Число рабочих процессов задаёт параметр `--workers`. ZIP с корпусом для этой серии не требуется.
+
+```bash
+python -m ant.n2.ablation --out artifacts/ablation
+python -m ant.n2.readout_experiment pilot --out artifacts/readout-pilot --workers 2
+python -m ant.n2.readout_analysis pilot artifacts/readout-pilot --pilot artifacts/readout-pilot --write
+python -m ant.n2.readout_fields --selection artifacts/readout-pilot/selection.json --out artifacts/readout-fields --workers 2
+python -m ant.n2.rare_probe artifacts/readout-fields --out artifacts/readout-fields/rare.csv --workers 2
+python -m ant.n2.readout_experiment confirm --selection artifacts/readout-pilot/selection.json --out artifacts/readout-confirm --workers 2
+python -m ant.n2.readout_analysis confirm artifacts/readout-confirm --pilot artifacts/readout-pilot --write
+python -m tools.verify_readout --compare artifacts/readout-confirm
+```
+
+График строится командой `python -m tools.plot_readout results/n2-readout-confirm artifacts/readout.svg` с дополнительной библиотекой Matplotlib.
+
+## Исходный N2 · ответ активного кластера
+
+[Первый протокол](docs/n2_protocol.md) и [разбор отрицательного результата](docs/n2_results.md) сохранены для сравнения с новыми правилами.
 
 Пилот и подтверждающая серия используют отдельные диапазоны seed. Для повторения выполните команды из корня проекта. Исходный ZIP для N2 не требуется.
 

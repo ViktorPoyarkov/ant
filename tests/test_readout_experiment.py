@@ -3,6 +3,7 @@ from pathlib import Path
 import unittest
 
 from ant.n2.readout import METHODS
+from ant.n2.readout_analysis import estimates, validate
 from ant.n2.readout_experiment import inputs, scenarios, selection, settings, trial
 from ant.n2.readout_fields import measure
 
@@ -65,3 +66,24 @@ class TestReadoutExperiment(unittest.TestCase):
             self.assertEqual(len({r[key] for r in rows}), 1)
         for policy in ("L-G", "P-G"):
             self.assertEqual(len({r["evictions"] for r in rows if r["policy"] == policy}), 1)
+
+    def test_gate_recomputed_from_complete_pairs_only(self):
+        self.cfg["confirm_seeds"] = [717, 717]
+        scores, phases, counts = [], [], []
+        for case, noise, sequence in scenarios(self.cfg, True):
+            threshold = 0.2 if case == "standard" else None
+            a, b, c = trial((self.cfg, 717, case, noise, sequence, "gain", threshold))
+            scores.extend(a)
+            phases.extend(b)
+            counts.extend(c)
+        summary = estimates(self.cfg, True, "gain", scores, phases, counts)
+        self.assertEqual(summary["streams"], 14)
+        self.assertEqual(len(summary["upper_bounds"]), 4)
+        self.assertEqual(summary["n3_pass"], max(summary["upper_bounds"].values()) < 0)
+        with self.assertRaises(ValueError):
+            validate(self.cfg, True, scores[:-1], phases, counts)
+        with self.assertRaises(ValueError):
+            validate(self.cfg, True, scores, phases + [phases[0]], counts)
+        counts[0]["gain_brier"] += 0.1
+        with self.assertRaisesRegex(ValueError, "stratum scores"):
+            validate(self.cfg, True, scores, phases, counts)

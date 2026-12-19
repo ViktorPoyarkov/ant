@@ -1,0 +1,10 @@
+{
+  "config_sha256": "4577960032d86a1662b1f3b68d225ee0fb9cc499d6fae0ad0752a57ff829e242",
+  "clean_means": {
+    "active": 0.19666123406287409,
+    "information": 0.025555091877286114,
+    "inhibition": 0.18356064234338368,
+    "gain": 0.02533885679068636
+  },
+  "selected": "gain"
+}
