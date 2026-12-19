@@ -1,0 +1,60 @@
+{
+  "name": "ANT-0.3-A2-v1",
+  "base": "4778b2c",
+  "domain": "a2-v1",
+  "side": 4,
+  "conditions": [
+    "clear",
+    "mixed",
+    "null"
+  ],
+  "pilot": [
+    1600,
+    1631
+  ],
+  "confirm": [
+    2000,
+    2199
+  ],
+  "width": 128,
+  "train": 24,
+  "calibration": 6,
+  "test": 8,
+  "probes": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "min_hits": 7,
+  "contrast": 0.75,
+  "permutations": 8,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 530742,
+  "beta": 0.5,
+  "gamma": 0.25,
+  "thresholds": {
+    "flex": 0.0005,
+    "place": 0.00025,
+    "specificity": 0.00025,
+    "excess": 0.1,
+    "coverage": 0.8,
+    "mixed": 0.001
+  },
+  "candidates": [
+    "local",
+    "hybrid0",
+    "competition",
+    "hybrid",
+    "count",
+    "count_hybrid",
+    "request0",
+    "request",
+    "request_hybrid0",
+    "request_hybrid"
+  ]
+}
