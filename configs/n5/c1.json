@@ -1,0 +1,34 @@
+{
+  "name": "ANT-0.3-N5-C1",
+  "seeds": [
+    2400,
+    2429
+  ],
+  "first": 2048,
+  "middle": [
+    2048,
+    4096
+  ],
+  "last": 512,
+  "window": 100,
+  "null_steps": 6144,
+  "validation_steps": 64,
+  "min_support": 3,
+  "min_gain": 0.015,
+  "margin": 0.02,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 530750,
+  "policy": {
+    "capacity": 128,
+    "reserve": 16,
+    "review": 8,
+    "recent": 96,
+    "validation": 32,
+    "expire": 3072,
+    "promote_after": 64,
+    "quality": 0.028,
+    "wake": 0.015,
+    "prune_after": 48,
+    "drop_margin": 0.005
+  }
+}
