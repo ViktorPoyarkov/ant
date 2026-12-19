@@ -1,3 +1,6 @@
 results/**/metrics.csv -text whitespace=trailing-space,cr-at-eol
 results/**/layout.json text eol=lf
 results/**/config.json text eol=lf
+results/n5/a0/runs.csv -text whitespace=trailing-space,cr-at-eol
+results/n5/a1/** text eol=lf
+results/n5/a2*/** text eol=lf

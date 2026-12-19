@@ -1,0 +1,15 @@
+{
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 529531,
+  "conditions": [
+    "clear",
+    "mixed",
+    "null"
+  ],
+  "seeds": [
+    1500,
+    1531
+  ],
+  "side": 4,
+  "version": "ANT-0.3-N5A-pilot-1"
+}
