@@ -1,0 +1,67 @@
+{
+  "config": "e5dca26276b2464821a0af4420a6b5c7b430a14dfd53abb23422e0c996949a00",
+  "source": "5c4a3fc76531e7b175e62d46604a2e1ce1feb7f62c22d6832df3a280b6f14644",
+  "candidates": {
+    "local": {
+      "clear": 0.005691815072453517,
+      "place": 8.748331619739738e-05,
+      "mixed_minus_flex": 0.004565580828961547,
+      "eligible": false
+    },
+    "hybrid0": {
+      "clear": 0.005691815072453517,
+      "place": 8.748331619739738e-05,
+      "mixed_minus_flex": -0.00029003719390541596,
+      "eligible": true
+    },
+    "competition": {
+      "clear": 0.004822032311896293,
+      "place": 0.00022830892439564741,
+      "mixed_minus_flex": 0.004560012577495203,
+      "eligible": false
+    },
+    "hybrid": {
+      "clear": 0.004822032311896293,
+      "place": 0.00022830892439564741,
+      "mixed_minus_flex": -0.00016192483629570405,
+      "eligible": true
+    },
+    "count": {
+      "clear": 0.005010985092425458,
+      "place": 1.3406179400096856e-05,
+      "mixed_minus_flex": 0.004257123253695027,
+      "eligible": false
+    },
+    "count_hybrid": {
+      "clear": 0.005010985092425458,
+      "place": 1.3406179400096856e-05,
+      "mixed_minus_flex": -0.00021795251220227104,
+      "eligible": true
+    },
+    "request0": {
+      "clear": 0.005046372249344273,
+      "place": 2.2295201061949468e-05,
+      "mixed_minus_flex": 0.003774295673478464,
+      "eligible": false
+    },
+    "request": {
+      "clear": 0.004990950367513796,
+      "place": 0.00018243864950131836,
+      "mixed_minus_flex": 0.003841273350875027,
+      "eligible": false
+    },
+    "request_hybrid0": {
+      "clear": 0.005046372249344273,
+      "place": 2.2295201061949468e-05,
+      "mixed_minus_flex": -0.00011831761724715459,
+      "eligible": true
+    },
+    "request_hybrid": {
+      "clear": 0.004990950367513796,
+      "place": 0.00018243864950131836,
+      "mixed_minus_flex": -0.00021373747447785184,
+      "eligible": true
+    }
+  },
+  "selected": "hybrid"
+}
