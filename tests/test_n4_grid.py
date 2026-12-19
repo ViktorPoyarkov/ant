@@ -7,6 +7,7 @@ from ant.n4.common import load_rows, run, verify
 from ant.n4.grid import (FIXED, RX, SX, SY, evaluate, layout, place, probes,
                          tape, train, trial)
 from ant.n4.lattice import analyze, cases
+from tools.n4_channels import replay, sensitive
 
 
 def exact(side):
@@ -95,3 +96,15 @@ class GridTests(unittest.TestCase):
         for changes in (dict(sides=[3]), dict(sides=[8, 2]), dict(sides=[]), dict(prime=1)):
             with self.assertRaises(ValueError):
                 cases(self.cfg | changes)
+
+    def test_off_target_replay(self):
+        self.assertTrue(sensitive(exact(2)[1], 64))
+        self.assertFalse(sensitive(exact(2)[1], 128))
+        reference = {row["model"]: row for row in trial((self.cfg, "4", 9317))}
+        job = self.cfg, 4, 9317, reference
+        for record in replay(job):
+            self.assertEqual(record["cells"], 4)
+            self.assertLessEqual(record["affected"], record["other"])
+        reference["mute_y"]["receiver_x"] += 0.01
+        with self.assertRaises(ValueError):
+            replay(job)
