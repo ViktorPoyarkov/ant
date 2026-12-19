@@ -50,6 +50,18 @@ python -m ant.n5.analysis confirm artifacts/repeat-a2-confirm --decision artifac
 
 Если расчёт прерван, повторите команду `ant.n5.experiment` с теми же параметрами и ключом `--resume`. Программа проверит конфигурацию и код, сохранит готовые seed и досчитает недостающие. Для графика с Matplotlib выполните `python -m tools.plot_n5 artifacts/decision.svg`.
 
+## N5-C1 · проверка закрепления
+
+На случайных равновероятных целях проверка на следующих 64 шагах снизила число потоков с ложной памятью с 22 до 2 из 30. При возврате к редкому AC запас точности подтвердить не удалось. [Протокол](docs/n5/c1_protocol.md) · [Результаты и идентичность записей](docs/n5/c1_results.md).
+
+```bash
+python -m ant.n5c.experiment verify results/n5/c1
+python -m ant.n5c.experiment run artifacts/repeat-c1 --workers 4
+python -m ant.n5c.experiment verify results/n5/c1 --compare artifacts/repeat-c1
+```
+
+Для прерванной серии добавьте `--resume` к команде `run`. Завершённые серии защищены от перезаписи.
+
 ## N4 · контакт и два локальных поля
 
 В [парном опыте](docs/n4_pair_protocol.md) проверяем задержку, разрыв, перестановку импульсов, воспроизведение записи и независимую цель. На [решётках](docs/n4_grid_protocol.md) сравниваем одинаковые начальные клетки после разного локального опыта. Вклад групп проверяем отключением источников и блокировкой отдельных входов.
