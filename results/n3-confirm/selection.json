@@ -1,0 +1,9 @@
+{
+  "config_sha256": "efc04b1f4cec73caadf3161f197756aceb3484ed37c3203cbdeeca6671fc78c3",
+  "loss": {
+    "filter": 0.08227952999328284,
+    "frequency": 0.09122266582278188,
+    "loss": 0.09436545465927094
+  },
+  "selected": "filter"
+}

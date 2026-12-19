@@ -5,8 +5,10 @@ import unittest
 
 from ant.legacy.hebb import filter_f, kept_bits
 from ant.n2.readout_experiment import inputs, read, settings
+from ant.n3.analysis import audit_rows, check_deletions
 from ant.n3.cell import ABLATIONS, PlasticCell, Policy, TICK
 from ant.n3.experiment import intervention, models, selection, trial, validate
+from ant.n3.recall import replay
 from ant.n3.receptors import SELECTORS, shorten
 from ant.n3.streams import Frame, make_tape
 
@@ -145,6 +147,14 @@ class TestN3Design(unittest.TestCase):
             self.assertEqual(len({r["tape_sha256"] for r in rows}), 1)
             records.extend(rows)
         selected = selection(cfg, records)["selected"]
+        audit_rows(cfg, "pilot", records)
+        corrupted = deepcopy(records)
+        corrupted[0]["tape_sha256"] = "wrong"
+        with self.assertRaisesRegex(ValueError, "unpaired"):
+            audit_rows(cfg, "pilot", corrupted, False)
+        corrupted[0] = dict(records[0], evicted=records[0]["evicted"] + 1)
+        with self.assertRaisesRegex(ValueError, "accounting"):
+            audit_rows(cfg, "pilot", corrupted, False)
         with self.assertRaises(ValueError):
             selection(cfg, records[:-1])
         rows, deletion = trial((cfg, "confirm", "clean_ABA", 822, selected))
@@ -154,3 +164,27 @@ class TestN3Design(unittest.TestCase):
         self.assertEqual(entries["no_consolidation"]["promoted"], 0)
         self.assertEqual(entries["no_forgetting"]["expired"], 0)
         self.assertEqual(len(deletion), 1)
+
+    def test_intervention_replay_and_cohort_validation(self):
+        cfg = dict(CFG, phase_steps=320, start_window=50, end_window=100, confirm=[825, 825])
+        rows, deletions = trial((cfg, "confirm", "clean_ABA", 825, "filter"))
+        index = {(r["case"], r["seed"], r["model"]): r for r in rows}
+        check_deletions(cfg, index, "filter", deletions)
+        reference = index["clean_ABA", 825, "filter"]
+        records = replay((cfg, "filter", "clean_ABA", 825, reference, deletions[0]))
+        self.assertEqual(sum(r["branch"] == "intact" for r in records), 50)
+        if deletions[0]["status"] == "matched":
+            self.assertEqual(len(records), 150)
+            self.assertTrue(all(r["retained"] == 0 for r in records if r["branch"] == "target"))
+        with self.assertRaisesRegex(ValueError, "cohort"):
+            check_deletions(cfg, index, "filter", [dict(deletions[0], status="other")])
+
+    def test_no_forgetting_counts_every_observation_once(self):
+        cell = PlasticCell(replace(RULE, quality=0.99), "frequency", "no_forgetting")
+        for _ in range(5):
+            step(cell, 0, 0)
+        for t in range(195):
+            step(cell, int(t % 2 == 0), int(t % 4 == 0), (1,) if not t else ())
+        self.assertEqual((cell.seen[0], cell.hits[0]), (98, 49))
+        self.assertEqual(cell.state[TICK], 200)
+        self.assertTrue(all(c.bit_length() <= RULE.recent for c in cell.history))
