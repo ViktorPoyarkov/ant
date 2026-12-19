@@ -1,0 +1,13 @@
+{
+  "name": "ANT-0.3-N5-A3-multi",
+  "seeds": [
+    2600,
+    2629
+  ],
+  "length": 2048,
+  "fit": 768,
+  "validation": 512,
+  "minimum_gain": 0.005,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 530752
+}
