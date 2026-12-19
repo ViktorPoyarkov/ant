@@ -1,0 +1,24 @@
+{
+  "name": "ANT-N4-pair-v1",
+  "seeds": [700, 729],
+  "steps": 2048,
+  "window": 512,
+  "shuffle_block": 64,
+  "threshold": 0.5,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 41704,
+  "selector": "filter",
+  "cell": {
+    "capacity": 128,
+    "reserve": 16,
+    "review": 8,
+    "recent": 96,
+    "validation": 32,
+    "expire": 3072,
+    "promote_after": 64,
+    "quality": 0.028,
+    "wake": 0.015,
+    "prune_after": 48,
+    "drop_margin": 0.005
+  }
+}
