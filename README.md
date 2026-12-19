@@ -62,6 +62,16 @@ python -m ant.n5c.experiment verify results/n5/c1 --compare artifacts/repeat-c1
 
 Для прерванной серии добавьте `--resume` к команде `run`. Завершённые серии защищены от перезаписи.
 
+## N5-A3 · локальные прогнозы и обмен
+
+Два предиктора N3 с памятью выбора и приёмника занимают 7 477 байт. При частично скрытых входах сообщение снизило Brier получателя с 0,107409 до 0,031660. [Протокол](docs/n5/sensors_protocol.md) · [Сравнение датчиков и объёма памяти](docs/n5/sensors_results.md).
+
+```bash
+python -m ant.n5sensor.experiment verify results/n5/sensors
+python -m ant.n5sensor.experiment run artifacts/repeat-sensors --workers 4
+python -m ant.n5sensor.experiment verify results/n5/sensors --compare artifacts/repeat-sensors
+```
+
 ## N5-A3 · две маски для одной цели
 
 На BD ИЛИ AH совместное чтение двух масок дало Brier 0,000048 против 0,140344 для одной. Для XOR с общим рецептором закрепление первой маски ограничило результат. [Протокол](docs/n5/multi_protocol.md) · [Отчёт и границы переноса](docs/n5/multi_results.md).
