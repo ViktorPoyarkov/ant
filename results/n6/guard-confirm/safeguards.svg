@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="736" viewBox="0 0 1340 736" role="img" aria-labelledby="title desc">
+<title id="title">N6.3 · Проверка быстрой паузы</title>
+<desc id="desc">Точка показывает парное среднее. Весь интервал должен быть левее границы допуска.</desc>
+<rect width="1340" height="736" fill="#fafcfd"/>
+<g font-family="Arial, DejaVu Sans, sans-serif">
+<text x="38" y="43" fill="#425c70" font-weight="700" font-size="16" text-anchor="start">ANT  /  N6.3     •     256 НЕЗАВИСИМЫХ СЕТЕЙ</text>
+<text x="38" y="91" fill="#122f47" font-weight="700" font-size="35" text-anchor="start">Быстрая пауза и допустимый ущерб</text>
+<text x="38" y="127" fill="#122f47" font-weight="400" font-size="21" text-anchor="start">Для каждого показателя весь 95%-й интервал должен лежать левее 100% его допуска.</text>
+<text x="38" y="179" fill="#425c70" font-weight="700" font-size="18" text-anchor="start">Показатель и окно</text>
+<text x="918" y="179" fill="#425c70" font-weight="700" font-size="18" text-anchor="start">Среднее и 95%-й интервал</text>
+<rect x="659.29" y="196" width="220.71000000000004" height="445" fill="#fcece6"/>
+<line x1="365.0" y1="196" x2="365.0" y2="641" stroke="#ccdae3" stroke-width="1"/>
+<text x="365.0" y="179" fill="#425c70" font-weight="700" font-size="17" text-anchor="middle">-100%</text>
+<line x1="438.57" y1="196" x2="438.57" y2="641" stroke="#ccdae3" stroke-width="1"/>
+<text x="438.57" y="179" fill="#425c70" font-weight="700" font-size="17" text-anchor="middle">-50%</text>
+<line x1="512.14" y1="196" x2="512.14" y2="641" stroke="#ccdae3" stroke-width="2"/>
+<text x="512.14" y="179" fill="#425c70" font-weight="700" font-size="17" text-anchor="middle">0%</text>
+<line x1="585.71" y1="196" x2="585.71" y2="641" stroke="#ccdae3" stroke-width="1"/>
+<text x="585.71" y="179" fill="#425c70" font-weight="700" font-size="17" text-anchor="middle">50%</text>
+<line x1="659.29" y1="196" x2="659.29" y2="641" stroke="#bd613a" stroke-width="2"/>
+<text x="659.29" y="179" fill="#963c1f" font-weight="700" font-size="17" text-anchor="middle">100%</text>
+<line x1="732.86" y1="196" x2="732.86" y2="641" stroke="#ccdae3" stroke-width="1"/>
+<text x="732.86" y="179" fill="#425c70" font-weight="700" font-size="17" text-anchor="middle">150%</text>
+<line x1="806.43" y1="196" x2="806.43" y2="641" stroke="#ccdae3" stroke-width="1"/>
+<text x="806.43" y="179" fill="#425c70" font-weight="700" font-size="17" text-anchor="middle">200%</text>
+<line x1="880.0" y1="196" x2="880.0" y2="641" stroke="#ccdae3" stroke-width="1"/>
+<text x="880.0" y="179" fill="#425c70" font-weight="700" font-size="17" text-anchor="middle">250%</text>
+<line x1="36" y1="196" x2="1302" y2="196" stroke="#cddae3" stroke-width="1"/>
+<text x="38" y="228" fill="#122f47" font-weight="700" font-size="20" text-anchor="start">Ошибка на истинных AC</text>
+<text x="918" y="228" fill="#425c70" font-weight="400" font-size="17" text-anchor="start">Допуск  0,020000</text>
+<line x1="535.84" y1="267" x2="620.6" y2="267" stroke="#007368" stroke-width="4"/>
+<line x1="535.84" y1="260" x2="535.84" y2="274" stroke="#007368" stroke-width="2"/>
+<line x1="620.6" y1="260" x2="620.6" y2="274" stroke="#007368" stroke-width="2"/>
+<circle cx="577.56" cy="267" r="7.5" fill="#007368" stroke="white" stroke-width="2"/>
+<text x="52" y="274" fill="#122f47" font-weight="400" font-size="19" text-anchor="start">После смены</text>
+<text x="918" y="274" fill="#007368" font-weight="700" font-size="18" text-anchor="start">0,008892  [0,003221, 0,014742]</text>
+<line x1="431.02" y1="312" x2="499.86" y2="312" stroke="#007368" stroke-width="4"/>
+<line x1="431.02" y1="305" x2="431.02" y2="319" stroke="#007368" stroke-width="2"/>
+<line x1="499.86" y1="305" x2="499.86" y2="319" stroke="#007368" stroke-width="2"/>
+<circle cx="466.11" cy="312" r="7.5" fill="#007368" stroke="white" stroke-width="2"/>
+<text x="52" y="319" fill="#122f47" font-weight="400" font-size="19" text-anchor="start">После возврата</text>
+<text x="918" y="319" fill="#007368" font-weight="700" font-size="18" text-anchor="start">−0,006258  [−0,011026, −0,001669]</text>
+<line x1="36" y1="346" x2="1302" y2="346" stroke="#cddae3" stroke-width="1"/>
+<text x="38" y="378" fill="#122f47" font-weight="700" font-size="20" text-anchor="start">Потеря полноты AC</text>
+<text x="918" y="378" fill="#425c70" font-weight="400" font-size="17" text-anchor="start">Допуск  0,040000</text>
+<line x1="608.2" y1="417" x2="635.95" y2="417" stroke="#007368" stroke-width="4"/>
+<line x1="608.2" y1="410" x2="608.2" y2="424" stroke="#007368" stroke-width="2"/>
+<line x1="635.95" y1="410" x2="635.95" y2="424" stroke="#007368" stroke-width="2"/>
+<circle cx="621.67" cy="417" r="7.5" fill="#007368" stroke="white" stroke-width="2"/>
+<text x="52" y="424" fill="#122f47" font-weight="400" font-size="19" text-anchor="start">После смены</text>
+<text x="918" y="424" fill="#007368" font-weight="700" font-size="18" text-anchor="start">0,029774  [0,026112, 0,033655]</text>
+<line x1="591.85" y1="462" x2="614.45" y2="462" stroke="#007368" stroke-width="4"/>
+<line x1="591.85" y1="455" x2="591.85" y2="469" stroke="#007368" stroke-width="2"/>
+<line x1="614.45" y1="455" x2="614.45" y2="469" stroke="#007368" stroke-width="2"/>
+<circle cx="602.88" cy="462" r="7.5" fill="#007368" stroke="white" stroke-width="2"/>
+<text x="52" y="469" fill="#122f47" font-weight="400" font-size="19" text-anchor="start">После возврата</text>
+<text x="918" y="469" fill="#007368" font-weight="700" font-size="18" text-anchor="start">0,024666  [0,021667, 0,027812]</text>
+<line x1="36" y1="496" x2="1302" y2="496" stroke="#cddae3" stroke-width="1"/>
+<text x="38" y="528" fill="#122f47" font-weight="700" font-size="20" text-anchor="start">Ошибка при шуме без смены</text>
+<text x="918" y="528" fill="#425c70" font-weight="400" font-size="17" text-anchor="start">Допуск  0,000250</text>
+<line x1="709.4" y1="567" x2="763.59" y2="567" stroke="#ae3c1b" stroke-width="4"/>
+<line x1="709.4" y1="560" x2="709.4" y2="574" stroke="#ae3c1b" stroke-width="2"/>
+<line x1="763.59" y1="560" x2="763.59" y2="574" stroke="#ae3c1b" stroke-width="2"/>
+<circle cx="736.95" cy="567" r="7.5" fill="#ae3c1b" stroke="white" stroke-width="2"/>
+<text x="52" y="574" fill="#122f47" font-weight="400" font-size="19" text-anchor="start">Все 4 096 тактов</text>
+<text x="918" y="574" fill="#ae3c1b" font-weight="700" font-size="18" text-anchor="start">0,000382  [0,000335, 0,000427]</text>
+<line x1="731.03" y1="612" x2="826.63" y2="612" stroke="#ae3c1b" stroke-width="4"/>
+<line x1="731.03" y1="605" x2="731.03" y2="619" stroke="#ae3c1b" stroke-width="2"/>
+<line x1="826.63" y1="605" x2="826.63" y2="619" stroke="#ae3c1b" stroke-width="2"/>
+<circle cx="778.91" cy="612" r="7.5" fill="#ae3c1b" stroke="white" stroke-width="2"/>
+<text x="52" y="619" fill="#122f47" font-weight="400" font-size="19" text-anchor="start">Последние 512</text>
+<text x="918" y="619" fill="#ae3c1b" font-weight="700" font-size="18" text-anchor="start">0,000453  [0,000372, 0,000534]</text>
+<line x1="36" y1="641" x2="1302" y2="641" stroke="#cddae3" stroke-width="1"/>
+<text x="38" y="678" fill="#425c70" font-weight="400" font-size="18" text-anchor="start">Ошибка AC сравнивается с непрерывной передачей. Для полноты и шума база — исходная проверка N6.</text>
+<text x="38" y="710" fill="#425c70" font-weight="400" font-size="18" text-anchor="start">На шкале показана доля допуска. Справа указаны исходные разности. Красные интервалы нарушают условие.</text>
+</g></svg>
