@@ -1,0 +1,486 @@
+{
+  "noisy_AAA": {
+    "contrasts": {
+      "brier": {
+        "fast_minus_gate": {
+          "high": 0.00042720956579111075,
+          "low": 0.00033514932535205224,
+          "mean": 0.0003819598504455362,
+          "n": 256,
+          "negative": 32,
+          "positive": 224
+        },
+        "only_first_minus_gate": {
+          "high": 0.0003792730566631213,
+          "low": 0.0003112153005738665,
+          "mean": 0.000345148957092264,
+          "n": 256,
+          "negative": 24,
+          "positive": 232
+        },
+        "only_later_minus_fast": {
+          "high": -0.00030931024887751,
+          "low": -0.00037716832453511064,
+          "mean": -0.0003431310746162651,
+          "n": 256,
+          "negative": 232,
+          "positive": 24
+        },
+        "only_later_minus_gate": {
+          "high": 6.100509735056002e-05,
+          "low": 1.64039899393695e-05,
+          "mean": 3.8828775829271136e-05,
+          "n": 256,
+          "negative": 93,
+          "positive": 163
+        }
+      },
+      "late": {
+        "fast_minus_gate": {
+          "high": 0.0005343184564284121,
+          "low": 0.0003718889063526212,
+          "mean": 0.00045324372126800933,
+          "n": 256,
+          "negative": 49,
+          "positive": 207
+        },
+        "only_first_minus_gate": {
+          "high": 0.00041887368168461994,
+          "low": 0.00026968866935879606,
+          "mean": 0.00034319523403400227,
+          "n": 256,
+          "negative": 65,
+          "positive": 191
+        },
+        "only_later_minus_fast": {
+          "high": -0.0002672145757675583,
+          "low": -0.00041680651404980466,
+          "mean": -0.00034095573415258984,
+          "n": 256,
+          "negative": 190,
+          "positive": 66
+        },
+        "only_later_minus_gate": {
+          "high": 0.00014676623996406495,
+          "low": 7.875665255470973e-05,
+          "mean": 0.00011228798711541949,
+          "n": 256,
+          "negative": 94,
+          "positive": 162
+        }
+      }
+    },
+    "counts": {
+      "all": {
+        "ac_first_fp": {
+          "any": 1770,
+          "flips": 5308,
+          "sent": 1844
+        },
+        "ac_first_tp": {
+          "any": 2962,
+          "flips": 5657,
+          "sent": 4327
+        },
+        "ac_later_fp": {
+          "any": 1221,
+          "flips": 3797,
+          "sent": 1292
+        },
+        "ac_later_tp": {
+          "any": 1155,
+          "flips": 2127,
+          "sent": 1745
+        },
+        "bd_first_fp": {
+          "any": 1715,
+          "flips": 5403,
+          "sent": 1786
+        },
+        "bd_first_tp": {
+          "any": 2973,
+          "flips": 5616,
+          "sent": 4351
+        },
+        "bd_later_fp": {
+          "any": 1077,
+          "flips": 3327,
+          "sent": 1134
+        },
+        "bd_later_tp": {
+          "any": 1151,
+          "flips": 2225,
+          "sent": 1698
+        }
+      },
+      "both": {
+        "ac_first_fp": {
+          "any": 749,
+          "flips": 2335,
+          "sent": 775
+        },
+        "ac_first_tp": {
+          "any": 1485,
+          "flips": 2818,
+          "sent": 2153
+        },
+        "ac_later_fp": {
+          "any": 408,
+          "flips": 1315,
+          "sent": 429
+        },
+        "ac_later_tp": {
+          "any": 518,
+          "flips": 979,
+          "sent": 734
+        },
+        "bd_first_fp": {
+          "any": 771,
+          "flips": 2431,
+          "sent": 805
+        },
+        "bd_first_tp": {
+          "any": 1476,
+          "flips": 2797,
+          "sent": 2122
+        },
+        "bd_later_fp": {
+          "any": 386,
+          "flips": 1196,
+          "sent": 399
+        },
+        "bd_later_tp": {
+          "any": 514,
+          "flips": 1039,
+          "sent": 770
+        }
+      },
+      "change": {
+        "ac_first_fp": {
+          "any": 422,
+          "flips": 1299,
+          "sent": 436
+        },
+        "ac_first_tp": {
+          "any": 778,
+          "flips": 1478,
+          "sent": 1101
+        },
+        "ac_later_fp": {
+          "any": 232,
+          "flips": 744,
+          "sent": 244
+        },
+        "ac_later_tp": {
+          "any": 283,
+          "flips": 533,
+          "sent": 410
+        },
+        "bd_first_fp": {
+          "any": 437,
+          "flips": 1399,
+          "sent": 460
+        },
+        "bd_first_tp": {
+          "any": 747,
+          "flips": 1417,
+          "sent": 1073
+        },
+        "bd_later_fp": {
+          "any": 238,
+          "flips": 761,
+          "sent": 246
+        },
+        "bd_later_tp": {
+          "any": 297,
+          "flips": 600,
+          "sent": 438
+        }
+      },
+      "return": {
+        "ac_first_fp": {
+          "any": 327,
+          "flips": 1036,
+          "sent": 339
+        },
+        "ac_first_tp": {
+          "any": 707,
+          "flips": 1340,
+          "sent": 1052
+        },
+        "ac_later_fp": {
+          "any": 176,
+          "flips": 571,
+          "sent": 185
+        },
+        "ac_later_tp": {
+          "any": 235,
+          "flips": 446,
+          "sent": 324
+        },
+        "bd_first_fp": {
+          "any": 334,
+          "flips": 1032,
+          "sent": 345
+        },
+        "bd_first_tp": {
+          "any": 729,
+          "flips": 1380,
+          "sent": 1049
+        },
+        "bd_later_fp": {
+          "any": 148,
+          "flips": 435,
+          "sent": 153
+        },
+        "bd_later_tp": {
+          "any": 217,
+          "flips": 439,
+          "sent": 332
+        }
+      }
+    }
+  },
+  "rare_ABA": {
+    "contrasts": {
+      "change_positive": {
+        "fast_minus_gate": {
+          "high": -0.007631795724455168,
+          "low": -0.010940121116067314,
+          "mean": -0.009285879966912039,
+          "n": 256,
+          "negative": 209,
+          "positive": 38
+        },
+        "only_first_minus_gate": {
+          "high": -0.00045110650570283426,
+          "low": -0.0018111993068106926,
+          "mean": -0.0011653600437541015,
+          "n": 256,
+          "negative": 193,
+          "positive": 53
+        },
+        "only_later_minus_fast": {
+          "high": 0.001947174281656952,
+          "low": 0.0005337406644074336,
+          "mean": 0.0012737011924452823,
+          "n": 256,
+          "negative": 53,
+          "positive": 193
+        },
+        "only_later_minus_gate": {
+          "high": -0.006696263322382147,
+          "low": -0.009380797792491897,
+          "mean": -0.008012178774466756,
+          "n": 256,
+          "negative": 200,
+          "positive": 31
+        }
+      },
+      "return_positive": {
+        "fast_minus_gate": {
+          "high": -0.01240294102759933,
+          "low": -0.015651170428694607,
+          "mean": -0.014002277861109906,
+          "n": 256,
+          "negative": 232,
+          "positive": 24
+        },
+        "only_first_minus_gate": {
+          "high": -0.00232502027296305,
+          "low": -0.0033849284519004382,
+          "mean": -0.002864107152836338,
+          "n": 256,
+          "negative": 220,
+          "positive": 36
+        },
+        "only_later_minus_fast": {
+          "high": 0.0035768157512135967,
+          "low": 0.002453350111149764,
+          "mean": 0.003019730049104377,
+          "n": 256,
+          "negative": 35,
+          "positive": 221
+        },
+        "only_later_minus_gate": {
+          "high": -0.009605748559062263,
+          "low": -0.012380747064968188,
+          "mean": -0.01098254781200553,
+          "n": 256,
+          "negative": 232,
+          "positive": 23
+        }
+      }
+    },
+    "counts": {
+      "all": {
+        "ac_first_fp": {
+          "any": 1134,
+          "flips": 4159,
+          "sent": 1190
+        },
+        "ac_first_tp": {
+          "any": 255,
+          "flips": 474,
+          "sent": 521
+        },
+        "ac_later_fp": {
+          "any": 3394,
+          "flips": 13286,
+          "sent": 3447
+        },
+        "ac_later_tp": {
+          "any": 309,
+          "flips": 650,
+          "sent": 637
+        },
+        "bd_first_fp": {
+          "any": 548,
+          "flips": 1891,
+          "sent": 558
+        },
+        "bd_first_tp": {
+          "any": 153,
+          "flips": 216,
+          "sent": 453
+        },
+        "bd_later_fp": {
+          "any": 505,
+          "flips": 1750,
+          "sent": 518
+        },
+        "bd_later_tp": {
+          "any": 125,
+          "flips": 170,
+          "sent": 476
+        }
+      },
+      "both": {
+        "ac_first_fp": {
+          "any": 1000,
+          "flips": 3771,
+          "sent": 1030
+        },
+        "ac_first_tp": {
+          "any": 197,
+          "flips": 368,
+          "sent": 378
+        },
+        "ac_later_fp": {
+          "any": 3314,
+          "flips": 13073,
+          "sent": 3338
+        },
+        "ac_later_tp": {
+          "any": 273,
+          "flips": 572,
+          "sent": 528
+        },
+        "bd_first_fp": {
+          "any": 358,
+          "flips": 1271,
+          "sent": 361
+        },
+        "bd_first_tp": {
+          "any": 114,
+          "flips": 163,
+          "sent": 330
+        },
+        "bd_later_fp": {
+          "any": 298,
+          "flips": 1078,
+          "sent": 303
+        },
+        "bd_later_tp": {
+          "any": 83,
+          "flips": 111,
+          "sent": 288
+        }
+      },
+      "change": {
+        "ac_first_fp": {
+          "any": 520,
+          "flips": 1956,
+          "sent": 539
+        },
+        "ac_first_tp": {
+          "any": 114,
+          "flips": 223,
+          "sent": 220
+        },
+        "ac_later_fp": {
+          "any": 1671,
+          "flips": 6590,
+          "sent": 1691
+        },
+        "ac_later_tp": {
+          "any": 130,
+          "flips": 262,
+          "sent": 271
+        },
+        "bd_first_fp": {
+          "any": 261,
+          "flips": 924,
+          "sent": 263
+        },
+        "bd_first_tp": {
+          "any": 73,
+          "flips": 97,
+          "sent": 236
+        },
+        "bd_later_fp": {
+          "any": 222,
+          "flips": 817,
+          "sent": 225
+        },
+        "bd_later_tp": {
+          "any": 64,
+          "flips": 83,
+          "sent": 214
+        }
+      },
+      "return": {
+        "ac_first_fp": {
+          "any": 480,
+          "flips": 1815,
+          "sent": 491
+        },
+        "ac_first_tp": {
+          "any": 83,
+          "flips": 145,
+          "sent": 158
+        },
+        "ac_later_fp": {
+          "any": 1643,
+          "flips": 6483,
+          "sent": 1647
+        },
+        "ac_later_tp": {
+          "any": 143,
+          "flips": 310,
+          "sent": 257
+        },
+        "bd_first_fp": {
+          "any": 97,
+          "flips": 347,
+          "sent": 98
+        },
+        "bd_first_tp": {
+          "any": 41,
+          "flips": 66,
+          "sent": 94
+        },
+        "bd_later_fp": {
+          "any": 76,
+          "flips": 261,
+          "sent": 78
+        },
+        "bd_later_tp": {
+          "any": 19,
+          "flips": 28,
+          "sent": 74
+        }
+      }
+    }
+  }
+}

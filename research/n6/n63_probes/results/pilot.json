@@ -1,0 +1,5980 @@
+{
+  "checks": {
+    "agree": {
+      "change_positive": {
+        "high": 0.0221458171067588,
+        "inside": false,
+        "limit": 0.02,
+        "low": 0.002957420154520593,
+        "mean": 0.011927375772327137,
+        "n": 64,
+        "negative": 28,
+        "positive": 36
+      },
+      "change_recall_loss": {
+        "high": 0.035321033430234745,
+        "inside": true,
+        "limit": 0.04,
+        "low": 0.021491661404403267,
+        "mean": 0.02810015251453711,
+        "n": 64,
+        "negative": 0,
+        "positive": 47
+      },
+      "gain_vs_always": {
+        "high": 13.961817495038952,
+        "inside": true,
+        "limit": 0,
+        "low": 10.01187805270151,
+        "mean": 11.948733753792705,
+        "n": 64,
+        "negative": 4,
+        "positive": 60
+      },
+      "gain_vs_calendar": {
+        "high": 16.451351239377466,
+        "inside": true,
+        "limit": 0,
+        "low": 11.922990126812383,
+        "mean": 14.125762109900597,
+        "n": 64,
+        "negative": 1,
+        "positive": 63
+      },
+      "gain_vs_coin": {
+        "high": 35.37792533832347,
+        "inside": true,
+        "limit": 0,
+        "low": 27.184937430185407,
+        "mean": 31.260481195160644,
+        "n": 64,
+        "negative": 0,
+        "positive": 64
+      },
+      "gain_vs_fixed": {
+        "high": 38.96355449844377,
+        "inside": true,
+        "limit": 0,
+        "low": 32.956297085646646,
+        "mean": 35.9227970386608,
+        "n": 64,
+        "negative": 0,
+        "positive": 64
+      },
+      "gain_vs_gate": {
+        "high": 0.017143436660714287,
+        "inside": true,
+        "limit": 0,
+        "low": 0.010475332660443306,
+        "mean": 0.013770890924923911,
+        "n": 64,
+        "negative": 5,
+        "positive": 59
+      },
+      "gain_vs_random": {
+        "high": 0.020373309706532082,
+        "inside": true,
+        "limit": 0,
+        "low": 0.012405022899981034,
+        "mean": 0.01614044784101545,
+        "n": 64,
+        "negative": 3,
+        "positive": 61
+      },
+      "noise_brier": {
+        "high": 0.00022007760815437064,
+        "inside": true,
+        "limit": 0.00025,
+        "low": 0.0001136728254951144,
+        "mean": 0.00016650874668561882,
+        "n": 64,
+        "negative": 10,
+        "positive": 54
+      },
+      "noise_late": {
+        "high": 0.0003492034403531412,
+        "inside": false,
+        "limit": 0.00025,
+        "low": 4.456724894062464e-06,
+        "mean": 0.0001847754073091856,
+        "n": 64,
+        "negative": 22,
+        "positive": 42
+      },
+      "return_positive": {
+        "high": 0.01374240234356582,
+        "inside": true,
+        "limit": 0.02,
+        "low": -0.004870329443381232,
+        "mean": 0.0036963790551483465,
+        "n": 64,
+        "negative": 34,
+        "positive": 30
+      },
+      "return_recall_loss": {
+        "high": 0.021319281815219523,
+        "inside": true,
+        "limit": 0.04,
+        "low": 0.011225710523223168,
+        "mean": 0.016018954781603662,
+        "n": 64,
+        "negative": 0,
+        "positive": 36
+      },
+      "stationary": {
+        "high": -0.0026456968945291585,
+        "inside": true,
+        "limit": 0.005,
+        "low": -0.006972692430115718,
+        "mean": -0.004691556977277141,
+        "n": 64,
+        "negative": 20,
+        "positive": 1
+      }
+    },
+    "evidence": {
+      "change_positive": {
+        "high": 0.02496002822146394,
+        "inside": false,
+        "limit": 0.02,
+        "low": 0.004957133214915491,
+        "mean": 0.014395959577112902,
+        "n": 64,
+        "negative": 27,
+        "positive": 37
+      },
+      "change_recall_loss": {
+        "high": 0.01405492814861401,
+        "inside": true,
+        "limit": 0.04,
+        "low": 0.00822689154514643,
+        "mean": 0.01108833554411883,
+        "n": 64,
+        "negative": 0,
+        "positive": 36
+      },
+      "gain_vs_always": {
+        "high": 13.561376789612016,
+        "inside": true,
+        "limit": 0,
+        "low": 9.436050829406831,
+        "mean": 11.490287014735808,
+        "n": 64,
+        "negative": 6,
+        "positive": 58
+      },
+      "gain_vs_calendar": {
+        "high": 15.98343300573469,
+        "inside": true,
+        "limit": 0,
+        "low": 11.449012582049722,
+        "mean": 13.6673153708437,
+        "n": 64,
+        "negative": 1,
+        "positive": 63
+      },
+      "gain_vs_coin": {
+        "high": 34.972167564644664,
+        "inside": true,
+        "limit": 0,
+        "low": 26.7139078307881,
+        "mean": 30.802034456103748,
+        "n": 64,
+        "negative": 1,
+        "positive": 63
+      },
+      "gain_vs_fixed": {
+        "high": 38.574607311580365,
+        "inside": true,
+        "limit": 0,
+        "low": 32.44176847858366,
+        "mean": 35.46435029960391,
+        "n": 64,
+        "negative": 0,
+        "positive": 64
+      },
+      "gain_vs_gate": {
+        "high": 0.011792017760464723,
+        "inside": true,
+        "limit": 0,
+        "low": 0.007625841195704486,
+        "mean": 0.009604673273289416,
+        "n": 64,
+        "negative": 2,
+        "positive": 62
+      },
+      "gain_vs_random": {
+        "high": 0.014423303071978935,
+        "inside": true,
+        "limit": 0,
+        "low": 0.008418064873626565,
+        "mean": 0.011113183537789834,
+        "n": 64,
+        "negative": 4,
+        "positive": 60
+      },
+      "noise_brier": {
+        "high": 0.00019359614852181372,
+        "inside": true,
+        "limit": 0.00025,
+        "low": 0.00012932677278799072,
+        "mean": 0.0001612175745809583,
+        "n": 64,
+        "negative": 4,
+        "positive": 60
+      },
+      "noise_late": {
+        "high": 0.0002673265874336995,
+        "inside": false,
+        "limit": 0.00025,
+        "low": 8.352895599890126e-05,
+        "mean": 0.00018053616987666853,
+        "n": 64,
+        "negative": 12,
+        "positive": 52
+      },
+      "return_positive": {
+        "high": 0.01841151240908191,
+        "inside": true,
+        "limit": 0.02,
+        "low": -0.0016073170237384648,
+        "mean": 0.00786259670678284,
+        "n": 64,
+        "negative": 29,
+        "positive": 35
+      },
+      "return_recall_loss": {
+        "high": 0.01298246521276466,
+        "inside": true,
+        "limit": 0.04,
+        "low": 0.007125351650978275,
+        "mean": 0.010003873733689914,
+        "n": 64,
+        "negative": 0,
+        "positive": 30
+      },
+      "stationary": {
+        "high": -0.0025887760795681265,
+        "inside": true,
+        "limit": 0.005,
+        "low": -0.0068527789871027,
+        "mean": -0.004602742927059439,
+        "n": 64,
+        "negative": 20,
+        "positive": 1
+      }
+    },
+    "fast": {
+      "change_positive": {
+        "high": 0.021623237081932464,
+        "inside": false,
+        "limit": 0.02,
+        "low": 0.0023826077311107055,
+        "mean": 0.011364022083834373,
+        "n": 64,
+        "negative": 28,
+        "positive": 36
+      },
+      "change_recall_loss": {
+        "high": 0.04582250608120422,
+        "inside": false,
+        "limit": 0.04,
+        "low": 0.028745680672658674,
+        "mean": 0.03709924487534523,
+        "n": 64,
+        "negative": 0,
+        "positive": 49
+      },
+      "gain_vs_always": {
+        "high": 14.263343552437295,
+        "inside": true,
+        "limit": 0,
+        "low": 10.318684513621848,
+        "mean": 12.260545557677611,
+        "n": 64,
+        "negative": 3,
+        "positive": 61
+      },
+      "gain_vs_calendar": {
+        "high": 16.75332511778401,
+        "inside": true,
+        "limit": 0,
+        "low": 12.231611214749059,
+        "mean": 14.437573913785503,
+        "n": 64,
+        "negative": 1,
+        "positive": 63
+      },
+      "gain_vs_coin": {
+        "high": 35.680582792187884,
+        "inside": true,
+        "limit": 0,
+        "low": 27.512580714320016,
+        "mean": 31.57229299904555,
+        "n": 64,
+        "negative": 0,
+        "positive": 64
+      },
+      "gain_vs_fixed": {
+        "high": 39.2783077628034,
+        "inside": true,
+        "limit": 0,
+        "low": 33.259971412055755,
+        "mean": 36.23460884254571,
+        "n": 64,
+        "negative": 0,
+        "positive": 64
+      },
+      "gain_vs_gate": {
+        "high": 0.01768533178238111,
+        "inside": true,
+        "limit": 0,
+        "low": 0.010040914945007478,
+        "mean": 0.013892607342736805,
+        "n": 64,
+        "negative": 6,
+        "positive": 58
+      },
+      "gain_vs_random": {
+        "high": 0.02076476145030814,
+        "inside": true,
+        "limit": 0,
+        "low": 0.012494047701748555,
+        "mean": 0.016392525372227195,
+        "n": 64,
+        "negative": 2,
+        "positive": 62
+      },
+      "noise_brier": {
+        "high": 0.00048703449241371734,
+        "inside": false,
+        "limit": 0.00025,
+        "low": 0.00033290822886291287,
+        "mean": 0.00041033735040189065,
+        "n": 64,
+        "negative": 4,
+        "positive": 60
+      },
+      "noise_late": {
+        "high": 0.0006639123646726523,
+        "inside": false,
+        "limit": 0.00025,
+        "low": 0.0003017160986672938,
+        "mean": 0.0004897428262213019,
+        "n": 64,
+        "negative": 8,
+        "positive": 56
+      },
+      "return_positive": {
+        "high": 0.01383627031691454,
+        "inside": true,
+        "limit": 0.02,
+        "low": -0.005076934168108603,
+        "mean": 0.003574662637335452,
+        "n": 64,
+        "negative": 35,
+        "positive": 29
+      },
+      "return_recall_loss": {
+        "high": 0.03048405001533248,
+        "inside": true,
+        "limit": 0.04,
+        "low": 0.01769030751753808,
+        "mean": 0.023823828016214004,
+        "n": 64,
+        "negative": 0,
+        "positive": 41
+      },
+      "stationary": {
+        "high": -0.002653339077100382,
+        "inside": true,
+        "limit": 0.005,
+        "low": -0.006988841057798076,
+        "mean": -0.004701321002047826,
+        "n": 64,
+        "negative": 20,
+        "positive": 1
+      }
+    },
+    "grace": {
+      "change_positive": {
+        "high": 0.023748474121127065,
+        "inside": false,
+        "limit": 0.02,
+        "low": 0.004394691182036216,
+        "mean": 0.013486368439617098,
+        "n": 64,
+        "negative": 28,
+        "positive": 36
+      },
+      "change_recall_loss": {
+        "high": 0.027037318902469253,
+        "inside": true,
+        "limit": 0.04,
+        "low": 0.016629971617034736,
+        "mean": 0.02165490047159499,
+        "n": 64,
+        "negative": 0,
+        "positive": 45
+      },
+      "gain_vs_always": {
+        "high": 13.145237035624735,
+        "inside": true,
+        "limit": 0,
+        "low": 9.138018807838115,
+        "mean": 11.123808618500533,
+        "n": 64,
+        "negative": 6,
+        "positive": 58
+      },
+      "gain_vs_calendar": {
+        "high": 15.626220013776859,
+        "inside": true,
+        "limit": 0,
+        "low": 11.090316066913172,
+        "mean": 13.300836974608425,
+        "n": 64,
+        "negative": 1,
+        "positive": 63
+      },
+      "gain_vs_coin": {
+        "high": 34.54221638272956,
+        "inside": true,
+        "limit": 0,
+        "low": 26.398581729193477,
+        "mean": 30.43555605986847,
+        "n": 64,
+        "negative": 0,
+        "positive": 64
+      },
+      "gain_vs_fixed": {
+        "high": 38.13279942661633,
+        "inside": true,
+        "limit": 0,
+        "low": 32.13226871661978,
+        "mean": 35.097871903368635,
+        "n": 64,
+        "negative": 0,
+        "positive": 64
+      },
+      "gain_vs_gate": {
+        "high": 0.01478330570882939,
+        "inside": true,
+        "limit": 0,
+        "low": 0.008735971808685917,
+        "mean": 0.011601212966088664,
+        "n": 64,
+        "negative": 5,
+        "positive": 59
+      },
+      "gain_vs_random": {
+        "high": 0.017828883212007842,
+        "inside": true,
+        "limit": 0,
+        "low": 0.009995465948141002,
+        "mean": 0.013618428166181116,
+        "n": 64,
+        "negative": 3,
+        "positive": 61
+      },
+      "noise_brier": {
+        "high": 8.847731617719432e-05,
+        "inside": true,
+        "limit": 0.00025,
+        "low": 2.291833095965649e-05,
+        "mean": 5.6368204706110786e-05,
+        "n": 64,
+        "negative": 21,
+        "positive": 42
+      },
+      "noise_late": {
+        "high": 9.716129617331087e-05,
+        "inside": true,
+        "limit": 0.00025,
+        "low": -8.993702619159031e-05,
+        "mean": 1.2337294049300168e-05,
+        "n": 64,
+        "negative": 20,
+        "positive": 43
+      },
+      "return_positive": {
+        "high": 0.016107576307275148,
+        "inside": true,
+        "limit": 0.02,
+        "low": -0.0031116640632912135,
+        "mean": 0.005866057013983593,
+        "n": 64,
+        "negative": 31,
+        "positive": 33
+      },
+      "return_recall_loss": {
+        "high": 0.020664986055363394,
+        "inside": true,
+        "limit": 0.04,
+        "low": 0.011483815534884662,
+        "mean": 0.015892635118265178,
+        "n": 64,
+        "negative": 0,
+        "positive": 34
+      },
+      "stationary": {
+        "high": -0.0026242675198919416,
+        "inside": true,
+        "limit": 0.005,
+        "low": -0.006917204005356908,
+        "mean": -0.004653621295389916,
+        "n": 64,
+        "negative": 20,
+        "positive": 1
+      }
+    },
+    "short": {
+      "change_positive": {
+        "high": 0.025921695259489303,
+        "inside": false,
+        "limit": 0.02,
+        "low": 0.0067664524247441765,
+        "mean": 0.01584473979616625,
+        "n": 64,
+        "negative": 20,
+        "positive": 44
+      },
+      "change_recall_loss": {
+        "high": 0.018526908304832588,
+        "inside": true,
+        "limit": 0.04,
+        "low": 0.009803791137926333,
+        "mean": 0.014001096119113184,
+        "n": 64,
+        "negative": 0,
+        "positive": 33
+      },
+      "gain_vs_always": {
+        "high": 13.636568730392787,
+        "inside": true,
+        "limit": 0,
+        "low": 9.667925889167131,
+        "mean": 11.625853483492843,
+        "n": 64,
+        "negative": 5,
+        "positive": 59
+      },
+      "gain_vs_calendar": {
+        "high": 16.14758074316149,
+        "inside": true,
+        "limit": 0,
+        "low": 11.57721351334624,
+        "mean": 13.802881839600733,
+        "n": 64,
+        "negative": 1,
+        "positive": 63
+      },
+      "gain_vs_coin": {
+        "high": 35.02707790848181,
+        "inside": true,
+        "limit": 0,
+        "low": 26.8988742002601,
+        "mean": 30.93760092486078,
+        "n": 64,
+        "negative": 0,
+        "positive": 64
+      },
+      "gain_vs_fixed": {
+        "high": 38.634193254293336,
+        "inside": true,
+        "limit": 0,
+        "low": 32.6452838768477,
+        "mean": 35.59991676836094,
+        "n": 64,
+        "negative": 0,
+        "positive": 64
+      },
+      "gain_vs_gate": {
+        "high": 0.009476221379569374,
+        "inside": true,
+        "limit": 0,
+        "low": 0.005745546281708179,
+        "mean": 0.0074922491009437545,
+        "n": 64,
+        "negative": 2,
+        "positive": 61
+      },
+      "gain_vs_random": {
+        "high": 0.010959096527113387,
+        "inside": true,
+        "limit": 0,
+        "low": 0.006260486727619971,
+        "mean": 0.008455615512579204,
+        "n": 64,
+        "negative": 3,
+        "positive": 60
+      },
+      "noise_brier": {
+        "high": 0.00028063452643261607,
+        "inside": false,
+        "limit": 0.00025,
+        "low": 0.00017482817643565523,
+        "mean": 0.00022760955381213345,
+        "n": 64,
+        "negative": 7,
+        "positive": 57
+      },
+      "noise_late": {
+        "high": 0.00045036385802303507,
+        "inside": false,
+        "limit": 0.00025,
+        "low": 0.00017214623390785936,
+        "mean": 0.0003124513679334817,
+        "n": 64,
+        "negative": 18,
+        "positive": 46
+      },
+      "return_positive": {
+        "high": 0.019858144448333507,
+        "inside": true,
+        "limit": 0.02,
+        "low": 0.001137160416268832,
+        "mean": 0.009975020879128502,
+        "n": 64,
+        "negative": 24,
+        "positive": 40
+      },
+      "return_recall_loss": {
+        "high": 0.011929277818793644,
+        "inside": true,
+        "limit": 0.04,
+        "low": 0.005687247017909418,
+        "mean": 0.008688392982987899,
+        "n": 64,
+        "negative": 0,
+        "positive": 25
+      },
+      "stationary": {
+        "high": -0.0026456948996087305,
+        "inside": true,
+        "limit": 0.005,
+        "low": -0.006972255026928974,
+        "mean": -0.004688286360606121,
+        "n": 64,
+        "negative": 20,
+        "positive": 1
+      }
+    },
+    "three": {
+      "change_positive": {
+        "high": 0.023644177682546987,
+        "inside": false,
+        "limit": 0.02,
+        "low": 0.004404547911616297,
+        "mean": 0.013422102636251373,
+        "n": 64,
+        "negative": 28,
+        "positive": 36
+      },
+      "change_recall_loss": {
+        "high": 0.027174962663627584,
+        "inside": true,
+        "limit": 0.04,
+        "low": 0.0169822319641752,
+        "mean": 0.021973537558510885,
+        "n": 64,
+        "negative": 0,
+        "positive": 45
+      },
+      "gain_vs_always": {
+        "high": 13.154202613120384,
+        "inside": true,
+        "limit": 0,
+        "low": 9.142746483741798,
+        "mean": 11.132153244280758,
+        "n": 64,
+        "negative": 6,
+        "positive": 58
+      },
+      "gain_vs_calendar": {
+        "high": 15.632412570297415,
+        "inside": true,
+        "limit": 0,
+        "low": 11.103995010212486,
+        "mean": 13.30918160038865,
+        "n": 64,
+        "negative": 1,
+        "positive": 63
+      },
+      "gain_vs_coin": {
+        "high": 34.546409294539345,
+        "inside": true,
+        "limit": 0,
+        "low": 26.41949556779317,
+        "mean": 30.443900685648696,
+        "n": 64,
+        "negative": 0,
+        "positive": 64
+      },
+      "gain_vs_fixed": {
+        "high": 38.139794513901066,
+        "inside": true,
+        "limit": 0,
+        "low": 32.14766844763194,
+        "mean": 35.10621652914885,
+        "n": 64,
+        "negative": 0,
+        "positive": 64
+      },
+      "gain_vs_gate": {
+        "high": 0.015405292010778157,
+        "inside": true,
+        "limit": 0,
+        "low": 0.009277390552471666,
+        "mean": 0.012191898868484315,
+        "n": 64,
+        "negative": 5,
+        "positive": 59
+      },
+      "gain_vs_random": {
+        "high": 0.01879016316226593,
+        "inside": true,
+        "limit": 0,
+        "low": 0.010302616726459676,
+        "mean": 0.014237721325469823,
+        "n": 64,
+        "negative": 3,
+        "positive": 61
+      },
+      "noise_brier": {
+        "high": 8.675678955920535e-05,
+        "inside": true,
+        "limit": 0.00025,
+        "low": 2.2042749341828967e-05,
+        "mean": 5.491419371271935e-05,
+        "n": 64,
+        "negative": 21,
+        "positive": 42
+      },
+      "noise_late": {
+        "high": 9.683351628593805e-05,
+        "inside": true,
+        "limit": 0.00025,
+        "low": -9.047550705754133e-05,
+        "mean": 1.2025911056070138e-05,
+        "n": 64,
+        "negative": 20,
+        "positive": 43
+      },
+      "return_positive": {
+        "high": 0.015571575148296043,
+        "inside": true,
+        "limit": 0.02,
+        "low": -0.0038229555095131732,
+        "mean": 0.00527537111158794,
+        "n": 64,
+        "negative": 31,
+        "positive": 33
+      },
+      "return_recall_loss": {
+        "high": 0.019870650625696644,
+        "inside": true,
+        "limit": 0.04,
+        "low": 0.011162243075665674,
+        "mean": 0.015357439182125848,
+        "n": 64,
+        "negative": 0,
+        "positive": 34
+      },
+      "stationary": {
+        "high": -0.0026242675198919416,
+        "inside": true,
+        "limit": 0.005,
+        "low": -0.006917204005356908,
+        "mean": -0.004653621295389916,
+        "n": 64,
+        "negative": 20,
+        "positive": 1
+      }
+    }
+  },
+  "means": {
+    "balanced_ABA": {
+      "agree": {
+        "brier": 0.021269016071511774,
+        "change_cost": 25.79263516203486,
+        "change_early_fp": 4.125,
+        "change_fp": 4.359375,
+        "change_fpr": 0.004552319368392476,
+        "change_n": 65.5,
+        "change_negative": 0.0042233137823391624,
+        "change_positive": 0.169395266247486,
+        "change_recall": 0.23725238456924783,
+        "change_tp": 16.21875,
+        "late": 0.017073669820497895,
+        "pulses_ac": 106.171875,
+        "pulses_bd": 561.8125,
+        "return_cost": 23.284116922143564,
+        "return_early_fp": 3.796875,
+        "return_fp": 3.84375,
+        "return_fpr": 0.004004113451326381,
+        "return_n": 62.796875,
+        "return_negative": 0.0035326698072770894,
+        "return_positive": 0.14741760237864052,
+        "return_recall": 0.35397782075076184,
+        "return_tp": 22.5625
+      },
+      "always": {
+        "brier": 0.029441539963675847,
+        "change_cost": 32.390177264591,
+        "change_early_fp": 1.6875,
+        "change_fp": 3.328125,
+        "change_fpr": 0.003466390813661066,
+        "change_n": 65.5,
+        "change_negative": 0.003377662093407141,
+        "change_positive": 0.1642937973216317,
+        "change_recall": 0.24206512775563452,
+        "change_tp": 16.375,
+        "late": 0.02944275481526882,
+        "pulses_ac": 89.765625,
+        "pulses_bd": 699.046875,
+        "return_cost": 28.986657322892516,
+        "return_early_fp": 1.15625,
+        "return_fp": 1.9375,
+        "return_fpr": 0.002016751456546929,
+        "return_n": 62.796875,
+        "return_negative": 0.0020907352803873434,
+        "return_positive": 0.1483466569720548,
+        "return_recall": 0.33691791464749477,
+        "return_tp": 21.3125
+      },
+      "evidence": {
+        "brier": 0.021502030875568567,
+        "change_cost": 26.049054070723837,
+        "change_early_fp": 4.453125,
+        "change_fp": 4.890625,
+        "change_fpr": 0.0051061049238095855,
+        "change_n": 65.5,
+        "change_negative": 0.004590330290188765,
+        "change_positive": 0.17023119269840573,
+        "change_recall": 0.2374569765026852,
+        "change_tp": 16.234375,
+        "late": 0.017127374473926656,
+        "pulses_ac": 107.40625,
+        "pulses_bd": 562.359375,
+        "return_cost": 23.808258450713186,
+        "return_early_fp": 4.421875,
+        "return_fp": 4.640625,
+        "return_fpr": 0.004834733527347483,
+        "return_n": 62.796875,
+        "return_negative": 0.004048584552235938,
+        "return_positive": 0.1495490189227333,
+        "return_recall": 0.35234805093048366,
+        "return_tp": 22.453125
+      },
+      "fast": {
+        "brier": 0.02117290083593918,
+        "change_cost": 25.494731292062383,
+        "change_early_fp": 3.71875,
+        "change_fp": 3.953125,
+        "change_fpr": 0.004126405467025457,
+        "change_n": 65.5,
+        "change_negative": 0.003895516241220413,
+        "change_positive": 0.1686717061828218,
+        "change_recall": 0.23586165167612197,
+        "change_tp": 16.125,
+        "late": 0.017056223053452783,
+        "pulses_ac": 105.1875,
+        "pulses_bd": 557.25,
+        "return_cost": 23.225813340015815,
+        "return_early_fp": 3.609375,
+        "return_fp": 3.65625,
+        "return_fpr": 0.003808689263271819,
+        "return_n": 62.796875,
+        "return_negative": 0.0034227100444470045,
+        "return_positive": 0.1476137935862943,
+        "return_recall": 0.34941579972798303,
+        "return_tp": 22.265625
+      },
+      "fixed": {
+        "brier": 0.03565221092121878,
+        "change_cost": 58.26402962833454,
+        "change_early_fp": 11.34375,
+        "change_fp": 90.203125,
+        "change_fpr": 0.09415957967053698,
+        "change_n": 65.5,
+        "change_negative": 0.029411902950293483,
+        "change_positive": 0.2633406379583632,
+        "change_recall": 0.18854645749166302,
+        "change_tp": 12.40625,
+        "late": 0.025618973583975375,
+        "pulses_ac": 203.71875,
+        "pulses_bd": 684.84375,
+        "return_cost": 28.14237379632388,
+        "return_early_fp": 0.0,
+        "return_fp": 0.0,
+        "return_fpr": 0.0,
+        "return_n": 62.796875,
+        "return_negative": 0.0005506884572228632,
+        "return_positive": 0.2921202454114561,
+        "return_recall": 0.383644504331638,
+        "return_tp": 24.328125
+      },
+      "gate": {
+        "brier": 0.02288070744481066,
+        "change_cost": 29.272306664810547,
+        "change_early_fp": 10.09375,
+        "change_fp": 10.78125,
+        "change_fpr": 0.011257661198089677,
+        "change_n": 65.5,
+        "change_negative": 0.009275100153565271,
+        "change_positive": 0.1801311456469422,
+        "change_recall": 0.24765418206994674,
+        "change_tp": 16.890625,
+        "late": 0.01740108470219924,
+        "pulses_ac": 119.0625,
+        "pulses_bd": 569.34375,
+        "return_cost": 25.734239032382316,
+        "return_early_fp": 8.78125,
+        "return_fp": 9.125,
+        "return_fpr": 0.009498455911304299,
+        "return_n": 62.796875,
+        "return_negative": 0.006428504165042627,
+        "return_positive": 0.1600058571328238,
+        "return_recall": 0.3620791998317381,
+        "return_tp": 23.078125
+      },
+      "grace": {
+        "brier": 0.021701467765302677,
+        "change_cost": 26.541893749051,
+        "change_early_fp": 5.109375,
+        "change_fp": 5.4375,
+        "change_fpr": 0.005675978111811163,
+        "change_n": 65.5,
+        "change_negative": 0.005091132026871099,
+        "change_positive": 0.1711435974088512,
+        "change_recall": 0.23779507403330255,
+        "change_tp": 16.25,
+        "late": 0.01714357785299539,
+        "pulses_ac": 108.375,
+        "pulses_bd": 563.1875,
+        "return_cost": 24.126814386410892,
+        "return_early_fp": 4.890625,
+        "return_fp": 4.984375,
+        "return_fpr": 0.005191959152079642,
+        "return_n": 62.796875,
+        "return_negative": 0.004286475961215884,
+        "return_positive": 0.15003225157376077,
+        "return_recall": 0.3532522187258513,
+        "return_tp": 22.515625
+      },
+      "random_agree": {
+        "brier": 0.02286629551522137,
+        "change_cost": 28.859855971094078,
+        "change_early_fp": 8.833984375,
+        "change_fp": 9.4296875,
+        "change_fpr": 0.009846044263101877,
+        "change_n": 65.5,
+        "change_negative": 0.008220533693924045,
+        "change_positive": 0.1827839049917092,
+        "change_recall": 0.22074214859325536,
+        "change_tp": 15.0546875,
+        "late": 0.01767324330975951,
+        "pulses_ac": 106.171875,
+        "pulses_bd": 561.8125,
+        "return_cost": 25.56273352784513,
+        "return_early_fp": 7.650390625,
+        "return_fp": 7.935546875,
+        "return_fpr": 0.008260725817994441,
+        "return_n": 62.796875,
+        "return_negative": 0.005865676534623186,
+        "return_positive": 0.16361567415585204,
+        "return_recall": 0.32626944307838057,
+        "return_tp": 20.814453125
+      },
+      "random_evidence": {
+        "brier": 0.022853945088779175,
+        "change_cost": 28.906771011336513,
+        "change_early_fp": 8.990234375,
+        "change_fp": 9.59765625,
+        "change_fpr": 0.010020484197402394,
+        "change_n": 65.5,
+        "change_negative": 0.00833624643714107,
+        "change_positive": 0.1828357030631163,
+        "change_recall": 0.2221109444162582,
+        "change_tp": 15.140625,
+        "late": 0.01762699224718604,
+        "pulses_ac": 107.40625,
+        "pulses_bd": 562.359375,
+        "return_cost": 25.550074286239838,
+        "return_early_fp": 7.748046875,
+        "return_fp": 8.04296875,
+        "return_fpr": 0.008372583314721595,
+        "return_n": 62.796875,
+        "return_negative": 0.005905129557303892,
+        "return_positive": 0.16251818211086744,
+        "return_recall": 0.3300745479998573,
+        "return_tp": 21.05859375
+      },
+      "random_fast": {
+        "brier": 0.022872735631743038,
+        "change_cost": 28.82219034464024,
+        "change_early_fp": 8.75390625,
+        "change_fp": 9.34765625,
+        "change_fpr": 0.009760227729835643,
+        "change_n": 65.5,
+        "change_negative": 0.00815256302500609,
+        "change_positive": 0.1829897458372418,
+        "change_recall": 0.21878294027976264,
+        "change_tp": 14.91796875,
+        "late": 0.01770898812057636,
+        "pulses_ac": 105.1875,
+        "pulses_bd": 557.25,
+        "return_cost": 25.55192504365773,
+        "return_early_fp": 7.54296875,
+        "return_fp": 7.82421875,
+        "return_fpr": 0.008144939873429808,
+        "return_n": 62.796875,
+        "return_negative": 0.005803629190687245,
+        "return_positive": 0.16380629007642777,
+        "return_recall": 0.32363046964799114,
+        "return_tp": 20.642578125
+      },
+      "random_grace": {
+        "brier": 0.02287138295578133,
+        "change_cost": 28.945331392279865,
+        "change_early_fp": 9.0625,
+        "change_fp": 9.671875,
+        "change_fpr": 0.010098525027381292,
+        "change_n": 65.5,
+        "change_negative": 0.00840527197326706,
+        "change_positive": 0.18254335661335241,
+        "change_recall": 0.22500078135837892,
+        "change_tp": 15.337890625,
+        "late": 0.01762543338465744,
+        "pulses_ac": 108.375,
+        "pulses_bd": 563.1875,
+        "return_cost": 25.58981694358123,
+        "return_early_fp": 7.828125,
+        "return_fp": 8.123046875,
+        "return_fpr": 0.008455839146001974,
+        "return_n": 62.796875,
+        "return_negative": 0.005960553480629669,
+        "return_positive": 0.1628020077097516,
+        "return_recall": 0.3325532725814419,
+        "return_tp": 21.220703125
+      },
+      "random_short": {
+        "brier": 0.02287793497314702,
+        "change_cost": 29.063307455046797,
+        "change_early_fp": 9.482421875,
+        "change_fp": 10.119140625,
+        "change_fpr": 0.010565667001010694,
+        "change_n": 65.5,
+        "change_negative": 0.008754779922104314,
+        "change_positive": 0.1813350886176176,
+        "change_recall": 0.23480918631239078,
+        "change_tp": 16.013671875,
+        "late": 0.017564528372749282,
+        "pulses_ac": 112.703125,
+        "pulses_bd": 561.140625,
+        "return_cost": 25.63602544316885,
+        "return_early_fp": 8.173828125,
+        "return_fp": 8.490234375,
+        "return_fpr": 0.00883819578048067,
+        "return_n": 62.796875,
+        "return_negative": 0.006137542967228438,
+        "return_positive": 0.16176302167650994,
+        "return_recall": 0.34467121663240335,
+        "return_tp": 21.96484375
+      },
+      "random_three": {
+        "brier": 0.02287479996171744,
+        "change_cost": 28.942465888510323,
+        "change_early_fp": 9.0546875,
+        "change_fp": 9.6640625,
+        "change_fpr": 0.010090487954496422,
+        "change_n": 65.5,
+        "change_negative": 0.008397801417012874,
+        "change_positive": 0.18256120048271463,
+        "change_recall": 0.22492028850778417,
+        "change_tp": 15.333984375,
+        "late": 0.0176288553281024,
+        "pulses_ac": 108.25,
+        "pulses_bd": 563.171875,
+        "return_cost": 25.59668445354091,
+        "return_early_fp": 7.82421875,
+        "return_fp": 8.119140625,
+        "return_fpr": 0.008451789132115538,
+        "return_n": 62.796875,
+        "return_negative": 0.00595641749740918,
+        "return_positive": 0.16307010533005473,
+        "return_recall": 0.33193720764112644,
+        "return_tp": 21.18359375
+      },
+      "short": {
+        "brier": 0.022014468568154106,
+        "change_cost": 27.32288616659943,
+        "change_early_fp": 6.953125,
+        "change_fp": 7.46875,
+        "change_fpr": 0.007795768778867646,
+        "change_n": 65.5,
+        "change_negative": 0.006694395034088543,
+        "change_positive": 0.17452124540931557,
+        "change_recall": 0.24229420388377687,
+        "change_tp": 16.53125,
+        "late": 0.01721111022321789,
+        "pulses_ac": 112.703125,
+        "pulses_bd": 561.140625,
+        "return_cost": 24.566719755790054,
+        "return_early_fp": 6.609375,
+        "return_fp": 6.84375,
+        "return_fpr": 0.007124474624893357,
+        "return_n": 62.796875,
+        "return_negative": 0.005402693153733775,
+        "return_positive": 0.15385080611738972,
+        "return_recall": 0.3559015723691919,
+        "return_tp": 22.671875
+      },
+      "three": {
+        "brier": 0.021691361898264965,
+        "change_cost": 26.499626304489148,
+        "change_early_fp": 5.0,
+        "change_fp": 5.3125,
+        "change_fpr": 0.00554645887929555,
+        "change_n": 65.5,
+        "change_negative": 0.005005403117457317,
+        "change_positive": 0.17107652589245054,
+        "change_recall": 0.23749124386417866,
+        "change_tp": 16.234375,
+        "late": 0.01714080938623976,
+        "pulses_ac": 108.25,
+        "pulses_bd": 563.171875,
+        "return_cost": 24.133087535928055,
+        "return_early_fp": 4.890625,
+        "return_fp": 5.0,
+        "return_fpr": 0.005208268856053287,
+        "return_n": 62.796875,
+        "return_negative": 0.004318204759385437,
+        "return_positive": 0.14975252715188667,
+        "return_recall": 0.3532522187258513,
+        "return_tp": 22.515625
+      }
+    },
+    "clear_AAA": {
+      "agree": {
+        "brier": 0.029667281090125317,
+        "change_cost": 31.06323864197194,
+        "change_early_fp": 0.0,
+        "change_fp": 0.0,
+        "change_fpr": 0.0,
+        "change_n": 256.6875,
+        "change_negative": 0.010525966562049719,
+        "change_positive": 0.09151136496409193,
+        "change_recall": 0.5185811308608691,
+        "change_tp": 133.078125,
+        "late": 0.028288338931064128,
+        "pulses_ac": 535.5,
+        "pulses_bd": 539.890625,
+        "return_cost": 29.71415987062632,
+        "return_early_fp": 0.0,
+        "return_fp": 0.0,
+        "return_fpr": 0.0,
+        "return_n": 255.40625,
+        "return_negative": 0.010832618486502818,
+        "return_positive": 0.08514900401009669,
+        "return_recall": 0.5244847595879046,
+        "return_tp": 133.984375
+      },
+      "always": {
+        "brier": 0.04566530811732045,
+        "change_cost": 46.30394136005862,
+        "change_early_fp": 3.0625,
+        "change_fp": 24.140625,
+        "change_fpr": 0.031566410318666464,
+        "change_n": 256.6875,
+        "change_negative": 0.027761282673906925,
+        "change_positive": 0.09690370653590706,
+        "change_recall": 0.49795837418661626,
+        "change_tp": 127.890625,
+        "late": 0.045982360007367946,
+        "pulses_ac": 621.171875,
+        "pulses_bd": 632.8125,
+        "return_cost": 46.89903581654406,
+        "return_early_fp": 3.8125,
+        "return_fp": 26.90625,
+        "return_fpr": 0.03501848859828809,
+        "return_n": 255.40625,
+        "return_negative": 0.029109161453129435,
+        "return_positive": 0.0954245887414454,
+        "return_recall": 0.5028096564111715,
+        "return_tp": 128.4375
+      },
+      "evidence": {
+        "brier": 0.029756095140343018,
+        "change_cost": 31.146079480593308,
+        "change_early_fp": 0.0,
+        "change_fp": 0.0,
+        "change_fpr": 0.0,
+        "change_n": 256.6875,
+        "change_negative": 0.010512881248742358,
+        "change_positive": 0.09186702510017603,
+        "change_recall": 0.5185811308608691,
+        "change_tp": 133.078125,
+        "late": 0.028324641018972068,
+        "pulses_ac": 536.578125,
+        "pulses_bd": 541.109375,
+        "return_cost": 29.767497733556525,
+        "return_early_fp": 0.0,
+        "return_fp": 0.0,
+        "return_fpr": 0.0,
+        "return_n": 255.40625,
+        "return_negative": 0.010826564148114993,
+        "return_positive": 0.08536918854784575,
+        "return_recall": 0.5244847595879046,
+        "return_tp": 133.984375
+      },
+      "fast": {
+        "brier": 0.029657517065354633,
+        "change_cost": 31.050744596407565,
+        "change_early_fp": 0.0,
+        "change_fp": 0.0,
+        "change_fpr": 0.0,
+        "change_n": 256.6875,
+        "change_negative": 0.010526972104638365,
+        "change_positive": 0.0914607546965766,
+        "change_recall": 0.5185811308608691,
+        "change_tp": 133.078125,
+        "late": 0.02828136467815691,
+        "pulses_ac": 534.8125,
+        "pulses_bd": 539.234375,
+        "return_cost": 29.704642180569703,
+        "return_early_fp": 0.0,
+        "return_fp": 0.0,
+        "return_fpr": 0.0,
+        "return_n": 255.40625,
+        "return_negative": 0.010833292200722797,
+        "return_positive": 0.08511474588846214,
+        "return_recall": 0.5244847595879046,
+        "return_tp": 133.984375
+      },
+      "fixed": {
+        "brier": 0.03435883806740246,
+        "change_cost": 35.39991174799055,
+        "change_early_fp": 3.015625,
+        "change_fp": 24.796875,
+        "change_fpr": 0.03243834177899823,
+        "change_n": 256.6875,
+        "change_negative": 0.014232085582770568,
+        "change_positive": 0.09864783358122925,
+        "change_recall": 0.5267822882831962,
+        "change_tp": 135.15625,
+        "late": 0.03412519053699099,
+        "pulses_ac": 641.890625,
+        "pulses_bd": 603.328125,
+        "return_cost": 35.03502620549735,
+        "return_early_fp": 3.375,
+        "return_fp": 25.546875,
+        "return_fpr": 0.03326902832791239,
+        "return_n": 255.40625,
+        "return_negative": 0.014496943039676354,
+        "return_positive": 0.0969706319527083,
+        "return_recall": 0.5311857118316436,
+        "return_tp": 135.65625
+      },
+      "gate": {
+        "brier": 0.029769667451500368,
+        "change_cost": 31.15495864577071,
+        "change_early_fp": 0.0,
+        "change_fp": 0.0,
+        "change_fpr": 0.0,
+        "change_n": 256.6875,
+        "change_negative": 0.010512833555424313,
+        "change_positive": 0.09190991764082723,
+        "change_recall": 0.5185811308608691,
+        "change_tp": 133.078125,
+        "late": 0.028327280045385365,
+        "pulses_ac": 536.84375,
+        "pulses_bd": 541.234375,
+        "return_cost": 29.772050716519825,
+        "return_early_fp": 0.0,
+        "return_fp": 0.0,
+        "return_fpr": 0.0,
+        "return_n": 255.40625,
+        "return_negative": 0.010826509636028374,
+        "return_positive": 0.08539244178017173,
+        "return_recall": 0.5244847595879046,
+        "return_tp": 133.984375
+      },
+      "grace": {
+        "brier": 0.029705216772012544,
+        "change_cost": 31.098201709351834,
+        "change_early_fp": 0.0,
+        "change_fp": 0.0,
+        "change_fpr": 0.0,
+        "change_n": 256.6875,
+        "change_negative": 0.010522415551626155,
+        "change_positive": 0.09172102581981285,
+        "change_recall": 0.5185811308608691,
+        "change_tp": 133.078125,
+        "late": 0.028301656631647222,
+        "pulses_ac": 535.8125,
+        "pulses_bd": 540.0625,
+        "return_cost": 29.73553858281805,
+        "return_early_fp": 0.0,
+        "return_fp": 0.0,
+        "return_fpr": 0.0,
+        "return_n": 255.40625,
+        "return_negative": 0.010830202615403094,
+        "return_positive": 0.08528134419365277,
+        "return_recall": 0.5244847595879046,
+        "return_tp": 133.984375
+      },
+      "short": {
+        "brier": 0.029670551706796337,
+        "change_cost": 31.06296893999865,
+        "change_early_fp": 0.0,
+        "change_fp": 0.0,
+        "change_fpr": 0.0,
+        "change_n": 256.6875,
+        "change_negative": 0.010522716615782302,
+        "change_positive": 0.09151759649782108,
+        "change_recall": 0.5185811308608691,
+        "change_tp": 133.078125,
+        "late": 0.028287324483688238,
+        "pulses_ac": 535.015625,
+        "pulses_bd": 539.484375,
+        "return_cost": 29.71290260650214,
+        "return_early_fp": 0.0,
+        "return_fp": 0.0,
+        "return_fpr": 0.0,
+        "return_n": 255.40625,
+        "return_negative": 0.010831799526827186,
+        "return_positive": 0.08515034179815884,
+        "return_recall": 0.5244847595879046,
+        "return_tp": 133.984375
+      },
+      "three": {
+        "brier": 0.029705216772012544,
+        "change_cost": 31.098201709351834,
+        "change_early_fp": 0.0,
+        "change_fp": 0.0,
+        "change_fpr": 0.0,
+        "change_n": 256.6875,
+        "change_negative": 0.010522415551626155,
+        "change_positive": 0.09172102581981285,
+        "change_recall": 0.5185811308608691,
+        "change_tp": 133.078125,
+        "late": 0.028301656631647222,
+        "pulses_ac": 535.8125,
+        "pulses_bd": 540.0625,
+        "return_cost": 29.73553858281805,
+        "return_early_fp": 0.0,
+        "return_fp": 0.0,
+        "return_fpr": 0.0,
+        "return_n": 255.40625,
+        "return_negative": 0.010830202615403094,
+        "return_positive": 0.08528134419365277,
+        "return_recall": 0.5244847595879046,
+        "return_tp": 133.984375
+      }
+    },
+    "clear_ABA": {
+      "agree": {
+        "brier": 0.0332148065966136,
+        "change_cost": 39.336748742738735,
+        "change_early_fp": 7.140625,
+        "change_fp": 10.46875,
+        "change_fpr": 0.01365536801608651,
+        "change_n": 256.6875,
+        "change_negative": 0.019454160463782157,
+        "change_positive": 0.0959497252603057,
+        "change_recall": 0.4707119954956698,
+        "change_tp": 120.78125,
+        "late": 0.02844661380827386,
+        "pulses_ac": 534.875,
+        "pulses_bd": 529.03125,
+        "return_cost": 35.492072709117565,
+        "return_early_fp": 6.46875,
+        "return_fp": 7.765625,
+        "return_fpr": 0.010117415034850034,
+        "return_n": 255.40625,
+        "return_negative": 0.01711913764528245,
+        "return_positive": 0.0895916730094772,
+        "return_recall": 0.48992836126471995,
+        "return_tp": 125.15625
+      },
+      "always": {
+        "brier": 0.04802269679343487,
+        "change_cost": 51.28548249653144,
+        "change_early_fp": 7.015625,
+        "change_fp": 31.453125,
+        "change_fpr": 0.04113106956198627,
+        "change_n": 256.6875,
+        "change_negative": 0.032671304038343084,
+        "change_positive": 0.10031545086944514,
+        "change_recall": 0.48043218307523294,
+        "change_tp": 123.40625,
+        "late": 0.04859518840308091,
+        "pulses_ac": 641.40625,
+        "pulses_bd": 647.203125,
+        "return_cost": 48.01377973021256,
+        "return_early_fp": 5.375,
+        "return_fp": 31.65625,
+        "return_fpr": 0.041300319794504964,
+        "return_n": 255.40625,
+        "return_negative": 0.03095681343353709,
+        "return_positive": 0.09772340826083588,
+        "return_recall": 0.5106867778276079,
+        "return_tp": 130.59375
+      },
+      "calendar": {
+        "brier": 0.048353584783742916,
+        "change_cost": 53.46251085263933,
+        "change_early_fp": 7.734375,
+        "change_fp": 32.53125,
+        "change_fpr": 0.04247179550060777,
+        "change_n": 256.6875,
+        "change_negative": 0.034828722606646795,
+        "change_positive": 0.10101114675987835,
+        "change_recall": 0.46764127014858053,
+        "change_tp": 120.0625,
+        "late": 0.04716490711166812,
+        "pulses_ac": 634.703125,
+        "pulses_bd": 651.703125,
+        "return_cost": 48.41939693464782,
+        "return_early_fp": 8.578125,
+        "return_fp": 33.53125,
+        "return_fpr": 0.04370465007242748,
+        "return_n": 255.40625,
+        "return_negative": 0.032078280878311015,
+        "return_positive": 0.09951790971430319,
+        "return_recall": 0.5050935151667478,
+        "return_tp": 129.078125
+      },
+      "coin": {
+        "brier": 0.0555249440917642,
+        "change_cost": 70.59722993789939,
+        "change_early_fp": 10.265625,
+        "change_fp": 75.546875,
+        "change_fpr": 0.09839510217712248,
+        "change_n": 256.6875,
+        "change_negative": 0.05160454921410078,
+        "change_positive": 0.11760439534765318,
+        "change_recall": 0.30109944427923063,
+        "change_tp": 77.0,
+        "late": 0.04842467465481954,
+        "pulses_ac": 624.4375,
+        "pulses_bd": 721.3125,
+        "return_cost": 58.87149542006086,
+        "return_early_fp": 7.640625,
+        "return_fp": 58.234375,
+        "return_fpr": 0.07615797365498626,
+        "return_n": 255.40625,
+        "return_negative": 0.03255639290243075,
+        "return_positive": 0.12360493253692661,
+        "return_recall": 0.383519117239297,
+        "return_tp": 97.921875
+      },
+      "evidence": {
+        "brier": 0.033486521108110394,
+        "change_cost": 39.79519548179564,
+        "change_early_fp": 7.03125,
+        "change_fp": 10.875,
+        "change_fpr": 0.014186899373944833,
+        "change_n": 256.6875,
+        "change_negative": 0.01985475299994421,
+        "change_positive": 0.09659038712093963,
+        "change_recall": 0.46712467774421296,
+        "change_tp": 119.859375,
+        "late": 0.028501158673225564,
+        "pulses_ac": 535.5,
+        "pulses_bd": 529.40625,
+        "return_cost": 35.880201148455605,
+        "return_early_fp": 6.625,
+        "return_fp": 8.515625,
+        "return_fpr": 0.011098312511410104,
+        "return_n": 255.40625,
+        "return_negative": 0.017747508176543934,
+        "return_positive": 0.09010660839191402,
+        "return_recall": 0.48726075636556626,
+        "return_tp": 124.484375
+      },
+      "fast": {
+        "brier": 0.033116260025968,
+        "change_cost": 39.024936938853834,
+        "change_early_fp": 6.53125,
+        "change_fp": 9.71875,
+        "change_fpr": 0.012674298686863233,
+        "change_n": 256.6875,
+        "change_negative": 0.018916586926715554,
+        "change_positive": 0.09608508465459582,
+        "change_recall": 0.4632310491743016,
+        "change_tp": 118.859375,
+        "late": 0.028420817163700915,
+        "pulses_ac": 530.140625,
+        "pulses_bd": 524.390625,
+        "return_cost": 35.454183607957745,
+        "return_early_fp": 6.3125,
+        "return_fp": 7.609375,
+        "return_fpr": 0.009914660590093024,
+        "return_n": 255.40625,
+        "return_negative": 0.01706071808572621,
+        "return_positive": 0.08964364509936491,
+        "return_recall": 0.4851963367116788,
+        "return_tp": 123.953125
+      },
+      "fixed": {
+        "brier": 0.048819064219418444,
+        "change_cost": 75.25954578139954,
+        "change_early_fp": 11.4375,
+        "change_fp": 92.140625,
+        "change_fpr": 0.12022038265092741,
+        "change_n": 256.6875,
+        "change_negative": 0.059293884060481666,
+        "change_positive": 0.12403405990716967,
+        "change_recall": 0.26643002033595803,
+        "change_tp": 68.40625,
+        "late": 0.03636063713991201,
+        "pulses_ac": 644.28125,
+        "pulses_bd": 601.75,
+        "return_cost": 38.992977460581855,
+        "return_early_fp": 3.375,
+        "return_fp": 25.546875,
+        "return_fpr": 0.03326902832791239,
+        "return_n": 255.40625,
+        "return_negative": 0.013235959758486208,
+        "return_positive": 0.11683794649896093,
+        "return_recall": 0.5311857118316436,
+        "return_tp": 135.65625
+      },
+      "gate": {
+        "brier": 0.0341656494220128,
+        "change_cost": 41.149964511287685,
+        "change_early_fp": 8.84375,
+        "change_fp": 12.90625,
+        "change_fpr": 0.016835651371306562,
+        "change_n": 256.6875,
+        "change_negative": 0.021556762089623163,
+        "change_positive": 0.09674227908886163,
+        "change_recall": 0.4745267289997863,
+        "change_tp": 121.765625,
+        "late": 0.028586353711631114,
+        "pulses_ac": 543.1875,
+        "pulses_bd": 537.234375,
+        "return_cost": 37.081166054493316,
+        "return_early_fp": 8.328125,
+        "return_fp": 10.34375,
+        "return_fpr": 0.013469980648556104,
+        "return_n": 255.40625,
+        "return_negative": 0.01909680198310181,
+        "return_positive": 0.09047204417341494,
+        "return_recall": 0.4934610089573262,
+        "return_tp": 126.0625
+      },
+      "grace": {
+        "brier": 0.03364907849289151,
+        "change_cost": 40.16167387803091,
+        "change_early_fp": 7.828125,
+        "change_fp": 11.4375,
+        "change_fpr": 0.014917056314422377,
+        "change_n": 256.6875,
+        "change_negative": 0.02036608359959733,
+        "change_positive": 0.09656042568680281,
+        "change_recall": 0.46888526356850563,
+        "change_tp": 120.3125,
+        "late": 0.028502220523233437,
+        "pulses_ac": 536.71875,
+        "pulses_bd": 530.625,
+        "return_cost": 36.258429955691845,
+        "return_early_fp": 7.34375,
+        "return_fp": 8.953125,
+        "return_fpr": 0.01166308794850366,
+        "return_n": 255.40625,
+        "return_negative": 0.01803655405054798,
+        "return_positive": 0.09010428392706321,
+        "return_recall": 0.48921006158591324,
+        "return_tp": 124.984375
+      },
+      "short": {
+        "brier": 0.033474443738171863,
+        "change_cost": 39.659629013038604,
+        "change_early_fp": 7.40625,
+        "change_fp": 10.75,
+        "change_fpr": 0.01402032096737798,
+        "change_n": 256.6875,
+        "change_negative": 0.019700517749831056,
+        "change_positive": 0.09619736784174843,
+        "change_recall": 0.4670997688495144,
+        "change_tp": 119.859375,
+        "late": 0.028467252576335464,
+        "pulses_ac": 534.546875,
+        "pulses_bd": 528.5,
+        "return_cost": 36.16489720508906,
+        "return_early_fp": 7.375,
+        "return_fp": 8.875,
+        "return_fpr": 0.011559952148720172,
+        "return_n": 255.40625,
+        "return_negative": 0.018069460353271935,
+        "return_positive": 0.08986511879413649,
+        "return_recall": 0.48868193480839,
+        "return_tp": 124.828125
+      },
+      "three": {
+        "brier": 0.033645946766798246,
+        "change_cost": 40.153329252250685,
+        "change_early_fp": 7.84375,
+        "change_fp": 11.453125,
+        "change_fpr": 0.014937610821400184,
+        "change_n": 256.6875,
+        "change_negative": 0.020357811956173574,
+        "change_positive": 0.09657343644492786,
+        "change_recall": 0.4688294599970771,
+        "change_tp": 120.296875,
+        "late": 0.028502540868156484,
+        "pulses_ac": 536.734375,
+        "pulses_bd": 530.5625,
+        "return_cost": 36.25326331547002,
+        "return_early_fp": 7.34375,
+        "return_fp": 8.953125,
+        "return_fpr": 0.01166308794850366,
+        "return_n": 255.40625,
+        "return_negative": 0.018039543469363067,
+        "return_positive": 0.09011293213511887,
+        "return_recall": 0.48927133609571716,
+        "return_tp": 125.0
+      }
+    },
+    "mixed_AAA": {
+      "agree": {
+        "brier": 0.08579171915616658,
+        "change_cost": 88.75486152163116,
+        "change_early_fp": 1.03125,
+        "change_fp": 5.96875,
+        "change_fpr": 0.00625206671601638,
+        "change_n": 65.5,
+        "change_negative": 0.0081333842238652,
+        "change_positive": 0.6806676828174829,
+        "change_recall": 0.06508507037085358,
+        "change_tp": 4.453125,
+        "late": 0.08514314032217543,
+        "pulses_ac": 42.4375,
+        "pulses_bd": 526.0625,
+        "return_cost": 86.63048925806241,
+        "return_early_fp": 0.765625,
+        "return_fp": 5.3125,
+        "return_fpr": 0.005533877306078285,
+        "return_n": 62.796875,
+        "return_negative": 0.008101476099700227,
+        "return_positive": 0.6715029309549324,
+        "return_recall": 0.055749164613796795,
+        "return_tp": 3.53125
+      },
+      "always": {
+        "brier": 0.08966446105849976,
+        "change_cost": 92.697485027072,
+        "change_early_fp": 2.71875,
+        "change_fp": 21.03125,
+        "change_fpr": 0.021984779257973347,
+        "change_n": 65.5,
+        "change_negative": 0.009268019588969046,
+        "change_positive": 0.6573391839321268,
+        "change_recall": 0.17047299358010412,
+        "change_tp": 11.40625,
+        "late": 0.08926254806388509,
+        "pulses_ac": 127.515625,
+        "pulses_bd": 612.703125,
+        "return_cost": 90.82394082660136,
+        "return_early_fp": 2.5625,
+        "return_fp": 20.921875,
+        "return_fpr": 0.02180374139217968,
+        "return_n": 62.796875,
+        "return_negative": 0.00890119869340776,
+        "return_positive": 0.6540819451208282,
+        "return_recall": 0.16035196448043043,
+        "return_tp": 10.25
+      },
+      "evidence": {
+        "brier": 0.08575559269253327,
+        "change_cost": 88.78407426420091,
+        "change_early_fp": 1.15625,
+        "change_fp": 7.59375,
+        "change_fpr": 0.007951163576547633,
+        "change_n": 65.5,
+        "change_negative": 0.008234481006114666,
+        "change_positive": 0.6785207731511779,
+        "change_recall": 0.07834020073028763,
+        "change_tp": 5.359375,
+        "late": 0.08497172383810721,
+        "pulses_ac": 53.96875,
+        "pulses_bd": 534.515625,
+        "return_cost": 86.53618194670173,
+        "return_early_fp": 1.078125,
+        "return_fp": 6.9375,
+        "return_fpr": 0.007227583958205839,
+        "return_n": 62.796875,
+        "return_negative": 0.008185439106109733,
+        "return_positive": 0.6686756866360252,
+        "return_recall": 0.07031407527609959,
+        "return_tp": 4.453125
+      },
+      "fast": {
+        "brier": 0.08593376791465643,
+        "change_cost": 88.89426101333018,
+        "change_early_fp": 0.953125,
+        "change_fp": 5.75,
+        "change_fpr": 0.006022861531609072,
+        "change_n": 65.5,
+        "change_negative": 0.008119626165931317,
+        "change_positive": 0.681090066540604,
+        "change_recall": 0.06276845871792743,
+        "change_tp": 4.296875,
+        "late": 0.08527369982918831,
+        "pulses_ac": 40.625,
+        "pulses_bd": 510.828125,
+        "return_cost": 86.77836154200556,
+        "return_early_fp": 0.734375,
+        "return_fp": 5.09375,
+        "return_fpr": 0.005305567410681903,
+        "return_n": 62.796875,
+        "return_negative": 0.00809877843934629,
+        "return_positive": 0.6713261881834856,
+        "return_recall": 0.055272037574169756,
+        "return_tp": 3.5
+      },
+      "fixed": {
+        "brier": 0.0880208460089084,
+        "change_cost": 91.18172837978145,
+        "change_early_fp": 3.421875,
+        "change_fp": 26.359375,
+        "change_fpr": 0.027521932824288897,
+        "change_n": 65.5,
+        "change_negative": 0.009151142309609778,
+        "change_positive": 0.6513422858374449,
+        "change_recall": 0.21074946352943255,
+        "change_tp": 14.015625,
+        "late": 0.08771286750872195,
+        "pulses_ac": 156.515625,
+        "pulses_bd": 562.28125,
+        "return_cost": 89.05287120302522,
+        "return_early_fp": 3.15625,
+        "return_fp": 25.484375,
+        "return_fpr": 0.026498312144346826,
+        "return_n": 62.796875,
+        "return_negative": 0.008877322209088484,
+        "return_positive": 0.6429342529975484,
+        "return_recall": 0.21147687831491505,
+        "return_tp": 13.1875
+      },
+      "gate": {
+        "brier": 0.0856599902131607,
+        "change_cost": 88.69517007211806,
+        "change_early_fp": 1.15625,
+        "change_fp": 7.796875,
+        "change_fpr": 0.008164868010907253,
+        "change_n": 65.5,
+        "change_negative": 0.0082520948346223,
+        "change_positive": 0.6782909879963118,
+        "change_recall": 0.07900219658794942,
+        "change_tp": 5.40625,
+        "late": 0.08486793941120256,
+        "pulses_ac": 54.734375,
+        "pulses_bd": 545.375,
+        "return_cost": 86.45164728984315,
+        "return_early_fp": 1.09375,
+        "return_fp": 7.015625,
+        "return_fpr": 0.0073093226437673815,
+        "return_n": 62.796875,
+        "return_negative": 0.008183393047230505,
+        "return_positive": 0.6685828711173597,
+        "return_recall": 0.0710239791302145,
+        "return_tp": 4.5
+      },
+      "grace": {
+        "brier": 0.08570315333582927,
+        "change_cost": 88.7313468215901,
+        "change_early_fp": 1.09375,
+        "change_fp": 6.78125,
+        "change_fpr": 0.007101559862625491,
+        "change_n": 65.5,
+        "change_negative": 0.008194959282383481,
+        "change_positive": 0.6795417933404208,
+        "change_recall": 0.07273237309161286,
+        "change_tp": 4.984375,
+        "late": 0.08492669968803204,
+        "pulses_ac": 47.609375,
+        "pulses_bd": 535.4375,
+        "return_cost": 86.52156490533716,
+        "return_early_fp": 0.921875,
+        "return_fp": 6.015625,
+        "return_fpr": 0.006265951137320283,
+        "return_n": 62.796875,
+        "return_negative": 0.008142777583247492,
+        "return_positive": 0.670054713503289,
+        "return_recall": 0.06288787953904978,
+        "return_tp": 3.984375
+      },
+      "short": {
+        "brier": 0.08583208943929149,
+        "change_cost": 88.81765307356034,
+        "change_early_fp": 1.0625,
+        "change_fp": 7.125,
+        "change_fpr": 0.007461668161517848,
+        "change_n": 65.5,
+        "change_negative": 0.008201937454720346,
+        "change_positive": 0.6795284108339352,
+        "change_recall": 0.07315824942751731,
+        "change_tp": 5.0,
+        "late": 0.0851053124961292,
+        "pulses_ac": 50.15625,
+        "pulses_bd": 522.6875,
+        "return_cost": 86.65785687474023,
+        "return_early_fp": 0.9375,
+        "return_fp": 6.453125,
+        "return_fpr": 0.006723661787818765,
+        "return_n": 62.796875,
+        "return_negative": 0.008161213321562735,
+        "return_positive": 0.6696227045363068,
+        "return_recall": 0.06591441150308407,
+        "return_tp": 4.171875
+      },
+      "three": {
+        "brier": 0.08570868737989641,
+        "change_cost": 88.73744207978352,
+        "change_early_fp": 1.09375,
+        "change_fp": 6.703125,
+        "change_fpr": 0.007019255427273981,
+        "change_n": 65.5,
+        "change_negative": 0.008183890920213698,
+        "change_positive": 0.6797411514514874,
+        "change_recall": 0.07225662596579065,
+        "change_tp": 4.953125,
+        "late": 0.08492827940879767,
+        "pulses_ac": 47.234375,
+        "pulses_bd": 535.484375,
+        "return_cost": 86.51110802717766,
+        "return_early_fp": 0.890625,
+        "return_fp": 5.96875,
+        "return_fpr": 0.006217379742343813,
+        "return_n": 62.796875,
+        "return_negative": 0.008131983362741672,
+        "return_positive": 0.6698737322140217,
+        "return_recall": 0.06302419229736965,
+        "return_tp": 4.0
+      }
+    },
+    "mixed_ABA": {
+      "agree": {
+        "brier": 0.0865533907801301,
+        "change_cost": 90.3497893521535,
+        "change_early_fp": 1.25,
+        "change_fp": 5.359375,
+        "change_fpr": 0.005606768053005233,
+        "change_n": 65.5,
+        "change_negative": 0.00806880426999529,
+        "change_positive": 0.686078930798808,
+        "change_recall": 0.045311003550669575,
+        "change_tp": 3.0625,
+        "late": 0.08514994461514819,
+        "pulses_ac": 45.46875,
+        "pulses_bd": 492.375,
+        "return_cost": 88.18453714403469,
+        "return_early_fp": 1.078125,
+        "return_fp": 7.65625,
+        "return_fpr": 0.007970476457951556,
+        "return_n": 62.796875,
+        "return_negative": 0.008323355286584679,
+        "return_positive": 0.6683687896734367,
+        "return_recall": 0.07338404504704639,
+        "return_tp": 4.625
+      },
+      "always": {
+        "brier": 0.0901338987901348,
+        "change_cost": 93.23903834285292,
+        "change_early_fp": 2.265625,
+        "change_fp": 16.515625,
+        "change_fpr": 0.017264917111339147,
+        "change_n": 65.5,
+        "change_negative": 0.008782091377150804,
+        "change_positive": 0.6718331465774795,
+        "change_recall": 0.11747846683658172,
+        "change_tp": 7.875,
+        "late": 0.08989850698328831,
+        "pulses_ac": 118.890625,
+        "pulses_bd": 650.296875,
+        "return_cost": 91.41563356566881,
+        "return_early_fp": 2.984375,
+        "return_fp": 21.390625,
+        "return_fpr": 0.02229693099160043,
+        "return_n": 62.796875,
+        "return_negative": 0.008996831111516532,
+        "return_positive": 0.656048375408906,
+        "return_recall": 0.14956363154370728,
+        "return_tp": 9.5625
+      },
+      "evidence": {
+        "brier": 0.08656403224172812,
+        "change_cost": 90.49779684517904,
+        "change_early_fp": 2.796875,
+        "change_fp": 8.4375,
+        "change_fpr": 0.008825868652468243,
+        "change_n": 65.5,
+        "change_negative": 0.008282744982624173,
+        "change_positive": 0.6848567524384045,
+        "change_recall": 0.055652851952413505,
+        "change_tp": 3.734375,
+        "late": 0.0850118335844097,
+        "pulses_ac": 60.1875,
+        "pulses_bd": 503.0625,
+        "return_cost": 88.15382105944543,
+        "return_early_fp": 2.109375,
+        "return_fp": 10.609375,
+        "return_fpr": 0.011044044891134919,
+        "return_n": 62.796875,
+        "return_negative": 0.008477826195837852,
+        "return_positive": 0.6651025607227733,
+        "return_recall": 0.09460175388342817,
+        "return_tp": 5.953125
+      },
+      "fast": {
+        "brier": 0.08665421366230629,
+        "change_cost": 90.40618624922517,
+        "change_early_fp": 1.234375,
+        "change_fp": 5.171875,
+        "change_fpr": 0.005410666741595414,
+        "change_n": 65.5,
+        "change_negative": 0.008059855156558422,
+        "change_positive": 0.6862897965962361,
+        "change_recall": 0.04263778588289954,
+        "change_tp": 2.875,
+        "late": 0.08525689213674524,
+        "pulses_ac": 43.203125,
+        "pulses_bd": 475.4375,
+        "return_cost": 88.25158589388772,
+        "return_early_fp": 0.90625,
+        "return_fp": 7.171875,
+        "return_fpr": 0.0074657971015858506,
+        "return_n": 62.796875,
+        "return_negative": 0.008304534505456897,
+        "return_positive": 0.6689632800787056,
+        "return_recall": 0.06963229677072615,
+        "return_tp": 4.390625
+      },
+      "fixed": {
+        "brier": 0.08988676593003166,
+        "change_cost": 96.46368501207857,
+        "change_early_fp": 10.8125,
+        "change_fp": 83.484375,
+        "change_fpr": 0.08716808528104572,
+        "change_n": 65.5,
+        "change_negative": 0.010917819166060504,
+        "change_positive": 0.6869767716400741,
+        "change_recall": 0.12066664373869777,
+        "change_tp": 8.015625,
+        "late": 0.08807078858040744,
+        "pulses_ac": 227.875,
+        "pulses_bd": 459.453125,
+        "return_cost": 89.61057652865152,
+        "return_early_fp": 3.15625,
+        "return_fp": 25.484375,
+        "return_fpr": 0.026498312144346826,
+        "return_n": 62.796875,
+        "return_negative": 0.007449474516433225,
+        "return_positive": 0.6734483074730354,
+        "return_recall": 0.21147687831491505,
+        "return_tp": 13.1875
+      },
+      "gate": {
+        "brier": 0.08650961125661383,
+        "change_cost": 90.46656958818794,
+        "change_early_fp": 3.15625,
+        "change_fp": 8.875,
+        "change_fpr": 0.009282766293732973,
+        "change_n": 65.5,
+        "change_negative": 0.008324075159637404,
+        "change_positive": 0.6849511237149309,
+        "change_recall": 0.05653712509552306,
+        "change_tp": 3.796875,
+        "late": 0.08494835845464957,
+        "pulses_ac": 61.390625,
+        "pulses_bd": 514.546875,
+        "return_cost": 88.15915724336094,
+        "return_early_fp": 2.296875,
+        "return_fp": 10.84375,
+        "return_fpr": 0.011288111355407455,
+        "return_n": 62.796875,
+        "return_negative": 0.008490958448082911,
+        "return_positive": 0.6650236567637835,
+        "return_recall": 0.09535487481044022,
+        "return_tp": 6.0
+      },
+      "grace": {
+        "brier": 0.08651577978026635,
+        "change_cost": 90.40854106716147,
+        "change_early_fp": 1.6875,
+        "change_fp": 6.390625,
+        "change_fpr": 0.006685096645270642,
+        "change_n": 65.5,
+        "change_negative": 0.00813657816091732,
+        "change_positive": 0.685485929223909,
+        "change_recall": 0.048837054949071354,
+        "change_tp": 3.28125,
+        "late": 0.08500683452123212,
+        "pulses_ac": 51.078125,
+        "pulses_bd": 501.296875,
+        "return_cost": 88.14590394494824,
+        "return_early_fp": 1.25,
+        "return_fp": 8.734375,
+        "return_fpr": 0.009092188266351107,
+        "return_n": 62.796875,
+        "return_negative": 0.008397491684528198,
+        "return_positive": 0.6676174035244825,
+        "return_recall": 0.07982469201576335,
+        "return_tp": 5.03125
+      },
+      "short": {
+        "brier": 0.08659366528820507,
+        "change_cost": 90.4462012813697,
+        "change_early_fp": 2.171875,
+        "change_fp": 7.328125,
+        "change_fpr": 0.007663793033962991,
+        "change_n": 65.5,
+        "change_negative": 0.00818439062089807,
+        "change_positive": 0.6855393338543582,
+        "change_recall": 0.050790117579184405,
+        "change_tp": 3.40625,
+        "late": 0.08513275293429519,
+        "pulses_ac": 54.671875,
+        "pulses_bd": 489.390625,
+        "return_cost": 88.18666000736145,
+        "return_early_fp": 1.578125,
+        "return_fp": 9.375,
+        "return_fpr": 0.00975931814639078,
+        "return_n": 62.796875,
+        "return_negative": 0.008423652157773643,
+        "return_positive": 0.665987925801405,
+        "return_recall": 0.08678870850627085,
+        "return_tp": 5.453125
+      },
+      "three": {
+        "brier": 0.08651923485861421,
+        "change_cost": 90.41146630336945,
+        "change_early_fp": 1.640625,
+        "change_fp": 6.296875,
+        "change_fpr": 0.0065874161763038236,
+        "change_n": 65.5,
+        "change_negative": 0.008129142957953951,
+        "change_positive": 0.6855922800480979,
+        "change_recall": 0.04844454323257151,
+        "change_tp": 3.25,
+        "late": 0.08500375947734935,
+        "pulses_ac": 50.703125,
+        "pulses_bd": 501.25,
+        "return_cost": 88.13822621569838,
+        "return_early_fp": 1.234375,
+        "return_fp": 8.671875,
+        "return_fpr": 0.009027469435020832,
+        "return_n": 62.796875,
+        "return_negative": 0.008387550331149633,
+        "return_positive": 0.6674695897920979,
+        "return_recall": 0.07955881369426157,
+        "return_tp": 5.015625
+      }
+    },
+    "noisy_AAA": {
+      "agree": {
+        "brier": 0.1234355817674057,
+        "change_cost": 126.9457827343525,
+        "change_early_fp": 3.46875,
+        "change_fp": 28.5,
+        "change_fpr": 0.03713225263845456,
+        "change_n": 256.6875,
+        "change_negative": 0.061266724461551826,
+        "change_positive": 0.3189004914746191,
+        "change_recall": 0.3581637027314402,
+        "change_tp": 92.03125,
+        "late": 0.12245664278521562,
+        "pulses_ac": 488.6875,
+        "pulses_bd": 496.21875,
+        "return_cost": 124.83110041505994,
+        "return_early_fp": 3.3125,
+        "return_fp": 30.59375,
+        "return_fpr": 0.03979908776081428,
+        "return_n": 255.40625,
+        "return_negative": 0.06168418378927725,
+        "return_positive": 0.3108449443922538,
+        "return_recall": 0.3760418212823784,
+        "return_tp": 96.046875
+      },
+      "always": {
+        "brier": 0.13136606092740158,
+        "change_cost": 134.81939406089742,
+        "change_early_fp": 6.984375,
+        "change_fp": 58.0,
+        "change_fpr": 0.0756333443392808,
+        "change_n": 256.6875,
+        "change_negative": 0.06558887891291812,
+        "change_positive": 0.33583757529868224,
+        "change_recall": 0.31104019623350804,
+        "change_tp": 79.875,
+        "late": 0.13120430886708873,
+        "pulses_ac": 569.90625,
+        "pulses_bd": 586.40625,
+        "return_cost": 133.49962170091337,
+        "return_early_fp": 7.671875,
+        "return_fp": 64.234375,
+        "return_fpr": 0.08360028900666726,
+        "return_n": 255.40625,
+        "return_negative": 0.06596427448810857,
+        "return_positive": 0.3325383553722554,
+        "return_recall": 0.32428972185448407,
+        "return_tp": 82.875
+      },
+      "evidence": {
+        "brier": 0.12343029059530103,
+        "change_cost": 126.9540522206669,
+        "change_early_fp": 3.546875,
+        "change_fp": 29.125,
+        "change_fpr": 0.03794652697381509,
+        "change_n": 256.6875,
+        "change_negative": 0.06124018506418511,
+        "change_positive": 0.3188713131568562,
+        "change_recall": 0.3619175753723987,
+        "change_tp": 92.984375,
+        "late": 0.12245240354778311,
+        "pulses_ac": 497.71875,
+        "pulses_bd": 506.5625,
+        "return_cost": 124.80312539269715,
+        "return_early_fp": 3.40625,
+        "return_fp": 31.296875,
+        "return_fpr": 0.04071111190239391,
+        "return_n": 255.40625,
+        "return_negative": 0.061698126827733867,
+        "return_positive": 0.31079029584178436,
+        "return_recall": 0.380207787392053,
+        "return_tp": 97.09375
+      },
+      "fast": {
+        "brier": 0.12367941037112197,
+        "change_cost": 127.17265278165986,
+        "change_early_fp": 3.3125,
+        "change_fp": 27.859375,
+        "change_fpr": 0.036303279406018275,
+        "change_n": 256.6875,
+        "change_negative": 0.06122215783184303,
+        "change_positive": 0.32000343562071604,
+        "change_recall": 0.3483646991915824,
+        "change_tp": 89.53125,
+        "late": 0.12276161020412774,
+        "pulses_ac": 474.96875,
+        "pulses_bd": 482.109375,
+        "return_cost": 125.16184811995237,
+        "return_early_fp": 3.296875,
+        "return_fp": 29.6875,
+        "return_fpr": 0.03862257494471485,
+        "return_n": 255.40625,
+        "return_negative": 0.0615994903890357,
+        "return_positive": 0.31241678700169223,
+        "return_recall": 0.36541216179444114,
+        "return_tp": 93.34375
+      },
+      "fixed": {
+        "brier": 0.12804171269568712,
+        "change_cost": 131.6856907944921,
+        "change_early_fp": 6.703125,
+        "change_fp": 52.4375,
+        "change_fpr": 0.06841137565840068,
+        "change_n": 256.6875,
+        "change_negative": 0.061948701517258876,
+        "change_positive": 0.3347185241323868,
+        "change_recall": 0.2992847983687687,
+        "change_tp": 76.765625,
+        "late": 0.12792501467498724,
+        "pulses_ac": 517.90625,
+        "pulses_bd": 592.375,
+        "return_cost": 130.07470296689203,
+        "return_early_fp": 6.515625,
+        "return_fp": 53.015625,
+        "return_fpr": 0.06882086222036714,
+        "return_n": 255.40625,
+        "return_negative": 0.06201474811586027,
+        "return_positive": 0.3293983899257574,
+        "return_recall": 0.3064787032539773,
+        "return_tp": 77.40625
+      },
+      "gate": {
+        "brier": 0.12326907302072007,
+        "change_cost": 126.81597135657205,
+        "change_early_fp": 3.6875,
+        "change_fp": 29.671875,
+        "change_fpr": 0.038657176556653176,
+        "change_n": 256.6875,
+        "change_negative": 0.06132805702749404,
+        "change_positive": 0.31805465160392704,
+        "change_recall": 0.36855443982975,
+        "change_tp": 94.6875,
+        "late": 0.12227186737790643,
+        "pulses_ac": 507.546875,
+        "pulses_bd": 517.265625,
+        "return_cost": 124.62655855301168,
+        "return_early_fp": 3.421875,
+        "return_fp": 31.953125,
+        "return_fpr": 0.0415673987129964,
+        "return_n": 255.40625,
+        "return_negative": 0.06174712652398911,
+        "return_positive": 0.30985098312245063,
+        "return_recall": 0.3879097029411415,
+        "return_tp": 99.0625
+      },
+      "grace": {
+        "brier": 0.12332544122542619,
+        "change_cost": 126.88955698746317,
+        "change_early_fp": 3.5,
+        "change_fp": 29.125,
+        "change_fpr": 0.0379462010468812,
+        "change_n": 256.6875,
+        "change_negative": 0.06136110439160979,
+        "change_positive": 0.31824109562888514,
+        "change_recall": 0.36380359856800976,
+        "change_tp": 93.484375,
+        "late": 0.12228420467195573,
+        "pulses_ac": 497.765625,
+        "pulses_bd": 505.9375,
+        "return_cost": 124.73995434923846,
+        "return_early_fp": 3.421875,
+        "return_fp": 31.28125,
+        "return_fpr": 0.040696221731028576,
+        "return_n": 255.40625,
+        "return_negative": 0.06175348667262746,
+        "return_positive": 0.310475268094962,
+        "return_recall": 0.38201789619132864,
+        "return_tp": 97.5625
+      },
+      "short": {
+        "brier": 0.12349668257453221,
+        "change_cost": 127.01871432850004,
+        "change_early_fp": 3.46875,
+        "change_fp": 28.609375,
+        "change_fpr": 0.03727729986826073,
+        "change_n": 256.6875,
+        "change_negative": 0.06131147969903157,
+        "change_positive": 0.3189748957570484,
+        "change_recall": 0.356646742192219,
+        "change_tp": 91.640625,
+        "late": 0.12258431874583992,
+        "pulses_ac": 487.46875,
+        "pulses_bd": 494.78125,
+        "return_cost": 124.89372880013292,
+        "return_early_fp": 3.34375,
+        "return_fp": 30.59375,
+        "return_fpr": 0.03980095635683173,
+        "return_n": 255.40625,
+        "return_negative": 0.06164718898202998,
+        "return_positive": 0.3112118954371755,
+        "return_recall": 0.3745774740776708,
+        "return_tp": 95.671875
+      },
+      "three": {
+        "brier": 0.1233239872144328,
+        "change_cost": 126.88722738770247,
+        "change_early_fp": 3.5,
+        "change_fp": 29.140625,
+        "change_fpr": 0.03796633635615955,
+        "change_n": 256.6875,
+        "change_negative": 0.06136424585890409,
+        "change_positive": 0.31821351193407527,
+        "change_recall": 0.36405131204634383,
+        "change_tp": 93.546875,
+        "late": 0.12228389328896251,
+        "pulses_ac": 497.84375,
+        "pulses_bd": 505.9375,
+        "return_cost": 124.74159122966483,
+        "return_early_fp": 3.421875,
+        "return_fp": 31.28125,
+        "return_fpr": 0.040696221731028576,
+        "return_n": 255.40625,
+        "return_negative": 0.06175121824285789,
+        "return_positive": 0.31047785171798664,
+        "return_recall": 0.38201789619132864,
+        "return_tp": 97.5625
+      }
+    },
+    "noisy_ABA": {
+      "agree": {
+        "brier": 0.12493937330477452,
+        "change_cost": 130.0467720901069,
+        "change_early_fp": 6.515625,
+        "change_fp": 32.453125,
+        "change_fpr": 0.04232196253051484,
+        "change_n": 256.6875,
+        "change_negative": 0.061736803012725584,
+        "change_positive": 0.3282468391447039,
+        "change_recall": 0.3080754449750344,
+        "change_tp": 79.171875,
+        "late": 0.1222583712493081,
+        "pulses_ac": 474.34375,
+        "pulses_bd": 477.4375,
+        "return_cost": 128.03171695142495,
+        "return_early_fp": 6.4375,
+        "return_fp": 35.171875,
+        "return_fpr": 0.045761574590554105,
+        "return_n": 255.40625,
+        "return_negative": 0.06267548257771478,
+        "return_positive": 0.3190871126653282,
+        "return_recall": 0.3341480626365325,
+        "return_tp": 85.390625
+      },
+      "always": {
+        "brier": 0.1315192859125547,
+        "change_cost": 134.91239657580215,
+        "change_early_fp": 8.046875,
+        "change_fp": 58.5625,
+        "change_fpr": 0.07638478652686795,
+        "change_n": 256.6875,
+        "change_negative": 0.06580274445396928,
+        "change_positive": 0.3357536929022614,
+        "change_recall": 0.3084718567115173,
+        "change_tp": 79.28125,
+        "late": 0.13165673622498805,
+        "pulses_ac": 578.734375,
+        "pulses_bd": 586.53125,
+        "return_cost": 133.6159640451507,
+        "return_early_fp": 7.859375,
+        "return_fp": 63.34375,
+        "return_fpr": 0.08246270271055313,
+        "return_n": 255.40625,
+        "return_negative": 0.06566684481094201,
+        "return_positive": 0.33234744436685526,
+        "return_recall": 0.32981071329733497,
+        "return_tp": 84.296875
+      },
+      "evidence": {
+        "brier": 0.12500167372329934,
+        "change_cost": 130.1560251877478,
+        "change_early_fp": 7.15625,
+        "change_fp": 34.0625,
+        "change_fpr": 0.04441674737538093,
+        "change_n": 256.6875,
+        "change_negative": 0.061941677815323386,
+        "change_positive": 0.3279768778272351,
+        "change_recall": 0.314476488003488,
+        "change_tp": 80.8125,
+        "late": 0.12218117987734686,
+        "pulses_ac": 487.359375,
+        "pulses_bd": 493.125,
+        "return_cost": 128.17898542715872,
+        "return_early_fp": 7.25,
+        "return_fp": 37.421875,
+        "return_fpr": 0.04868535156251694,
+        "return_n": 255.40625,
+        "return_negative": 0.0629164048236485,
+        "return_positive": 0.3188449204980091,
+        "return_recall": 0.34081341591251213,
+        "return_tp": 87.078125
+      },
+      "fast": {
+        "brier": 0.12515234808292594,
+        "change_cost": 130.2255092694,
+        "change_early_fp": 5.796875,
+        "change_fp": 30.84375,
+        "change_fpr": 0.0402273397807104,
+        "change_n": 256.6875,
+        "change_negative": 0.061618952874278037,
+        "change_positive": 0.3298268683765937,
+        "change_recall": 0.29509470229128937,
+        "change_tp": 75.84375,
+        "late": 0.12257230405727185,
+        "pulses_ac": 456.359375,
+        "pulses_bd": 459.734375,
+        "return_cost": 128.22074967870893,
+        "return_early_fp": 5.890625,
+        "return_fp": 33.421875,
+        "return_fpr": 0.04348920164414593,
+        "return_n": 255.40625,
+        "return_negative": 0.0624677505833548,
+        "return_positive": 0.32077509400850485,
+        "return_recall": 0.31969048325818333,
+        "return_tp": 81.703125
+      },
+      "fixed": {
+        "brier": 0.1317547971774458,
+        "change_cost": 142.49606789675872,
+        "change_early_fp": 11.03125,
+        "change_fp": 84.1875,
+        "change_fpr": 0.10977155271645081,
+        "change_n": 256.6875,
+        "change_negative": 0.06827612502530603,
+        "change_positive": 0.35500542879022956,
+        "change_recall": 0.17441098269458044,
+        "change_tp": 44.828125,
+        "late": 0.1282345759815242,
+        "pulses_ac": 520.046875,
+        "pulses_bd": 590.40625,
+        "return_cost": 130.66413272158107,
+        "return_early_fp": 6.515625,
+        "return_fp": 53.015625,
+        "return_fpr": 0.06882086222036714,
+        "return_n": 255.40625,
+        "return_negative": 0.0594237423318709,
+        "return_positive": 0.33978163939062905,
+        "return_recall": 0.3064787032539773,
+        "return_tp": 77.40625
+      },
+      "gate": {
+        "brier": 0.12493424024382108,
+        "change_cost": 130.22180792085453,
+        "change_early_fp": 8.171875,
+        "change_fp": 35.671875,
+        "change_fpr": 0.04650957305564902,
+        "change_n": 256.6875,
+        "change_negative": 0.06219376541568924,
+        "change_positive": 0.32750614851219856,
+        "change_recall": 0.32135096388201734,
+        "change_tp": 82.578125,
+        "late": 0.12197015494756144,
+        "pulses_ac": 499.859375,
+        "pulses_bd": 505.890625,
+        "return_cost": 128.18596569041262,
+        "return_early_fp": 8.15625,
+        "return_fp": 39.03125,
+        "return_fpr": 0.05077521377020778,
+        "return_n": 255.40625,
+        "return_negative": 0.06312147540835411,
+        "return_positive": 0.31816807442604994,
+        "return_recall": 0.3495877622931038,
+        "return_tp": 89.3125
+      },
+      "grace": {
+        "brier": 0.12489191694564934,
+        "change_cost": 130.11159057003977,
+        "change_early_fp": 7.0,
+        "change_fp": 33.375,
+        "change_fpr": 0.043522766381195746,
+        "change_n": 256.6875,
+        "change_negative": 0.06193580094873447,
+        "change_positive": 0.32788630854400885,
+        "change_recall": 0.31291747609794035,
+        "change_tp": 80.421875,
+        "late": 0.12203152192645662,
+        "pulses_ac": 483.5625,
+        "pulses_bd": 487.96875,
+        "return_cost": 128.09440957520837,
+        "return_early_fp": 7.046875,
+        "return_fp": 36.53125,
+        "return_fpr": 0.04753120929665512,
+        "return_n": 255.40625,
+        "return_negative": 0.06282192368704093,
+        "return_positive": 0.318879195982086,
+        "return_recall": 0.3386870656315615,
+        "return_tp": 86.546875
+      },
+      "short": {
+        "brier": 0.1250656480393109,
+        "change_cost": 130.25337940526236,
+        "change_early_fp": 6.875,
+        "change_fp": 32.796875,
+        "change_fpr": 0.04276394654002503,
+        "change_n": 256.6875,
+        "change_negative": 0.06189793440031787,
+        "change_positive": 0.32883681974680384,
+        "change_recall": 0.30478945809283586,
+        "change_tp": 78.328125,
+        "late": 0.122347836863867,
+        "pulses_ac": 473.3125,
+        "pulses_bd": 476.53125,
+        "return_cost": 128.18831371384047,
+        "return_early_fp": 7.046875,
+        "return_fp": 35.875,
+        "return_fpr": 0.04667492034393798,
+        "return_n": 255.40625,
+        "return_negative": 0.06277670847741874,
+        "return_positive": 0.3194763973493841,
+        "return_recall": 0.3325724714189926,
+        "return_tp": 84.96875
+      },
+      "three": {
+        "brier": 0.12489167460557915,
+        "change_cost": 130.11132175996707,
+        "change_early_fp": 7.0,
+        "change_fp": 33.390625,
+        "change_fpr": 0.043542901690474096,
+        "change_n": 256.6875,
+        "change_negative": 0.061939285108840246,
+        "change_positive": 0.3278676793515513,
+        "change_recall": 0.3131041544200245,
+        "change_tp": 80.46875,
+        "late": 0.1220319998917127,
+        "pulses_ac": 483.625,
+        "pulses_bd": 487.921875,
+        "return_cost": 128.0957940945002,
+        "return_early_fp": 7.046875,
+        "return_fp": 36.515625,
+        "return_fpr": 0.04751043137112321,
+        "return_n": 255.40625,
+        "return_negative": 0.06281800949593273,
+        "return_positive": 0.3189074984476125,
+        "return_recall": 0.33868414139377734,
+        "return_tp": 86.546875
+      }
+    },
+    "rare_AAA": {
+      "agree": {
+        "brier": 0.025275467187913514,
+        "change_cost": 26.646892735108157,
+        "change_early_fp": 0.328125,
+        "change_fp": 1.140625,
+        "change_fpr": 0.0011867572859394497,
+        "change_n": 65.5,
+        "change_negative": 0.0061029819873419005,
+        "change_positive": 0.19400984267946939,
+        "change_recall": 0.4941470257210998,
+        "change_tp": 32.453125,
+        "late": 0.023866130124976258,
+        "pulses_ac": 133.171875,
+        "pulses_bd": 562.203125,
+        "return_cost": 25.094781017593917,
+        "return_early_fp": 0.0625,
+        "return_fp": 1.015625,
+        "return_fpr": 0.0010602633741383003,
+        "return_n": 62.796875,
+        "return_negative": 0.005948773693944923,
+        "return_positive": 0.18160961024279693,
+        "return_recall": 0.5123901728478522,
+        "return_tp": 32.1875
+      },
+      "always": {
+        "brier": 0.036317115562896664,
+        "change_cost": 37.58246118130816,
+        "change_early_fp": 1.046875,
+        "change_fp": 8.828125,
+        "change_fpr": 0.009214213379459286,
+        "change_n": 65.5,
+        "change_negative": 0.008737982853172914,
+        "change_positive": 0.2096771887498349,
+        "change_recall": 0.40559190740875567,
+        "change_tp": 26.75,
+        "late": 0.03613546926568377,
+        "pulses_ac": 134.15625,
+        "pulses_bd": 702.203125,
+        "return_cost": 37.10244895611731,
+        "return_early_fp": 1.046875,
+        "return_fp": 8.046875,
+        "return_fpr": 0.008384820033758037,
+        "return_n": 62.796875,
+        "return_negative": 0.008329938157712649,
+        "return_positive": 0.21331142962361593,
+        "return_recall": 0.37930436930920997,
+        "return_tp": 24.0
+      },
+      "evidence": {
+        "brier": 0.025345570110379828,
+        "change_cost": 26.743377190365347,
+        "change_early_fp": 0.46875,
+        "change_fp": 1.421875,
+        "change_fpr": 0.0014793107975067284,
+        "change_n": 65.5,
+        "change_negative": 0.006188837150784177,
+        "change_positive": 0.19450666278186357,
+        "change_recall": 0.49612087760796353,
+        "change_tp": 32.578125,
+        "late": 0.023898927682905493,
+        "pulses_ac": 134.59375,
+        "pulses_bd": 563.40625,
+        "return_cost": 25.13598409943239,
+        "return_early_fp": 0.0625,
+        "return_fp": 1.109375,
+        "return_fpr": 0.0011577679698785636,
+        "return_n": 62.796875,
+        "return_negative": 0.005954670651207099,
+        "return_positive": 0.18220919991988246,
+        "return_recall": 0.5130638512486664,
+        "return_tp": 32.234375
+      },
+      "fast": {
+        "brier": 0.02528038062151935,
+        "change_cost": 26.657914995139585,
+        "change_early_fp": 0.328125,
+        "change_fp": 1.140625,
+        "change_fpr": 0.0011867572859394497,
+        "change_n": 65.5,
+        "change_negative": 0.006103758151970482,
+        "change_positive": 0.19440138865795523,
+        "change_recall": 0.49294709107013607,
+        "change_tp": 32.375,
+        "late": 0.02386441221725797,
+        "pulses_ac": 132.75,
+        "pulses_bd": 561.484375,
+        "return_cost": 25.081415417730618,
+        "return_early_fp": 0.0625,
+        "return_fp": 0.984375,
+        "return_fpr": 0.0010272992391172032,
+        "return_n": 62.796875,
+        "return_negative": 0.005927143151106175,
+        "return_positive": 0.18160599089593676,
+        "return_recall": 0.5121421569748363,
+        "return_tp": 32.171875
+      },
+      "fixed": {
+        "brier": 0.02866232753619046,
+        "change_cost": 29.894901675110916,
+        "change_early_fp": 0.875,
+        "change_fp": 6.875,
+        "change_fpr": 0.007155598124857722,
+        "change_n": 65.5,
+        "change_negative": 0.006391695326568612,
+        "change_positive": 0.232224155689228,
+        "change_recall": 0.4338184500941612,
+        "change_tp": 28.46875,
+        "late": 0.028360687215798853,
+        "pulses_ac": 136.9375,
+        "pulses_bd": 609.171875,
+        "return_cost": 28.729755601953208,
+        "return_early_fp": 0.84375,
+        "return_fp": 7.015625,
+        "return_fpr": 0.00726378610863627,
+        "return_n": 62.796875,
+        "return_negative": 0.006214533574279797,
+        "return_positive": 0.22592500116346054,
+        "return_recall": 0.4276436367013829,
+        "return_tp": 26.859375
+      },
+      "gate": {
+        "brier": 0.025364843248156414,
+        "change_cost": 26.753106287739282,
+        "change_early_fp": 0.484375,
+        "change_fp": 1.484375,
+        "change_fpr": 0.0015441954907183212,
+        "change_n": 65.5,
+        "change_negative": 0.006217707349240963,
+        "change_positive": 0.19431539279931442,
+        "change_recall": 0.49794126319121634,
+        "change_tp": 32.6875,
+        "late": 0.02390754453988587,
+        "pulses_ac": 135.328125,
+        "pulses_bd": 563.59375,
+        "return_cost": 25.187170965628802,
+        "return_early_fp": 0.0625,
+        "return_fp": 1.375,
+        "return_fpr": 0.0014358314412935595,
+        "return_n": 62.796875,
+        "return_negative": 0.006065838246895576,
+        "return_positive": 0.18206141995133399,
+        "return_recall": 0.5154224958119273,
+        "return_tp": 32.390625
+      },
+      "grace": {
+        "brier": 0.02532710193547231,
+        "change_cost": 26.72787330260222,
+        "change_early_fp": 0.421875,
+        "change_fp": 1.34375,
+        "change_fpr": 0.0013981158360616966,
+        "change_n": 65.5,
+        "change_negative": 0.006175895075376214,
+        "change_positive": 0.19497500848972657,
+        "change_recall": 0.49469887218681463,
+        "change_tp": 32.484375,
+        "late": 0.023883083501855046,
+        "pulses_ac": 134.09375,
+        "pulses_bd": 562.4375,
+        "return_cost": 25.137956888278342,
+        "return_early_fp": 0.0625,
+        "return_fp": 1.171875,
+        "return_fpr": 0.0012234549034559016,
+        "return_n": 62.796875,
+        "return_negative": 0.005994100173361269,
+        "return_positive": 0.18204268923454128,
+        "return_recall": 0.5131062750164191,
+        "return_tp": 32.234375
+      },
+      "short": {
+        "brier": 0.02532352891217867,
+        "change_cost": 26.72980535168908,
+        "change_early_fp": 0.4375,
+        "change_fp": 1.40625,
+        "change_fpr": 0.0014626750942135086,
+        "change_n": 65.5,
+        "change_negative": 0.0061965969305392095,
+        "change_positive": 0.19508327755708707,
+        "change_recall": 0.4951913534874452,
+        "change_tp": 32.515625,
+        "late": 0.023885507260085426,
+        "pulses_ac": 134.484375,
+        "pulses_bd": 561.703125,
+        "return_cost": 25.137488562873,
+        "return_early_fp": 0.0625,
+        "return_fp": 1.25,
+        "return_fpr": 0.0013051400347007937,
+        "return_n": 62.796875,
+        "return_negative": 0.006014632005974947,
+        "return_positive": 0.18198953138635413,
+        "return_recall": 0.514280731115562,
+        "return_tp": 32.3125
+      },
+      "three": {
+        "brier": 0.025327671607838057,
+        "change_cost": 26.72851316337195,
+        "change_early_fp": 0.421875,
+        "change_fp": 1.34375,
+        "change_fpr": 0.0013981158360616966,
+        "change_n": 65.5,
+        "change_negative": 0.0061758951133477616,
+        "change_positive": 0.19499512871021607,
+        "change_recall": 0.49469887218681463,
+        "change_tp": 32.484375,
+        "late": 0.02388342375017028,
+        "pulses_ac": 134.125,
+        "pulses_bd": 562.4375,
+        "return_cost": 25.138239937763494,
+        "return_early_fp": 0.0625,
+        "return_fp": 1.1875,
+        "return_fpr": 0.0012397140085547568,
+        "return_n": 62.796875,
+        "return_negative": 0.005994100184951088,
+        "return_positive": 0.18205125994258772,
+        "return_recall": 0.5133542908894351,
+        "return_tp": 32.25
+      }
+    },
+    "rare_ABA": {
+      "agree": {
+        "brier": 0.027899849126371994,
+        "change_cost": 32.539843103667764,
+        "change_early_fp": 4.359375,
+        "change_fp": 10.78125,
+        "change_fpr": 0.011242969640146403,
+        "change_n": 65.5,
+        "change_negative": 0.009806495188324467,
+        "change_positive": 0.23343444590226828,
+        "change_recall": 0.283959333226605,
+        "change_tp": 19.09375,
+        "late": 0.024277001738147577,
+        "pulses_ac": 123.9375,
+        "pulses_bd": 540.828125,
+        "return_cost": 28.970983154947348,
+        "return_early_fp": 4.203125,
+        "return_fp": 7.25,
+        "return_fpr": 0.007556810654752896,
+        "return_n": 62.796875,
+        "return_negative": 0.008174967427054827,
+        "return_positive": 0.2242099909193872,
+        "return_recall": 0.3483932141707464,
+        "return_tp": 22.25
+      },
+      "always": {
+        "brier": 0.03692099028411835,
+        "change_cost": 39.80699376200723,
+        "change_early_fp": 3.0,
+        "change_fp": 14.03125,
+        "change_fpr": 0.014634113323363916,
+        "change_n": 65.5,
+        "change_negative": 0.01031354118925436,
+        "change_positive": 0.22150707012994114,
+        "change_recall": 0.3569970710077042,
+        "change_tp": 23.6875,
+        "late": 0.0365067754169245,
+        "pulses_ac": 140.0625,
+        "pulses_bd": 696.53125,
+        "return_cost": 37.21651030422395,
+        "return_early_fp": 2.46875,
+        "return_fp": 10.109375,
+        "return_fpr": 0.010529021553504095,
+        "return_n": 62.796875,
+        "return_negative": 0.00868010015631415,
+        "return_positive": 0.22051361186423885,
+        "return_recall": 0.3785030824567311,
+        "return_tp": 23.9375
+      },
+      "evidence": {
+        "brier": 0.02836618756073814,
+        "change_cost": 33.40934877122188,
+        "change_early_fp": 6.046875,
+        "change_fp": 14.109375,
+        "change_fpr": 0.014711422057587806,
+        "change_n": 65.5,
+        "change_negative": 0.010586690993682462,
+        "change_positive": 0.23590302970705404,
+        "change_recall": 0.3009711501970233,
+        "change_tp": 20.171875,
+        "late": 0.024428558400179982,
+        "pulses_ac": 132.828125,
+        "pulses_bd": 543.265625,
+        "return_cost": 29.63158181227241,
+        "return_early_fp": 6.09375,
+        "return_fp": 9.984375,
+        "return_fpr": 0.010409326854159582,
+        "return_n": 62.796875,
+        "return_negative": 0.008916601480088866,
+        "return_positive": 0.2283762085710217,
+        "return_recall": 0.3544082952186602,
+        "return_tp": 22.625
+      },
+      "fast": {
+        "brier": 0.027823784279150568,
+        "change_cost": 32.31279946799573,
+        "change_early_fp": 3.75,
+        "change_fp": 10.015625,
+        "change_fpr": 0.010443450343488377,
+        "change_n": 65.5,
+        "change_negative": 0.009499880296595835,
+        "change_positive": 0.2328710922137755,
+        "change_recall": 0.2749602408657969,
+        "change_tp": 18.515625,
+        "late": 0.024254995927642756,
+        "pulses_ac": 121.40625,
+        "pulses_bd": 537.90625,
+        "return_cost": 28.903696269997038,
+        "return_early_fp": 3.921875,
+        "return_fp": 6.953125,
+        "return_fpr": 0.007246158196000353,
+        "return_n": 62.796875,
+        "return_negative": 0.008110760149284503,
+        "return_positive": 0.2240882745015743,
+        "return_recall": 0.3405883409361361,
+        "return_tp": 21.75
+      },
+      "fixed": {
+        "brier": 0.03486570206912745,
+        "change_cost": 46.20494553306301,
+        "change_early_fp": 16.984375,
+        "change_fp": 134.890625,
+        "change_fpr": 0.1406903037269394,
+        "change_n": 65.5,
+        "change_negative": 0.022579992141954174,
+        "change_positive": 0.31923435348457396,
+        "change_recall": 0.2060069421038206,
+        "change_tp": 13.53125,
+        "late": 0.030278984275034143,
+        "pulses_ac": 291.1875,
+        "pulses_bd": 466.875,
+        "return_cost": 31.418608473568987,
+        "return_early_fp": 0.84375,
+        "return_fp": 7.015625,
+        "return_fpr": 0.00726378610863627,
+        "return_n": 62.796875,
+        "return_negative": 0.003931620516757796,
+        "return_positive": 0.3344559145718712,
+        "return_recall": 0.4276436367013829,
+        "return_tp": 26.859375
+      },
+      "gate": {
+        "brier": 0.029091299097188737,
+        "change_cost": 35.25098087797752,
+        "change_early_fp": 11.25,
+        "change_fp": 19.6875,
+        "change_fpr": 0.02053196739940889,
+        "change_n": 65.5,
+        "change_negative": 0.012909363347493498,
+        "change_positive": 0.24377804303205586,
+        "change_recall": 0.3120594857411421,
+        "change_tp": 20.890625,
+        "late": 0.02460499839366194,
+        "pulses_ac": 144.53125,
+        "pulses_bd": 546.96875,
+        "return_cost": 30.454541959057885,
+        "return_early_fp": 10.34375,
+        "return_fp": 14.421875,
+        "return_fpr": 0.015025054266822734,
+        "return_n": 62.796875,
+        "return_negative": 0.009711259506545255,
+        "return_positive": 0.2379808818443111,
+        "return_recall": 0.36441216895235007,
+        "return_tp": 23.265625
+      },
+      "grace": {
+        "brier": 0.028206749291088247,
+        "change_cost": 33.17982829695291,
+        "change_early_fp": 5.234375,
+        "change_fp": 12.515625,
+        "change_fpr": 0.013050372280334342,
+        "change_n": 65.5,
+        "change_negative": 0.010308187243807967,
+        "change_positive": 0.23499343856955823,
+        "change_recall": 0.29040458526954716,
+        "change_tp": 19.5,
+        "late": 0.024366602318167688,
+        "pulses_ac": 128.5,
+        "pulses_bd": 542.203125,
+        "return_cost": 29.381453270946295,
+        "return_early_fp": 5.296875,
+        "return_fp": 8.875,
+        "return_fpr": 0.009249001872772977,
+        "return_n": 62.796875,
+        "return_negative": 0.008602535677156043,
+        "return_positive": 0.22637966887822245,
+        "return_recall": 0.3485195338340849,
+        "return_tp": 22.25
+      },
+      "random_agree": {
+        "brier": 0.02905355031155924,
+        "change_cost": 34.83594043245428,
+        "change_early_fp": 9.392578125,
+        "change_fp": 16.69140625,
+        "change_fpr": 0.017408162710587618,
+        "change_n": 65.5,
+        "change_negative": 0.01196604441421294,
+        "change_positive": 0.2458520695737857,
+        "change_recall": 0.26843410618216035,
+        "change_tp": 17.998046875,
+        "late": 0.024868048115376885,
+        "pulses_ac": 123.9375,
+        "pulses_bd": 540.828125,
+        "return_cost": 30.32026174575096,
+        "return_early_fp": 8.74609375,
+        "return_fp": 12.126953125,
+        "return_fpr": 0.012632987731393526,
+        "return_n": 62.796875,
+        "return_negative": 0.009285924270316244,
+        "return_positive": 0.24035043876040266,
+        "return_recall": 0.31496045198503386,
+        "return_tp": 20.095703125
+      },
+      "random_evidence": {
+        "brier": 0.029088315755239805,
+        "change_cost": 35.01555583424127,
+        "change_early_fp": 10.197265625,
+        "change_fp": 18.11328125,
+        "change_fpr": 0.018888493842926214,
+        "change_n": 65.5,
+        "change_negative": 0.012354248226304796,
+        "change_positive": 0.24537048299350825,
+        "change_recall": 0.2852126864337498,
+        "change_tp": 19.08203125,
+        "late": 0.0247751411347909,
+        "pulses_ac": 132.828125,
+        "pulses_bd": 543.265625,
+        "return_cost": 30.399269992222166,
+        "return_early_fp": 9.4375,
+        "return_fp": 13.16015625,
+        "return_fpr": 0.013709843225993694,
+        "return_n": 62.796875,
+        "return_negative": 0.009478808232313257,
+        "return_positive": 0.23948939210881154,
+        "return_recall": 0.3359878264622693,
+        "return_tp": 21.447265625
+      },
+      "random_fast": {
+        "brier": 0.029038653939347396,
+        "change_cost": 34.74282185958254,
+        "change_early_fp": 9.1640625,
+        "change_fp": 16.267578125,
+        "change_fpr": 0.01696667497245039,
+        "change_n": 65.5,
+        "change_negative": 0.011829386527044246,
+        "change_positive": 0.24586334956940575,
+        "change_recall": 0.2636149280612717,
+        "change_tp": 17.677734375,
+        "late": 0.024901498345890914,
+        "pulses_ac": 121.40625,
+        "pulses_bd": 537.90625,
+        "return_cost": 30.303945953390702,
+        "return_early_fp": 8.572265625,
+        "return_fp": 11.900390625,
+        "return_fpr": 0.012396472073622706,
+        "return_n": 62.796875,
+        "return_negative": 0.00924516998007118,
+        "return_positive": 0.2404807998738015,
+        "return_recall": 0.3078090619299401,
+        "return_tp": 19.642578125
+      },
+      "random_grace": {
+        "brier": 0.02906157050703217,
+        "change_cost": 34.90192571690022,
+        "change_early_fp": 9.751953125,
+        "change_fp": 17.36328125,
+        "change_fpr": 0.018107791580417067,
+        "change_n": 65.5,
+        "change_negative": 0.0121577818043412,
+        "change_positive": 0.24512528405320694,
+        "change_recall": 0.27860116321376344,
+        "change_tp": 18.66796875,
+        "late": 0.02483086374686879,
+        "pulses_ac": 128.5,
+        "pulses_bd": 542.203125,
+        "return_cost": 30.362680926154873,
+        "return_early_fp": 9.09375,
+        "return_fp": 12.6796875,
+        "return_fpr": 0.013208488420747766,
+        "return_n": 62.796875,
+        "return_negative": 0.009403387204587164,
+        "return_positive": 0.23999809704440356,
+        "return_recall": 0.3255602362369137,
+        "return_tp": 20.76953125
+      },
+      "random_short": {
+        "brier": 0.029063535450520678,
+        "change_cost": 34.992107203561915,
+        "change_early_fp": 10.296875,
+        "change_fp": 18.1875,
+        "change_fpr": 0.018967874040864505,
+        "change_n": 65.5,
+        "change_negative": 0.012423250244253477,
+        "change_positive": 0.2443624017939349,
+        "change_recall": 0.2912300662820123,
+        "change_tp": 19.505859375,
+        "late": 0.024751683483665222,
+        "pulses_ac": 134.4375,
+        "pulses_bd": 539.8125,
+        "return_cost": 30.37863042752719,
+        "return_early_fp": 9.541015625,
+        "return_fp": 13.3046875,
+        "return_fpr": 0.013859536072773137,
+        "return_n": 62.796875,
+        "return_negative": 0.009514716139692153,
+        "return_positive": 0.23894424825594657,
+        "return_recall": 0.34083564155035495,
+        "return_tp": 21.734375
+      },
+      "random_three": {
+        "brier": 0.029059883074327063,
+        "change_cost": 34.89106327263655,
+        "change_early_fp": 9.716796875,
+        "change_fp": 17.30859375,
+        "change_fpr": 0.01805084022053957,
+        "change_n": 65.5,
+        "change_negative": 0.012132871170476841,
+        "change_positive": 0.24514428635923718,
+        "change_recall": 0.2782984173179031,
+        "change_tp": 18.650390625,
+        "late": 0.024835886594302026,
+        "pulses_ac": 128.234375,
+        "pulses_bd": 542.203125,
+        "return_cost": 30.359763462620272,
+        "return_early_fp": 9.07421875,
+        "return_fp": 12.646484375,
+        "return_fpr": 0.013173863786836533,
+        "return_n": 62.796875,
+        "return_negative": 0.009396251028481286,
+        "return_positive": 0.2400267043012966,
+        "return_recall": 0.3250076177051351,
+        "return_tp": 20.734375
+      },
+      "short": {
+        "brier": 0.02837006090755935,
+        "change_cost": 33.45640823069813,
+        "change_early_fp": 7.359375,
+        "change_fp": 15.0,
+        "change_fpr": 0.015641280934622404,
+        "change_n": 65.5,
+        "change_negative": 0.011180428231401019,
+        "change_positive": 0.23735180992610738,
+        "change_recall": 0.29805838962202896,
+        "change_tp": 19.984375,
+        "late": 0.02441783268323855,
+        "pulses_ac": 134.4375,
+        "pulses_bd": 539.8125,
+        "return_cost": 29.68631365158715,
+        "return_early_fp": 7.390625,
+        "return_fp": 11.125,
+        "return_fpr": 0.011589722207353182,
+        "return_n": 62.796875,
+        "return_negative": 0.009137706834177268,
+        "return_positive": 0.23048863274336737,
+        "return_recall": 0.35572377596936217,
+        "return_tp": 22.703125
+      },
+      "three": {
+        "brier": 0.028190011048094772,
+        "change_cost": 33.13607250351402,
+        "change_early_fp": 5.078125,
+        "change_fp": 12.3125,
+        "change_fpr": 0.012839564994255504,
+        "change_n": 65.5,
+        "change_negative": 0.010217107722690145,
+        "change_positive": 0.23492917276619252,
+        "change_recall": 0.2900859481826312,
+        "change_tp": 19.484375,
+        "late": 0.024359002614261303,
+        "pulses_ac": 128.234375,
+        "pulses_bd": 542.203125,
+        "return_cost": 29.3639924738273,
+        "return_early_fp": 5.25,
+        "return_fp": 8.8125,
+        "return_fpr": 0.009183737573443365,
+        "return_n": 62.796875,
+        "return_negative": 0.008600739300359928,
+        "return_positive": 0.22578898297582678,
+        "return_recall": 0.3490547297702242,
+        "return_tp": 22.28125
+      }
+    }
+  },
+  "model_minus_gate": {
+    "agree": {
+      "balanced_ABA": {
+        "brier": {
+          "high": -0.0014310348443214022,
+          "low": -0.001794975117166382,
+          "mean": -0.001611691373298886,
+          "n": 64,
+          "negative": 62,
+          "positive": 0
+        },
+        "change_cost": {
+          "high": -2.9090702558134978,
+          "low": -4.049799048632513,
+          "mean": -3.479671502775688,
+          "n": 64,
+          "negative": 59,
+          "positive": 1
+        },
+        "change_positive": {
+          "high": -0.007866660739391304,
+          "low": -0.013766356286504453,
+          "mean": -0.010735879399456189,
+          "n": 64,
+          "negative": 52,
+          "positive": 8
+        },
+        "late": {
+          "high": -0.00027140122914082356,
+          "low": -0.00038412820782445086,
+          "mean": -0.000327414881701346,
+          "n": 64,
+          "negative": 62,
+          "positive": 0
+        },
+        "return_cost": {
+          "high": -2.063269859229082,
+          "low": -2.8467876676937744,
+          "mean": -2.4501221102387527,
+          "n": 64,
+          "negative": 61,
+          "positive": 1
+        },
+        "return_positive": {
+          "high": -0.009970006604628979,
+          "low": -0.01536444591140424,
+          "mean": -0.012588254754183278,
+          "n": 64,
+          "negative": 59,
+          "positive": 3
+        }
+      },
+      "clear_AAA": {
+        "brier": {
+          "high": -4.5723773550974926e-05,
+          "low": -0.00017336054929153178,
+          "mean": -0.00010238636137504907,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "change_cost": {
+          "high": -0.04427634038505204,
+          "low": -0.1495747854804165,
+          "mean": -0.09172000379876954,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "change_positive": {
+          "high": -0.00014654500718061015,
+          "low": -0.000705561762315274,
+          "mean": -0.0003985526767352962,
+          "n": 64,
+          "negative": 14,
+          "positive": 1
+        },
+        "late": {
+          "high": -1.7049725982130103e-05,
+          "low": -6.629310775893467e-05,
+          "mean": -3.8941114321236145e-05,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "return_cost": {
+          "high": -0.02719313546020468,
+          "low": -0.09493106978326561,
+          "mean": -0.05789084589350449,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "return_positive": {
+          "high": -9.132988771107252e-05,
+          "low": -0.0004228014717506582,
+          "mean": -0.00024343777007503943,
+          "n": 64,
+          "negative": 14,
+          "positive": 1
+        }
+      },
+      "clear_ABA": {
+        "brier": {
+          "high": -0.0007922864151554073,
+          "low": -0.0011188763744120526,
+          "mean": -0.0009508428253992,
+          "n": 64,
+          "negative": 64,
+          "positive": 0
+        },
+        "change_cost": {
+          "high": -1.4600395283554164,
+          "low": -2.208976709545113,
+          "mean": -1.8132157685489447,
+          "n": 64,
+          "negative": 63,
+          "positive": 1
+        },
+        "change_positive": {
+          "high": -0.0004390089465138735,
+          "low": -0.0011845532441104394,
+          "mean": -0.0007925538285559297,
+          "n": 64,
+          "negative": 50,
+          "positive": 14
+        },
+        "late": {
+          "high": -0.00010714102887993727,
+          "low": -0.00017557292526796032,
+          "mean": -0.00013973990335725293,
+          "n": 64,
+          "negative": 63,
+          "positive": 1
+        },
+        "return_cost": {
+          "high": -1.2389677354961672,
+          "low": -1.9735139753005388,
+          "mean": -1.5890933453757523,
+          "n": 64,
+          "negative": 62,
+          "positive": 2
+        },
+        "return_positive": {
+          "high": -0.0005715166047854589,
+          "low": -0.0012115126023036884,
+          "mean": -0.0008803711639377445,
+          "n": 64,
+          "negative": 52,
+          "positive": 12
+        }
+      },
+      "minus_fast": {
+        "noisy_AAA_brier": {
+          "high": -0.0001992568253389731,
+          "low": -0.00028676199536303165,
+          "mean": -0.00024382860371627182,
+          "n": 64,
+          "negative": 59,
+          "positive": 5
+        },
+        "noisy_AAA_late": {
+          "high": -0.00021128771239827134,
+          "low": -0.00040580074027363547,
+          "mean": -0.0003049674189121163,
+          "n": 64,
+          "negative": 55,
+          "positive": 9
+        },
+        "rare_ABA_change_positive": {
+          "high": 0.0014058131619289764,
+          "low": -0.000263403014969359,
+          "mean": 0.0005633536884927633,
+          "n": 64,
+          "negative": 12,
+          "positive": 26
+        },
+        "rare_ABA_return_positive": {
+          "high": 0.001043809037978732,
+          "low": -0.0008755344765337461,
+          "mean": 0.00012171641781289454,
+          "n": 64,
+          "negative": 17,
+          "positive": 32
+        }
+      },
+      "mixed_AAA": {
+        "brier": {
+          "high": 0.000174193497489309,
+          "low": 8.956300595185877e-05,
+          "mean": 0.000131728943005875,
+          "n": 64,
+          "negative": 9,
+          "positive": 55
+        },
+        "change_cost": {
+          "high": 0.13597613312073897,
+          "low": -0.01757636977150087,
+          "mean": 0.05969144951310046,
+          "n": 64,
+          "negative": 28,
+          "positive": 36
+        },
+        "change_positive": {
+          "high": 0.003856337860369964,
+          "low": 0.0010437566007697558,
+          "mean": 0.002376694821171018,
+          "n": 64,
+          "negative": 33,
+          "positive": 31
+        },
+        "late": {
+          "high": 0.0003969069986210458,
+          "low": 0.00015391916226977886,
+          "mean": 0.0002752009109728622,
+          "n": 64,
+          "negative": 19,
+          "positive": 45
+        },
+        "return_cost": {
+          "high": 0.26380280061351286,
+          "low": 0.09771253286103601,
+          "mean": 0.1788419682192499,
+          "n": 64,
+          "negative": 19,
+          "positive": 45
+        },
+        "return_positive": {
+          "high": 0.004710474860514289,
+          "low": 0.0012356056063879983,
+          "mean": 0.0029200598375727863,
+          "n": 64,
+          "negative": 32,
+          "positive": 32
+        }
+      },
+      "mixed_ABA": {
+        "brier": {
+          "high": 8.921702318639586e-05,
+          "low": -3.0310845025598947e-06,
+          "mean": 4.3779523516269915e-05,
+          "n": 64,
+          "negative": 23,
+          "positive": 41
+        },
+        "change_cost": {
+          "high": -0.00907726181479398,
+          "low": -0.22914276994298657,
+          "mean": -0.11678023603443455,
+          "n": 64,
+          "negative": 32,
+          "positive": 32
+        },
+        "change_positive": {
+          "high": 0.002873316608622456,
+          "low": -0.0004250332394065212,
+          "mean": 0.0011278070838771134,
+          "n": 64,
+          "negative": 38,
+          "positive": 26
+        },
+        "late": {
+          "high": 0.0003211550148512339,
+          "low": 8.332091566219388e-05,
+          "mean": 0.00020158616049861886,
+          "n": 64,
+          "negative": 16,
+          "positive": 48
+        },
+        "return_cost": {
+          "high": 0.11491563510425133,
+          "low": -0.06501222730101743,
+          "mean": 0.02537990067376361,
+          "n": 64,
+          "negative": 30,
+          "positive": 34
+        },
+        "return_positive": {
+          "high": 0.0053413846540801635,
+          "low": 0.001492969322010869,
+          "mean": 0.0033451329096532848,
+          "n": 64,
+          "negative": 31,
+          "positive": 33
+        }
+      },
+      "noisy_AAA": {
+        "brier": {
+          "high": 0.00022007760815437064,
+          "low": 0.0001136728254951144,
+          "mean": 0.00016650874668561882,
+          "n": 64,
+          "negative": 10,
+          "positive": 54
+        },
+        "change_cost": {
+          "high": 0.2021490593285586,
+          "low": 0.06017453587965318,
+          "mean": 0.1298113777804648,
+          "n": 64,
+          "negative": 22,
+          "positive": 42
+        },
+        "change_positive": {
+          "high": 0.001408314915971014,
+          "low": 0.0002934467963777184,
+          "mean": 0.0008458398706920338,
+          "n": 64,
+          "negative": 19,
+          "positive": 44
+        },
+        "late": {
+          "high": 0.0003492034403531412,
+          "low": 4.456724894062464e-06,
+          "mean": 0.0001847754073091856,
+          "n": 64,
+          "negative": 22,
+          "positive": 42
+        },
+        "return_cost": {
+          "high": 0.2835590200817505,
+          "low": 0.12313901840170605,
+          "mean": 0.2045418620482582,
+          "n": 64,
+          "negative": 14,
+          "positive": 50
+        },
+        "return_positive": {
+          "high": 0.0014918650803579978,
+          "low": 0.0005267790398071411,
+          "mean": 0.000993961269803173,
+          "n": 64,
+          "negative": 23,
+          "positive": 41
+        }
+      },
+      "noisy_ABA": {
+        "brier": {
+          "high": 5.941188937131257e-05,
+          "low": -5.107593172098068e-05,
+          "mean": 5.133060953452619e-06,
+          "n": 64,
+          "negative": 29,
+          "positive": 35
+        },
+        "change_cost": {
+          "high": -0.05239252161179625,
+          "low": -0.306198174721002,
+          "mean": -0.175035830747591,
+          "n": 64,
+          "negative": 35,
+          "positive": 29
+        },
+        "change_positive": {
+          "high": 0.0014487560229566549,
+          "low": 6.454013759585671e-05,
+          "mean": 0.0007406906325053107,
+          "n": 64,
+          "negative": 21,
+          "positive": 43
+        },
+        "late": {
+          "high": 0.00042166825242318667,
+          "low": 0.00014499927662688558,
+          "mean": 0.0002882163017466602,
+          "n": 64,
+          "negative": 14,
+          "positive": 50
+        },
+        "return_cost": {
+          "high": -0.020292971519623716,
+          "low": -0.2967876627747677,
+          "mean": -0.15424873898764613,
+          "n": 64,
+          "negative": 38,
+          "positive": 26
+        },
+        "return_positive": {
+          "high": 0.0014812100919381864,
+          "low": 0.0003835034183525234,
+          "mean": 0.0009190382392782444,
+          "n": 64,
+          "negative": 26,
+          "positive": 38
+        }
+      },
+      "rare_AAA": {
+        "brier": {
+          "high": -4.321739048809788e-05,
+          "low": -0.00014752195622266728,
+          "mean": -8.937606024289961e-05,
+          "n": 64,
+          "negative": 22,
+          "positive": 4
+        },
+        "change_cost": {
+          "high": -0.0407188065302168,
+          "low": -0.19082133604063517,
+          "mean": -0.10621355263112506,
+          "n": 64,
+          "negative": 21,
+          "positive": 2
+        },
+        "change_positive": {
+          "high": 0.0002746260619262334,
+          "low": -0.0009113367232313037,
+          "mean": -0.0003055501198450418,
+          "n": 64,
+          "negative": 16,
+          "positive": 7
+        },
+        "late": {
+          "high": -1.3302320652548353e-05,
+          "low": -7.965416971498379e-05,
+          "mean": -4.141441490961297e-05,
+          "n": 64,
+          "negative": 23,
+          "positive": 3
+        },
+        "return_cost": {
+          "high": -0.03582087972339315,
+          "low": -0.16809139404064521,
+          "mean": -0.09238994803488715,
+          "n": 64,
+          "negative": 25,
+          "positive": 1
+        },
+        "return_positive": {
+          "high": -0.00011674590282009113,
+          "low": -0.0008406014429619253,
+          "mean": -0.00045180970853707077,
+          "n": 64,
+          "negative": 19,
+          "positive": 7
+        }
+      },
+      "rare_ABA": {
+        "brier": {
+          "high": -0.0009864335303749658,
+          "low": -0.001415362551057901,
+          "mean": -0.0011914499708167458,
+          "n": 64,
+          "negative": 64,
+          "positive": 0
+        },
+        "change_cost": {
+          "high": -2.115602958442964,
+          "low": -3.362566440399604,
+          "mean": -2.711137774309753,
+          "n": 64,
+          "negative": 61,
+          "positive": 1
+        },
+        "change_positive": {
+          "high": -0.00739976424795194,
+          "low": -0.013267064572674708,
+          "mean": -0.010343597129787593,
+          "n": 64,
+          "negative": 54,
+          "positive": 8
+        },
+        "late": {
+          "high": -0.0002486831768652577,
+          "low": -0.0004114944992675464,
+          "mean": -0.00032799665551435953,
+          "n": 64,
+          "negative": 58,
+          "positive": 6
+        },
+        "return_cost": {
+          "high": -1.1116076369353096,
+          "low": -1.9090006392813752,
+          "mean": -1.4835588041105354,
+          "n": 64,
+          "negative": 62,
+          "positive": 2
+        },
+        "return_positive": {
+          "high": -0.010475332660443306,
+          "low": -0.017143436660714287,
+          "mean": -0.013770890924923911,
+          "n": 64,
+          "negative": 59,
+          "positive": 5
+        }
+      }
+    },
+    "evidence": {
+      "balanced_ABA": {
+        "brier": {
+          "high": -0.001222037359896401,
+          "low": -0.0015363774023255056,
+          "mean": -0.0013786765692420907,
+          "n": 64,
+          "negative": 63,
+          "positive": 1
+        },
+        "change_cost": {
+          "high": -2.7492403626972104,
+          "low": -3.706595600093049,
+          "mean": -3.2232525940867083,
+          "n": 64,
+          "negative": 62,
+          "positive": 2
+        },
+        "change_positive": {
+          "high": -0.007507535460441557,
+          "low": -0.012364268912567722,
+          "mean": -0.009899952948536458,
+          "n": 64,
+          "negative": 55,
+          "positive": 9
+        },
+        "late": {
+          "high": -0.00022829437673139362,
+          "low": -0.0003215729288389321,
+          "mean": -0.0002737102282725846,
+          "n": 64,
+          "negative": 64,
+          "positive": 0
+        },
+        "return_cost": {
+          "high": -1.5866706748486614,
+          "low": -2.2682691182817525,
+          "mean": -1.9259805816691298,
+          "n": 64,
+          "negative": 60,
+          "positive": 4
+        },
+        "return_positive": {
+          "high": -0.007928724473571166,
+          "low": -0.012980058254860736,
+          "mean": -0.010456838210090491,
+          "n": 64,
+          "negative": 55,
+          "positive": 9
+        }
+      },
+      "clear_AAA": {
+        "brier": {
+          "high": -7.218505981889658e-07,
+          "low": -3.389375438520032e-05,
+          "mean": -1.3572311157347363e-05,
+          "n": 64,
+          "negative": 4,
+          "positive": 1
+        },
+        "change_cost": {
+          "high": -0.0003488185722639314,
+          "low": -0.020517035867755384,
+          "mean": -0.008879165177398951,
+          "n": 64,
+          "negative": 4,
+          "positive": 1
+        },
+        "change_positive": {
+          "high": 3.576970217336194e-06,
+          "low": -0.00012073718344290181,
+          "mean": -4.2892540651201755e-05,
+          "n": 64,
+          "negative": 4,
+          "positive": 1
+        },
+        "late": {
+          "high": -2.4195195866684276e-08,
+          "low": -5.938329698597631e-06,
+          "mean": -2.639026413299038e-06,
+          "n": 64,
+          "negative": 4,
+          "positive": 1
+        },
+        "return_cost": {
+          "high": -0.00010201837179035778,
+          "low": -0.01014782968412413,
+          "mean": -0.0045529829633022545,
+          "n": 64,
+          "negative": 4,
+          "positive": 1
+        },
+        "return_positive": {
+          "high": 1.2813074285819982e-06,
+          "low": -5.975464368219302e-05,
+          "mean": -2.3253232325977727e-05,
+          "n": 64,
+          "negative": 3,
+          "positive": 2
+        }
+      },
+      "clear_ABA": {
+        "brier": {
+          "high": -0.0005659141227471634,
+          "low": -0.0007925132576594286,
+          "mean": -0.0006791283139024093,
+          "n": 64,
+          "negative": 64,
+          "positive": 0
+        },
+        "change_cost": {
+          "high": -1.0934205582731944,
+          "low": -1.6401495069684668,
+          "mean": -1.3547690294920478,
+          "n": 64,
+          "negative": 61,
+          "positive": 2
+        },
+        "change_positive": {
+          "high": 9.529918260565302e-05,
+          "low": -0.00040714642164343777,
+          "mean": -0.00015189196792198895,
+          "n": 64,
+          "negative": 37,
+          "positive": 26
+        },
+        "late": {
+          "high": -6.98795586529304e-05,
+          "low": -0.00010194329443175896,
+          "mean": -8.51950384055497e-05,
+          "n": 64,
+          "negative": 63,
+          "positive": 1
+        },
+        "return_cost": {
+          "high": -0.9399351264074294,
+          "low": -1.4726406122771978,
+          "mean": -1.2009649060377086,
+          "n": 64,
+          "negative": 58,
+          "positive": 6
+        },
+        "return_positive": {
+          "high": -0.00011581595216365542,
+          "low": -0.0006092010598798393,
+          "mean": -0.0003654357815009089,
+          "n": 64,
+          "negative": 46,
+          "positive": 18
+        }
+      },
+      "minus_fast": {
+        "noisy_AAA_brier": {
+          "high": -0.0001879594943691813,
+          "low": -0.000309862772962883,
+          "mean": -0.00024911977582093236,
+          "n": 64,
+          "negative": 57,
+          "positive": 7
+        },
+        "noisy_AAA_late": {
+          "high": -0.00015134871718125572,
+          "low": -0.0004599231481323473,
+          "mean": -0.0003092066563446334,
+          "n": 64,
+          "negative": 52,
+          "positive": 12
+        },
+        "rare_ABA_change_positive": {
+          "high": 0.005480831099258327,
+          "low": 0.0009361908587623969,
+          "mean": 0.0030319374932785293,
+          "n": 64,
+          "negative": 10,
+          "positive": 43
+        },
+        "rare_ABA_return_positive": {
+          "high": 0.007460200432178673,
+          "low": 0.0009119670867662096,
+          "mean": 0.004287934069447388,
+          "n": 64,
+          "negative": 11,
+          "positive": 48
+        }
+      },
+      "mixed_AAA": {
+        "brier": {
+          "high": 0.00012324368336218036,
+          "low": 6.839626657010025e-05,
+          "mean": 9.560247937256245e-05,
+          "n": 64,
+          "negative": 10,
+          "positive": 54
+        },
+        "change_cost": {
+          "high": 0.1362879702311132,
+          "low": 0.04013822915299227,
+          "mean": 0.08890419208284617,
+          "n": 64,
+          "negative": 17,
+          "positive": 42
+        },
+        "change_positive": {
+          "high": 0.0007235245440560044,
+          "low": -0.0001533767737709991,
+          "mean": 0.00022978515486603204,
+          "n": 64,
+          "negative": 32,
+          "positive": 27
+        },
+        "late": {
+          "high": 0.00018030286726062103,
+          "low": 2.9693596727815813e-05,
+          "mean": 0.00010378442690464618,
+          "n": 64,
+          "negative": 16,
+          "positive": 48
+        },
+        "return_cost": {
+          "high": 0.13274533367474903,
+          "low": 0.03693274756751046,
+          "mean": 0.08453465685857342,
+          "n": 64,
+          "negative": 18,
+          "positive": 46
+        },
+        "return_positive": {
+          "high": 0.0004753217546799804,
+          "low": -0.00020036606829689868,
+          "mean": 9.281551866553023e-05,
+          "n": 64,
+          "negative": 30,
+          "positive": 34
+        }
+      },
+      "mixed_ABA": {
+        "brier": {
+          "high": 8.132546777078962e-05,
+          "low": 2.736181595874885e-05,
+          "mean": 5.44209851143008e-05,
+          "n": 64,
+          "negative": 22,
+          "positive": 42
+        },
+        "change_cost": {
+          "high": 0.08338362591876694,
+          "low": -0.02248207180284862,
+          "mean": 0.031227256991108954,
+          "n": 64,
+          "negative": 24,
+          "positive": 36
+        },
+        "change_positive": {
+          "high": 0.00022823801107640183,
+          "low": -0.0004035265532423715,
+          "mean": -9.437127652643477e-05,
+          "n": 64,
+          "negative": 36,
+          "positive": 24
+        },
+        "late": {
+          "high": 0.00013405705526889567,
+          "low": -7.175426400351023e-06,
+          "mean": 6.347512976013201e-05,
+          "n": 64,
+          "negative": 21,
+          "positive": 43
+        },
+        "return_cost": {
+          "high": 0.04707012499293111,
+          "low": -0.05581890255966988,
+          "mean": -0.0053361839154977275,
+          "n": 64,
+          "negative": 30,
+          "positive": 34
+        },
+        "return_positive": {
+          "high": 0.0005338793242179717,
+          "low": -0.0002948084191176375,
+          "mean": 7.890395898986925e-05,
+          "n": 64,
+          "negative": 32,
+          "positive": 32
+        }
+      },
+      "noisy_AAA": {
+        "brier": {
+          "high": 0.00019359614852181372,
+          "low": 0.00012932677278799072,
+          "mean": 0.0001612175745809583,
+          "n": 64,
+          "negative": 4,
+          "positive": 60
+        },
+        "change_cost": {
+          "high": 0.20004979043756013,
+          "low": 0.07711746689348106,
+          "mean": 0.13808086409484766,
+          "n": 64,
+          "negative": 16,
+          "positive": 48
+        },
+        "change_positive": {
+          "high": 0.0011575709037091443,
+          "low": 0.0004987049621957945,
+          "mean": 0.0008166615529291441,
+          "n": 64,
+          "negative": 20,
+          "positive": 44
+        },
+        "late": {
+          "high": 0.0002673265874336995,
+          "low": 8.352895599890126e-05,
+          "mean": 0.00018053616987666853,
+          "n": 64,
+          "negative": 12,
+          "positive": 52
+        },
+        "return_cost": {
+          "high": 0.2405613570681266,
+          "low": 0.11903038214625791,
+          "mean": 0.17656683968548692,
+          "n": 64,
+          "negative": 12,
+          "positive": 52
+        },
+        "return_positive": {
+          "high": 0.0012945830648746985,
+          "low": 0.0006273992303402925,
+          "mean": 0.0009393127193337201,
+          "n": 64,
+          "negative": 15,
+          "positive": 49
+        }
+      },
+      "noisy_ABA": {
+        "brier": {
+          "high": 9.896740482063406e-05,
+          "low": 3.6099296283691735e-05,
+          "mean": 6.743347947827803e-05,
+          "n": 64,
+          "negative": 17,
+          "positive": 47
+        },
+        "change_cost": {
+          "high": 0.007792112243551408,
+          "low": -0.14514144300417747,
+          "mean": -0.06578273310671867,
+          "n": 64,
+          "negative": 31,
+          "positive": 33
+        },
+        "change_positive": {
+          "high": 0.000771937331345992,
+          "low": 0.00018372975016176283,
+          "mean": 0.00047072931503656587,
+          "n": 64,
+          "negative": 20,
+          "positive": 44
+        },
+        "late": {
+          "high": 0.0002798995515673513,
+          "low": 0.00014477576347329317,
+          "mean": 0.00021102492978541747,
+          "n": 64,
+          "negative": 8,
+          "positive": 56
+        },
+        "return_cost": {
+          "high": 0.06174888391899023,
+          "low": -0.07861401315619936,
+          "mean": -0.006980263253877794,
+          "n": 64,
+          "negative": 30,
+          "positive": 34
+        },
+        "return_positive": {
+          "high": 0.0010015509764664215,
+          "low": 0.0003772416242340897,
+          "mean": 0.0006768460719591743,
+          "n": 64,
+          "negative": 19,
+          "positive": 45
+        }
+      },
+      "rare_AAA": {
+        "brier": {
+          "high": -5.791769521503448e-06,
+          "low": -3.721279282678199e-05,
+          "mean": -1.9273137776587058e-05,
+          "n": 64,
+          "negative": 11,
+          "positive": 1
+        },
+        "change_cost": {
+          "high": 0.00011908118633305458,
+          "low": -0.024629041411755585,
+          "mean": -0.009729097373932932,
+          "n": 64,
+          "negative": 7,
+          "positive": 1
+        },
+        "change_positive": {
+          "high": 0.0005295345459513108,
+          "low": -4.51200556730707e-05,
+          "mean": 0.00019126998254916571,
+          "n": 64,
+          "negative": 5,
+          "positive": 3
+        },
+        "late": {
+          "high": -1.4625365991677511e-06,
+          "low": -2.012059821704785e-05,
+          "mean": -8.616856980376142e-06,
+          "n": 64,
+          "negative": 11,
+          "positive": 1
+        },
+        "return_cost": {
+          "high": -0.0070611844707346464,
+          "low": -0.11166416854982172,
+          "mean": -0.0511868661964119,
+          "n": 64,
+          "negative": 12,
+          "positive": 0
+        },
+        "return_positive": {
+          "high": 0.0004890047674900181,
+          "low": -6.692478423761107e-05,
+          "mean": 0.00014777996854848686,
+          "n": 64,
+          "negative": 7,
+          "positive": 5
+        }
+      },
+      "rare_ABA": {
+        "brier": {
+          "high": -0.0006054541566301024,
+          "low": -0.0008538151044233862,
+          "mean": -0.000725111536450599,
+          "n": 64,
+          "negative": 64,
+          "positive": 0
+        },
+        "change_cost": {
+          "high": -1.4346191346797617,
+          "low": -2.266778455315573,
+          "mean": -1.8416321067556427,
+          "n": 64,
+          "negative": 58,
+          "positive": 1
+        },
+        "change_positive": {
+          "high": -0.005535111225617068,
+          "low": -0.01019266770804816,
+          "mean": -0.007875013325001826,
+          "n": 64,
+          "negative": 51,
+          "positive": 8
+        },
+        "late": {
+          "high": -0.00012719505733120833,
+          "low": -0.0002264620179964542,
+          "mean": -0.00017643999348195628,
+          "n": 64,
+          "negative": 56,
+          "positive": 8
+        },
+        "return_cost": {
+          "high": -0.5681207385814555,
+          "low": -1.1066406513388192,
+          "mean": -0.822960146785471,
+          "n": 64,
+          "negative": 56,
+          "positive": 8
+        },
+        "return_positive": {
+          "high": -0.007625841195704486,
+          "low": -0.011792017760464723,
+          "mean": -0.009604673273289416,
+          "n": 64,
+          "negative": 62,
+          "positive": 2
+        }
+      }
+    },
+    "fast": {
+      "balanced_ABA": {
+        "brier": {
+          "high": -0.0015189407631560309,
+          "low": -0.0018953075021657824,
+          "mean": -0.0017078066088714809,
+          "n": 64,
+          "negative": 63,
+          "positive": 1
+        },
+        "change_cost": {
+          "high": -3.220936379268956,
+          "low": -4.34467454499749,
+          "mean": -3.777575372748164,
+          "n": 64,
+          "negative": 62,
+          "positive": 2
+        },
+        "change_positive": {
+          "high": -0.00855409639529017,
+          "low": -0.014587925246478733,
+          "mean": -0.011459439464120395,
+          "n": 64,
+          "negative": 55,
+          "positive": 9
+        },
+        "late": {
+          "high": -0.0002871159104759628,
+          "low": -0.00040289147450691174,
+          "mean": -0.00034486164874645734,
+          "n": 64,
+          "negative": 63,
+          "positive": 1
+        },
+        "return_cost": {
+          "high": -2.1170603450016854,
+          "low": -2.915706553973679,
+          "mean": -2.5084256923664996,
+          "n": 64,
+          "negative": 61,
+          "positive": 3
+        },
+        "return_positive": {
+          "high": -0.009466993771102694,
+          "low": -0.015428763439473015,
+          "mean": -0.012392063546529497,
+          "n": 64,
+          "negative": 57,
+          "positive": 7
+        }
+      },
+      "clear_AAA": {
+        "brier": {
+          "high": -5.06895827126817e-05,
+          "low": -0.00018890832078152062,
+          "mean": -0.00011215038614573441,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "change_cost": {
+          "high": -0.05070374300816558,
+          "low": -0.16943561979793406,
+          "mean": -0.10421404936314121,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "change_positive": {
+          "high": -0.00017201849046107276,
+          "low": -0.0007905481281689839,
+          "mean": -0.00044916294425062823,
+          "n": 64,
+          "negative": 13,
+          "positive": 2
+        },
+        "late": {
+          "high": -2.0421416749284848e-05,
+          "low": -7.685607765354143e-05,
+          "mean": -4.5915367228458034e-05,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "return_cost": {
+          "high": -0.031937241952451415,
+          "low": -0.1095299068188889,
+          "mean": -0.0674085359501235,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "return_positive": {
+          "high": -0.00010832846431915169,
+          "low": -0.0004792447522697623,
+          "mean": -0.00027769589170959603,
+          "n": 64,
+          "negative": 14,
+          "positive": 1
+        }
+      },
+      "clear_ABA": {
+        "brier": {
+          "high": -0.0008845381578758863,
+          "low": -0.0012228054857692711,
+          "mean": -0.001049389396044799,
+          "n": 64,
+          "negative": 64,
+          "positive": 0
+        },
+        "change_cost": {
+          "high": -1.7475317279796432,
+          "low": -2.541657960553118,
+          "mean": -2.1250275724338508,
+          "n": 64,
+          "negative": 63,
+          "positive": 1
+        },
+        "change_positive": {
+          "high": -0.0002491388444932167,
+          "low": -0.001109782929638607,
+          "mean": -0.0006571944342657994,
+          "n": 64,
+          "negative": 44,
+          "positive": 20
+        },
+        "late": {
+          "high": -0.00012622008061551326,
+          "low": -0.00020870236458572357,
+          "mean": -0.00016553654793019816,
+          "n": 64,
+          "negative": 63,
+          "positive": 1
+        },
+        "return_cost": {
+          "high": -1.2717657163058502,
+          "low": -2.0118763088568548,
+          "mean": -1.6269824465355671,
+          "n": 64,
+          "negative": 61,
+          "positive": 3
+        },
+        "return_positive": {
+          "high": -0.0004512905064876977,
+          "low": -0.001234088096070003,
+          "mean": -0.0008283990740500223,
+          "n": 64,
+          "negative": 46,
+          "positive": 18
+        }
+      },
+      "mixed_AAA": {
+        "brier": {
+          "high": 0.00033211691036518095,
+          "low": 0.00021608562365080879,
+          "mean": 0.00027377770149572024,
+          "n": 64,
+          "negative": 6,
+          "positive": 58
+        },
+        "change_cost": {
+          "high": 0.292211979895682,
+          "low": 0.10848315030741833,
+          "mean": 0.19909094121212512,
+          "n": 64,
+          "negative": 21,
+          "positive": 43
+        },
+        "change_positive": {
+          "high": 0.0045932719799920375,
+          "low": 0.0012153291146412208,
+          "mean": 0.0027990785442921053,
+          "n": 64,
+          "negative": 29,
+          "positive": 35
+        },
+        "late": {
+          "high": 0.000556579295232156,
+          "low": 0.00024417555640161376,
+          "mean": 0.0004057604179857513,
+          "n": 64,
+          "negative": 10,
+          "positive": 54
+        },
+        "return_cost": {
+          "high": 0.4269233818919493,
+          "low": 0.23219556369363437,
+          "mean": 0.32671425216239514,
+          "n": 64,
+          "negative": 12,
+          "positive": 52
+        },
+        "return_positive": {
+          "high": 0.00460771130688969,
+          "low": 0.0009854370688271521,
+          "mean": 0.002743317066125857,
+          "n": 64,
+          "negative": 34,
+          "positive": 30
+        }
+      },
+      "mixed_ABA": {
+        "brier": {
+          "high": 0.00020475214330803178,
+          "low": 8.536594187930749e-05,
+          "mean": 0.00014460240569246223,
+          "n": 64,
+          "negative": 18,
+          "positive": 46
+        },
+        "change_cost": {
+          "high": 0.07097746905521837,
+          "low": -0.1967284403097717,
+          "mean": -0.06038333896276127,
+          "n": 64,
+          "negative": 28,
+          "positive": 36
+        },
+        "change_positive": {
+          "high": 0.003288443252924561,
+          "low": -0.0003815387371249089,
+          "mean": 0.001338672881305231,
+          "n": 64,
+          "negative": 40,
+          "positive": 24
+        },
+        "late": {
+          "high": 0.0004486362608732225,
+          "low": 0.00015619794652025476,
+          "mean": 0.0003085336820956785,
+          "n": 64,
+          "negative": 12,
+          "positive": 52
+        },
+        "return_cost": {
+          "high": 0.19556483634262029,
+          "low": -0.006678315421453751,
+          "mean": 0.09242865052678884,
+          "n": 64,
+          "negative": 27,
+          "positive": 37
+        },
+        "return_positive": {
+          "high": 0.006146950839615134,
+          "low": 0.0018405753614256378,
+          "mean": 0.003939623314922182,
+          "n": 64,
+          "negative": 31,
+          "positive": 33
+        }
+      },
+      "noisy_AAA": {
+        "brier": {
+          "high": 0.00048703449241371734,
+          "low": 0.00033290822886291287,
+          "mean": 0.00041033735040189065,
+          "n": 64,
+          "negative": 4,
+          "positive": 60
+        },
+        "change_cost": {
+          "high": 0.46559963784088554,
+          "low": 0.2487553518266669,
+          "mean": 0.35668142508781564,
+          "n": 64,
+          "negative": 13,
+          "positive": 51
+        },
+        "change_positive": {
+          "high": 0.00277626938812352,
+          "low": 0.0011431126259546097,
+          "mean": 0.001948784016788968,
+          "n": 64,
+          "negative": 16,
+          "positive": 48
+        },
+        "late": {
+          "high": 0.0006639123646726523,
+          "low": 0.0003017160986672938,
+          "mean": 0.0004897428262213019,
+          "n": 64,
+          "negative": 8,
+          "positive": 56
+        },
+        "return_cost": {
+          "high": 0.6384279346803157,
+          "low": 0.43074942395046295,
+          "mean": 0.5352895669406994,
+          "n": 64,
+          "negative": 4,
+          "positive": 60
+        },
+        "return_positive": {
+          "high": 0.003534713146765273,
+          "low": 0.0017130689520513877,
+          "mean": 0.0025658038792415972,
+          "n": 64,
+          "negative": 14,
+          "positive": 50
+        }
+      },
+      "noisy_ABA": {
+        "brier": {
+          "high": 0.0002854933375958289,
+          "low": 0.00015069034362953757,
+          "mean": 0.00021810783910485693,
+          "n": 64,
+          "negative": 10,
+          "positive": 54
+        },
+        "change_cost": {
+          "high": 0.1347311701922676,
+          "low": -0.12973433489892505,
+          "mean": 0.0037013485454782113,
+          "n": 64,
+          "negative": 26,
+          "positive": 38
+        },
+        "change_positive": {
+          "high": 0.0033433192957078397,
+          "low": 0.0013696236605053582,
+          "mean": 0.002320719864395145,
+          "n": 64,
+          "negative": 15,
+          "positive": 49
+        },
+        "late": {
+          "high": 0.000737775254198018,
+          "low": 0.000466963007285331,
+          "mean": 0.0006021491097104013,
+          "n": 64,
+          "negative": 6,
+          "positive": 58
+        },
+        "return_cost": {
+          "high": 0.19084872825884927,
+          "low": -0.12478162221214842,
+          "mean": 0.034783988296320345,
+          "n": 64,
+          "negative": 26,
+          "positive": 38
+        },
+        "return_positive": {
+          "high": 0.0034416490146231917,
+          "low": 0.001810086119226432,
+          "mean": 0.0026070195824548976,
+          "n": 64,
+          "negative": 17,
+          "positive": 47
+        }
+      },
+      "rare_AAA": {
+        "brier": {
+          "high": -3.434631513489924e-05,
+          "low": -0.00014752322543664978,
+          "mean": -8.446262663706214e-05,
+          "n": 64,
+          "negative": 22,
+          "positive": 5
+        },
+        "change_cost": {
+          "high": -0.028115577220032363,
+          "low": -0.17993293093195256,
+          "mean": -0.095191292599694,
+          "n": 64,
+          "negative": 19,
+          "positive": 5
+        },
+        "change_positive": {
+          "high": 0.0008257167917345458,
+          "low": -0.0006454444698911601,
+          "mean": 8.599585864079644e-05,
+          "n": 64,
+          "negative": 13,
+          "positive": 11
+        },
+        "late": {
+          "high": -1.351352331418906e-05,
+          "low": -8.38033955705775e-05,
+          "mean": -4.31323226278994e-05,
+          "n": 64,
+          "negative": 24,
+          "positive": 3
+        },
+        "return_cost": {
+          "high": -0.038318726080692735,
+          "low": -0.19174546892730607,
+          "mean": -0.10575554789818392,
+          "n": 64,
+          "negative": 25,
+          "positive": 2
+        },
+        "return_positive": {
+          "high": -0.00011256116790162123,
+          "low": -0.0008570566552228407,
+          "mean": -0.0004554290553972179,
+          "n": 64,
+          "negative": 18,
+          "positive": 9
+        }
+      },
+      "rare_ABA": {
+        "brier": {
+          "high": -0.0010460824196495925,
+          "low": -0.0015078703325612254,
+          "mean": -0.0012675148180381719,
+          "n": 64,
+          "negative": 64,
+          "positive": 0
+        },
+        "change_cost": {
+          "high": -2.304480170961707,
+          "low": -3.6347752543707434,
+          "mean": -2.9381814099817873,
+          "n": 64,
+          "negative": 62,
+          "positive": 0
+        },
+        "change_positive": {
+          "high": -0.007777997991908384,
+          "low": -0.014075692542619122,
+          "mean": -0.010906950818280355,
+          "n": 64,
+          "negative": 53,
+          "positive": 9
+        },
+        "late": {
+          "high": -0.00026630435007846966,
+          "low": -0.0004385369561001235,
+          "mean": -0.000350002466019181,
+          "n": 64,
+          "negative": 58,
+          "positive": 6
+        },
+        "return_cost": {
+          "high": -1.1487848302695427,
+          "low": -2.007633872818623,
+          "mean": -1.5508456890608453,
+          "n": 64,
+          "negative": 62,
+          "positive": 2
+        },
+        "return_positive": {
+          "high": -0.010040914945007478,
+          "low": -0.01768533178238111,
+          "mean": -0.013892607342736805,
+          "n": 64,
+          "negative": 58,
+          "positive": 6
+        }
+      }
+    },
+    "grace": {
+      "balanced_ABA": {
+        "brier": {
+          "high": -0.0010209260648702508,
+          "low": -0.0013382318391727667,
+          "mean": -0.0011792396795079821,
+          "n": 64,
+          "negative": 60,
+          "positive": 3
+        },
+        "change_cost": {
+          "high": -2.255348841257724,
+          "low": -3.2231739661848464,
+          "mean": -2.730412915759545,
+          "n": 64,
+          "negative": 58,
+          "positive": 2
+        },
+        "change_positive": {
+          "high": -0.006530319677551603,
+          "low": -0.011659343419816615,
+          "mean": -0.008987548238090988,
+          "n": 64,
+          "negative": 52,
+          "positive": 8
+        },
+        "late": {
+          "high": -0.00020789914888741894,
+          "low": -0.00030827706958817005,
+          "mean": -0.0002575068492038505,
+          "n": 64,
+          "negative": 60,
+          "positive": 3
+        },
+        "return_cost": {
+          "high": -1.2958342394847806,
+          "low": -1.9248387115122276,
+          "mean": -1.6074246459714232,
+          "n": 64,
+          "negative": 57,
+          "positive": 6
+        },
+        "return_positive": {
+          "high": -0.007353187584198141,
+          "low": -0.012778256259365742,
+          "mean": -0.009973605559063039,
+          "n": 64,
+          "negative": 53,
+          "positive": 10
+        }
+      },
+      "clear_AAA": {
+        "brier": {
+          "high": -2.2552278840520054e-05,
+          "low": -0.00011663609090346576,
+          "mean": -6.445067948782421e-05,
+          "n": 64,
+          "negative": 13,
+          "positive": 2
+        },
+        "change_cost": {
+          "high": -0.02223803831191696,
+          "low": -0.10134402606485282,
+          "mean": -0.05675693641887242,
+          "n": 64,
+          "negative": 14,
+          "positive": 1
+        },
+        "change_positive": {
+          "high": -5.2652802846246735e-05,
+          "low": -0.0003807925703137037,
+          "mean": -0.00018889182101437883,
+          "n": 64,
+          "negative": 14,
+          "positive": 1
+        },
+        "late": {
+          "high": -9.556855069615195e-06,
+          "low": -4.66976020347418e-05,
+          "mean": -2.562341373814366e-05,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "return_cost": {
+          "high": -0.01494259413618547,
+          "low": -0.06367897050133146,
+          "mean": -0.03651213370177325,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "return_positive": {
+          "high": -3.59974570748455e-05,
+          "low": -0.00020903218006266782,
+          "mean": -0.00011109758651896154,
+          "n": 64,
+          "negative": 13,
+          "positive": 2
+        }
+      },
+      "clear_ABA": {
+        "brier": {
+          "high": -0.0004075006108591135,
+          "low": -0.0006333667725475622,
+          "mean": -0.0005165709291212913,
+          "n": 64,
+          "negative": 57,
+          "positive": 6
+        },
+        "change_cost": {
+          "high": -0.7345618362122684,
+          "low": -1.270652653224504,
+          "mean": -0.9882906332567725,
+          "n": 64,
+          "negative": 54,
+          "positive": 8
+        },
+        "change_positive": {
+          "high": 0.00010575768305043194,
+          "low": -0.000498453191201884,
+          "mean": -0.0001818534020588079,
+          "n": 64,
+          "negative": 39,
+          "positive": 23
+        },
+        "late": {
+          "high": -6.041351090970787e-05,
+          "low": -0.00011096836932273949,
+          "mean": -8.413318839767531e-05,
+          "n": 64,
+          "negative": 57,
+          "positive": 6
+        },
+        "return_cost": {
+          "high": -0.5740366509026511,
+          "low": -1.0894828808544794,
+          "mean": -0.8227360988014669,
+          "n": 64,
+          "negative": 49,
+          "positive": 14
+        },
+        "return_positive": {
+          "high": -0.0001477521967501473,
+          "low": -0.0005937409021613876,
+          "mean": -0.0003677602463517171,
+          "n": 64,
+          "negative": 49,
+          "positive": 14
+        }
+      },
+      "minus_fast": {
+        "noisy_AAA_brier": {
+          "high": -0.0002918522060553168,
+          "low": -0.0004178278131202696,
+          "mean": -0.00035396914569577986,
+          "n": 64,
+          "negative": 61,
+          "positive": 3
+        },
+        "noisy_AAA_late": {
+          "high": -0.000335871612494294,
+          "low": -0.0006214223906704099,
+          "mean": -0.00047740553217200175,
+          "n": 64,
+          "negative": 56,
+          "positive": 8
+        },
+        "rare_ABA_change_positive": {
+          "high": 0.0031575740482781105,
+          "low": 0.0009640212857715965,
+          "mean": 0.0021223463557827242,
+          "n": 64,
+          "negative": 8,
+          "positive": 54
+        },
+        "rare_ABA_return_positive": {
+          "high": 0.0039311029270023105,
+          "low": 4.365153758526147e-05,
+          "mean": 0.002291394376648141,
+          "n": 64,
+          "negative": 7,
+          "positive": 57
+        }
+      },
+      "mixed_AAA": {
+        "brier": {
+          "high": 6.857047500808552e-05,
+          "low": 1.7524737846781503e-05,
+          "mean": 4.316312266856902e-05,
+          "n": 64,
+          "negative": 21,
+          "positive": 43
+        },
+        "change_cost": {
+          "high": 0.08656428314376283,
+          "low": -0.014990265529537722,
+          "mean": 0.03617674947203087,
+          "n": 64,
+          "negative": 29,
+          "positive": 33
+        },
+        "change_positive": {
+          "high": 0.0022949020328370774,
+          "low": 0.0003131157337201046,
+          "mean": 0.0012508053441089373,
+          "n": 64,
+          "negative": 30,
+          "positive": 32
+        },
+        "late": {
+          "high": 0.00011729883189874196,
+          "low": -4.668031623662999e-06,
+          "mean": 5.876027682947659e-05,
+          "n": 64,
+          "negative": 23,
+          "positive": 41
+        },
+        "return_cost": {
+          "high": 0.12604764671758253,
+          "low": 0.017700980168210634,
+          "mean": 0.06991761549399822,
+          "n": 64,
+          "negative": 20,
+          "positive": 44
+        },
+        "return_positive": {
+          "high": 0.0026755587288666083,
+          "low": 0.00036706633694007544,
+          "mean": 0.0014718423859293502,
+          "n": 64,
+          "negative": 34,
+          "positive": 30
+        }
+      },
+      "mixed_ABA": {
+        "brier": {
+          "high": 4.33657047760449e-05,
+          "low": -3.0542107417036244e-05,
+          "mean": 6.1685236525362355e-06,
+          "n": 64,
+          "negative": 32,
+          "positive": 32
+        },
+        "change_cost": {
+          "high": 0.027583576579946638,
+          "low": -0.14738554299280102,
+          "mean": -0.058028521026465274,
+          "n": 64,
+          "negative": 36,
+          "positive": 26
+        },
+        "change_positive": {
+          "high": 0.0016159271538080896,
+          "low": -0.00044444444340844045,
+          "mean": 0.0005348055089780795,
+          "n": 64,
+          "negative": 34,
+          "positive": 28
+        },
+        "late": {
+          "high": 0.0001313614345272807,
+          "low": -1.4491799796379531e-05,
+          "mean": 5.847606658255307e-05,
+          "n": 64,
+          "negative": 22,
+          "positive": 42
+        },
+        "return_cost": {
+          "high": 0.06016569103208833,
+          "low": -0.08830318441142652,
+          "mean": -0.013253298412689851,
+          "n": 64,
+          "negative": 34,
+          "positive": 30
+        },
+        "return_positive": {
+          "high": 0.004088318098777649,
+          "low": 0.0012260919635994297,
+          "mean": 0.0025937467606990715,
+          "n": 64,
+          "negative": 31,
+          "positive": 33
+        }
+      },
+      "noisy_AAA": {
+        "brier": {
+          "high": 8.847731617719432e-05,
+          "low": 2.291833095965649e-05,
+          "mean": 5.6368204706110786e-05,
+          "n": 64,
+          "negative": 21,
+          "positive": 42
+        },
+        "change_cost": {
+          "high": 0.12754421748634723,
+          "low": 0.021064376321243895,
+          "mean": 0.0735856308911298,
+          "n": 64,
+          "negative": 21,
+          "positive": 39
+        },
+        "change_positive": {
+          "high": 0.0006269556539053442,
+          "low": -0.0002231423662699941,
+          "mean": 0.00018644402495806732,
+          "n": 64,
+          "negative": 28,
+          "positive": 32
+        },
+        "late": {
+          "high": 9.716129617331087e-05,
+          "low": -8.993702619159031e-05,
+          "mean": 1.2337294049300168e-05,
+          "n": 64,
+          "negative": 20,
+          "positive": 43
+        },
+        "return_cost": {
+          "high": 0.16310610404308362,
+          "low": 0.06440753314722034,
+          "mean": 0.11339579622678553,
+          "n": 64,
+          "negative": 19,
+          "positive": 44
+        },
+        "return_positive": {
+          "high": 0.0011877832827408602,
+          "low": 0.00015648484745755517,
+          "mean": 0.000624284972511365,
+          "n": 64,
+          "negative": 29,
+          "positive": 34
+        }
+      },
+      "noisy_ABA": {
+        "brier": {
+          "high": -1.3932296886412293e-06,
+          "low": -8.416711847552392e-05,
+          "mean": -4.232329817172682e-05,
+          "n": 64,
+          "negative": 34,
+          "positive": 30
+        },
+        "change_cost": {
+          "high": -0.01362271967040457,
+          "low": -0.20975981980080077,
+          "mean": -0.11021735081475792,
+          "n": 64,
+          "negative": 36,
+          "positive": 28
+        },
+        "change_positive": {
+          "high": 0.0008686203790316505,
+          "low": -0.00010816479042189985,
+          "mean": 0.0003801600318102897,
+          "n": 64,
+          "negative": 30,
+          "positive": 34
+        },
+        "late": {
+          "high": 0.00011261661213312203,
+          "low": 9.355150641958844e-06,
+          "mean": 6.136697889517454e-05,
+          "n": 64,
+          "negative": 22,
+          "positive": 42
+        },
+        "return_cost": {
+          "high": 0.013833378951341018,
+          "low": -0.20409789036687137,
+          "mean": -0.09155611520423856,
+          "n": 64,
+          "negative": 34,
+          "positive": 30
+        },
+        "return_positive": {
+          "high": 0.0011448419442388383,
+          "low": 0.00030337476729755684,
+          "mean": 0.0007111215560360075,
+          "n": 64,
+          "negative": 25,
+          "positive": 39
+        }
+      },
+      "rare_AAA": {
+        "brier": {
+          "high": -1.0575252394284906e-05,
+          "low": -7.166926434520513e-05,
+          "mean": -3.7741312684105364e-05,
+          "n": 64,
+          "negative": 18,
+          "positive": 6
+        },
+        "change_cost": {
+          "high": 0.014772962143444876,
+          "low": -0.06984017545301333,
+          "mean": -0.025232985137062097,
+          "n": 64,
+          "negative": 14,
+          "positive": 7
+        },
+        "change_positive": {
+          "high": 0.0018886442650456257,
+          "low": -0.0002742138043988615,
+          "mean": 0.0006596156904121407,
+          "n": 64,
+          "negative": 11,
+          "positive": 10
+        },
+        "late": {
+          "high": -6.330346495982013e-06,
+          "low": -4.961234198503184e-05,
+          "mean": -2.4461038030823792e-05,
+          "n": 64,
+          "negative": 18,
+          "positive": 6
+        },
+        "return_cost": {
+          "high": -0.016893296516371788,
+          "low": -0.09089497314955547,
+          "mean": -0.04921407735046106,
+          "n": 64,
+          "negative": 19,
+          "positive": 5
+        },
+        "return_positive": {
+          "high": 0.00030557930159101035,
+          "low": -0.00029813602214641665,
+          "mean": -1.873071679271937e-05,
+          "n": 64,
+          "negative": 16,
+          "positive": 8
+        }
+      },
+      "rare_ABA": {
+        "brier": {
+          "high": -0.0007155469617704642,
+          "low": -0.001072502749190729,
+          "mean": -0.0008845498061004918,
+          "n": 64,
+          "negative": 63,
+          "positive": 1
+        },
+        "change_cost": {
+          "high": -1.5711046881334672,
+          "low": -2.629286224511747,
+          "mean": -2.0711525810246063,
+          "n": 64,
+          "negative": 59,
+          "positive": 2
+        },
+        "change_positive": {
+          "high": -0.006213361240649546,
+          "low": -0.01143527511232774,
+          "mean": -0.008784604462497632,
+          "n": 64,
+          "negative": 54,
+          "positive": 7
+        },
+        "late": {
+          "high": -0.0001643389579194299,
+          "low": -0.0003138702702469031,
+          "mean": -0.00023839607549424956,
+          "n": 64,
+          "negative": 55,
+          "positive": 9
+        },
+        "return_cost": {
+          "high": -0.7708447780050236,
+          "low": -1.416267895504718,
+          "mean": -1.0730886881115893,
+          "n": 64,
+          "negative": 57,
+          "positive": 7
+        },
+        "return_positive": {
+          "high": -0.008735971808685917,
+          "low": -0.01478330570882939,
+          "mean": -0.011601212966088664,
+          "n": 64,
+          "negative": 59,
+          "positive": 5
+        }
+      }
+    },
+    "short": {
+      "balanced_ABA": {
+        "brier": {
+          "high": -0.0007695015372592704,
+          "low": -0.0009600516255971559,
+          "mean": -0.0008662388766565553,
+          "n": 64,
+          "negative": 63,
+          "positive": 1
+        },
+        "change_cost": {
+          "high": -1.6468569254681042,
+          "low": -2.260265414605563,
+          "mean": -1.9494204982111154,
+          "n": 64,
+          "negative": 59,
+          "positive": 4
+        },
+        "change_positive": {
+          "high": -0.004036621465010116,
+          "low": -0.007243466738558602,
+          "mean": -0.005609900237626613,
+          "n": 64,
+          "negative": 56,
+          "positive": 7
+        },
+        "late": {
+          "high": -0.00015719111787064363,
+          "low": -0.000223158709682642,
+          "mean": -0.00018997447898134887,
+          "n": 64,
+          "negative": 63,
+          "positive": 1
+        },
+        "return_cost": {
+          "high": -0.9601399921952083,
+          "low": -1.3876813840710607,
+          "mean": -1.1675192765922622,
+          "n": 64,
+          "negative": 60,
+          "positive": 4
+        },
+        "return_positive": {
+          "high": -0.004782640563650032,
+          "low": -0.0075784826393001424,
+          "mean": -0.0061550510154340906,
+          "n": 64,
+          "negative": 55,
+          "positive": 9
+        }
+      },
+      "clear_AAA": {
+        "brier": {
+          "high": -4.32367271830141e-05,
+          "low": -0.0001698367972453054,
+          "mean": -9.911574470403004e-05,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "change_cost": {
+          "high": -0.04293189007139851,
+          "low": -0.1523693403894448,
+          "mean": -0.09198970577205468,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "change_positive": {
+          "high": -0.00013632250766164208,
+          "low": -0.0007092501645211226,
+          "mean": -0.0003923211430061406,
+          "n": 64,
+          "negative": 13,
+          "positive": 2
+        },
+        "late": {
+          "high": -1.6889551026354676e-05,
+          "low": -6.819046487059918e-05,
+          "mean": -3.995556169712633e-05,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "return_cost": {
+          "high": -0.026921587850039196,
+          "low": -0.09801465914308896,
+          "mean": -0.05914811001768602,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "return_positive": {
+          "high": -8.852800552935013e-05,
+          "low": -0.00042841307966486937,
+          "mean": -0.00024209998201289197,
+          "n": 64,
+          "negative": 14,
+          "positive": 1
+        }
+      },
+      "clear_ABA": {
+        "brier": {
+          "high": -0.0005729143218771191,
+          "low": -0.000818154068226298,
+          "mean": -0.0006912056838409346,
+          "n": 64,
+          "negative": 64,
+          "positive": 0
+        },
+        "change_cost": {
+          "high": -1.2023489664501559,
+          "low": -1.815534660918095,
+          "mean": -1.490335498249082,
+          "n": 64,
+          "negative": 62,
+          "positive": 2
+        },
+        "change_positive": {
+          "high": -0.00022882414533140888,
+          "low": -0.000900676438877141,
+          "mean": -0.0005449112471131948,
+          "n": 64,
+          "negative": 45,
+          "positive": 19
+        },
+        "late": {
+          "high": -8.859783090239395e-05,
+          "low": -0.000153392311422688,
+          "mean": -0.00011910113529564814,
+          "n": 64,
+          "negative": 62,
+          "positive": 2
+        },
+        "return_cost": {
+          "high": -0.678888197353731,
+          "low": -1.1881818968260993,
+          "mean": -0.9162688494042504,
+          "n": 64,
+          "negative": 57,
+          "positive": 7
+        },
+        "return_positive": {
+          "high": -0.0003138706340308524,
+          "low": -0.0009140065184445429,
+          "mean": -0.0006069253792784486,
+          "n": 64,
+          "negative": 50,
+          "positive": 14
+        }
+      },
+      "minus_fast": {
+        "noisy_AAA_brier": {
+          "high": -0.0001411526637245113,
+          "low": -0.00022495877485276145,
+          "mean": -0.0001827277965897572,
+          "n": 64,
+          "negative": 54,
+          "positive": 10
+        },
+        "noisy_AAA_late": {
+          "high": -6.940145546810593e-05,
+          "low": -0.00028044050292371685,
+          "mean": -0.00017729145828782023,
+          "n": 64,
+          "negative": 46,
+          "positive": 18
+        },
+        "rare_ABA_change_positive": {
+          "high": 0.00647288879054653,
+          "low": 0.002183600177237701,
+          "mean": 0.004480717712331878,
+          "n": 64,
+          "negative": 9,
+          "positive": 51
+        },
+        "rare_ABA_return_positive": {
+          "high": 0.008691252557550586,
+          "low": 0.003671033940276596,
+          "mean": 0.006400358241793051,
+          "n": 64,
+          "negative": 7,
+          "positive": 57
+        }
+      },
+      "mixed_AAA": {
+        "brier": {
+          "high": 0.00021359892205629515,
+          "low": 0.00013096711513446005,
+          "mean": 0.00017209922613078488,
+          "n": 64,
+          "negative": 8,
+          "positive": 56
+        },
+        "change_cost": {
+          "high": 0.1867433437850575,
+          "low": 0.058500418402833,
+          "mean": 0.12248300144227509,
+          "n": 64,
+          "negative": 23,
+          "positive": 41
+        },
+        "change_positive": {
+          "high": 0.0022755335116258282,
+          "low": 0.0003454058546360023,
+          "mean": 0.0012374228376234092,
+          "n": 64,
+          "negative": 30,
+          "positive": 33
+        },
+        "late": {
+          "high": 0.0003533893542280133,
+          "low": 0.00010954756476331676,
+          "mean": 0.0002373730849266312,
+          "n": 64,
+          "negative": 13,
+          "positive": 51
+        },
+        "return_cost": {
+          "high": 0.28593889762814995,
+          "low": 0.13196598248268282,
+          "mean": 0.20620958489707952,
+          "n": 64,
+          "negative": 16,
+          "positive": 48
+        },
+        "return_positive": {
+          "high": 0.002071397086121931,
+          "low": 0.00018197403195569759,
+          "mean": 0.0010398334189471656,
+          "n": 64,
+          "negative": 36,
+          "positive": 28
+        }
+      },
+      "mixed_ABA": {
+        "brier": {
+          "high": 0.00012698034348403712,
+          "low": 4.1207650347301145e-05,
+          "mean": 8.405403159125312e-05,
+          "n": 64,
+          "negative": 21,
+          "positive": 43
+        },
+        "change_cost": {
+          "high": 0.07067699404954755,
+          "low": -0.11653537333754234,
+          "mean": -0.020368306818236315,
+          "n": 64,
+          "negative": 33,
+          "positive": 31
+        },
+        "change_positive": {
+          "high": 0.0014322040860876364,
+          "low": -0.00020388294648874812,
+          "mean": 0.0005882101394272168,
+          "n": 64,
+          "negative": 41,
+          "positive": 23
+        },
+        "late": {
+          "high": 0.00029942854199175857,
+          "low": 5.6389367673042984e-05,
+          "mean": 0.00018439447964561538,
+          "n": 64,
+          "negative": 14,
+          "positive": 50
+        },
+        "return_cost": {
+          "high": 0.10296091241176612,
+          "low": -0.046707493636928554,
+          "mean": 0.027502764000516322,
+          "n": 64,
+          "negative": 31,
+          "positive": 33
+        },
+        "return_positive": {
+          "high": 0.0018990499772461554,
+          "low": 9.258378887978762e-05,
+          "mean": 0.0009642690376214669,
+          "n": 64,
+          "negative": 32,
+          "positive": 32
+        }
+      },
+      "noisy_AAA": {
+        "brier": {
+          "high": 0.00028063452643261607,
+          "low": 0.00017482817643565523,
+          "mean": 0.00022760955381213345,
+          "n": 64,
+          "negative": 7,
+          "positive": 57
+        },
+        "change_cost": {
+          "high": 0.2812334392328502,
+          "low": 0.12152057917387574,
+          "mean": 0.20274297192799606,
+          "n": 64,
+          "negative": 13,
+          "positive": 51
+        },
+        "change_positive": {
+          "high": 0.0015157223909651643,
+          "low": 0.0003561391109315503,
+          "mean": 0.000920244153121363,
+          "n": 64,
+          "negative": 19,
+          "positive": 45
+        },
+        "late": {
+          "high": 0.00045036385802303507,
+          "low": 0.00017214623390785936,
+          "mean": 0.0003124513679334817,
+          "n": 64,
+          "negative": 18,
+          "positive": 46
+        },
+        "return_cost": {
+          "high": 0.36638204301044336,
+          "low": 0.17349873888407627,
+          "mean": 0.2671702471212416,
+          "n": 64,
+          "negative": 15,
+          "positive": 49
+        },
+        "return_positive": {
+          "high": 0.002131058627197113,
+          "low": 0.0007265092802279879,
+          "mean": 0.0013609123147248167,
+          "n": 64,
+          "negative": 20,
+          "positive": 44
+        }
+      },
+      "noisy_ABA": {
+        "brier": {
+          "high": 0.00018832018480644073,
+          "low": 7.227848850338653e-05,
+          "mean": 0.0001314077954898136,
+          "n": 64,
+          "negative": 13,
+          "positive": 51
+        },
+        "change_cost": {
+          "high": 0.13578556404239728,
+          "low": -0.0737617719884796,
+          "mean": 0.0315714844078534,
+          "n": 64,
+          "negative": 27,
+          "positive": 37
+        },
+        "change_positive": {
+          "high": 0.0022207615795960525,
+          "low": 0.0005428796111686602,
+          "mean": 0.0013306712346052695,
+          "n": 64,
+          "negative": 20,
+          "positive": 44
+        },
+        "late": {
+          "high": 0.0005028417010006376,
+          "low": 0.0002509870921379462,
+          "mean": 0.0003776819163055455,
+          "n": 64,
+          "negative": 11,
+          "positive": 53
+        },
+        "return_cost": {
+          "high": 0.12681435306663685,
+          "low": -0.12522253005830836,
+          "mean": 0.0023480234278829837,
+          "n": 64,
+          "negative": 33,
+          "positive": 31
+        },
+        "return_positive": {
+          "high": 0.0018871664103182885,
+          "low": 0.0007614609994375792,
+          "mean": 0.0013083229233341281,
+          "n": 64,
+          "negative": 19,
+          "positive": 45
+        }
+      },
+      "rare_AAA": {
+        "brier": {
+          "high": -7.587169895201381e-06,
+          "low": -8.441741829637427e-05,
+          "mean": -4.131433597774391e-05,
+          "n": 64,
+          "negative": 15,
+          "positive": 8
+        },
+        "change_cost": {
+          "high": 0.019418800240774168,
+          "low": -0.07130308141486824,
+          "mean": -0.023300936050200144,
+          "n": 64,
+          "negative": 13,
+          "positive": 7
+        },
+        "change_positive": {
+          "high": 0.0018052461395399802,
+          "low": -2.920899632875931e-05,
+          "mean": 0.0007678847577726471,
+          "n": 64,
+          "negative": 10,
+          "positive": 10
+        },
+        "late": {
+          "high": -4.259936494158382e-06,
+          "low": -5.0003723732346624e-05,
+          "mean": -2.203727980044533e-05,
+          "n": 64,
+          "negative": 17,
+          "positive": 6
+        },
+        "return_cost": {
+          "high": -0.018309422438567553,
+          "low": -0.08916131752767428,
+          "mean": -0.049682402755804767,
+          "n": 64,
+          "negative": 19,
+          "positive": 4
+        },
+        "return_positive": {
+          "high": 9.936571366253907e-05,
+          "low": -0.00023724522270262985,
+          "mean": -7.188856497987017e-05,
+          "n": 64,
+          "negative": 13,
+          "positive": 9
+        }
+      },
+      "rare_ABA": {
+        "brier": {
+          "high": -0.0005687444789609376,
+          "low": -0.0008908283263408447,
+          "mean": -0.00072123818962939,
+          "n": 64,
+          "negative": 62,
+          "positive": 1
+        },
+        "change_cost": {
+          "high": -1.322617478058057,
+          "low": -2.3362537785109914,
+          "mean": -1.7945726472793868,
+          "n": 64,
+          "negative": 58,
+          "positive": 1
+        },
+        "change_positive": {
+          "high": -0.004718217544472371,
+          "low": -0.008202496869138228,
+          "mean": -0.006426233105948477,
+          "n": 64,
+          "negative": 55,
+          "positive": 4
+        },
+        "late": {
+          "high": -0.00013480947570496948,
+          "low": -0.00024173580707738005,
+          "mean": -0.00018716571042338748,
+          "n": 64,
+          "negative": 57,
+          "positive": 6
+        },
+        "return_cost": {
+          "high": -0.5097639784555874,
+          "low": -1.1036188777684413,
+          "mean": -0.7682283074707359,
+          "n": 64,
+          "negative": 61,
+          "positive": 2
+        },
+        "return_positive": {
+          "high": -0.005745546281708179,
+          "low": -0.009476221379569374,
+          "mean": -0.0074922491009437545,
+          "n": 64,
+          "negative": 61,
+          "positive": 2
+        }
+      }
+    },
+    "three": {
+      "balanced_ABA": {
+        "brier": {
+          "high": -0.0010299116810130074,
+          "low": -0.0013507621641886721,
+          "mean": -0.0011893455465456935,
+          "n": 64,
+          "negative": 60,
+          "positive": 3
+        },
+        "change_cost": {
+          "high": -2.2893629526410324,
+          "low": -3.269678683250125,
+          "mean": -2.7726803603213983,
+          "n": 64,
+          "negative": 58,
+          "positive": 2
+        },
+        "change_positive": {
+          "high": -0.006576471580890993,
+          "low": -0.01173564575780571,
+          "mean": -0.00905461975449166,
+          "n": 64,
+          "negative": 52,
+          "positive": 8
+        },
+        "late": {
+          "high": -0.00020957678999265354,
+          "low": -0.0003123387984737458,
+          "mean": -0.00026027531595948007,
+          "n": 64,
+          "negative": 60,
+          "positive": 3
+        },
+        "return_cost": {
+          "high": -1.2842696841648067,
+          "low": -1.9254789980358011,
+          "mean": -1.6011514964542601,
+          "n": 64,
+          "negative": 57,
+          "positive": 6
+        },
+        "return_positive": {
+          "high": -0.007514508798641603,
+          "low": -0.01326417791873287,
+          "mean": -0.010253329980937137,
+          "n": 64,
+          "negative": 53,
+          "positive": 10
+        }
+      },
+      "clear_AAA": {
+        "brier": {
+          "high": -2.2552278840520054e-05,
+          "low": -0.00011663609090346576,
+          "mean": -6.445067948782421e-05,
+          "n": 64,
+          "negative": 13,
+          "positive": 2
+        },
+        "change_cost": {
+          "high": -0.02223803831191696,
+          "low": -0.10134402606485282,
+          "mean": -0.05675693641887242,
+          "n": 64,
+          "negative": 14,
+          "positive": 1
+        },
+        "change_positive": {
+          "high": -5.2652802846246735e-05,
+          "low": -0.0003807925703137037,
+          "mean": -0.00018889182101437883,
+          "n": 64,
+          "negative": 14,
+          "positive": 1
+        },
+        "late": {
+          "high": -9.556855069615195e-06,
+          "low": -4.66976020347418e-05,
+          "mean": -2.562341373814366e-05,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "return_cost": {
+          "high": -0.01494259413618547,
+          "low": -0.06367897050133146,
+          "mean": -0.03651213370177325,
+          "n": 64,
+          "negative": 15,
+          "positive": 0
+        },
+        "return_positive": {
+          "high": -3.59974570748455e-05,
+          "low": -0.00020903218006266782,
+          "mean": -0.00011109758651896154,
+          "n": 64,
+          "negative": 13,
+          "positive": 2
+        }
+      },
+      "clear_ABA": {
+        "brier": {
+          "high": -0.0004106242649125023,
+          "low": -0.0006363288625996215,
+          "mean": -0.0005197026552145577,
+          "n": 64,
+          "negative": 57,
+          "positive": 6
+        },
+        "change_cost": {
+          "high": -0.7427058831627453,
+          "low": -1.2753330227486446,
+          "mean": -0.9966352590369969,
+          "n": 64,
+          "negative": 54,
+          "positive": 8
+        },
+        "change_positive": {
+          "high": 0.00012201267586720856,
+          "low": -0.0004907970486906289,
+          "mean": -0.00016884264393375912,
+          "n": 64,
+          "negative": 38,
+          "positive": 24
+        },
+        "late": {
+          "high": -6.0326300970307485e-05,
+          "low": -0.00011027702124367312,
+          "mean": -8.381284347462905e-05,
+          "n": 64,
+          "negative": 57,
+          "positive": 6
+        },
+        "return_cost": {
+          "high": -0.5757554785874022,
+          "low": -1.0976356291427183,
+          "mean": -0.8279027390232931,
+          "n": 64,
+          "negative": 49,
+          "positive": 14
+        },
+        "return_positive": {
+          "high": -0.00014121350798607175,
+          "low": -0.0005852663740780565,
+          "mean": -0.0003591120382960615,
+          "n": 64,
+          "negative": 49,
+          "positive": 14
+        }
+      },
+      "minus_fast": {
+        "noisy_AAA_brier": {
+          "high": -0.0002929718631579103,
+          "low": -0.0004195622878269147,
+          "mean": -0.0003554231566891713,
+          "n": 64,
+          "negative": 61,
+          "positive": 3
+        },
+        "noisy_AAA_late": {
+          "high": -0.0003362871777323552,
+          "low": -0.0006219853222683051,
+          "mean": -0.0004777169151652318,
+          "n": 64,
+          "negative": 56,
+          "positive": 8
+        },
+        "rare_ABA_change_positive": {
+          "high": 0.0031074211232782843,
+          "low": 0.0008916455503211185,
+          "mean": 0.0020580805524169988,
+          "n": 64,
+          "negative": 7,
+          "positive": 55
+        },
+        "rare_ABA_return_positive": {
+          "high": 0.0036451586582225736,
+          "low": -0.001204875615610412,
+          "mean": 0.001700708474252489,
+          "n": 64,
+          "negative": 9,
+          "positive": 55
+        }
+      },
+      "mixed_AAA": {
+        "brier": {
+          "high": 7.549959201488487e-05,
+          "low": 2.2103322895253455e-05,
+          "mean": 4.8697166735708246e-05,
+          "n": 64,
+          "negative": 22,
+          "positive": 42
+        },
+        "change_cost": {
+          "high": 0.09382206345819194,
+          "low": -0.009029230742820776,
+          "mean": 0.042272007665460576,
+          "n": 64,
+          "negative": 31,
+          "positive": 31
+        },
+        "change_positive": {
+          "high": 0.002726405076379228,
+          "low": 0.0003340800326903596,
+          "mean": 0.0014501634551755752,
+          "n": 64,
+          "negative": 31,
+          "positive": 31
+        },
+        "late": {
+          "high": 0.00011870352837808433,
+          "low": -2.523197253025128e-06,
+          "mean": 6.033999759510675e-05,
+          "n": 64,
+          "negative": 27,
+          "positive": 37
+        },
+        "return_cost": {
+          "high": 0.1129032546631817,
+          "low": 0.008077771896314112,
+          "mean": 0.059460737334505076,
+          "n": 64,
+          "negative": 22,
+          "positive": 42
+        },
+        "return_positive": {
+          "high": 0.0024763365077162666,
+          "low": 0.00021263838486983432,
+          "mean": 0.001290861096661997,
+          "n": 64,
+          "negative": 34,
+          "positive": 30
+        }
+      },
+      "mixed_ABA": {
+        "brier": {
+          "high": 4.6060903684436624e-05,
+          "low": -2.7169750256167173e-05,
+          "mean": 9.623602000384925e-06,
+          "n": 64,
+          "negative": 34,
+          "positive": 30
+        },
+        "change_cost": {
+          "high": 0.02646459190927595,
+          "low": -0.14021638250379959,
+          "mean": -0.05510328481848248,
+          "n": 64,
+          "negative": 37,
+          "positive": 24
+        },
+        "change_positive": {
+          "high": 0.0018611071695917084,
+          "low": -0.0004677990130340428,
+          "mean": 0.0006411563331669961,
+          "n": 64,
+          "negative": 36,
+          "positive": 25
+        },
+        "late": {
+          "high": 0.0001306403517613328,
+          "low": -1.8377551721032427e-05,
+          "mean": 5.5401022699785255e-05,
+          "n": 64,
+          "negative": 23,
+          "positive": 41
+        },
+        "return_cost": {
+          "high": 0.050538595237863436,
+          "low": -0.09371499993770913,
+          "mean": -0.02093102766254673,
+          "n": 64,
+          "negative": 35,
+          "positive": 29
+        },
+        "return_positive": {
+          "high": 0.003953434623700806,
+          "low": 0.0010827059687392776,
+          "mean": 0.002445933028314469,
+          "n": 64,
+          "negative": 31,
+          "positive": 33
+        }
+      },
+      "noisy_AAA": {
+        "brier": {
+          "high": 8.675678955920535e-05,
+          "low": 2.2042749341828967e-05,
+          "mean": 5.491419371271935e-05,
+          "n": 64,
+          "negative": 21,
+          "positive": 42
+        },
+        "change_cost": {
+          "high": 0.12500872435628163,
+          "low": 0.018838338369841327,
+          "mean": 0.07125603113042134,
+          "n": 64,
+          "negative": 22,
+          "positive": 38
+        },
+        "change_positive": {
+          "high": 0.0005969697173933988,
+          "low": -0.00025522887187381363,
+          "mean": 0.00015886033014819332,
+          "n": 64,
+          "negative": 29,
+          "positive": 31
+        },
+        "late": {
+          "high": 9.683351628593805e-05,
+          "low": -9.047550705754133e-05,
+          "mean": 1.2025911056070138e-05,
+          "n": 64,
+          "negative": 20,
+          "positive": 43
+        },
+        "return_cost": {
+          "high": 0.16458125775501928,
+          "low": 0.06641077359280981,
+          "mean": 0.11503267665316352,
+          "n": 64,
+          "negative": 19,
+          "positive": 44
+        },
+        "return_positive": {
+          "high": 0.0011921198088454702,
+          "low": 0.00015918037479294443,
+          "mean": 0.0006268685955360077,
+          "n": 64,
+          "negative": 30,
+          "positive": 33
+        }
+      },
+      "noisy_ABA": {
+        "brier": {
+          "high": -1.4738735400914894e-06,
+          "low": -8.445472931086295e-05,
+          "mean": -4.256563824192442e-05,
+          "n": 64,
+          "negative": 34,
+          "positive": 30
+        },
+        "change_cost": {
+          "high": -0.015645063281677855,
+          "low": -0.20985257627952633,
+          "mean": -0.11048616088744478,
+          "n": 64,
+          "negative": 36,
+          "positive": 28
+        },
+        "change_positive": {
+          "high": 0.0008487376709173646,
+          "low": -0.0001243264104448887,
+          "mean": 0.00036153083935272414,
+          "n": 64,
+          "negative": 30,
+          "positive": 34
+        },
+        "late": {
+          "high": 0.00011317831153632711,
+          "low": 9.618393411020012e-06,
+          "mean": 6.184494415125796e-05,
+          "n": 64,
+          "negative": 22,
+          "positive": 42
+        },
+        "return_cost": {
+          "high": 0.016150573384776285,
+          "low": -0.20421238753751436,
+          "mean": -0.09017159591238877,
+          "n": 64,
+          "negative": 33,
+          "positive": 31
+        },
+        "return_positive": {
+          "high": 0.0011770440693646112,
+          "low": 0.0003326368936984235,
+          "mean": 0.0007394240215625376,
+          "n": 64,
+          "negative": 24,
+          "positive": 40
+        }
+      },
+      "rare_AAA": {
+        "brier": {
+          "high": -1.0156485142660791e-05,
+          "low": -7.097513420738355e-05,
+          "mean": -3.717164031835731e-05,
+          "n": 64,
+          "negative": 18,
+          "positive": 6
+        },
+        "change_cost": {
+          "high": 0.015412329471903291,
+          "low": -0.06866526595416167,
+          "mean": -0.02459312436732944,
+          "n": 64,
+          "negative": 14,
+          "positive": 7
+        },
+        "change_positive": {
+          "high": 0.001896263377306687,
+          "low": -0.00024177922560556487,
+          "mean": 0.0006797359109016495,
+          "n": 64,
+          "negative": 11,
+          "positive": 10
+        },
+        "late": {
+          "high": -6.0438886340705535e-06,
+          "low": -4.935423632804614e-05,
+          "mean": -2.4120789715587323e-05,
+          "n": 64,
+          "negative": 18,
+          "positive": 6
+        },
+        "return_cost": {
+          "high": -0.016433873979274212,
+          "low": -0.09032448048704575,
+          "mean": -0.048931027865307716,
+          "n": 64,
+          "negative": 19,
+          "positive": 5
+        },
+        "return_positive": {
+          "high": 0.0003102108433289287,
+          "low": -0.00028466805691053094,
+          "mean": -1.0160008746278168e-05,
+          "n": 64,
+          "negative": 16,
+          "positive": 8
+        }
+      },
+      "rare_ABA": {
+        "brier": {
+          "high": -0.0007307051612666602,
+          "low": -0.0010920846549787105,
+          "mean": -0.0009012880490939673,
+          "n": 64,
+          "negative": 63,
+          "positive": 1
+        },
+        "change_cost": {
+          "high": -1.615430026655568,
+          "low": -2.6691822290757843,
+          "mean": -2.1149083744634947,
+          "n": 64,
+          "negative": 59,
+          "positive": 2
+        },
+        "change_positive": {
+          "high": -0.0062184443018710265,
+          "low": -0.011566201875297815,
+          "mean": -0.008848870265863357,
+          "n": 64,
+          "negative": 53,
+          "positive": 8
+        },
+        "late": {
+          "high": -0.0001699809161373013,
+          "low": -0.00032296705747099683,
+          "mean": -0.000245995779400635,
+          "n": 64,
+          "negative": 55,
+          "positive": 9
+        },
+        "return_cost": {
+          "high": -0.7852427026011017,
+          "low": -1.43278420116973,
+          "mean": -1.0905494852305866,
+          "n": 64,
+          "negative": 57,
+          "positive": 7
+        },
+        "return_positive": {
+          "high": -0.009277390552471666,
+          "low": -0.015405292010778157,
+          "mean": -0.012191898868484315,
+          "n": 64,
+          "negative": 59,
+          "positive": 5
+        }
+      }
+    }
+  }
+}
