@@ -1,0 +1,83 @@
+{
+  "name": "ANT-N6.3-pilot",
+  "domain": "ant-n6-v1",
+  "stage": "pilot",
+  "seeds": [
+    89000,
+    89023
+  ],
+  "confirm": [
+    90000,
+    90255
+  ],
+  "side": 4,
+  "train": 16,
+  "calibration": 6,
+  "post": 32,
+  "block": 128,
+  "windows": [
+    64,
+    128,
+    256
+  ],
+  "supports": [
+    4,
+    16
+  ],
+  "thresholds": [
+    0,
+    0.01
+  ],
+  "switch": [
+    256,
+    639
+  ],
+  "duration": [
+    1152,
+    1663
+  ],
+  "stationary_margin": 0.005,
+  "rare_margin": 0.02,
+  "primary_window": 1024,
+  "recovery_margin": 0.01,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 630831,
+  "policy": {
+    "capacity": 128,
+    "reserve": 16,
+    "review": 8,
+    "recent": 96,
+    "validation": 32,
+    "expire": 3072,
+    "promote_after": 64,
+    "quality": 0.028,
+    "wake": 0.015,
+    "prune_after": 48,
+    "drop_margin": 0.005
+  },
+  "a2_source": "5c4a3fc76531e7b175e62d46604a2e1ce1feb7f62c22d6832df3a280b6f14644",
+  "sensor_source": "0a12c47b7536861c225b3da1187330500662f581dd39db6362c4b88b9c205669",
+  "repair_source": "576a7be013c05c7fd92e949bcc2061f0cd8c22cd2ad4481bdbde6104c3e4919b",
+  "selection": {
+    "key": "gate_64_4_0",
+    "parameters": [
+      64,
+      4,
+      0
+    ],
+    "stationary": -0.005138112026850126,
+    "objective": 41.48828750435371,
+    "rate": 0.032407407407407406
+  },
+  "pilot_digest": "ce1da4a45a7ebe43c4d07a382a3d828653ce317a9d7fa7303d077d247a90fbf1",
+  "network": [
+    91000,
+    91015
+  ],
+  "n6_source": "6204c1b8eaa5dc983095bda47713dc5c923b9d07ac7ebffebfc2899e439b9f40",
+  "retention": 0.9375,
+  "noise_margin": 0.00025,
+  "recall_margin": 0.04,
+  "shams": 8,
+  "byte_limit": 8192
+}
