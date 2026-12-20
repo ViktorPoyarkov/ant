@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 922" width="1320" height="922" role="img" aria-labelledby="title caption">
+<title id="title">ANT N6.4 · выигрыш от трёх уровней сигнала</title>
+<desc id="caption">Показаны средние и парные интервалы. Положительный знак означает снижение ошибки по сравнению с контролем.</desc>
+<rect width="1320" height="922" fill="#f8fafc"/>
+<g font-family="Arial, DejaVu Sans, sans-serif">
+<text x="40" y="43" font-size="16" fill="#425f72" font-weight="700" text-anchor="start">ANT   /   N6.4     •     РЕДКИЕ СОБЫТИЯ И ШУМ</text>
+<text x="40" y="90" font-size="34" fill="#142d43" font-weight="700" text-anchor="start">Как меняется ошибка, когда слышно число голосов</text>
+<text x="40" y="128" font-size="20" fill="#142d43" font-weight="400" text-anchor="start">Справа от нуля три уровня точнее. Точка — среднее снижение Brier, отрезок — парный 95%-й интервал.</text>
+<text x="40" y="182" font-size="23" fill="#142d43" font-weight="700" text-anchor="start">Один отправитель учится   /   256 сетей</text>
+<text x="923" y="182" font-size="18" fill="#425f72" font-weight="700" text-anchor="start">Среднее и границы интервала</text>
+<text x="433.25" y="219" font-size="16" fill="#425f72" font-weight="400" text-anchor="middle">0</text>
+<line x1="433.25" y1="230" x2="433.25" y2="518" stroke="#7e96a6" stroke-width="2"/>
+<text x="511.75" y="219" font-size="16" fill="#425f72" font-weight="400" text-anchor="middle">0,005</text>
+<line x1="511.75" y1="230" x2="511.75" y2="518" stroke="#dde6ed" stroke-width="1"/>
+<text x="590.25" y="219" font-size="16" fill="#425f72" font-weight="400" text-anchor="middle">0,010</text>
+<line x1="590.25" y1="230" x2="590.25" y2="518" stroke="#dde6ed" stroke-width="1"/>
+<text x="668.75" y="219" font-size="16" fill="#425f72" font-weight="400" text-anchor="middle">0,015</text>
+<line x1="668.75" y1="230" x2="668.75" y2="518" stroke="#dde6ed" stroke-width="1"/>
+<text x="747.25" y="219" font-size="16" fill="#425f72" font-weight="400" text-anchor="middle">0,020</text>
+<line x1="747.25" y1="230" x2="747.25" y2="518" stroke="#dde6ed" stroke-width="1"/>
+<text x="825.75" y="219" font-size="16" fill="#425f72" font-weight="400" text-anchor="middle">0,025</text>
+<line x1="825.75" y1="230" x2="825.75" y2="518" stroke="#dde6ed" stroke-width="1"/>
+<line x1="560.85" y1="254" x2="575.59" y2="254" stroke="#007669" stroke-width="4"/>
+<line x1="560.85" y1="248" x2="560.85" y2="260" stroke="#007669" stroke-width="2"/>
+<line x1="575.59" y1="248" x2="575.59" y2="260" stroke="#007669" stroke-width="2"/>
+<circle cx="568.17" cy="254" r="7" fill="#007669" stroke="white" stroke-width="2"/>
+<text x="40" y="261" font-size="19" fill="#142d43" font-weight="400" text-anchor="start">Со сменой · общая ошибка</text>
+<text x="923" y="261" font-size="19" fill="#007669" font-weight="700" text-anchor="start">0,00859  [0,00813, 0,00907]</text>
+<line x1="669.17" y1="302" x2="781.79" y2="302" stroke="#007669" stroke-width="4"/>
+<line x1="669.17" y1="296" x2="669.17" y2="308" stroke="#007669" stroke-width="2"/>
+<line x1="781.79" y1="296" x2="781.79" y2="308" stroke="#007669" stroke-width="2"/>
+<circle cx="724.01" cy="302" r="7" fill="#007669" stroke="white" stroke-width="2"/>
+<text x="40" y="309" font-size="19" fill="#142d43" font-weight="400" text-anchor="start">Со сменой · AC после смены</text>
+<text x="923" y="309" font-size="19" fill="#007669" font-weight="700" text-anchor="start">0,01852  [0,01503, 0,02220]</text>
+<line x1="732.34" y1="350" x2="861.36" y2="350" stroke="#007669" stroke-width="4"/>
+<line x1="732.34" y1="344" x2="732.34" y2="356" stroke="#007669" stroke-width="2"/>
+<line x1="861.36" y1="344" x2="861.36" y2="356" stroke="#007669" stroke-width="2"/>
+<circle cx="794.94" cy="350" r="7" fill="#007669" stroke="white" stroke-width="2"/>
+<text x="40" y="357" font-size="19" fill="#142d43" font-weight="400" text-anchor="start">Со сменой · AC после возврата</text>
+<text x="923" y="357" font-size="19" fill="#007669" font-weight="700" text-anchor="start">0,02304  [0,01905, 0,02727]</text>
+<line x1="564.75" y1="398" x2="579.58" y2="398" stroke="#007669" stroke-width="4"/>
+<line x1="564.75" y1="392" x2="564.75" y2="404" stroke="#007669" stroke-width="2"/>
+<line x1="579.58" y1="392" x2="579.58" y2="404" stroke="#007669" stroke-width="2"/>
+<circle cx="572.08" cy="398" r="7" fill="#007669" stroke="white" stroke-width="2"/>
+<text x="40" y="405" font-size="19" fill="#142d43" font-weight="400" text-anchor="start">Со сменой · перемешивание</text>
+<text x="923" y="405" font-size="19" fill="#007669" font-weight="700" text-anchor="start">0,00884  [0,00838, 0,00932]</text>
+<line x1="566.76" y1="446" x2="582.1" y2="446" stroke="#007669" stroke-width="4"/>
+<line x1="566.76" y1="440" x2="566.76" y2="452" stroke="#007669" stroke-width="2"/>
+<line x1="582.1" y1="440" x2="582.1" y2="452" stroke="#007669" stroke-width="2"/>
+<circle cx="574.34" cy="446" r="7" fill="#007669" stroke="white" stroke-width="2"/>
+<text x="40" y="453" font-size="19" fill="#142d43" font-weight="400" text-anchor="start">Без смены · общая ошибка</text>
+<text x="923" y="453" font-size="19" fill="#007669" font-weight="700" text-anchor="start">0,00899  [0,00850, 0,00948]</text>
+<line x1="570.66" y1="494" x2="586.08" y2="494" stroke="#007669" stroke-width="4"/>
+<line x1="570.66" y1="488" x2="570.66" y2="500" stroke="#007669" stroke-width="2"/>
+<line x1="586.08" y1="488" x2="586.08" y2="500" stroke="#007669" stroke-width="2"/>
+<circle cx="578.28" cy="494" r="7" fill="#007669" stroke="white" stroke-width="2"/>
+<text x="40" y="501" font-size="19" fill="#142d43" font-weight="400" text-anchor="start">Без смены · перемешивание</text>
+<text x="923" y="501" font-size="19" fill="#007669" font-weight="700" text-anchor="start">0,00924  [0,00875, 0,00973]</text>
+<text x="40" y="577" font-size="23" fill="#142d43" font-weight="700" text-anchor="start">Учатся все 16 клеток   /   32 сети</text>
+<text x="923" y="577" font-size="18" fill="#425f72" font-weight="700" text-anchor="start">Среднее и границы интервала</text>
+<text x="488.2" y="614" font-size="16" fill="#425f72" font-weight="400" text-anchor="middle">0</text>
+<line x1="488.2" y1="625" x2="488.2" y2="817" stroke="#7e96a6" stroke-width="2"/>
+<text x="676.6" y="614" font-size="16" fill="#425f72" font-weight="400" text-anchor="middle">0,005</text>
+<line x1="676.6" y1="625" x2="676.6" y2="817" stroke="#dde6ed" stroke-width="1"/>
+<text x="865.0" y="614" font-size="16" fill="#425f72" font-weight="400" text-anchor="middle">0,010</text>
+<line x1="865.0" y1="625" x2="865.0" y2="817" stroke="#dde6ed" stroke-width="1"/>
+<line x1="810.44" y1="649" x2="841.94" y2="649" stroke="#007669" stroke-width="4"/>
+<line x1="810.44" y1="643" x2="810.44" y2="655" stroke="#007669" stroke-width="2"/>
+<line x1="841.94" y1="643" x2="841.94" y2="655" stroke="#007669" stroke-width="2"/>
+<circle cx="826.94" cy="649" r="7" fill="#007669" stroke="white" stroke-width="2"/>
+<text x="40" y="656" font-size="19" fill="#142d43" font-weight="400" text-anchor="start">Независимый шум</text>
+<text x="923" y="656" font-size="19" fill="#007669" font-weight="700" text-anchor="start">0,00899  [0,00855, 0,00939]</text>
+<line x1="513.87" y1="697" x2="532.32" y2="697" stroke="#007669" stroke-width="4"/>
+<line x1="513.87" y1="691" x2="513.87" y2="703" stroke="#007669" stroke-width="2"/>
+<line x1="532.32" y1="691" x2="532.32" y2="703" stroke="#007669" stroke-width="2"/>
+<circle cx="522.56" cy="697" r="7" fill="#007669" stroke="white" stroke-width="2"/>
+<text x="40" y="704" font-size="19" fill="#142d43" font-weight="400" text-anchor="start">Общий шум</text>
+<text x="923" y="704" font-size="19" fill="#007669" font-weight="700" text-anchor="start">0,00091  [0,00068, 0,00117]</text>
+<line x1="649.32" y1="745" x2="671.4" y2="745" stroke="#007669" stroke-width="4"/>
+<line x1="649.32" y1="739" x2="649.32" y2="751" stroke="#007669" stroke-width="2"/>
+<line x1="671.4" y1="739" x2="671.4" y2="751" stroke="#007669" stroke-width="2"/>
+<circle cx="660.52" cy="745" r="7" fill="#007669" stroke="white" stroke-width="2"/>
+<text x="40" y="752" font-size="19" fill="#142d43" font-weight="400" text-anchor="start">Один вход отключён</text>
+<text x="923" y="752" font-size="19" fill="#007669" font-weight="700" text-anchor="start">0,00457  [0,00428, 0,00486]</text>
+<line x1="526.94" y1="793" x2="547.83" y2="793" stroke="#007669" stroke-width="4"/>
+<line x1="526.94" y1="787" x2="526.94" y2="799" stroke="#007669" stroke-width="2"/>
+<line x1="547.83" y1="787" x2="547.83" y2="799" stroke="#007669" stroke-width="2"/>
+<circle cx="537.27" cy="793" r="7" fill="#007669" stroke="white" stroke-width="2"/>
+<text x="40" y="800" font-size="19" fill="#142d43" font-weight="400" text-anchor="start">Вместо него копия другого</text>
+<text x="923" y="800" font-size="19" fill="#007669" font-weight="700" text-anchor="start">0,00130  [0,00103, 0,00158]</text>
+<line x1="40" y1="837" x2="1275" y2="837" stroke="#bfceda" stroke-width="1"/>
+<text x="40" y="869" font-size="18" fill="#425f72" font-weight="400" text-anchor="start">База — OR, кроме строк с перемешиванием. В них сохранены биты OR и распределение числа голосов.</text>
+<text x="40" y="899" font-size="18" fill="#425f72" font-weight="400" text-anchor="start">AC — только истинные события за 1 024 такта. Остальные строки — обе цели за 4 096 тактов. Шкалы панелей различны.</text>
+</g></svg>

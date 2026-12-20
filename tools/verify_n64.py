@@ -9,8 +9,10 @@ from ant.n2.readout_experiment import read
 from ant.n4.common import load_rows
 from ant.n6.experiment import ci
 from ant.n64.analysis import PRIMARY, index
-from ant.n64.experiment import analyze, validate, verify, seeds
+from ant.n5run import seeds, verify
+from ant.n64.experiment import analyze, validate
 from tools.n64_benchmark import check
+from tools.n64_figure import FIGURE, render
 
 
 def primary_check(cfg, folder, result):
@@ -58,6 +60,7 @@ def audit(stage, repeat=None):
     if repeat and read(root/"complete.json") != read(repeat/"complete.json"):
         raise ValueError("independent signatures disagree")
     print(stage, result["checks"], "decision", result["passed"])
+    return result
 
 
 if __name__ == "__main__":
@@ -68,5 +71,10 @@ if __name__ == "__main__":
     args = parser.parse_args()
     probes(args.probes)
     print("Scalar versus packed source patterns", check(), flush=True)
+    reports = {}
     for stage in ([args.stage] if args.stage else ["confirm", "network"]):
-        audit(stage, args.compare/f"n6-field-{stage}-v1" if args.compare else None)
+        reports[stage] = audit(stage, args.compare/f"n6-field-{stage}-v1" if args.compare else None)
+    if not args.stage:
+        if FIGURE.read_text(encoding="utf8") != render(**reports):
+            raise ValueError("field intervals differ from the figure")
+        print("Verified both series and paired comparison figure")

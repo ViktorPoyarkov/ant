@@ -1,0 +1,2606 @@
+{
+  "means": {
+    "mixed_AAA": {
+      "gate_or": {
+        "brier": 0.07894184616767204,
+        "late": 0.07614362486814776,
+        "positive": 0.7300490883961712,
+        "negative": 0.007162359835663678,
+        "change_cost": 82.0451935332582,
+        "return_cost": 78.40035379102898,
+        "change_positive": 0.7103348890896348,
+        "return_positive": 0.7622881331935455,
+        "change_negative": 0.007851035495727438,
+        "return_negative": 0.006012654148263062,
+        "pulses_ac": 52.8125,
+        "pulses_bd": 545.65625,
+        "source_ac": 51.13392857142857,
+        "source_bd": 547.5580357142857,
+        "change_recall": 0.11806391983390063,
+        "return_recall": 0.05243356495145415,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "gate_levels": {
+        "brier": 0.06967415277724977,
+        "late": 0.06630612074734982,
+        "positive": 0.7261844432446447,
+        "negative": 0.007014578089715354,
+        "change_cost": 72.4051318718922,
+        "return_cost": 68.51892892118843,
+        "change_positive": 0.7017967358565632,
+        "return_positive": 0.761502074544198,
+        "change_negative": 0.007751971495295324,
+        "return_negative": 0.005917124058859229,
+        "pulses_ac": 52.8125,
+        "pulses_bd": 545.65625,
+        "source_ac": 51.13392857142857,
+        "source_bd": 547.5580357142857,
+        "change_recall": 0.11806391983390063,
+        "return_recall": 0.05243356495145415,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "gate_sham": {
+        "brier": 0.07917439591582281,
+        "late": 0.07630676256695892,
+        "positive": 0.7276972919903172,
+        "negative": 0.00751768243307436,
+        "change_cost": 82.34208887358803,
+        "return_cost": 78.54900359570638,
+        "change_positive": 0.7066245280769959,
+        "return_positive": 0.7609527859946957,
+        "change_negative": 0.008327136002598382,
+        "return_negative": 0.006265836278382757,
+        "pulses_ac": 52.8125,
+        "pulses_bd": 545.65625,
+        "source_ac": 51.13392857142857,
+        "source_bd": 547.5580357142857,
+        "change_recall": 0.11806391983390063,
+        "return_recall": 0.05243356495145415,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_or": {
+        "brier": 0.0790557127236769,
+        "late": 0.07637388392505567,
+        "positive": 0.7390068915951303,
+        "negative": 0.006896696861025166,
+        "change_cost": 82.18064305706761,
+        "return_cost": 78.38455414958615,
+        "change_positive": 0.7209222326693708,
+        "return_positive": 0.7686337338539961,
+        "change_negative": 0.007537340390312384,
+        "return_negative": 0.005895982291836569,
+        "pulses_ac": 46.0625,
+        "pulses_bd": 535.46875,
+        "source_ac": 44.294642857142854,
+        "source_bd": 536.5982142857143,
+        "change_recall": 0.10611099302512571,
+        "return_recall": 0.04769816335290592,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_levels": {
+        "brier": 0.070230700700248,
+        "late": 0.0669338788888669,
+        "positive": 0.7364792533862456,
+        "negative": 0.00679351518456188,
+        "change_cost": 72.97550970577191,
+        "return_cost": 68.95748593816442,
+        "change_positive": 0.7144488240271955,
+        "return_positive": 0.768349030570369,
+        "change_negative": 0.007451298760877888,
+        "return_negative": 0.005848881134949671,
+        "pulses_ac": 46.0625,
+        "pulses_bd": 535.46875,
+        "source_ac": 44.294642857142854,
+        "source_bd": 536.5982142857143,
+        "change_recall": 0.10611099302512571,
+        "return_recall": 0.04769816335290592,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_sham": {
+        "brier": 0.07925647569640426,
+        "late": 0.07651631287089433,
+        "positive": 0.7367455962967294,
+        "negative": 0.007209421242102212,
+        "change_cost": 82.45181052529097,
+        "return_cost": 78.52921298586405,
+        "change_positive": 0.7169487148276469,
+        "return_positive": 0.7674799568407736,
+        "change_negative": 0.008006966448096599,
+        "return_negative": 0.006107954920327064,
+        "pulses_ac": 46.0625,
+        "pulses_bd": 535.46875,
+        "source_ac": 44.294642857142854,
+        "source_bd": 536.5982142857143,
+        "change_recall": 0.10611099302512571,
+        "return_recall": 0.04769816335290592,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      }
+    },
+    "mixed_ABA": {
+      "gate_or": {
+        "brier": 0.07978147940781485,
+        "late": 0.07626503024468838,
+        "positive": 0.7341352494392934,
+        "negative": 0.007222738155116152,
+        "change_cost": 84.18255457347703,
+        "return_cost": 79.31479854990128,
+        "change_positive": 0.730560085557421,
+        "return_positive": 0.7546334272109523,
+        "change_negative": 0.00758571687738461,
+        "return_negative": 0.006471772901077287,
+        "pulses_ac": 52.65625,
+        "pulses_bd": 519.09375,
+        "source_ac": 51.11160714285714,
+        "source_bd": 543.7633928571429,
+        "change_recall": 0.05048614856568356,
+        "return_recall": 0.07616625738418072,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "gate_levels": {
+        "brier": 0.0707916140916876,
+        "late": 0.06648568106238766,
+        "positive": 0.7301748655039099,
+        "negative": 0.0071124364878786955,
+        "change_cost": 75.36987599115147,
+        "return_cost": 69.84867956608362,
+        "change_positive": 0.725302050303368,
+        "return_positive": 0.7523442338176397,
+        "change_negative": 0.007520410350617902,
+        "return_negative": 0.0063753518005428295,
+        "pulses_ac": 52.65625,
+        "pulses_bd": 519.09375,
+        "source_ac": 51.11160714285714,
+        "source_bd": 543.7633928571429,
+        "change_recall": 0.05048614856568356,
+        "return_recall": 0.07616625738418072,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "gate_sham": {
+        "brier": 0.08000715272638083,
+        "late": 0.07646374642613323,
+        "positive": 0.7316801577801223,
+        "negative": 0.0075861264086401385,
+        "change_cost": 84.4411758847922,
+        "return_cost": 79.46965953548715,
+        "change_positive": 0.7267905098064137,
+        "return_positive": 0.7531173743877699,
+        "change_negative": 0.008048476287787756,
+        "return_negative": 0.006742754242960905,
+        "pulses_ac": 52.65625,
+        "pulses_bd": 519.09375,
+        "source_ac": 51.11160714285714,
+        "source_bd": 543.7633928571429,
+        "change_recall": 0.05048614856568356,
+        "return_recall": 0.07616625738418072,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_or": {
+        "brier": 0.07988630276261491,
+        "late": 0.07649143309830009,
+        "positive": 0.7432697921047671,
+        "negative": 0.006937399525638551,
+        "change_cost": 84.24491375437378,
+        "return_cost": 79.32690410909841,
+        "change_positive": 0.7398921954278844,
+        "return_positive": 0.7636062585151591,
+        "change_negative": 0.0072225576392281315,
+        "return_negative": 0.006273103362679711,
+        "pulses_ac": 43.8125,
+        "pulses_bd": 505.09375,
+        "source_ac": 43.973214285714285,
+        "source_bd": 532.2589285714286,
+        "change_recall": 0.04528893858654203,
+        "return_recall": 0.06310134638526577,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_levels": {
+        "brier": 0.07135225158994249,
+        "late": 0.06712312173716123,
+        "positive": 0.7407192212652505,
+        "negative": 0.006870778706580059,
+        "change_cost": 75.86165978813207,
+        "return_cost": 70.35782579852042,
+        "change_positive": 0.7357338327308277,
+        "return_positive": 0.7623302955040216,
+        "change_negative": 0.007187277221052164,
+        "return_negative": 0.00624375374488063,
+        "pulses_ac": 43.8125,
+        "pulses_bd": 505.09375,
+        "source_ac": 43.973214285714285,
+        "source_bd": 532.2589285714286,
+        "change_recall": 0.04528893858654203,
+        "return_recall": 0.06310134638526577,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_sham": {
+        "brier": 0.0800893599434249,
+        "late": 0.0766672383466981,
+        "positive": 0.7408922046165534,
+        "negative": 0.007256747473516523,
+        "change_cost": 84.49490513960396,
+        "return_cost": 79.48108070811135,
+        "change_positive": 0.7362621363992033,
+        "return_positive": 0.7620138885157279,
+        "change_negative": 0.00762369228498008,
+        "return_negative": 0.006530037731551782,
+        "pulses_ac": 43.8125,
+        "pulses_bd": 505.09375,
+        "source_ac": 43.973214285714285,
+        "source_bd": 532.2589285714286,
+        "change_recall": 0.04528893858654203,
+        "return_recall": 0.06310134638526577,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      }
+    },
+    "balanced_ABA": {
+      "gate_or": {
+        "brier": 0.017084852593785838,
+        "late": 0.008945903490914087,
+        "positive": 0.08346831849787859,
+        "negative": 0.0044474420842822516,
+        "change_cost": 25.222213133839087,
+        "return_cost": 17.860820223819385,
+        "change_positive": 0.10968637107095697,
+        "return_positive": 0.07287582500498488,
+        "change_negative": 0.010081504694448457,
+        "return_negative": 0.006740678698916971,
+        "pulses_ac": 122.9375,
+        "pulses_bd": 565.46875,
+        "source_ac": 125.30803571428571,
+        "source_bd": 568.5267857142858,
+        "change_recall": 0.2704783865835531,
+        "return_recall": 0.35074253424575697,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "gate_levels": {
+        "brier": 0.015404367998934954,
+        "late": 0.009187848308311961,
+        "positive": 0.09554804834532847,
+        "negative": 0.0033395492938593702,
+        "change_cost": 22.19091976685587,
+        "return_cost": 15.818475945694123,
+        "change_positive": 0.12594495816326748,
+        "return_positive": 0.08380867965324873,
+        "change_negative": 0.007886155605968698,
+        "return_negative": 0.004508840789002219,
+        "pulses_ac": 122.9375,
+        "pulses_bd": 565.46875,
+        "source_ac": 125.30803571428571,
+        "source_bd": 568.5267857142858,
+        "change_recall": 0.2704783865835531,
+        "return_recall": 0.35074253424575697,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "gate_sham": {
+        "brier": 0.017076791112336735,
+        "late": 0.008941024110672905,
+        "positive": 0.09477073884903342,
+        "negative": 0.0038054023659636815,
+        "change_cost": 24.940669210332125,
+        "return_cost": 17.595090448708202,
+        "change_positive": 0.12605217555161186,
+        "return_positive": 0.08305015799253639,
+        "change_negative": 0.008408969843243195,
+        "return_negative": 0.005826066209078579,
+        "pulses_ac": 122.9375,
+        "pulses_bd": 565.46875,
+        "source_ac": 125.30803571428571,
+        "source_bd": 568.5267857142858,
+        "change_recall": 0.2704783865835531,
+        "return_recall": 0.35074253424575697,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_or": {
+        "brier": 0.015698049593947803,
+        "late": 0.00865616842011678,
+        "positive": 0.07367937237087908,
+        "negative": 0.0027384141621938805,
+        "change_cost": 22.212423201746585,
+        "return_cost": 15.885608327684803,
+        "change_positive": 0.09521851310282044,
+        "return_positive": 0.06114944307800361,
+        "change_negative": 0.005709045790576823,
+        "return_negative": 0.004298957478869956,
+        "pulses_ac": 111.71875,
+        "pulses_bd": 560.28125,
+        "source_ac": 123.69196428571429,
+        "source_bd": 566.75,
+        "change_recall": 0.25818067625823543,
+        "return_recall": 0.3405403190004637,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_levels": {
+        "brier": 0.01443645882910279,
+        "late": 0.008885804499771336,
+        "positive": 0.08671562362047218,
+        "negative": 0.002209680833288365,
+        "change_cost": 19.932235103743867,
+        "return_cost": 14.59441266165272,
+        "change_positive": 0.11413522940654354,
+        "return_positive": 0.07281077462865838,
+        "change_negative": 0.004645916530991013,
+        "return_negative": 0.0032371444224496074,
+        "pulses_ac": 111.71875,
+        "pulses_bd": 560.28125,
+        "source_ac": 123.69196428571429,
+        "source_bd": 566.75,
+        "change_recall": 0.25818067625823543,
+        "return_recall": 0.3405403190004637,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_sham": {
+        "brier": 0.015871610581243444,
+        "late": 0.008679831530427074,
+        "positive": 0.08608161560240299,
+        "negative": 0.0024031528142024537,
+        "change_cost": 22.3823652099928,
+        "return_cost": 15.832848724798419,
+        "change_positive": 0.1139145202313079,
+        "return_positive": 0.07173226517863031,
+        "change_negative": 0.00483500610467282,
+        "return_negative": 0.0038146343200498576,
+        "pulses_ac": 111.71875,
+        "pulses_bd": 560.28125,
+        "source_ac": 123.69196428571429,
+        "source_bd": 566.75,
+        "change_recall": 0.25818067625823543,
+        "return_recall": 0.3405403190004637,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      }
+    },
+    "equal_ABA": {
+      "gate_or": {
+        "brier": 0.08199125528697933,
+        "late": 0.07808944268560072,
+        "positive": 0.8165490847747083,
+        "negative": 0.005859518120664941,
+        "change_cost": 86.80004017508004,
+        "return_cost": 81.26745249825356,
+        "change_positive": 0.8102934402204831,
+        "return_positive": 0.8274275849180938,
+        "change_negative": 0.006383733882807945,
+        "return_negative": 0.005386902425352388,
+        "pulses_ac": 26.3125,
+        "pulses_bd": 549.375,
+        "source_ac": 22.977678571428573,
+        "source_bd": 557.7053571428571,
+        "change_recall": 0.03172315737994368,
+        "return_recall": 0.040682033897703966,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "gate_levels": {
+        "brier": 0.07291682341678235,
+        "late": 0.06841539253497211,
+        "positive": 0.8148251203270443,
+        "negative": 0.005987721612865532,
+        "change_cost": 77.7571667466839,
+        "return_cost": 71.5850755337144,
+        "change_positive": 0.8075944447672251,
+        "return_positive": 0.8268633442666616,
+        "change_negative": 0.006568536191496038,
+        "return_negative": 0.005478518082185258,
+        "pulses_ac": 26.3125,
+        "pulses_bd": 549.375,
+        "source_ac": 22.977678571428573,
+        "source_bd": 557.7053571428571,
+        "change_recall": 0.03172315737994368,
+        "return_recall": 0.040682033897703966,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "gate_sham": {
+        "brier": 0.08215772344460442,
+        "late": 0.07817430412699265,
+        "positive": 0.8143978922428995,
+        "negative": 0.006126985018849697,
+        "change_cost": 87.00575116139264,
+        "return_cost": 81.39846159943414,
+        "change_positive": 0.8073077563722831,
+        "return_positive": 0.8256931992337786,
+        "change_negative": 0.006715491968892317,
+        "return_negative": 0.005613140817903308,
+        "pulses_ac": 26.3125,
+        "pulses_bd": 549.375,
+        "source_ac": 22.977678571428573,
+        "source_bd": 557.7053571428571,
+        "change_recall": 0.03172315737994368,
+        "return_recall": 0.040682033897703966,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_or": {
+        "brier": 0.08197079812493831,
+        "late": 0.07821738473136103,
+        "positive": 0.822805590729815,
+        "negative": 0.0056363279964771786,
+        "change_cost": 86.62465050687999,
+        "return_cost": 81.20788568418583,
+        "change_positive": 0.8181492049516244,
+        "return_positive": 0.8336037242764854,
+        "change_negative": 0.006116975306157367,
+        "return_negative": 0.0051879020179522,
+        "pulses_ac": 21.3125,
+        "pulses_bd": 530.6875,
+        "source_ac": 18.665178571428573,
+        "source_bd": 545.3214285714286,
+        "change_recall": 0.027799801311306684,
+        "return_recall": 0.032673128289893355,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_levels": {
+        "brier": 0.07336825265924635,
+        "late": 0.06892639424009421,
+        "positive": 0.821286552751887,
+        "negative": 0.005766897488689867,
+        "change_cost": 78.07499040031496,
+        "return_cost": 72.04412039142504,
+        "change_positive": 0.8157621903674154,
+        "return_positive": 0.8331757686822798,
+        "change_negative": 0.006280720035129037,
+        "return_negative": 0.005300529985340381,
+        "pulses_ac": 21.3125,
+        "pulses_bd": 530.6875,
+        "source_ac": 18.665178571428573,
+        "source_bd": 545.3214285714286,
+        "change_recall": 0.027799801311306684,
+        "return_recall": 0.032673128289893355,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_sham": {
+        "brier": 0.0821237844505433,
+        "late": 0.07830920534369851,
+        "positive": 0.8208086219858436,
+        "negative": 0.00588534968579276,
+        "change_cost": 86.80344304705412,
+        "return_cost": 81.33184761004762,
+        "change_positive": 0.8155898292595911,
+        "return_positive": 0.8321379196617619,
+        "change_negative": 0.006427941309787887,
+        "return_negative": 0.00539314429821263,
+        "pulses_ac": 21.3125,
+        "pulses_bd": 530.6875,
+        "source_ac": 18.665178571428573,
+        "source_bd": 545.3214285714286,
+        "change_recall": 0.027799801311306684,
+        "return_recall": 0.032673128289893355,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      }
+    },
+    "shared_AAA": {
+      "gate_or": {
+        "brier": 0.08332396442448327,
+        "late": 0.07876782661689995,
+        "positive": 0.7030139256143957,
+        "negative": 0.008635919687561283,
+        "change_cost": 87.80874798817634,
+        "return_cost": 81.62559151694248,
+        "change_positive": 0.7064386373780558,
+        "return_positive": 0.7078023126649645,
+        "change_negative": 0.008807573439655937,
+        "return_negative": 0.007864327899965311,
+        "pulses_ac": 67.25,
+        "pulses_bd": 545.78125,
+        "source_ac": 64.63392857142857,
+        "source_bd": 550.21875,
+        "change_recall": 0.09653616103870302,
+        "return_recall": 0.09144774436492992,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "gate_levels": {
+        "brier": 0.08254917675562184,
+        "late": 0.07877602828513222,
+        "positive": 0.7009149987289406,
+        "negative": 0.009012961780348874,
+        "change_cost": 86.39319457213934,
+        "return_cost": 81.25376915918335,
+        "change_positive": 0.7042900703765036,
+        "return_positive": 0.7052749653625042,
+        "change_negative": 0.009185376944993561,
+        "return_negative": 0.008269663070089894,
+        "pulses_ac": 67.25,
+        "pulses_bd": 545.78125,
+        "source_ac": 64.63392857142857,
+        "source_bd": 550.21875,
+        "change_recall": 0.09653616103870302,
+        "return_recall": 0.09144774436492992,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "gate_sham": {
+        "brier": 0.08331306780390542,
+        "late": 0.07891397890118344,
+        "positive": 0.6998282973121543,
+        "negative": 0.009056376493740985,
+        "change_cost": 87.56842285136473,
+        "return_cost": 81.54365643651117,
+        "change_positive": 0.7027640665904062,
+        "return_positive": 0.7047607048968642,
+        "change_negative": 0.009228210778161626,
+        "return_negative": 0.008270075201537117,
+        "pulses_ac": 67.25,
+        "pulses_bd": 545.78125,
+        "source_ac": 64.63392857142857,
+        "source_bd": 550.21875,
+        "change_recall": 0.09653616103870302,
+        "return_recall": 0.09144774436492992,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_or": {
+        "brier": 0.08349057307677465,
+        "late": 0.07906885104586273,
+        "positive": 0.7170094687553595,
+        "negative": 0.008228236126944238,
+        "change_cost": 88.08866579674327,
+        "return_cost": 81.65220687835497,
+        "change_positive": 0.7222531086915522,
+        "return_positive": 0.7192180711493477,
+        "change_negative": 0.008433334047856667,
+        "return_negative": 0.007569094581107338,
+        "pulses_ac": 58.78125,
+        "pulses_bd": 536.09375,
+        "source_ac": 56.17857142857143,
+        "source_bd": 538.9776785714286,
+        "change_recall": 0.08220751390235655,
+        "return_recall": 0.0832044316292374,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_levels": {
+        "brier": 0.08284677186416585,
+        "late": 0.0790632123592356,
+        "positive": 0.7152871822548167,
+        "negative": 0.008571772834932082,
+        "change_cost": 86.84220653602603,
+        "return_cost": 81.41087699426734,
+        "change_positive": 0.7207029064956235,
+        "return_positive": 0.7167990878310823,
+        "change_negative": 0.008792789966184916,
+        "return_negative": 0.007940200822453548,
+        "pulses_ac": 58.78125,
+        "pulses_bd": 536.09375,
+        "source_ac": 56.17857142857143,
+        "source_bd": 538.9776785714286,
+        "change_recall": 0.08220751390235655,
+        "return_recall": 0.0832044316292374,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_sham": {
+        "brier": 0.08344847311006987,
+        "late": 0.0791008825133756,
+        "positive": 0.7140914223033199,
+        "negative": 0.008604285223129785,
+        "change_cost": 87.83309335420344,
+        "return_cost": 81.56865777052265,
+        "change_positive": 0.7184206287612289,
+        "return_positive": 0.7163330131540346,
+        "change_negative": 0.008867768403952292,
+        "return_negative": 0.007904215446780247,
+        "pulses_ac": 58.78125,
+        "pulses_bd": 536.09375,
+        "source_ac": 56.17857142857143,
+        "source_bd": 538.9776785714286,
+        "change_recall": 0.08220751390235655,
+        "return_recall": 0.0832044316292374,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      }
+    },
+    "shared_ABA": {
+      "gate_or": {
+        "brier": 0.08445771500293842,
+        "late": 0.07901399530223342,
+        "positive": 0.7108290718676558,
+        "negative": 0.008568614616035308,
+        "change_cost": 89.81616362385269,
+        "return_cost": 83.63619010869024,
+        "change_positive": 0.7193081393661501,
+        "return_positive": 0.7073208286273945,
+        "change_negative": 0.008789953114413373,
+        "return_negative": 0.008313341019776417,
+        "pulses_ac": 62.8125,
+        "pulses_bd": 517.59375,
+        "source_ac": 64.0,
+        "source_bd": 546.1919642857143,
+        "change_recall": 0.06433587454039187,
+        "return_recall": 0.09960851059302259,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "gate_levels": {
+        "brier": 0.08354569318829633,
+        "late": 0.07903271736602178,
+        "positive": 0.7089337663866863,
+        "negative": 0.008906294992481106,
+        "change_cost": 88.28749330473912,
+        "return_cost": 83.03411023655312,
+        "change_positive": 0.7167538865616698,
+        "return_positive": 0.7054104512341053,
+        "change_negative": 0.009100772048073056,
+        "return_negative": 0.008640459056004558,
+        "pulses_ac": 62.8125,
+        "pulses_bd": 517.59375,
+        "source_ac": 64.0,
+        "source_bd": 546.1919642857143,
+        "change_recall": 0.06433587454039187,
+        "return_recall": 0.09960851059302259,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "gate_sham": {
+        "brier": 0.08445986364443384,
+        "late": 0.07907177526695784,
+        "positive": 0.7075577470377366,
+        "negative": 0.009003851753306043,
+        "change_cost": 89.62436700216944,
+        "return_cost": 83.64543446424649,
+        "change_positive": 0.7143434430326391,
+        "return_positive": 0.704193508243293,
+        "change_negative": 0.009273117922740392,
+        "return_negative": 0.00874057655681432,
+        "pulses_ac": 62.8125,
+        "pulses_bd": 517.59375,
+        "source_ac": 64.0,
+        "source_bd": 546.1919642857143,
+        "change_recall": 0.06433587454039187,
+        "return_recall": 0.09960851059302259,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_or": {
+        "brier": 0.08449555887658967,
+        "late": 0.07927554850879374,
+        "positive": 0.7223141801776235,
+        "negative": 0.008168185212169646,
+        "change_cost": 89.79714274739295,
+        "return_cost": 83.5236545988638,
+        "change_positive": 0.731835305267355,
+        "return_positive": 0.7180172467149974,
+        "change_negative": 0.008335025998920626,
+        "return_negative": 0.007915702730857526,
+        "pulses_ac": 52.65625,
+        "pulses_bd": 504.375,
+        "source_ac": 55.30357142857143,
+        "source_bd": 534.4464285714286,
+        "change_recall": 0.054554104545019244,
+        "return_recall": 0.08635661689281432,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_levels": {
+        "brier": 0.08373017289983288,
+        "late": 0.07929373974736367,
+        "positive": 0.7206024671029503,
+        "negative": 0.008484022561706158,
+        "change_cost": 88.43855271646713,
+        "return_cost": 83.08732063833268,
+        "change_positive": 0.729148104263308,
+        "return_positive": 0.7162428089256409,
+        "change_negative": 0.008640720675283788,
+        "return_negative": 0.008206908792593438,
+        "pulses_ac": 52.65625,
+        "pulses_bd": 504.375,
+        "source_ac": 55.30357142857143,
+        "source_bd": 534.4464285714286,
+        "change_recall": 0.054554104545019244,
+        "return_recall": 0.08635661689281432,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      },
+      "three_sham": {
+        "brier": 0.08445896562728744,
+        "late": 0.07928003871415987,
+        "positive": 0.7191762377083191,
+        "negative": 0.00855841866944935,
+        "change_cost": 89.57537812594886,
+        "return_cost": 83.49387140769917,
+        "change_positive": 0.7265489925936215,
+        "return_positive": 0.7156560242173922,
+        "change_negative": 0.008791213245179287,
+        "return_negative": 0.008299197598816503,
+        "pulses_ac": 52.65625,
+        "pulses_bd": 504.375,
+        "source_ac": 55.30357142857143,
+        "source_bd": 534.4464285714286,
+        "change_recall": 0.054554104545019244,
+        "return_recall": 0.08635661689281432,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 7.0
+      }
+    },
+    "duplicate_ABA": {
+      "gate_or": {
+        "brier": 0.08266299813292434,
+        "late": 0.07848402891174111,
+        "positive": 0.7497847055850853,
+        "negative": 0.007052631154470286,
+        "change_cost": 87.53558202461073,
+        "return_cost": 82.22810476120112,
+        "change_positive": 0.745426991663983,
+        "return_positive": 0.7686661784280128,
+        "change_negative": 0.007510581782035531,
+        "return_negative": 0.006333761834787978,
+        "pulses_ac": 52.65625,
+        "pulses_bd": 519.09375,
+        "source_ac": 49.20431547619047,
+        "source_bd": 542.1875,
+        "change_recall": 0.05048614856568356,
+        "return_recall": 0.07616625738418072,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 6.1875
+      },
+      "gate_levels": {
+        "brier": 0.0813606983566566,
+        "late": 0.07715306337066184,
+        "positive": 0.74395807239695,
+        "negative": 0.007750671370180144,
+        "change_cost": 86.36121053277229,
+        "return_cost": 80.77956434891988,
+        "change_positive": 0.7371539683410536,
+        "return_positive": 0.763001076443984,
+        "change_negative": 0.008326613598383692,
+        "return_negative": 0.006839595755434222,
+        "pulses_ac": 52.65625,
+        "pulses_bd": 519.09375,
+        "source_ac": 49.20431547619047,
+        "source_bd": 542.1875,
+        "change_recall": 0.05048614856568356,
+        "return_recall": 0.07616625738418072,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 6.1875
+      },
+      "gate_sham": {
+        "brier": 0.08298940232858346,
+        "late": 0.07878903899880724,
+        "positive": 0.7454602117051214,
+        "negative": 0.007669231245169613,
+        "change_cost": 87.84714884549965,
+        "return_cost": 82.48091723852426,
+        "change_positive": 0.7394204612098262,
+        "return_positive": 0.7650674162575141,
+        "change_negative": 0.008221130140857291,
+        "return_negative": 0.006771398452173531,
+        "pulses_ac": 52.65625,
+        "pulses_bd": 519.09375,
+        "source_ac": 49.20431547619047,
+        "source_bd": 542.1875,
+        "change_recall": 0.05048614856568356,
+        "return_recall": 0.07616625738418072,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 6.1875
+      },
+      "three_or": {
+        "brier": 0.08288250534655653,
+        "late": 0.07878863663392317,
+        "positive": 0.7575914249119434,
+        "negative": 0.006822429606727073,
+        "change_cost": 87.72848629409391,
+        "return_cost": 82.36099292903532,
+        "change_positive": 0.7528856332005615,
+        "return_positive": 0.7766882116793458,
+        "change_negative": 0.007186264746082829,
+        "return_negative": 0.006181636732899118,
+        "pulses_ac": 43.8125,
+        "pulses_bd": 505.09375,
+        "source_ac": 42.432589285714286,
+        "source_bd": 530.7193452380952,
+        "change_recall": 0.04528893858654203,
+        "return_recall": 0.06310134638526577,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 6.1875
+      },
+      "three_levels": {
+        "brier": 0.08169745975110392,
+        "late": 0.07754327186192701,
+        "positive": 0.7529625386452762,
+        "negative": 0.007444936424193479,
+        "change_cost": 86.70581741606763,
+        "return_cost": 81.05808310393255,
+        "change_positive": 0.7463980422339233,
+        "return_positive": 0.772205477527863,
+        "change_negative": 0.007908480440563585,
+        "return_negative": 0.006620791523293846,
+        "pulses_ac": 43.8125,
+        "pulses_bd": 505.09375,
+        "source_ac": 42.432589285714286,
+        "source_bd": 530.7193452380952,
+        "change_recall": 0.04528893858654203,
+        "return_recall": 0.06310134638526577,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 6.1875
+      },
+      "three_sham": {
+        "brier": 0.08316354326818239,
+        "late": 0.07909693995004347,
+        "positive": 0.7533508549832376,
+        "negative": 0.007399660732373564,
+        "change_cost": 87.95668596655862,
+        "return_cost": 82.60465824083991,
+        "change_positive": 0.7469379595696446,
+        "return_positive": 0.7733817699881058,
+        "change_negative": 0.007802973648824296,
+        "return_negative": 0.006627522065639099,
+        "pulses_ac": 43.8125,
+        "pulses_bd": 505.09375,
+        "source_ac": 42.432589285714286,
+        "source_bd": 530.7193452380952,
+        "change_recall": 0.04528893858654203,
+        "return_recall": 0.06310134638526577,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 6.1875
+      }
+    },
+    "drop_ABA": {
+      "gate_or": {
+        "brier": 0.08266299813292434,
+        "late": 0.07848402891174111,
+        "positive": 0.7497847055850853,
+        "negative": 0.007052631154470286,
+        "change_cost": 87.53558202461073,
+        "return_cost": 82.22810476120112,
+        "change_positive": 0.745426991663983,
+        "return_positive": 0.7686661784280128,
+        "change_negative": 0.007510581782035531,
+        "return_negative": 0.006333761834787978,
+        "pulses_ac": 52.65625,
+        "pulses_bd": 519.09375,
+        "source_ac": 49.20431547619047,
+        "source_bd": 542.1875,
+        "change_recall": 0.05048614856568356,
+        "return_recall": 0.07616625738418072,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 6.1875
+      },
+      "gate_levels": {
+        "brier": 0.07808963359657678,
+        "late": 0.0735077906900484,
+        "positive": 0.7475564837608734,
+        "negative": 0.007107722013164817,
+        "change_cost": 83.13878266616332,
+        "return_cost": 77.37959531247053,
+        "change_positive": 0.7437742716084237,
+        "return_positive": 0.766645549393536,
+        "change_negative": 0.007510066854908959,
+        "return_negative": 0.00635019436772857,
+        "pulses_ac": 52.65625,
+        "pulses_bd": 519.09375,
+        "source_ac": 49.20431547619047,
+        "source_bd": 542.1875,
+        "change_recall": 0.05048614856568356,
+        "return_recall": 0.07616625738418072,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 6.1875
+      },
+      "gate_sham": {
+        "brier": 0.08286395500624481,
+        "late": 0.07859671565844073,
+        "positive": 0.7476428740854799,
+        "negative": 0.0073508979599625985,
+        "change_cost": 87.76121448717149,
+        "return_cost": 82.40065530124504,
+        "change_positive": 0.7427453946414413,
+        "return_positive": 0.7672443270586672,
+        "change_negative": 0.007814806655337713,
+        "return_negative": 0.006549688411272044,
+        "pulses_ac": 52.65625,
+        "pulses_bd": 519.09375,
+        "source_ac": 49.20431547619047,
+        "source_bd": 542.1875,
+        "change_recall": 0.05048614856568356,
+        "return_recall": 0.07616625738418072,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 6.1875
+      },
+      "three_or": {
+        "brier": 0.08288250534655653,
+        "late": 0.07878863663392317,
+        "positive": 0.7575914249119434,
+        "negative": 0.006822429606727073,
+        "change_cost": 87.72848629409391,
+        "return_cost": 82.36099292903532,
+        "change_positive": 0.7528856332005615,
+        "return_positive": 0.7766882116793458,
+        "change_negative": 0.007186264746082829,
+        "return_negative": 0.006181636732899118,
+        "pulses_ac": 43.8125,
+        "pulses_bd": 505.09375,
+        "source_ac": 42.432589285714286,
+        "source_bd": 530.7193452380952,
+        "change_recall": 0.04528893858654203,
+        "return_recall": 0.06310134638526577,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 6.1875
+      },
+      "three_levels": {
+        "brier": 0.07858029628675899,
+        "late": 0.07405213474063464,
+        "positive": 0.7559018015153542,
+        "negative": 0.006892483969356144,
+        "change_cost": 83.57224628189704,
+        "return_cost": 77.8103272011812,
+        "change_positive": 0.7516040186317082,
+        "return_positive": 0.7750965372075945,
+        "change_negative": 0.007185922920973135,
+        "return_negative": 0.006218643452130671,
+        "pulses_ac": 43.8125,
+        "pulses_bd": 505.09375,
+        "source_ac": 42.432589285714286,
+        "source_bd": 530.7193452380952,
+        "change_recall": 0.04528893858654203,
+        "return_recall": 0.06310134638526577,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 6.1875
+      },
+      "three_sham": {
+        "brier": 0.08306576706725263,
+        "late": 0.07890185166191636,
+        "positive": 0.7555442732564066,
+        "negative": 0.007100509123683463,
+        "change_cost": 87.93159673505352,
+        "return_cost": 82.48538610280086,
+        "change_positive": 0.7501466035033584,
+        "return_positive": 0.7753300567357974,
+        "change_negative": 0.007484518528268525,
+        "return_negative": 0.0063998410930297305,
+        "pulses_ac": 43.8125,
+        "pulses_bd": 505.09375,
+        "source_ac": 42.432589285714286,
+        "source_bd": 530.7193452380952,
+        "change_recall": 0.04528893858654203,
+        "return_recall": 0.06310134638526577,
+        "support": 254.5625,
+        "change_n": 64.75,
+        "return_n": 60.0625,
+        "sources": 6.1875
+      }
+    }
+  },
+  "effects": {
+    "mixed_AAA": {
+      "brier": {
+        "or_minus_levels": {
+          "mean": 0.009267693390422275,
+          "low": 0.00886535540631735,
+          "high": 0.009631591971798926,
+          "wins": 32,
+          "losses": 0
+        },
+        "three_or_minus_levels": {
+          "mean": 0.008825012023428891,
+          "low": 0.00842535679869731,
+          "high": 0.009184892619570634,
+          "wins": 32,
+          "losses": 0
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0004426813669933839,
+          "low": -0.0004906397902899487,
+          "high": -0.00039478984470288586,
+          "wins": 0,
+          "losses": 32
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.0005565479229982509,
+          "low": 0.0004713499718628971,
+          "high": 0.0006386643215589915,
+          "wins": 31,
+          "losses": 1
+        },
+        "sham_minus_levels": {
+          "mean": 0.00950024313857305,
+          "low": 0.009089308850553682,
+          "high": 0.009869678574587207,
+          "wins": 32,
+          "losses": 0
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.00902577499615625,
+          "low": 0.008624453322292776,
+          "high": 0.009385146007881758,
+          "wins": 32,
+          "losses": 0
+        }
+      },
+      "change_positive": {
+        "or_minus_levels": {
+          "mean": 0.008538153233071685,
+          "low": 0.0017689863119853366,
+          "high": 0.016841110303179193,
+          "wins": 20,
+          "losses": 12
+        },
+        "three_or_minus_levels": {
+          "mean": 0.006473408642175349,
+          "low": 0.0014818952536018628,
+          "high": 0.012543722561276154,
+          "wins": 21,
+          "losses": 11
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0020647445908963356,
+          "low": -0.004440824529871979,
+          "high": -6.503419846555207e-05,
+          "wins": 15,
+          "losses": 17
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.012652088170632333,
+          "low": 0.008972669671667238,
+          "high": 0.01653122693742015,
+          "wins": 29,
+          "losses": 3
+        },
+        "sham_minus_levels": {
+          "mean": 0.004827792220432744,
+          "low": -0.0017054124342172547,
+          "high": 0.012873148675919021,
+          "wins": 12,
+          "losses": 20
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.0024998908004513504,
+          "low": -0.002006996292923218,
+          "high": 0.007917234245902962,
+          "wins": 14,
+          "losses": 18
+        }
+      },
+      "return_positive": {
+        "or_minus_levels": {
+          "mean": 0.0007860586493474396,
+          "low": -0.0019460422461347764,
+          "high": 0.003659898859742271,
+          "wins": 19,
+          "losses": 13
+        },
+        "three_or_minus_levels": {
+          "mean": 0.00028470328362721967,
+          "low": -0.0018650396416382057,
+          "high": 0.002511210717165727,
+          "wins": 18,
+          "losses": 14
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0005013553657202199,
+          "low": -0.0016716928491013455,
+          "high": 0.0005650556893272835,
+          "wins": 20,
+          "losses": 12
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.006846956026170921,
+          "low": 0.004226201533773859,
+          "high": 0.00957669159329769,
+          "wins": 25,
+          "losses": 7
+        },
+        "sham_minus_levels": {
+          "mean": -0.0005492885495023449,
+          "low": -0.003095221857235689,
+          "high": 0.0020357048766320137,
+          "wins": 15,
+          "losses": 17
+        },
+        "three_sham_minus_levels": {
+          "mean": -0.0008690737295953439,
+          "low": -0.002764336060633065,
+          "high": 0.0010931592728643674,
+          "wins": 15,
+          "losses": 17
+        }
+      },
+      "negative": {
+        "or_minus_levels": {
+          "mean": 0.00014778174594832363,
+          "low": 2.736619303145202e-05,
+          "high": 0.00027765362824482085,
+          "wins": 18,
+          "losses": 14
+        },
+        "three_or_minus_levels": {
+          "mean": 0.000103181676463287,
+          "low": -4.274825819694464e-06,
+          "high": 0.00022309976474876804,
+          "wins": 15,
+          "losses": 17
+        },
+        "extra_gain_with_three": {
+          "mean": -4.4600069485036634e-05,
+          "low": -7.131793670495672e-05,
+          "high": -1.715717336441685e-05,
+          "wins": 7,
+          "losses": 25
+        },
+        "three_minus_gate_levels": {
+          "mean": -0.0002210629051534748,
+          "low": -0.0002814120808765349,
+          "high": -0.00016168077458162913,
+          "wins": 4,
+          "losses": 28
+        },
+        "sham_minus_levels": {
+          "mean": 0.0005031043433590054,
+          "low": 0.0003754378822545632,
+          "high": 0.0006394268621547356,
+          "wins": 31,
+          "losses": 1
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.00041590605754033297,
+          "low": 0.0003072519547268797,
+          "high": 0.0005386346401408053,
+          "wins": 31,
+          "losses": 1
+        }
+      }
+    },
+    "mixed_ABA": {
+      "brier": {
+        "or_minus_levels": {
+          "mean": 0.008989865316127258,
+          "low": 0.008551965477403537,
+          "high": 0.009388117189078211,
+          "wins": 32,
+          "losses": 0
+        },
+        "three_or_minus_levels": {
+          "mean": 0.00853405117267242,
+          "low": 0.00810234563824494,
+          "high": 0.00891992021047958,
+          "wins": 32,
+          "losses": 0
+        },
+        "extra_gain_with_three": {
+          "mean": -0.00045581414345483755,
+          "low": -0.0005046891656416831,
+          "high": -0.00040456387619905286,
+          "wins": 0,
+          "losses": 32
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.000560637498254881,
+          "low": 0.00047964574121576764,
+          "high": 0.0006417022043880817,
+          "wins": 32,
+          "losses": 0
+        },
+        "sham_minus_levels": {
+          "mean": 0.009215538634693224,
+          "low": 0.008769274231502562,
+          "high": 0.009614738620672567,
+          "wins": 32,
+          "losses": 0
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.008737108353482419,
+          "low": 0.0083004422663467,
+          "high": 0.009126251152443072,
+          "wins": 32,
+          "losses": 0
+        }
+      },
+      "change_positive": {
+        "or_minus_levels": {
+          "mean": 0.005258035254052943,
+          "low": 0.0010747289724809387,
+          "high": 0.00979166865423205,
+          "wins": 19,
+          "losses": 13
+        },
+        "three_or_minus_levels": {
+          "mean": 0.004158362697056682,
+          "low": 0.000985212316493687,
+          "high": 0.007440829819331035,
+          "wins": 20,
+          "losses": 12
+        },
+        "extra_gain_with_three": {
+          "mean": -0.001099672556996261,
+          "low": -0.002558343169654409,
+          "high": 0.00018435307445052816,
+          "wins": 16,
+          "losses": 16
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.01043178242745963,
+          "low": 0.007032323140275941,
+          "high": 0.013847395695784456,
+          "wins": 28,
+          "losses": 4
+        },
+        "sham_minus_levels": {
+          "mean": 0.0014884595030456096,
+          "low": -0.0023807530444073565,
+          "high": 0.00580260686056638,
+          "wins": 13,
+          "losses": 19
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.0005283036683756542,
+          "low": -0.002354374959081145,
+          "high": 0.003665054925254803,
+          "wins": 14,
+          "losses": 18
+        }
+      },
+      "return_positive": {
+        "or_minus_levels": {
+          "mean": 0.0022891933933125615,
+          "low": -0.0002105000132105554,
+          "high": 0.0049659963556823155,
+          "wins": 21,
+          "losses": 11
+        },
+        "three_or_minus_levels": {
+          "mean": 0.00127596301113745,
+          "low": -0.0006512715576466942,
+          "high": 0.0032361150842473373,
+          "wins": 17,
+          "losses": 15
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0010132303821751114,
+          "low": -0.002268260662522072,
+          "high": 0.00017109869859578678,
+          "wins": 13,
+          "losses": 19
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.00998606168638191,
+          "low": 0.00650772435806478,
+          "high": 0.013700975808815163,
+          "wins": 26,
+          "losses": 6
+        },
+        "sham_minus_levels": {
+          "mean": 0.0007731405701301847,
+          "low": -0.0015308880173097485,
+          "high": 0.003199466959898805,
+          "wins": 17,
+          "losses": 15
+        },
+        "three_sham_minus_levels": {
+          "mean": -0.0003164069882936639,
+          "low": -0.0020721005027302644,
+          "high": 0.0014803378989773775,
+          "wins": 14,
+          "losses": 18
+        }
+      },
+      "negative": {
+        "or_minus_levels": {
+          "mean": 0.00011030166723745622,
+          "low": -1.0731021421828822e-05,
+          "high": 0.00024459637674433747,
+          "wins": 16,
+          "losses": 16
+        },
+        "three_or_minus_levels": {
+          "mean": 6.662081905849202e-05,
+          "low": -4.0439218359587306e-05,
+          "high": 0.00019007979563557224,
+          "wins": 13,
+          "losses": 19
+        },
+        "extra_gain_with_three": {
+          "mean": -4.36808481789642e-05,
+          "low": -7.203861053101517e-05,
+          "high": -1.3966673818401325e-05,
+          "wins": 6,
+          "losses": 26
+        },
+        "three_minus_gate_levels": {
+          "mean": -0.0002416577812986358,
+          "low": -0.00030102654151050693,
+          "high": -0.00018870447452796042,
+          "wins": 1,
+          "losses": 31
+        },
+        "sham_minus_levels": {
+          "mean": 0.00047368992076144345,
+          "low": 0.0003486630383532639,
+          "high": 0.0006117942801172069,
+          "wins": 31,
+          "losses": 1
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.00038596876693646376,
+          "low": 0.00028176975345228756,
+          "high": 0.0005077129006795161,
+          "wins": 32,
+          "losses": 0
+        }
+      }
+    },
+    "balanced_ABA": {
+      "brier": {
+        "or_minus_levels": {
+          "mean": 0.001680484594850884,
+          "low": 0.000985042441850569,
+          "high": 0.002394953736198648,
+          "wins": 23,
+          "losses": 9
+        },
+        "three_or_minus_levels": {
+          "mean": 0.0012615907648450108,
+          "low": 0.0006235160479957941,
+          "high": 0.001921347157094435,
+          "wins": 18,
+          "losses": 14
+        },
+        "extra_gain_with_three": {
+          "mean": -0.00041889383000587305,
+          "low": -0.0005470002623801493,
+          "high": -0.0003116022697982927,
+          "wins": 0,
+          "losses": 32
+        },
+        "three_minus_gate_levels": {
+          "mean": -0.0009679091698321643,
+          "low": -0.0011473444786193616,
+          "high": -0.0007919710170547038,
+          "wins": 0,
+          "losses": 32
+        },
+        "sham_minus_levels": {
+          "mean": 0.0016724231134017788,
+          "low": 0.0011251592780619918,
+          "high": 0.0022356525194096484,
+          "wins": 32,
+          "losses": 0
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.0014351517521406514,
+          "low": 0.000929453477577416,
+          "high": 0.0019542213740811067,
+          "wins": 32,
+          "losses": 0
+        }
+      },
+      "change_positive": {
+        "or_minus_levels": {
+          "mean": -0.016258587092310515,
+          "low": -0.020965682983461284,
+          "high": -0.010935578250367069,
+          "wins": 2,
+          "losses": 30
+        },
+        "three_or_minus_levels": {
+          "mean": -0.018916716303723102,
+          "low": -0.02178512966061555,
+          "high": -0.015776849352271187,
+          "wins": 1,
+          "losses": 31
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0026581292114125857,
+          "low": -0.0061914001675024205,
+          "high": 5.8490996266709054e-05,
+          "wins": 16,
+          "losses": 16
+        },
+        "three_minus_gate_levels": {
+          "mean": -0.011809728756723946,
+          "low": -0.01577988479830365,
+          "high": -0.008092102949329667,
+          "wins": 4,
+          "losses": 28
+        },
+        "sham_minus_levels": {
+          "mean": 0.00010721738834436226,
+          "low": -0.0027138059828459285,
+          "high": 0.003479262911631159,
+          "wins": 13,
+          "losses": 19
+        },
+        "three_sham_minus_levels": {
+          "mean": -0.00022070917523564948,
+          "low": -0.0019458389808275777,
+          "high": 0.0017488537698263963,
+          "wins": 14,
+          "losses": 18
+        }
+      },
+      "return_positive": {
+        "or_minus_levels": {
+          "mean": -0.01093285464826385,
+          "low": -0.015355238182940063,
+          "high": -0.006584308905748753,
+          "wins": 3,
+          "losses": 29
+        },
+        "three_or_minus_levels": {
+          "mean": -0.011661331550654774,
+          "low": -0.013959537223766213,
+          "high": -0.00953692406817988,
+          "wins": 1,
+          "losses": 31
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0007284769023909249,
+          "low": -0.0034406673565464028,
+          "high": 0.0017810392734459901,
+          "wins": 18,
+          "losses": 14
+        },
+        "three_minus_gate_levels": {
+          "mean": -0.010997905024590344,
+          "low": -0.015115973410601714,
+          "high": -0.007654553863554764,
+          "wins": 1,
+          "losses": 31
+        },
+        "sham_minus_levels": {
+          "mean": -0.0007585216607123442,
+          "low": -0.0029783832894035053,
+          "high": 0.0013185285778335811,
+          "wins": 18,
+          "losses": 14
+        },
+        "three_sham_minus_levels": {
+          "mean": -0.0010785094500280817,
+          "low": -0.0025118800911138038,
+          "high": 0.000181986931623666,
+          "wins": 15,
+          "losses": 17
+        }
+      },
+      "negative": {
+        "or_minus_levels": {
+          "mean": 0.0011078927904228817,
+          "low": 0.0008773868409998675,
+          "high": 0.0013565654022472257,
+          "wins": 32,
+          "losses": 0
+        },
+        "three_or_minus_levels": {
+          "mean": 0.0005287333289055155,
+          "low": 0.0004282853930155354,
+          "high": 0.0006371144315315234,
+          "wins": 32,
+          "losses": 0
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0005791594615173662,
+          "low": -0.0007509298578229238,
+          "high": -0.00042944807122768025,
+          "wins": 1,
+          "losses": 31
+        },
+        "three_minus_gate_levels": {
+          "mean": -0.0011298684605710052,
+          "low": -0.0013655936451240846,
+          "high": -0.0009019204285289987,
+          "wins": 1,
+          "losses": 31
+        },
+        "sham_minus_levels": {
+          "mean": 0.0004658530721043113,
+          "low": 0.0003409544174371493,
+          "high": 0.0006056922994245826,
+          "wins": 30,
+          "losses": 2
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.00019347198091408866,
+          "low": 0.0001392678100351797,
+          "high": 0.00025190078224343376,
+          "wins": 29,
+          "losses": 3
+        }
+      }
+    },
+    "equal_ABA": {
+      "brier": {
+        "or_minus_levels": {
+          "mean": 0.009074431870196971,
+          "low": 0.008719401634866647,
+          "high": 0.009428354681865399,
+          "wins": 32,
+          "losses": 0
+        },
+        "three_or_minus_levels": {
+          "mean": 0.008602545465691955,
+          "low": 0.008267766298029229,
+          "high": 0.00892991997465702,
+          "wins": 32,
+          "losses": 0
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0004718864045050158,
+          "low": -0.0005356726330142674,
+          "high": -0.00040923593454631716,
+          "wins": 0,
+          "losses": 32
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.0004514292424639987,
+          "low": 0.0003668605593869301,
+          "high": 0.0005389550163161657,
+          "wins": 32,
+          "losses": 0
+        },
+        "sham_minus_levels": {
+          "mean": 0.009240900027822074,
+          "low": 0.008882828272828106,
+          "high": 0.009596481970735114,
+          "wins": 32,
+          "losses": 0
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.008755531791296945,
+          "low": 0.008420093780855075,
+          "high": 0.009083035735257115,
+          "wins": 32,
+          "losses": 0
+        }
+      },
+      "change_positive": {
+        "or_minus_levels": {
+          "mean": 0.0026989954532580587,
+          "low": 0.0012603454242148086,
+          "high": 0.00408002569603558,
+          "wins": 27,
+          "losses": 5
+        },
+        "three_or_minus_levels": {
+          "mean": 0.0023870145842089727,
+          "low": 0.000813700162967615,
+          "high": 0.003839874978329237,
+          "wins": 27,
+          "losses": 5
+        },
+        "extra_gain_with_three": {
+          "mean": -0.00031198086904908606,
+          "low": -0.001002014303373206,
+          "high": 0.00026196858821794994,
+          "wins": 17,
+          "losses": 15
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.008167745600190308,
+          "low": 0.005099698616640082,
+          "high": 0.011390957165437405,
+          "wins": 27,
+          "losses": 5
+        },
+        "sham_minus_levels": {
+          "mean": -0.0002866883949418954,
+          "low": -0.0014786879743675925,
+          "high": 0.0008144417671501955,
+          "wins": 18,
+          "losses": 14
+        },
+        "three_sham_minus_levels": {
+          "mean": -0.00017236110782425235,
+          "low": -0.0014596743571252604,
+          "high": 0.0009899288459366239,
+          "wins": 17,
+          "losses": 15
+        }
+      },
+      "return_positive": {
+        "or_minus_levels": {
+          "mean": 0.0005642406514321276,
+          "low": -0.00040370492100586945,
+          "high": 0.0015626054151443418,
+          "wins": 22,
+          "losses": 10
+        },
+        "three_or_minus_levels": {
+          "mean": 0.00042795559420566107,
+          "low": -0.0005397210825844438,
+          "high": 0.0014567005747686858,
+          "wins": 20,
+          "losses": 12
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0001362850572264665,
+          "low": -0.000578570162188198,
+          "high": 0.0002615355963781139,
+          "wins": 14,
+          "losses": 18
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.00631242441561811,
+          "low": 0.00336383202012433,
+          "high": 0.009498888758249419,
+          "wins": 22,
+          "losses": 10
+        },
+        "sham_minus_levels": {
+          "mean": -0.0011701450328831,
+          "low": -0.0021718200194395703,
+          "high": -0.00017548892163042496,
+          "wins": 9,
+          "losses": 23
+        },
+        "three_sham_minus_levels": {
+          "mean": -0.001037849020517935,
+          "low": -0.0019864652352309894,
+          "high": -8.012371459687334e-05,
+          "wins": 9,
+          "losses": 23
+        }
+      },
+      "negative": {
+        "or_minus_levels": {
+          "mean": -0.00012820349220059128,
+          "low": -0.00020539651688586538,
+          "high": -3.771571237141888e-05,
+          "wins": 4,
+          "losses": 28
+        },
+        "three_or_minus_levels": {
+          "mean": -0.00013056949221268877,
+          "low": -0.0001978285193645837,
+          "high": -5.359357465394975e-05,
+          "wins": 4,
+          "losses": 28
+        },
+        "extra_gain_with_three": {
+          "mean": -2.3660000120974845e-06,
+          "low": -2.2172694070186216e-05,
+          "high": 1.514293112036729e-05,
+          "wins": 16,
+          "losses": 16
+        },
+        "three_minus_gate_levels": {
+          "mean": -0.0002208241241756651,
+          "low": -0.0002723195501636806,
+          "high": -0.0001728275032389698,
+          "wins": 2,
+          "losses": 30
+        },
+        "sham_minus_levels": {
+          "mean": 0.00013926340598416497,
+          "low": 7.660316799461926e-05,
+          "high": 0.00022608569816841132,
+          "wins": 27,
+          "losses": 5
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.00011845219710289328,
+          "low": 6.207511519029572e-05,
+          "high": 0.00019248543114545652,
+          "wins": 24,
+          "losses": 8
+        }
+      }
+    },
+    "shared_AAA": {
+      "brier": {
+        "or_minus_levels": {
+          "mean": 0.0007747876688614149,
+          "low": 0.0005225262411315389,
+          "high": 0.0010551360242554485,
+          "wins": 27,
+          "losses": 5
+        },
+        "three_or_minus_levels": {
+          "mean": 0.0006438012126088037,
+          "low": 0.00041297832571984393,
+          "high": 0.0009045605545314484,
+          "wins": 24,
+          "losses": 8
+        },
+        "extra_gain_with_three": {
+          "mean": -0.00013098645625261125,
+          "low": -0.00017263848880950405,
+          "high": -9.063927480560091e-05,
+          "wins": 4,
+          "losses": 28
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.00029759510854399833,
+          "low": 0.0002039051949108472,
+          "high": 0.0003947662751914615,
+          "wins": 29,
+          "losses": 3
+        },
+        "sham_minus_levels": {
+          "mean": 0.0007638910482835682,
+          "low": 0.0006015438073580965,
+          "high": 0.0009428952607186215,
+          "wins": 31,
+          "losses": 1
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.0006017012459040181,
+          "low": 0.0004551381277102657,
+          "high": 0.0007651036166384179,
+          "wins": 30,
+          "losses": 2
+        }
+      },
+      "change_positive": {
+        "or_minus_levels": {
+          "mean": 0.0021485670015521895,
+          "low": -0.00021826888736191903,
+          "high": 0.004912362877168911,
+          "wins": 20,
+          "losses": 12
+        },
+        "three_or_minus_levels": {
+          "mean": 0.0015502021959287009,
+          "low": -0.0009071703662977727,
+          "high": 0.004182091510905652,
+          "wins": 19,
+          "losses": 13
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0005983648056234886,
+          "low": -0.0020004026408055762,
+          "high": 0.0007005883966892227,
+          "wins": 15,
+          "losses": 17
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.016412836119119915,
+          "low": 0.011305159768741148,
+          "high": 0.02186646687493927,
+          "wins": 28,
+          "losses": 4
+        },
+        "sham_minus_levels": {
+          "mean": -0.0015260037860974247,
+          "low": -0.0031270749075803773,
+          "high": -3.9815981062141586e-06,
+          "wins": 14,
+          "losses": 18
+        },
+        "three_sham_minus_levels": {
+          "mean": -0.0022822777343945964,
+          "low": -0.0042330626713037505,
+          "high": -0.0005846938568854205,
+          "wins": 7,
+          "losses": 25
+        }
+      },
+      "return_positive": {
+        "or_minus_levels": {
+          "mean": 0.0025273473024603563,
+          "low": 0.0004128919900606005,
+          "high": 0.0048304331256679486,
+          "wins": 19,
+          "losses": 13
+        },
+        "three_or_minus_levels": {
+          "mean": 0.0024189833182654483,
+          "low": 0.0007077128175164963,
+          "high": 0.004272060752767567,
+          "wins": 21,
+          "losses": 11
+        },
+        "extra_gain_with_three": {
+          "mean": -0.00010836398419490807,
+          "low": -0.0009603042194961747,
+          "high": 0.0006653002958373004,
+          "wins": 17,
+          "losses": 15
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.011524122468578023,
+          "low": 0.008118493495630654,
+          "high": 0.015054469550199817,
+          "wins": 29,
+          "losses": 3
+        },
+        "sham_minus_levels": {
+          "mean": -0.0005142604656400429,
+          "low": -0.0021850082147060654,
+          "high": 0.001297395756020323,
+          "wins": 10,
+          "losses": 22
+        },
+        "three_sham_minus_levels": {
+          "mean": -0.0004660746770476249,
+          "low": -0.0016855261555867203,
+          "high": 0.0008117013403470425,
+          "wins": 13,
+          "losses": 19
+        }
+      },
+      "negative": {
+        "or_minus_levels": {
+          "mean": -0.00037704209278759007,
+          "low": -0.00047669405000291283,
+          "high": -0.0002871976699764424,
+          "wins": 1,
+          "losses": 31
+        },
+        "three_or_minus_levels": {
+          "mean": -0.0003435367079878453,
+          "low": -0.0004313792921114483,
+          "high": -0.00026247332823844054,
+          "wins": 1,
+          "losses": 31
+        },
+        "extra_gain_with_three": {
+          "mean": 3.3505384799744774e-05,
+          "low": 5.782590801853784e-06,
+          "high": 6.188805576492383e-05,
+          "wins": 23,
+          "losses": 9
+        },
+        "three_minus_gate_levels": {
+          "mean": -0.00044118894541679077,
+          "low": -0.0005255380989411443,
+          "high": -0.0003610178543139389,
+          "wins": 0,
+          "losses": 32
+        },
+        "sham_minus_levels": {
+          "mean": 4.341471339211112e-05,
+          "low": -1.823991543973309e-05,
+          "high": 0.00010509731220538686,
+          "wins": 22,
+          "losses": 10
+        },
+        "three_sham_minus_levels": {
+          "mean": 3.2512388197703397e-05,
+          "low": -2.638540318715279e-05,
+          "high": 9.069916977859807e-05,
+          "wins": 17,
+          "losses": 15
+        }
+      }
+    },
+    "shared_ABA": {
+      "brier": {
+        "or_minus_levels": {
+          "mean": 0.0009120218146420884,
+          "low": 0.0006812194222385881,
+          "high": 0.001170827083957508,
+          "wins": 29,
+          "losses": 3
+        },
+        "three_or_minus_levels": {
+          "mean": 0.0007653859767567848,
+          "low": 0.0005524189131843421,
+          "high": 0.0010095018597780464,
+          "wins": 29,
+          "losses": 3
+        },
+        "extra_gain_with_three": {
+          "mean": -0.00014663583788530367,
+          "low": -0.00018927825421828713,
+          "high": -0.00010185091534193348,
+          "wins": 4,
+          "losses": 28
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.00018447971153656316,
+          "low": 7.547530098346284e-05,
+          "high": 0.0002978006029049826,
+          "wins": 25,
+          "losses": 7
+        },
+        "sham_minus_levels": {
+          "mean": 0.0009141704561375129,
+          "low": 0.0007546044417277196,
+          "high": 0.001090408997015764,
+          "wins": 32,
+          "losses": 0
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.0007287927274545591,
+          "low": 0.0005858279415991109,
+          "high": 0.0008957083436554325,
+          "wins": 32,
+          "losses": 0
+        }
+      },
+      "change_positive": {
+        "or_minus_levels": {
+          "mean": 0.0025542528044803225,
+          "low": -0.0008637431946273647,
+          "high": 0.005749809564101528,
+          "wins": 24,
+          "losses": 8
+        },
+        "three_or_minus_levels": {
+          "mean": 0.002687201004046909,
+          "low": -0.0003095067787155459,
+          "high": 0.005304599809478899,
+          "wins": 23,
+          "losses": 9
+        },
+        "extra_gain_with_three": {
+          "mean": 0.00013294819956658627,
+          "low": -0.0013866154176269741,
+          "high": 0.0015969006946741676,
+          "wins": 16,
+          "losses": 16
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.012394217701638175,
+          "low": 0.00887612754094213,
+          "high": 0.016076170842953156,
+          "wins": 28,
+          "losses": 4
+        },
+        "sham_minus_levels": {
+          "mean": -0.0024104435290307636,
+          "low": -0.005116131901562391,
+          "high": -8.386417934749743e-05,
+          "wins": 12,
+          "losses": 20
+        },
+        "three_sham_minus_levels": {
+          "mean": -0.002599111669686568,
+          "low": -0.004878314093221596,
+          "high": -0.0008542419864287877,
+          "wins": 9,
+          "losses": 23
+        }
+      },
+      "return_positive": {
+        "or_minus_levels": {
+          "mean": 0.0019103773932892393,
+          "low": -0.0007706470629120227,
+          "high": 0.004797606789475716,
+          "wins": 16,
+          "losses": 16
+        },
+        "three_or_minus_levels": {
+          "mean": 0.0017744377893566532,
+          "low": -0.000898587600681381,
+          "high": 0.004693367939067853,
+          "wins": 17,
+          "losses": 15
+        },
+        "extra_gain_with_three": {
+          "mean": -0.00013593960393258608,
+          "low": -0.0011737035873609371,
+          "high": 0.0008136806085580723,
+          "wins": 17,
+          "losses": 15
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.01083235769153552,
+          "low": 0.007206505335278038,
+          "high": 0.014734264704644501,
+          "wins": 27,
+          "losses": 5
+        },
+        "sham_minus_levels": {
+          "mean": -0.0012169429908123579,
+          "low": -0.003019713205084617,
+          "high": 0.0006206324684470876,
+          "wins": 11,
+          "losses": 21
+        },
+        "three_sham_minus_levels": {
+          "mean": -0.0005867847082486125,
+          "low": -0.0022727325669810875,
+          "high": 0.0011203707698326985,
+          "wins": 12,
+          "losses": 20
+        }
+      },
+      "negative": {
+        "or_minus_levels": {
+          "mean": -0.00033768037644579796,
+          "low": -0.00044549664120358153,
+          "high": -0.0002393487036112407,
+          "wins": 4,
+          "losses": 28
+        },
+        "three_or_minus_levels": {
+          "mean": -0.0003158373495365113,
+          "low": -0.00041009849338088125,
+          "high": -0.00022815429542275332,
+          "wins": 4,
+          "losses": 28
+        },
+        "extra_gain_with_three": {
+          "mean": 2.1843026909286662e-05,
+          "low": -8.307101906420975e-06,
+          "high": 5.137523293804619e-05,
+          "wins": 23,
+          "losses": 9
+        },
+        "three_minus_gate_levels": {
+          "mean": -0.0004222724307749479,
+          "low": -0.0004943029968129308,
+          "high": -0.0003549690513415986,
+          "wins": 0,
+          "losses": 32
+        },
+        "sham_minus_levels": {
+          "mean": 9.755676082493723e-05,
+          "low": 4.256608634006582e-05,
+          "high": 0.00015201835342933728,
+          "wins": 26,
+          "losses": 6
+        },
+        "three_sham_minus_levels": {
+          "mean": 7.439610774319128e-05,
+          "low": 2.3595649134890965e-05,
+          "high": 0.00012628389872003566,
+          "wins": 23,
+          "losses": 9
+        }
+      }
+    },
+    "duplicate_ABA": {
+      "brier": {
+        "or_minus_levels": {
+          "mean": 0.0013022997762677296,
+          "low": 0.0010280036858981985,
+          "high": 0.0015825320080662356,
+          "wins": 30,
+          "losses": 2
+        },
+        "three_or_minus_levels": {
+          "mean": 0.0011850455954526143,
+          "low": 0.0009328718513085643,
+          "high": 0.0014386603927305707,
+          "wins": 30,
+          "losses": 2
+        },
+        "extra_gain_with_three": {
+          "mean": -0.00011725418081511528,
+          "low": -0.00015467025767614565,
+          "high": -8.241734332656945e-05,
+          "wins": 4,
+          "losses": 28
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.0003367613944473074,
+          "low": 0.0002573855632563886,
+          "high": 0.0004113519587343428,
+          "wins": 31,
+          "losses": 1
+        },
+        "sham_minus_levels": {
+          "mean": 0.0016287039719268576,
+          "low": 0.0013652279506970863,
+          "high": 0.001893713725225788,
+          "wins": 32,
+          "losses": 0
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.0014660835170784768,
+          "low": 0.001227186794229417,
+          "high": 0.0017000753285444984,
+          "wins": 32,
+          "losses": 0
+        }
+      },
+      "change_positive": {
+        "or_minus_levels": {
+          "mean": 0.008273023322929285,
+          "low": 0.005621026418152477,
+          "high": 0.011052581925004688,
+          "wins": 28,
+          "losses": 4
+        },
+        "three_or_minus_levels": {
+          "mean": 0.00648759096663816,
+          "low": 0.004444700773185402,
+          "high": 0.008635752134867381,
+          "wins": 27,
+          "losses": 5
+        },
+        "extra_gain_with_three": {
+          "mean": -0.001785432356291125,
+          "low": -0.0028233196285105083,
+          "high": -0.0008405836478113024,
+          "wins": 7,
+          "losses": 25
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.009244073892869645,
+          "low": 0.006472967667849975,
+          "high": 0.012245397206225226,
+          "wins": 30,
+          "losses": 2
+        },
+        "sham_minus_levels": {
+          "mean": 0.0022664928687725593,
+          "low": 0.0002976338231236508,
+          "high": 0.004410428243417759,
+          "wins": 20,
+          "losses": 12
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.0005399173357212746,
+          "low": -0.0009575713342733383,
+          "high": 0.001995590495805035,
+          "wins": 17,
+          "losses": 15
+        }
+      },
+      "return_positive": {
+        "or_minus_levels": {
+          "mean": 0.005665101984028812,
+          "low": 0.002467075136427987,
+          "high": 0.009048494030176744,
+          "wins": 22,
+          "losses": 10
+        },
+        "three_or_minus_levels": {
+          "mean": 0.0044827341514827555,
+          "low": 0.002011668907147753,
+          "high": 0.0068005393358553535,
+          "wins": 25,
+          "losses": 7
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0011823678325460565,
+          "low": -0.0026186446044953204,
+          "high": -5.777785295837511e-06,
+          "wins": 14,
+          "losses": 18
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.009204401083879023,
+          "low": 0.005339247411810316,
+          "high": 0.013588233727549328,
+          "wins": 25,
+          "losses": 7
+        },
+        "sham_minus_levels": {
+          "mean": 0.0020663398135301603,
+          "low": -0.00013114794577989843,
+          "high": 0.004223677794875863,
+          "wins": 20,
+          "losses": 12
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.0011762924602428185,
+          "low": -0.0005425368427602199,
+          "high": 0.0028625353097311177,
+          "wins": 19,
+          "losses": 13
+        }
+      },
+      "negative": {
+        "or_minus_levels": {
+          "mean": -0.0006980402157098589,
+          "low": -0.0008605569500189739,
+          "high": -0.0005478432932312556,
+          "wins": 1,
+          "losses": 31
+        },
+        "three_or_minus_levels": {
+          "mean": -0.0006225068174664067,
+          "low": -0.0007610714821261331,
+          "high": -0.0004934644945570308,
+          "wins": 0,
+          "losses": 32
+        },
+        "extra_gain_with_three": {
+          "mean": 7.553339824345216e-05,
+          "low": 3.8853003560697393e-05,
+          "high": 0.00011810270403740317,
+          "wins": 24,
+          "losses": 8
+        },
+        "three_minus_gate_levels": {
+          "mean": -0.000305734945986665,
+          "low": -0.00037606987584429594,
+          "high": -0.00024087331927033742,
+          "wins": 1,
+          "losses": 31
+        },
+        "sham_minus_levels": {
+          "mean": -8.144012501053096e-05,
+          "low": -0.00017362095831509013,
+          "high": -5.1694205372096e-07,
+          "wins": 16,
+          "losses": 16
+        },
+        "three_sham_minus_levels": {
+          "mean": -4.527569181991478e-05,
+          "low": -0.00011702384846379783,
+          "high": 1.8065396082634238e-05,
+          "wins": 14,
+          "losses": 18
+        }
+      }
+    },
+    "drop_ABA": {
+      "brier": {
+        "or_minus_levels": {
+          "mean": 0.0045733645363475565,
+          "low": 0.004276111646164849,
+          "high": 0.004861995656220132,
+          "wins": 32,
+          "losses": 0
+        },
+        "three_or_minus_levels": {
+          "mean": 0.004302209059797547,
+          "low": 0.004019005589619127,
+          "high": 0.0045701983292643035,
+          "wins": 32,
+          "losses": 0
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0002711554765500103,
+          "low": -0.0003138412940793791,
+          "high": -0.00023176568157149883,
+          "wins": 0,
+          "losses": 32
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.0004906626901822024,
+          "low": 0.0004096277818020144,
+          "high": 0.0005695501380212293,
+          "wins": 31,
+          "losses": 1
+        },
+        "sham_minus_levels": {
+          "mean": 0.004774321409668039,
+          "low": 0.004474761030824917,
+          "high": 0.005057212816587457,
+          "wins": 32,
+          "losses": 0
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.004485470780493646,
+          "low": 0.004200465224942515,
+          "high": 0.00474952647921909,
+          "wins": 32,
+          "losses": 0
+        }
+      },
+      "change_positive": {
+        "or_minus_levels": {
+          "mean": 0.0016527200555592342,
+          "low": -6.5898231850243e-05,
+          "high": 0.003472961285834782,
+          "wins": 21,
+          "losses": 11
+        },
+        "three_or_minus_levels": {
+          "mean": 0.0012816145688531733,
+          "low": -0.0002435922915931042,
+          "high": 0.0027207933328750383,
+          "wins": 22,
+          "losses": 10
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0003711054867060609,
+          "low": -0.0010882809122693294,
+          "high": 0.0002829796802855058,
+          "wins": 16,
+          "losses": 16
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.00782974702328458,
+          "low": 0.004879878224621258,
+          "high": 0.010800049261425356,
+          "wins": 29,
+          "losses": 3
+        },
+        "sham_minus_levels": {
+          "mean": -0.0010288769669823603,
+          "low": -0.0024557635411822125,
+          "high": 0.0005940264367804239,
+          "wins": 9,
+          "losses": 23
+        },
+        "three_sham_minus_levels": {
+          "mean": -0.0014574151283498656,
+          "low": -0.002835029977573998,
+          "high": -0.00011856951217541559,
+          "wins": 9,
+          "losses": 23
+        }
+      },
+      "return_positive": {
+        "or_minus_levels": {
+          "mean": 0.00202062903447673,
+          "low": 0.0003252358109034124,
+          "high": 0.0037536355235465216,
+          "wins": 21,
+          "losses": 11
+        },
+        "three_or_minus_levels": {
+          "mean": 0.0015916744717512192,
+          "low": 0.0002740910676307776,
+          "high": 0.002947065102345528,
+          "wins": 21,
+          "losses": 11
+        },
+        "extra_gain_with_three": {
+          "mean": -0.0004289545627255108,
+          "low": -0.0012041996545839127,
+          "high": 0.0002643490129111821,
+          "wins": 16,
+          "losses": 16
+        },
+        "three_minus_gate_levels": {
+          "mean": 0.008450987814058477,
+          "low": 0.004569776125514785,
+          "high": 0.012821571943557587,
+          "wins": 23,
+          "losses": 9
+        },
+        "sham_minus_levels": {
+          "mean": 0.0005987776651311741,
+          "low": -0.0009494669468808522,
+          "high": 0.0021748743329472464,
+          "wins": 18,
+          "losses": 14
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.0002335195282028163,
+          "low": -0.0009959966864264136,
+          "high": 0.0014785164235006558,
+          "wins": 17,
+          "losses": 15
+        }
+      },
+      "negative": {
+        "or_minus_levels": {
+          "mean": -5.509085869453173e-05,
+          "low": -0.00013782966840554395,
+          "high": 4.304841554942583e-05,
+          "wins": 10,
+          "losses": 22
+        },
+        "three_or_minus_levels": {
+          "mean": -7.005436262907225e-05,
+          "low": -0.00014830408544324241,
+          "high": 2.5189971318481063e-05,
+          "wins": 7,
+          "losses": 25
+        },
+        "extra_gain_with_three": {
+          "mean": -1.4963503934540526e-05,
+          "low": -3.607085272736405e-05,
+          "high": 6.234369933161521e-06,
+          "wins": 12,
+          "losses": 20
+        },
+        "three_minus_gate_levels": {
+          "mean": -0.0002152380438086723,
+          "low": -0.0002644701684199063,
+          "high": -0.0001664038083378602,
+          "wins": 2,
+          "losses": 30
+        },
+        "sham_minus_levels": {
+          "mean": 0.00024317594679778174,
+          "low": 0.00016551874487944602,
+          "high": 0.0003364948244552433,
+          "wins": 31,
+          "losses": 1
+        },
+        "three_sham_minus_levels": {
+          "mean": 0.00020802515432731867,
+          "low": 0.0001357179416201154,
+          "high": 0.0003009200416358225,
+          "wins": 29,
+          "losses": 3
+        }
+      }
+    }
+  },
+  "checks": {
+    "mixed_ABA_or_brier": true,
+    "mixed_ABA_or_change_positive": true,
+    "mixed_ABA_or_return_positive": false,
+    "mixed_ABA_sham_brier": true,
+    "mixed_AAA_or_brier": true,
+    "mixed_AAA_sham_brier": true
+  },
+  "passed": null,
+  "previous": {},
+  "changes_in_gain": {
+    "shared_minus_mixed": {
+      "brier": {
+        "mean": -0.008077843501485169,
+        "low": -0.008567797012325665,
+        "high": -0.007510693897398728,
+        "wins": 0,
+        "losses": 32
+      },
+      "change_positive": {
+        "mean": -0.0027037824495726205,
+        "low": -0.008421179204048834,
+        "high": 0.002612182327634628,
+        "wins": 17,
+        "losses": 15
+      },
+      "return_positive": {
+        "mean": -0.0003788160000233222,
+        "low": -0.004519899692792316,
+        "high": 0.0036189098765480867,
+        "wins": 15,
+        "losses": 17
+      }
+    },
+    "duplicate_minus_mixed": {
+      "brier": {
+        "mean": -0.007687565539859528,
+        "low": -0.008050432624964923,
+        "high": -0.007303317262149746,
+        "wins": 0,
+        "losses": 32
+      },
+      "change_positive": {
+        "mean": 0.003014988068876342,
+        "low": -0.0007027995691676683,
+        "high": 0.006850621360606312,
+        "wins": 22,
+        "losses": 10
+      },
+      "return_positive": {
+        "mean": 0.0033759085907162506,
+        "low": -0.001079330277607871,
+        "high": 0.007827015257709714,
+        "wins": 15,
+        "losses": 17
+      }
+    },
+    "drop_minus_mixed": {
+      "brier": {
+        "mean": -0.004416500779779701,
+        "low": -0.004640158547655713,
+        "high": -0.0041698328118355225,
+        "wins": 0,
+        "losses": 32
+      },
+      "change_positive": {
+        "mean": -0.003605315198493709,
+        "low": -0.007160236689297721,
+        "high": -0.000391009638570918,
+        "wins": 17,
+        "losses": 15
+      },
+      "return_positive": {
+        "mean": -0.0002685643588358315,
+        "low": -0.0019455410915312182,
+        "high": 0.0013260765293543267,
+        "wins": 18,
+        "losses": 14
+      }
+    },
+    "duplicate_minus_drop": {
+      "brier": {
+        "mean": -0.003271064760079827,
+        "low": -0.0035305917253991223,
+        "high": -0.003012240557388959,
+        "wins": 0,
+        "losses": 32
+      },
+      "change_positive": {
+        "mean": 0.006620303267370051,
+        "low": 0.004100125956024483,
+        "high": 0.009475887321925414,
+        "wins": 27,
+        "losses": 5
+      },
+      "return_positive": {
+        "mean": 0.003644472949552082,
+        "low": -9.953935332224694e-05,
+        "high": 0.007451662753947745,
+        "wins": 21,
+        "losses": 11
+      }
+    }
+  }
+}

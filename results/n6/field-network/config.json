@@ -1,0 +1,58 @@
+{
+  "selection": {
+    "key": "gate_64_4_0",
+    "parameters": [
+      64,
+      4,
+      0
+    ],
+    "stationary": -0.005138112026850126,
+    "objective": 41.48828750435371,
+    "rate": 0.032407407407407406
+  },
+  "domain": "ant-n6-v1",
+  "policy": {
+    "capacity": 128,
+    "reserve": 16,
+    "review": 8,
+    "recent": 96,
+    "validation": 32,
+    "expire": 3072,
+    "promote_after": 64,
+    "quality": 0.028,
+    "wake": 0.015,
+    "prune_after": 48,
+    "drop_margin": 0.005
+  },
+  "side": 4,
+  "train": 16,
+  "calibration": 6,
+  "post": 32,
+  "block": 128,
+  "primary_window": 1024,
+  "switch": [
+    256,
+    639
+  ],
+  "duration": [
+    1152,
+    1663
+  ],
+  "noise_margin": 0.00025,
+  "stationary_margin": 0.005,
+  "rare_margin": 0.02,
+  "recall_margin": 0.04,
+  "bootstrap_samples": 10000,
+  "byte_limit": 8192,
+  "name": "ANT-N6.4-network",
+  "stage": "network",
+  "seeds": [
+    97000,
+    97031
+  ],
+  "bootstrap_seed": 640251,
+  "permutations": 4,
+  "thinnings": 8,
+  "n63_source": "faa9c2719f626cc3c961c32036fa858aea0f1568c7cbb9de9fe3deaff7aafc52",
+  "base_digest": "f950680e7f894bd86ea778569cb744bb31f188e43d9be398f8e19938fae2cc0e"
+}
