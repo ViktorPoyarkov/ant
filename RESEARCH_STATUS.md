@@ -2,8 +2,10 @@
 
 [Разбор N6.6](research/n6/n66_probes/ANT_N66_REVIEW.md) · [Приложение](research/n6/n66_probes/README.md) · [База da1c54c](docs/n6/prefix_results.md).
 
-## Код и протокол зафиксированы до новой выборки
+## Основной расчёт запущен на Windows и Linux
 
-[Протокол](docs/n6/recheck_protocol.md) · [Конфигурация](configs/n6/recheck.json). На старых данных пройдены 11 новых тестов. Воспроизведены восемь файлов приложения на Windows и Linux, сервер дал побайтовое совпадение. На пилоте 135000–135015 вероятность прореживания 526/2704. Основная серия 140000–140255, 27 648 строк, независимо на Windows и Linux. Каталоги artifacts/n6-recheck-v1 и журналы artifacts/n6-recheck-v1.log. До повторного запуска проверить процессы, журнал и complete.json. Незавершённый расчёт продолжить после завершения прежнего процесса командой python -B -m ant.n67.experiment run artifacts/n6-recheck-v1 --workers 6 --resume.
+[Протокол](docs/n6/recheck_protocol.md) · [Параметры](configs/n6/recheck.json) · [Фиксация до данных](https://github.com/ViktorPoyarkov/ant/commit/b5a6018). На 16 отдельных номерах 135000–135015 получено 526/2704 для прореживания. Приложение N6.6 воспроизведено с обучения на двух машинах в artifacts/n66-cache-v1 и artifacts/n66-probes-v1. Linux совпал побайтно. Архив SHA-256 6eafb6bb2cbbf52e6d6119f6b88b89e56bc894b9331dac5e280a4b3442839cbc.
 
-После расчёта сверить две машины, условия и пороги, добавить контролируемые частотные примеры по протоколу, проверить тесты и повтор пилота, опубликовать в results/n6/recheck только config.json, manifest.json, complete.json, metrics.csv и summary.json. Подготовить отчёт и инструкции в docs/n6, синхронизировать GitHub и сервер, затем отключить задачу N6.7.
+Серия 140000–140255 на обеих машинах в artifacts/n6-recheck-v1, журналы artifacts/n6-recheck-v1.log. Проверить процессы и complete.json перед повторным запуском. Только после сбоя и выхода процесса продолжать через python -B -m ant.n67.experiment run artifacts/n6-recheck-v1 --workers 6 --resume. Журналы тестов artifacts/n6-recheck-regression-v1.log. Диагностика частот готова в tools/n67_rates.py и results/n6/recheck_rates.json.
+
+После завершения сравнить complete.json, вызвать tools.verify_n67.audit на полном каталоге, скопировать в results/n6/recheck только пять файлов config.json, manifest.json, complete.json, metrics.csv и summary.json. На обеих машинах запустить python -B -m tools.verify_n67 --compare artifacts/n6-recheck-v1 --probes artifacts/n66-probes-v1. Написать отчёт и воспроизведение в docs/n6, обновить README и этот файл. Синхронизировать GitHub и сервер, отключить только автоматизацию N6.7.
