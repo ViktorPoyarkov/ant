@@ -8,3 +8,4 @@ research/n6/diagnostics/** -text whitespace=trailing-space,cr-at-eol
 research/n6/probes/** -text whitespace=trailing-space,cr-at-eol
 research/n6/n63_probes/** -text whitespace=trailing-space,cr-at-eol
 research/n6/n64_probes/** -text whitespace=trailing-space,cr-at-eol
+research/n6/n65_probes/** -text whitespace=trailing-space,cr-at-eol
