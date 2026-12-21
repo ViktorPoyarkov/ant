@@ -1,5 +1,7 @@
 # ANT · Adaptive Neural Tissue
 
+**[N6.6 · Короткая память импульсов](docs/n6/prefix_results.md).** На 256 сетях при обучении всех клеток прошли 15 условий из 15. Средняя поправка с весом ½ снизила ошибку относительно уровней на 0,17% в mixed и на 4,77% в balanced. При обучении одной позиции оба критерия замены port не выполнены. [График](results/n6/prefix_intervals.svg) · [Протокол](docs/n6/prefix_protocol.md) · [Воспроизведение](docs/n6/prefix_reproduction.md).
+
 **[N6.5 · Память о локальном входе](docs/n6/port_results.md).** На 256 сетях постоянный адрес одиночного сигнала снизил общую ошибку на 9,18% в balanced и на 1,22% в mixed. В mixed при обучении всех 16 клеток выиграли прежние уровни. У trust превышен допуск при отсутствии AC. [График](results/n6/port_comparisons.svg) · [Протокол](docs/n6/port_protocol.md) · [Воспроизведение](docs/n6/port_reproduction.md).
 
 **[N6.4 · Число голосов](docs/n6/field_results.md).** На 256 сетях при редкости, шуме и смене контактов три уровня снизили общую ошибку на 10,03% при неизменных сообщениях. В balanced ухудшился прогноз истинных AC. [График](results/n6/field_comparisons.svg) · [Воспроизведение](docs/n6/field_reproduction.md).
