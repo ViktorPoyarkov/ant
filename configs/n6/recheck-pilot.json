@@ -1,0 +1,117 @@
+{
+  "rows": [
+    {
+      "seed": 135000,
+      "gate": 189,
+      "repeat": 41,
+      "trials": 134,
+      "confirmed": 41
+    },
+    {
+      "seed": 135001,
+      "gate": 183,
+      "repeat": 34,
+      "trials": 121,
+      "confirmed": 34
+    },
+    {
+      "seed": 135002,
+      "gate": 201,
+      "repeat": 43,
+      "trials": 140,
+      "confirmed": 43
+    },
+    {
+      "seed": 135003,
+      "gate": 162,
+      "repeat": 35,
+      "trials": 107,
+      "confirmed": 35
+    },
+    {
+      "seed": 135004,
+      "gate": 178,
+      "repeat": 41,
+      "trials": 132,
+      "confirmed": 41
+    },
+    {
+      "seed": 135005,
+      "gate": 168,
+      "repeat": 35,
+      "trials": 121,
+      "confirmed": 35
+    },
+    {
+      "seed": 135006,
+      "gate": 156,
+      "repeat": 43,
+      "trials": 141,
+      "confirmed": 43
+    },
+    {
+      "seed": 135007,
+      "gate": 172,
+      "repeat": 24,
+      "trials": 85,
+      "confirmed": 24
+    },
+    {
+      "seed": 135008,
+      "gate": 176,
+      "repeat": 36,
+      "trials": 123,
+      "confirmed": 36
+    },
+    {
+      "seed": 135009,
+      "gate": 170,
+      "repeat": 36,
+      "trials": 111,
+      "confirmed": 36
+    },
+    {
+      "seed": 135010,
+      "gate": 182,
+      "repeat": 16,
+      "trials": 88,
+      "confirmed": 16
+    },
+    {
+      "seed": 135011,
+      "gate": 155,
+      "repeat": 26,
+      "trials": 100,
+      "confirmed": 26
+    },
+    {
+      "seed": 135012,
+      "gate": 125,
+      "repeat": 32,
+      "trials": 89,
+      "confirmed": 32
+    },
+    {
+      "seed": 135013,
+      "gate": 142,
+      "repeat": 30,
+      "trials": 87,
+      "confirmed": 30
+    },
+    {
+      "seed": 135014,
+      "gate": 146,
+      "repeat": 24,
+      "trials": 111,
+      "confirmed": 24
+    },
+    {
+      "seed": 135015,
+      "gate": 199,
+      "repeat": 30,
+      "trials": 111,
+      "confirmed": 30
+    }
+  ],
+  "probability": 0.1945266272189349
+}
