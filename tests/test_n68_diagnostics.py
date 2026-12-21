@@ -11,9 +11,18 @@ from tools.n68_costs import utility, COSTS, events_of, weighted
 from tools.n68_figure import matrix
 from tools.n68_pilot import protections
 from tools.n68_attribution import compose
+from tools.n68_history import join
 
 
 class Costs(TestCase):
+    def test_event_cut_inside_block(self):
+        full = (1 << 128)-1
+        for cut in (0,1,63,64,65,127,128):
+            a,b = join((full,0),(0,full),cut)
+            self.assertEqual(a,(1 << cut)-1)
+            self.assertEqual(a | b,full)
+            self.assertFalse(a & b)
+
     def test_whole_wire_replacement_preserves_history_and_targets(self):
         def tape(v):
             return [([([(v,0)]*4,(1,0)) for _ in range(4)],(1,0))]*2
