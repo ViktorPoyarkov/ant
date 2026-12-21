@@ -1,0 +1,68 @@
+{
+  "selection": {
+    "key": "gate_64_4_0",
+    "parameters": [
+      64,
+      4,
+      0
+    ],
+    "stationary": -0.005138112026850126,
+    "objective": 41.48828750435371,
+    "rate": 0.032407407407407406
+  },
+  "domain": "ant-n6-v1",
+  "policy": {
+    "capacity": 128,
+    "reserve": 16,
+    "review": 8,
+    "recent": 96,
+    "validation": 32,
+    "expire": 3072,
+    "promote_after": 64,
+    "quality": 0.028,
+    "wake": 0.015,
+    "prune_after": 48,
+    "drop_margin": 0.005
+  },
+  "side": 4,
+  "train": 16,
+  "calibration": 6,
+  "post": 32,
+  "block": 128,
+  "primary_window": 1024,
+  "switch": [
+    256,
+    639
+  ],
+  "duration": [
+    1152,
+    1663
+  ],
+  "bootstrap_samples": 10000,
+  "byte_limit": 8192,
+  "name": "ANT-N6.6-prefix",
+  "stage": "network",
+  "seeds": [
+    120000,
+    120255
+  ],
+  "bootstrap_seed": 660251,
+  "base_digest": "5b5a278e74d34956f848dc4f19c83c1694071ce15387a744e417687625a5b205",
+  "negative_margin": 0.0009765625,
+  "port_weight": 8,
+  "n65_source": "d66c2db5d7d68c30ff9122f4fab8119ced39fddf3c1e5dfda323a178301189f7",
+  "prefix_weight": 0.5,
+  "positive_margin": 0.001,
+  "ac_margin": 5e-05,
+  "retention": 0.5,
+  "freeze": [
+    0,
+    512,
+    1024,
+    2048
+  ],
+  "tail_start": 2048,
+  "shift": 64,
+  "half_life": 64,
+  "decay": 0.9892280131939755
+}
