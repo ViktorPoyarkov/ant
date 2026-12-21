@@ -10,9 +10,23 @@ from tools.n68_context import category
 from tools.n68_costs import utility, COSTS, events_of, weighted
 from tools.n68_figure import matrix
 from tools.n68_pilot import protections
+from tools.n68_attribution import compose
 
 
 class Costs(TestCase):
+    def test_whole_wire_replacement_preserves_history_and_targets(self):
+        def tape(v):
+            return [([([(v,0)]*4,(1,0)) for _ in range(4)],(1,0))]*2
+        mask = [[True,False,False,False]]*4
+        out = compose(tape(1),tape(2),mask)
+        for group,truth in out:
+            self.assertEqual(truth,(1,0))
+            for wires,cues in group:
+                self.assertEqual(wires,((2,0),(1,0),(1,0),(1,0)))
+                self.assertEqual(cues,(1,0))
+        with self.assertRaises(ValueError):
+            compose(tape(1),[(g,(0,1)) for g,_ in tape(2)],mask)
+
     def test_one_tick(self):
         for before,after in product(((1,0),(0,1),(0,0)),repeat=2):
             for y in product((0,1),repeat=2):
