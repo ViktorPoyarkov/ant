@@ -1,0 +1,55 @@
+{
+  "selection": {
+    "key": "gate_64_4_0",
+    "parameters": [
+      64,
+      4,
+      0
+    ],
+    "stationary": -0.005138112026850126,
+    "objective": 41.48828750435371,
+    "rate": 0.032407407407407406
+  },
+  "domain": "ant-n6-v1",
+  "policy": {
+    "capacity": 128,
+    "reserve": 16,
+    "review": 8,
+    "recent": 96,
+    "validation": 32,
+    "expire": 3072,
+    "promote_after": 64,
+    "quality": 0.028,
+    "wake": 0.015,
+    "prune_after": 48,
+    "drop_margin": 0.005
+  },
+  "side": 4,
+  "train": 16,
+  "calibration": 6,
+  "post": 32,
+  "block": 128,
+  "primary_window": 1024,
+  "switch": [
+    256,
+    639
+  ],
+  "duration": [
+    1152,
+    1663
+  ],
+  "bootstrap_samples": 10000,
+  "byte_limit": 8192,
+  "name": "ANT-N6.5-confirm",
+  "stage": "confirm",
+  "seeds": [
+    100000,
+    100255
+  ],
+  "bootstrap_seed": 650251,
+  "base_digest": "dbb1e7d078e9601f0be3d36a97c100ca485fbcf9260b1a68ca64571b2ef99675",
+  "n64_source": "5e4f760c9447590752a960b35768a2573f56356e17ab78c4726ed91893d87377",
+  "negative_margin": 0.0009765625,
+  "port_weight": 8,
+  "trust_weight": 2
+}
