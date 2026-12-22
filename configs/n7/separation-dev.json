@@ -1,0 +1,41 @@
+{
+  "name": "ANT-N7.2-dev",
+  "stage": "dev",
+  "seeds": [
+    7300000,
+    7300015
+  ],
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 721226,
+  "n71": "d7e2b4879467aba4d2f2bf70088f8597ce5d999c11460d49ac32901ab718311b",
+  "imports": "5a4a4501172ee7e1d0d919426710561d784732b1fe02445e6e009c3168fe27dc",
+  "protocol": "531eb9f33dccaac2e86b65550957daacb889921c712f5737b76379dd4ceb859f",
+  "cases": [
+    "before",
+    "swap",
+    "quiet",
+    "reverse",
+    "stable",
+    "glitch",
+    "missing"
+  ],
+  "policies": [
+    "fixed",
+    "slow",
+    "blind",
+    "confidence",
+    "confirmed",
+    "effect",
+    "confirmed_guard",
+    "effect_guard"
+  ],
+  "mute": 8,
+  "extended": 96,
+  "base": 40,
+  "threshold": 0.1,
+  "cents": [
+    1,
+    5,
+    10
+  ]
+}
