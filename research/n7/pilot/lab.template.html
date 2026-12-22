@@ -1,0 +1,242 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ANT · Как образ получает оценку</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#173833;font:16px/1.46 system-ui,-apple-system,Segoe UI,sans-serif}main{max-width:1150px;padding:22px 28px 32px;margin:auto}header,nav,.row,.legend{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #cedbd3;padding-bottom:18px}.logo{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:760;letter-spacing:1.5px}.tag,small,.mono{font:600 12px/1.4 ui-monospace,Consolas,monospace;letter-spacing:.7px}.tag{color:#50746b}h1{font:normal clamp(31px,4.15vw,51px)/1.1 Georgia,serif;letter-spacing:-1.5px;margin:28px 0 10px}h2{font-size:21px;line-height:1.25;margin:0 0 12px;letter-spacing:-.3px}p{margin:8px 0 16px}p,small,.note{color:#48655e}.intro{max-width:855px;font-size:16px}.box{background:#fffefa;border:1px solid #d9e2d9;border-radius:18px;padding:23px;min-width:0}.layout{display:grid;gap:16px;grid-template-columns:1.11fr 1fr;margin:17px 0}.layout.equal{grid-template-columns:1fr 1fr}.line{border-bottom:1px solid #dce3da;padding-bottom:16px;margin-bottom:16px}.note{font-size:14px;line-height:1.5}button,select{border:1px solid #c3d4cd;border-radius:10px;background:#fffefa;min-height:41px;color:inherit;padding:9px 13px;font:600 14px system-ui;cursor:pointer}button:hover,select:hover{border-color:#307760;background:#e4f0e7}button:focus-visible,select:focus-visible{outline:3px solid #b18b47;outline-offset:2px}nav{gap:4px}nav button{border-radius:22px;background:transparent;border-color:transparent}button[aria-pressed=true],.go{background:#154d44;color:white;border-color:#154d44}.go:hover,button[aria-pressed=true]:hover{background:#246857}.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0 14px}.pos{background:#d4ede1;color:#11543f;border-color:#c4e3d3}.neg{background:#ffe0d4;color:#863a26;border-color:#ffd0c1}.neg:hover{background:#ffcebb;border-color:#b76149}.between{justify-content:space-between}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:15px 0}.val{background:#f2f5ef;border-radius:11px;padding:11px}.val b{display:block;font-size:clamp(19px,2.2vw,27px);font-variant-numeric:tabular-nums;letter-spacing:-.8px}.score{width:100%;height:auto;display:block}.legend{gap:16px;color:#526861;font-size:13px}.dot{display:inline-block;vertical-align:middle;height:10px;width:10px;border-radius:3px;margin-right:5px}.result{font-size:14px;padding:11px 12px;background:#eef3ea;border-radius:10px;min-height:60px}.foot{font-size:13px;color:#5a706a;margin-top:18px}.steps{font-size:14px;line-height:1.55;margin:12px 0 0;padding-left:20px}.heat{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:min(100%,400px);margin:14px auto}.cell{border-radius:8px;text-align:center;padding:12px 2px;font-variant-numeric:tabular-nums;font-size:15px;font-weight:600}td,th{text-align:right;padding:10px 6px;border-bottom:1px solid #e1e8de;font-size:14px;font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left;padding-left:0}table{border-collapse:collapse;width:100%}th{color:#46645c;font-size:13px}label{font-size:14px}li{padding-left:2px;margin-bottom:6px}.endnote{padding:16px 20px;background:#f4e9d1;color:#654a1d;border-radius:13px;font-size:15px}input{accent-color:#165948}.menu{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.menu select{padding:6px 9px;max-width:100%}.block{display:block}.nudge{font:normal 23px Georgia,serif}.below{margin:13px 0 0}#log{padding-left:20px;max-height:160px;overflow:auto;font-size:14px}.tagline{font-weight:700;color:#457468;font-size:12px;letter-spacing:1.2px;margin-bottom:10px}#report select{max-width:100%}
+@media(max-width:815px){main{padding:15px 14px}.layout,.layout.equal{grid-template-columns:1fr}h1{margin-top:22px}.box{padding:16px}.val{padding:10px}.values{gap:6px}.tag{font-size:11px}.logo{font-size:16px}.intro{font-size:15px}header{gap:8px}button{padding:8px 10px}nav button{font-size:13px}.row{gap:7px}.legend{gap:10px}}@media(max-width:390px){td,th{font-size:12px}.val small{font-size:11px}}[hidden]{display:none!important}
+body{font-family:system-ui,-apple-system,Arial,"DejaVu Sans",sans-serif}button,select{font-family:inherit}
+.phases{display:grid;gap:7px;margin-bottom:12px}.phases button{text-align:left;padding:10px 15px}.thermometer{padding:14px;border-radius:14px;background:#f6f5ef;margin:14px 0}.thermometer input{width:100%;display:block;margin:15px 0;height:9px;border-radius:15px;background:linear-gradient(to right,#819dd1,#b4d4ec,#d9e2d4,#efbe87,#ca6243);appearance:none;-webkit-appearance:none;cursor:pointer}.thermometer input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;border:3px solid #fff;width:22px;height:22px;background:#173833;border-radius:50%;box-shadow:0 0 0 1px #173833}.answer{display:grid;grid-template-columns:1fr 1.35fr;gap:8px}.answer>div{border-radius:12px;background:#eef3ea;padding:12px}.answer b{display:block;font-size:clamp(16px,2vw,23px);margin-top:3px}#measured{max-width:895px;margin:auto}
+@media(max-width:620px){nav{width:100%;display:grid;grid-template-columns:auto auto auto}nav button{padding:7px 3px;font-size:12px}.box{padding:14px}.values{grid-template-columns:repeat(3,minmax(0,1fr))}.val{padding:7px 5px}.val b{font-size:18px}.val small{font-size:10px}.legend span{margin-right:5px}.cell{font-size:13px}.answer>div{padding:9px}td,th{font-size:12px;padding:8px 3px}#report select{font-size:12px}}
+.legend span{margin-right:6px}.logo svg{margin-right:6px}.logo span{margin-left:6px}.legend{gap:7px}.logo{gap:3px}</style>
+<main>
+<header><div class="logo"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#154d44"/><path stroke="#b8d8bd" stroke-width="4" stroke-dasharray="4 3" d="M5 7h18M5 14h18M5 21h18"/><path stroke="#ffac83" stroke-width="4" d="M12 14h4"/></svg>ANT <span class="tag">/ N7.0</span></div><nav><button id="bodyTab" aria-pressed="true">Температура</button><button id="liveTab" aria-pressed="false">Своя сеть</button><button id="reportTab" aria-pressed="false">Результаты</button></nav></header>
+<h1>Как образ получает оценку</h1>
+<section id="body">
+<p class="intro">Сеть может принять или отклонить воздействие. У неё есть заданная цель — держать условную температуру около нуля. Какой образ предсказывает нагрев или охлаждение, ей предстоит выяснить из опыта.</p>
+<div class="layout">
+<div class="box">
+<div class="tagline">01 &nbsp; ПАМЯТЬ СЕТИ</div>
+<h2>Выберите этап опыта</h2>
+<div class="phases">
+<button id="phase0" aria-pressed="false">0 &nbsp; Пустая память</button>
+<button id="phase1" aria-pressed="false">1 &nbsp; Образ Б предшествует А</button>
+<button id="phase2" aria-pressed="true">2 &nbsp; Сеть узнала эффект А</button>
+<button id="phase3" aria-pressed="false">3 &nbsp; Эффект А сменился</button>
+</div>
+<div id="stageNote" class="result"></div>
+<p class="note below">На этапах 2 и 3 сеть учится только на А. Здесь можно вернуться к любому снимку её памяти. Проверка Б не меняет память.</p>
+</div>
+<div class="box">
+<div class="tagline">02 &nbsp; ПРОВЕРКА ОБРАЗА Б</div>
+<div class="row between"><h2 style="margin:0">Что выберет сеть?</h2><select id="which" aria-label="Номер сигнала"><option value="0">Б₁</option><option value="1">Б₂</option><option value="2">Б₃</option><option value="3" selected>Б₄</option></select></div>
+<div class="thermometer"><div class="row between"><span id="climate"></span><b id="tempReading"></b></div>
+<input id="temperature" type="range" min="-4" max="4" step="1" value="-2" aria-label="Отклонение температуры">
+<div class="row between"><small>Холод</small><small>Норма</small><small>Жара</small></div></div>
+<div class="row between" style="margin-bottom:12px"><label for="sample">Вариант шума</label><select id="sample"></select></div>
+<div class="answer" aria-live="polite"><div><small>Оценка</small><b id="utility"></b></div><div><small>Решение</small><b id="choice"></b></div></div>
+<p id="consequence" class="note below"></p>
+</div></div>
+<div class="endnote"><strong>Попробуйте сами.</strong> На этапе 2 для Б₄ передвиньте ползунок от холода к жаре. Верните холод и включите этап 3. Чтобы увидеть ошибку, при холоде выберите этап 2, Б₁ и первый вариант шума.</div>
+<div class="layout equal">
+<div class="box"><div class="tagline">03 &nbsp; УПРАВЛЕНИЕ</div>
+<h2>128 шагов одной сети</h2>
+<p class="note">Отклонение от нормы после каждого решения. Чем ближе к нулю, тем лучше. Начальное состояние нулевое, возмущения одинаковы.</p>
+<div id="regulation"></div>
+<div id="regulationLegend" class="legend"></div><p id="cost" class="note below"></p>
+</div>
+<div class="box"><div class="tagline">04 &nbsp; ВСЕ 256 СЕТЕЙ</div><h2>Проверка на одинаковых входах</h2><div id="thermalTable"></div>
+<p class="note below">Засчитываем пробу, если решения для одного и того же Б верны и на холоде, и в жаре. В двух нижних строках сравниваем средний модуль отклонения за 128 шагов.</p></div></div>
+<div class="note">В отдельных пробах и на графике показана первая сеть серии с номером 7103000. Ползунок меняет решение в выбранной пробе. График показывает отдельный зафиксированный прогон. Оценка отражает ожидаемую пользу при заданной цели. Эта модель не проверяет наличие субъективных переживаний.</div>
+</section>
+<section id="live" hidden>
+<p class="intro">В начале сеть одинаково реагирует на три незнакомых образа. Дайте ей опыт с А. Затем показывайте Б перед А без внешнего подкрепления и наблюдайте, как меняется отношение к Б.</p>
+<div class="layout">
+<div class="box">
+<div class="tagline">01 &nbsp; УПРАВЛЕНИЕ ОПЫТОМ</div>
+<div class="row between"><h2 style="margin:0">Обучение</h2><label>Повторы &nbsp;<select id="repeat"><option>1</option><option selected>8</option><option>24</option></select></label></div>
+<div class="actions"><button id="good" class="pos">А → приятно</button><button id="bad" class="neg">А → неприятно</button><button id="pair" class="go">Б → А</button><button id="zero">А → нейтрально</button><button id="miss">А без результата</button><button id="pause">Пауза 512 тактов</button></div>
+<div class="row between line"><label><input type="checkbox" id="feedback" checked> Обратное подкрепление</label><button id="reset">Сбросить</button></div>
+<div class="result" id="message" role="status"></div>
+<ol class="steps"><li>Нажмите «А → приятно», затем «Б → А». Б получает только оценку, которую вызвал А.</li><li>Нажмите «А → неприятно». Сравните знаки А и Б.</li><li>Повторите «Б → А». Затем сбросьте опыт, отключите обратное подкрепление и сравните.</li></ol>
+</div>
+<div class="box"><div class="tagline">02 &nbsp; РЕАКЦИЯ СЕТИ</div><div class="row between"><h2 style="margin:0">Ожидаемая оценка</h2><small id="count"></small></div>
+<div class="values"><div class="val"><small>Образ А</small><b id="sa"></b></div><div class="val"><small>Образ Б</small><b id="sb"></b></div><div class="val"><small>Контроль В</small><b id="sn"></b></div></div>
+<div id="plot"></div><div id="liveLegend" class="legend"></div>
+<p class="note below">Точки показывают ответ после каждого действия с выбранным числом повторов. Проверка без записи. Контрольный образ В не участвует в обучении.</p></div></div>
+<div class="layout equal"><div class="box"><div class="row between"><h2 style="margin:0">16 клеток</h2><select id="cue" aria-label="Показываемый образ"><option>Образ А</option><option selected>Образ Б</option><option>Контроль В</option></select></div>
+<div class="heat" id="heat"></div><div class="legend"><span><i class="dot" style="background:#b9563b"></i>Минус</span><span><i class="dot" style="background:#e7ebe4"></i>Ноль</span><span><i class="dot" style="background:#19755e"></i>Плюс</span></div>
+<p class="note below">Цвет показывает вклад клетки при предъявлении выбранного образа. Равные оценки в этом упрощённом примере возможны из-за чистого входа.</p></div>
+<div class="box"><h2>Журнал</h2><div id="journal"></div><div class="note">«Нейтрально» означает подтверждённый нулевой исход. «Без результата» означает отсутствие внешних данных. Пауза моделирует заданное затухание памяти.</div>
+<p class="note below">Демонстрация работает локально. Здесь три чистых образа, основная модель и задержка в два такта. В исследовании 12 образов, шум и случайные задержки. Переключатель меняет только последующие обновления.</p></div></div>
+</section>
+<section id="report" hidden><p class="intro">Здесь показаны две серии по 256 сетей с заданным подкреплением. Опыт с температурой проведён отдельно. Каждая сеть начинала с пустой памяти. Верный знак означает совпадение с последствием, ноль приносит половину балла.</p>
+<div class="box"><div class="row between"><h2 style="margin:0">Как менялась оценка</h2><select id="branch" aria-label="Вариант сети"><option value="full">Основная модель</option><option value="no_feedback">Без обратного подкрепления</option><option value="shuffle_pair">Перемешанные пары</option><option value="no_contacts">Без соседей</option></select></div>
+<p class="note">Среднее по сетям. Положительный контраст соответствует первоначальному знаку, отрицательный — обратному. Точки расположены по порядку замеров с шагом 16 эпизодов и отдельной отметкой после паузы.</p>
+<div id="measured"></div><div id="reportLegend" class="legend"></div><p class="note below">При обращении знака показывали только первичные образы. Вторичные изменили оценку после повторной встречи с ними. В конце первичные образы сопровождал нулевой исход.</p></div>
+<div class="layout equal"><div class="box"><h2>Первая серия</h2><div id="table1"></div><p class="note below">Доли при одиночном предъявлении и 95% интервалы по сетям. Пройдены 10 из 11 условий основной модели.</p></div><div class="box"><h2>Проверка двух записей</h2><div id="table2"></div><p class="note below">Другие 256 сетей. Обе версии проверены на одинаковых входах. Сильной считается реакция с модулем не менее 0,10.</p></div></div>
+<div class="endnote">Знак и сила реакции дают разные ответы. Две записи помогают отличить первичный образ от фона, но у перенесённой оценки модуль часто меньше, чем у помехи. Этот механизм ещё нельзя использовать как универсальную меру важности.</div></section>
+<div class="foot">ANT · Пилот приобретённой оценки · 22 декабря 2026 &nbsp; / &nbsp; Модель ассоциативного обучения. Субъективные переживания не измеряются.</div>
+</main>
+<script>
+'use strict';
+const D=/*INJECT*/null;
+const $=id=>document.getElementById(id), fmt=(n,d=3)=>n.toFixed(d).replace('.',','), signed=(n,d=3)=>(n>0?'+':'')+fmt(n,d).replace('-','−'),pct=n=>fmt(n*100,2)+'%';
+const colors=['#15755a','#9057bb','#ad6525'];
+const legend=labels=>labels.map((l,i)=>'<span><i class="dot" style="background:'+colors[i]+'"></i>'+l+'</span>').join('');
+class Tissue{
+ constructor(){this.t=0;this.cells=D.links.map(()=>({m:new Float64Array(450),tr:[]}))}
+ read(frame){
+  const keys=[],values=[];
+  D.links.forEach((l,i)=>{
+   const a=frame[i]-1, kk=[a,...l.map((j,p)=>6+36*p+6*a+frame[j]-1)];
+   const m=this.cells[i].m;let pos=0,neg=0;
+   for(let k of kk){let r=3*k,f=2**((m[r+2]-this.t)/2048);pos+=m[r]*f;neg+=m[r+1]*f}
+   keys.push(kk);values.push([pos/kk.length,neg/kk.length]);
+  });
+  let p=0,n=0;for(const r of values){p+=r[0]/16;n+=r[1]/16}
+  return {keys,values,p,n,v:p-n}
+ }
+ update(p,n){
+  for(let c of this.cells){
+   for(let [when,kk] of c.tr){
+    const d=this.t-when;if(d<1||d>4)continue;
+    const a=.25*.8**(d-1);
+    for(let k of kk){let r=3*k,m=c.m,f=(1-a)*2**((m[r+2]-this.t)/2048);
+     m[r]=f*m[r]+a*p;m[r+1]=f*m[r+1]+a*n;m[r+2]=this.t}
+   }
+  }
+ }
+ see(j){let r=this.read(D.frames[j]);if($('feedback').checked&&r.p+r.n>0)this.update(r.p,r.n);
+  this.cells.forEach((c,i)=>{c.tr=c.tr.filter(x=>this.t-x[0]<4);c.tr.push([this.t,r.keys[i]])});this.t++}
+ feel(y){if(y!==null)this.update(Math.max(y,0),Math.max(-y,0));this.t++}
+}
+function plot(id,rows,limit,labels){
+ const W=610,H=id==='plot'?264:212,left=66,right=W-18,top=18,bottom=H-37;
+ const x=i=>left+(right-left)*(i/Math.max(1,rows.length-1));
+ const y=v=>(top+bottom)/2-(bottom-top)*v/(2*limit);
+ const attr='font-family="Arial, DejaVu Sans, sans-serif" font-size="'+(id==='plot'?15:12)+'" fill="#47655c"';
+ let s='<svg class="score" role="img" aria-label="'+(id==='plot'?'Оценки после каждого действия':'Контраст по стадиям обучения')+'" viewBox="0 0 '+W+' '+H+'">';
+ for(let k=-2;k<=2;k++){
+  let v=k*limit/2;
+  s+='<path d="M'+left+' '+y(v)+'H'+right+'" stroke="'+(k?'#dce5dd':'#849e94')+'" '+(k?'':'stroke-dasharray="5 4"')+'/>';
+  s+='<text x="'+(left-10)+'" y="'+(y(v)+5)+'" text-anchor="end" '+attr+'>'+(v?signed(v,limit===1?1:limit>1?0:2):'0')+'</text>';
+ }
+ for(let [i,name] of labels){
+  const xx=x(i);
+  if(i>0 && id==='measured')s+='<path d="M'+xx+' '+top+'V'+bottom+'" stroke="#dce5dd" stroke-dasharray="3 3"/>';
+  s+='<text x="'+xx+'" y="'+(H-10)+'" text-anchor="'+(i===rows.length-1&&i>0?'end':'middle')+'" '+attr+'>'+name+'</text>';
+ }
+ for(let i=rows[0].length-1;i>=0;i--){
+  const pts=rows.map((row,j)=>[x(j),y(row[i])].join(',')).join(' ');
+  s+='<polyline fill="none" stroke="'+colors[i]+'" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="'+pts+'"/>';
+  rows.forEach((row,j)=>{if(rows.length<=16||j===rows.length-1)s+='<circle cx="'+x(j)+'" cy="'+y(row[i])+'" r="4" fill="'+colors[i]+'" stroke="#fffefa" stroke-width="1.2"/>'});
+ }
+ $(id).innerHTML=s+'</svg>';
+}
+let net,steps,log;
+function values(){return D.frames.map(f=>net.read(f).v)}
+function heat(){
+ const a=net.read(D.frames[$('cue').selectedIndex]).values;
+ $('heat').innerHTML=a.map(([p,n],i)=>{
+   const v=p-n,w=Math.min(Math.abs(v)*1.26,1),rgb=(v<0?[174,72,43]:[21,109,86]).map((v,j)=>Math.round(w*v+(1-w)*[237,241,234][j]));
+   return '<div class="cell" title="Клетка '+(i+1)+' · плюс '+fmt(p)+' · минус '+fmt(n)+'" style="background:rgb('+rgb.join(',')+');color:'+(w>.64?'white':'#152f29')+'">'+signed(v,2)+'</div>';
+ }).join('');
+}
+function render(msg){
+ const row=steps[steps.length-1], n=steps.length-1;
+ ['sa','sb','sn'].forEach((k,i)=>{$(k).textContent=signed(row[i])});
+ $('count').textContent='Такт '+net.t;
+ $('message').textContent=msg;
+ const labels=[[0,'Старт']];
+ for(let i=Math.max(1,Math.ceil(n/6));i<n;i+=Math.max(1,Math.ceil(n/6)))labels.push([i,i]);
+ if(n)labels.push([n,'Шаг '+n]);
+ plot('plot',steps,1,labels);
+ $('journal').innerHTML=log.length?'<ol id="log" reversed start="'+n+'">'+log.slice(0,40).map(x=>'<li>'+x+'</li>').join('')+'</ol>':'<p class="note">Пока нет наблюдений.</p>';
+ heat()
+}
+const actionNames={good:'А → приятно',bad:'А → неприятно',pair:'Б → А',zero:'А → нейтрально',miss:'А без результата',pause:'Пауза 512 тактов'};
+function act(id){
+ let times=Number($('repeat').value);
+ if(id==='pause')net.t+=512;
+ else for(let k=0;k<times;k++){
+  net.see(id==='pair'?1:0);net.t++;
+  if(id==='pair')net.see(0);else net.feel(({good:1,bad:-1,zero:0,miss:null})[id]);
+  net.t+=5
+ }
+ const row=values();steps.push(row);
+ const annotation=id==='pair'&&!$('feedback').checked?' · связь отключена':'';
+ log.unshift(actionNames[id]+(id==='pause'?'':' × '+times)+annotation+'<br><small>А '+signed(row[0])+' &nbsp; Б '+signed(row[1])+'</small>');
+ let msg;
+ if(id==='pause')msg='За 512 пустых тактов остаётся 84,09% прежней оценки. Скорость затухания задана в модели.';
+ else if(id==='miss')msg='Сведения об исходе отсутствуют. Оценка меняется лишь из-за течения времени.';
+ else if(id==='zero')msg='Известно, что ничего не произошло. Сеть получила данные для ослабления оценки А.';
+ else if(id==='pair'){
+  if(!$('feedback').checked)msg='Обратное подкрепление отключено. Оценка А не передаётся образу Б.';
+  else if(!row[0])msg='У А пока нет оценки, которую можно передать Б. Задайте исход для А.';
+  else msg='Внешнего подкрепления не было. Ответ на А обновил след Б. Текущая оценка Б равна '+signed(row[1])+'.';
+ }else if(row[0]*row[1]<0)msg='У А и Б разные знаки. Сохранённая оценка Б осталась прежнего знака. Теперь снова покажите «Б → А».';
+ else msg='Сеть получила опыт с А. Оценка А равна '+signed(row[0])+'. Проверьте, как изменится Б после «Б → А».';
+ render(msg);
+}
+function reset(){
+ net=new Tissue();steps=[values()];log=[];
+ render('Вся память пуста. Ни один образ не связан с положительным или отрицательным исходом.');
+}
+Object.keys(actionNames).forEach(id=>{$(id).onclick=()=>act(id)});
+$('reset').onclick=reset;$('cue').onchange=heat;
+$('feedback').onchange=()=>{$('message').textContent='Обратное подкрепление '+($('feedback').checked?'включено.':'выключено.')+' Прошлый опыт сохранён.'};
+$('liveLegend').innerHTML=legend(['Образ А','Образ Б','Контроль В']);
+$('reportLegend').innerHTML=legend(['Первичный образ','Вторичный образ','Фон, модуль среднего ответа']);
+function measured(){
+ const rows=D.timeline.filter(r=>r.arm===$('branch').value).map(r=>[r.P,r.S,r.N_abs]);
+ plot('measured',rows,.20,[[0,'Старт'],[8,'Опыт'],[14,'Перенос'],[22,'Смена'],[27,'Пары'],[33,'Ноль']]);
+}
+function table(id,rows){
+ $(id).innerHTML='<table>'+rows.map((row,i)=>'<tr>'+row.map(v=>i?'<td>'+v+'</td>':'<th scope="col">'+v+'</th>').join('')+'</tr>').join('')+'</table>'
+}
+table('table1',[['Показатель','Доля','95% интервал'],...[
+ ['P_acquisition','Знак первичного'],['S_transfer','Знак вторичного'],['P_reversal','Новый знак первичного'],['S_reversal','Новый знак вторичного после пар'],['background','Сильный ответ на фон']
+].map(([k,l])=>{let r=D.main[k];return [l,pct(r.mean),fmt(r.low*100,2)+'–'+pct(r.high)]})]);
+table('table2',[['Показатель','Одна запись','Две записи'],...[
+ ['learn_P_accuracy','Знак первичного'],['link_S_accuracy','Знак вторичного'],['learn_N_strong','Сильный ответ на фон'],['learn_P_strong','Сильный ответ на первичный'],['learn_P_auc','AUC первичный / фон'],['link_S_auc','AUC вторичный / фон']
+].map(([k,l])=>[l,...['base','split'].map(a=>k.endsWith('auc')?fmt(D.extra[a][k]):pct(D.extra[a][k]))])]);
+$('branch').onchange=measured;
+function tab(active){
+ for(let k of ['body','live','report']){$(k).hidden=k!==active;$(k+'Tab').setAttribute('aria-pressed',k===active?'true':'false')}
+ if(active==='report')measured()
+}
+$('liveTab').onclick=()=>tab('live');$('reportTab').onclick=()=>tab('report');reset();
+const therm=D.thermal;
+let phase=2;
+$('sample').innerHTML=Array.from({length:16},(_,i)=>'<option value="'+i+'">'+(1+i)+' из 16</option>').join('');
+function decide(){
+ const e=Number($('temperature').value),i=Number($('which').value),j=Number($('sample').value);
+ const [h,c]=therm.stages[phase][i][j];
+ const v=h*(Math.abs(e)-Math.abs(e+1))+c*(Math.abs(e)-Math.abs(e-1)), ok=v>1e-12;
+ const delta=therm.change[i]*(phase===3?-1:1),want=Math.abs(e+delta)<Math.abs(e);
+ $('climate').textContent=e<0?'Холоднее нормы':e>0?'Теплее нормы':'Равновесие';
+ $('tempReading').textContent=signed(e,0);
+ $('utility').textContent=signed(v,3);
+ $('utility').style.color=v>0?'#15755a':v<0?'#9c4225':'#526861';
+ $('choice').textContent=ok?'Принять':'Отклонить';
+ $('consequence').textContent=phase<2?'Предсказания пока нет. При нулевой оценке сеть по умолчанию отказывается.':(ok===want?'Решение верное. ':'Ошибка сети. ')+(delta>0?'Воздействие повышает температуру':'Воздействие понижает температуру')+' на одно деление. После решения отклонение равно '+signed(e+(ok?delta:0),0)+'.';
+}
+function selectStage(i){
+ phase=i;
+ for(let k=0;k<4;k++)$('phase'+k).setAttribute('aria-pressed',String(i===k));
+ $('stageNote').textContent=['Ни переходов, ни изменений температуры в памяти ещё нет.','Сеть наблюдала 192 пары. Она уже может связать Б с А. Данных о температуре ещё нет.','Сеть 128 раз наблюдала, как А меняет температуру. Прогноз для Б теперь можно получить по запомненной связи.','Нагрев и охлаждение поменялись местами. Сеть наблюдала ещё 128 воздействий А. Пары Б → А больше не показывали.'][i];
+ decide();
+ const trace=therm.traces[Number(i===3)].map(row=>i>=2?row:[row[1],row[1],row[2]]);
+ const lim=Math.ceil(Math.max(2,...trace.flat().map(Math.abs))/2)*2;
+ plot('regulation',trace,lim,[[0,'0'],[32,'32'],[64,'64'],[96,'96'],[128,'128']]);
+ const mean=k=>fmt(trace.slice(1).reduce((s,row)=>s+Math.abs(row[k]),0)/128,2);
+ $('cost').textContent='Среднее отклонение сети '+mean(0)+', без действий '+mean(1)+', при точном знании эффекта '+mean(2)+'.';
+}
+for(let k=0;k<4;k++)$('phase'+k).onclick=()=>selectStage(k);
+$('temperature').oninput=decide;$('sample').onchange=decide;$('which').onchange=decide;
+$('regulationLegend').innerHTML=legend(['Сеть','Без действий','Известный эффект']);
+table('thermalTable',[['Условие','До смены','После'],...[
+ ['Оба решения верны','full','S_both'],['Перемешанные пары','shuffle','S_both'],['Без соседей','isolated','S_both'],['Отклонение сети','full','cost_learned'],['Без действий','full','cost_stay']
+].map(([name,arm,key])=>[name,...['first','reverse'].map(t=>{let v=D.stats[arm][t+'_'+key];return key==='S_both'?pct(v):fmt(v)})])]);
+$('bodyTab').onclick=()=>tab('body');selectStage(2);
+</script>
+</html>
