@@ -1,0 +1,54 @@
+{
+  "stage": "ANT N7.3",
+  "revision": "proposal-1",
+  "base": "a5312f253c7cd33de102b35d2f13ca51336a8714",
+  "ranges_inclusive": {
+    "old": [7301000, 7301255],
+    "old_pilot_holdout": [927220000, 927220255],
+    "dev": [973030000, 973030031],
+    "confirm": [973031000, 973031255]
+  },
+  "main": {
+    "arms": ["N", "G", "H"],
+    "stable": ["A","B","AND","NONE"],
+    "switch": {"A_to_B":"B","B_to_A":"A"},
+    "once": "ONCE",
+    "stable_step": 64,
+    "switch_step": 32,
+    "age": 64,
+    "patterns": ["00","10","01","11"],
+    "probes": 32,
+    "threshold": 0.10,
+    "cells": 16,
+    "readout": "local_m_abs_m",
+    "erasure": 0.125,
+    "flip_given_visible": 0.0625,
+    "records_per_address": 8,
+    "age_exclusive": [40,96],
+    "block": 8,
+    "max_grants_per_cell_block": 8
+  },
+  "statistics": {
+    "unit": "network",
+    "bootstrap": 40000,
+    "resample_seed": 973032001,
+    "alpha_family": 0.05,
+    "rule": "upper_strictly_below_limit",
+    "bounds": [
+      {"id":"A1","metric":"fp_H_minus_N","limit":-0.03,"maximum":1},
+      {"id":"A2","metric":"miss_H_minus_N","limit":0.03,"maximum":1},
+      {"id":"A3","metric":"and_balanced_error_H","limit":0.10,"maximum":1},
+      {"id":"A4","metric":"mae_H_minus_G","limit":0.0,"maximum":2},
+      {"id":"A5","metric":"switch_error_H","limit":0.15,"maximum":1},
+      {"id":"A6","metric":"retention_N_minus_H","limit":0.05,"maximum":1}
+    ]
+  },
+  "secondary": {
+    "lamp_probabilities_given_B_and_no_B": [[0.9,0.1],[0.1,0.9],[0.5,0.5]],
+    "lamp_observations_per_phase": 128,
+    "lamp_commands_per_phase": 32,
+    "context_probabilities": [[0.8,0.2],[0.2,0.8]],
+    "context_trials_per_phase": 160,
+    "initial_errors": [-2,2]
+  }
+}

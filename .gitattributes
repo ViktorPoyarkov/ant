@@ -13,6 +13,9 @@ research/n6/n66_probes/** -text whitespace=trailing-space,cr-at-eol
 research/n6/n67_probes/** -text whitespace=trailing-space,cr-at-eol
 research/n7/pilot/** -text whitespace=trailing-space,cr-at-eol
 research/n7/diagnostics/** -text whitespace=trailing-space,cr-at-eol
+research/n7/n73_brief/** -text whitespace=trailing-space,cr-at-eol
+results/n7/n73/** text eol=lf
+results/n7/n73/**/*.gz -text
 results/n7/**/*.json text eol=lf
 results/n7/*.html text eol=lf
 results/n7/*.svg text eol=lf
