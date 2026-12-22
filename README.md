@@ -1,5 +1,9 @@
 # ANT · Adaptive Neural Tissue
 
+**[N7.1 · Когда продлевать память о редком событии](docs/n7/retention_results.md).** На 256 новых сетях продление по повтору и пользе снизило среднее отклонение температуры на 2,68% относительно срока 40. После обмена ролями отказ от старой реакции занял 65,47 эпизода вместо 39,84. Выполнены 5 из 13 условий. Сохраняем фиксированный срок в этой задаче. [Лаборатория](results/n7/retention_lab.html) · [График](results/n7/retention_intervals.svg) · [Протокол](docs/n7/retention_protocol.md) · [Данные](results/n7/retention-confirm) · [Воспроизведение](docs/n7/retention_reproduction.md).
+
+**[N7.0 · Как нейтральный образ приобретает значение](research/n7/pilot/ANT_N7_REPORT.md).** Пять серий исходного пилота повторены на Windows и Linux. Сохранённый переход Б → А позволил выбрать действие по Б после смены физического эффекта А в 96,61% проб. [Исходная лаборатория](research/n7/pilot/ANT_N7_LAB.html) · [Код и таблицы](research/n7/pilot).
+
 **[N6.8 · Когда принимать новое правило](docs/n6/selective_results.md).** На 256 новых сетях ER снизил позднюю ошибку в mixed ABA на 2,07% относительно gate и сохранил 97,3% среднего выигрыша repeat. Выполнены 32 из 80 защитных условий. При истинных AC ни одно из 36 условий не прошло. Оставляем gate с prefix_half. [График](results/n6/selective_intervals.svg) · [Все защиты](results/n6/selective_guards.svg) · [Роль соседей и цена ошибок](docs/n6/selective_followup.md) · [Воспроизведение](docs/n6/selective_reproduction.md).
 
 **[N6.7 · Повторная проверка правила передачи](docs/n6/recheck_results.md).** На 256 сетях повторная проверка снизила поздний Brier в шумной среде mixed ABA на 2,35%. При второй смене ухудшился прогноз истинных AC. Пройдены 33 из 80 защитных проверок. Базовым остаётся gate с prefix_half. [График](results/n6/recheck_intervals.svg) · [Протокол](docs/n6/recheck_protocol.md) · [Воспроизведение](docs/n6/recheck_reproduction.md).
