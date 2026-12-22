@@ -150,8 +150,10 @@ def r_summary(folder, split, include=True):
             contrasts[f"{phasepair}/{a}/{b}"]=[((p,a),(p,b)) for p in phases]
     estimate=make_interval(split)
     info=differences(data,("phase","arm"),contrasts,measures,pop,estimate)
-    info.update(differences([r for r in data if r["phase"] in ("before","swap","axis_before","axis_swap")],
-                            ("phase","arm"),contrasts,("hits","live"),pop,estimate))
+    retained=differences([r for r in data if r["phase"] in ("before","swap","axis_before","axis_swap")],
+                         ("phase","arm"),contrasts,("hits","live"),pop,estimate)
+    for label, metrics in retained.items():
+        info[label].update(metrics)
     if include:
         for arm in ("fixed_linear","effect_linear","effect_local","nonzero_local","blind_local"):
             info.update(differences(data,("phase","arm"),
