@@ -1,0 +1,909 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1410" viewBox="0 0 1280 1410" role="img" aria-labelledby="title desc">
+<title id="title">Все 80 проверок на одной выборке</title><desc id="desc">В каждой паре сверху repeat, снизу ER. Сравниваем дополнительную ошибку относительно gate.</desc>
+<g font-family="Arial, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1280" height="1410" rx="0" fill="#f2f6f9"/>
+<text x="50" y="46" font-size="17" fill="#066c63" font-weight="700" text-anchor="start">ANT     /     N6.8      •      256 СЕТЕЙ</text>
+<text x="1230" y="46" font-size="17" fill="#476077" font-weight="400" text-anchor="end">10 000 парных выборок     /     prefix_half</text>
+<text x="50" y="99" font-size="37" fill="#172f46" font-weight="700" text-anchor="start">Все 80 проверок на одной выборке</text>
+<text x="50" y="137" font-size="20" fill="#476077" font-weight="400" text-anchor="start">В каждой паре сверху repeat, снизу ER. Сравниваем дополнительную ошибку относительно gate.</text>
+<rect x="32" y="162" width="1216" height="1215" rx="16" fill="white"/>
+<rect x="64" y="190" width="32" height="30" rx="5" fill="#d0f0e7"/>
+<text x="80" y="212" font-size="20" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+<text x="112" y="212" font-size="18" fill="#172f46" font-weight="400" text-anchor="start">В допуске</text>
+<rect x="339" y="190" width="32" height="30" rx="5" fill="#ffedc1"/>
+<text x="355" y="212" font-size="20" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+<text x="387" y="212" font-size="18" fill="#172f46" font-weight="400" text-anchor="start">Граница внутри интервала</text>
+<rect x="789" y="190" width="32" height="30" rx="5" fill="#ffdfd6"/>
+<text x="805" y="212" font-size="20" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+<text x="837" y="212" font-size="18" fill="#172f46" font-weight="400" text-anchor="start">Интервал выше допуска</text>
+<text x="61" y="277" font-size="18" fill="#476077" font-weight="700" text-anchor="start">Сценарий</text>
+<text x="274" y="277" font-size="18" fill="#476077" font-weight="700" text-anchor="middle">Правило</text>
+<text x="516" y="261" font-size="20" fill="#172f46" font-weight="700" text-anchor="middle">AC есть</text>
+<text x="362" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">1</text>
+<text x="406" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">2</text>
+<text x="450" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">3</text>
+<text x="494" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">4</text>
+<text x="538" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">5</text>
+<text x="582" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">6</text>
+<text x="626" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">7</text>
+<text x="670" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">8</text>
+<text x="908" y="261" font-size="20" fill="#172f46" font-weight="700" text-anchor="middle">AC отсутствует</text>
+<text x="754" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">1</text>
+<text x="798" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">2</text>
+<text x="842" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">3</text>
+<text x="886" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">4</text>
+<text x="930" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">5</text>
+<text x="974" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">6</text>
+<text x="1018" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">7</text>
+<text x="1062" y="290" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">8</text>
+<text x="1165" y="260" font-size="18" fill="#172f46" font-weight="700" text-anchor="middle">Общий</text>
+<text x="1165" y="287" font-size="17" fill="#476077" font-weight="400" text-anchor="middle">Brier</text>
+<rect x="52" y="308" width="1176" height="38" rx="4" fill="#e6eef4"/>
+<text x="67" y="334" font-size="18" fill="#172f46" font-weight="700" text-anchor="start">mixed     /     Редкий AC с шумом</text>
+<text x="67" y="394" font-size="18" fill="#172f46" font-weight="400" text-anchor="start">Без смен</text>
+<rect x="60" y="428" width="1158" height="1" rx="0" fill="#ccd9e3"/>
+<text x="274" y="379" font-size="17" fill="#476077" font-weight="400" text-anchor="middle">repeat</text>
+<rect x="358" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="402" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="446" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="490" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="534" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="750" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="794" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="838" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="882" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="926" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1161" y="372" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<text x="274" y="412" font-size="17" fill="#172f46" font-weight="700" text-anchor="middle">ER</text>
+<rect x="358" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="402" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="446" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="490" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="534" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="750" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="794" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="838" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="882" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="926" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1161" y="405" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<text x="67" y="474" font-size="18" fill="#172f46" font-weight="400" text-anchor="start">Одна пара</text>
+<rect x="60" y="508" width="1158" height="1" rx="0" fill="#ccd9e3"/>
+<text x="274" y="459" font-size="17" fill="#476077" font-weight="400" text-anchor="middle">repeat</text>
+<g><title>mixed_ABA / e0_positive / repeat − gate = −17742 [−26619, −9056] × 10⁻⁶</title>
+<rect x="345" y="439" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="362" y="459" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_ABA / e1_positive / repeat − gate = +5768 [−4355, +16313] × 10⁻⁶</title>
+<rect x="389" y="439" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="406" y="459" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<rect x="446" y="452" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="490" y="452" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="534" y="452" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="452" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="452" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="452" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>mixed_ABA / e0_negative / repeat − gate = +521 [+276, +764] × 10⁻⁶</title>
+<rect x="737" y="439" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="754" y="459" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_ABA / e1_negative / repeat − gate = −368 [−618, −118] × 10⁻⁶</title>
+<rect x="781" y="439" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="459" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<rect x="838" y="452" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="882" y="452" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="926" y="452" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="452" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="452" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="452" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1161" y="452" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<text x="274" y="492" font-size="17" fill="#172f46" font-weight="700" text-anchor="middle">ER</text>
+<g><title>mixed_ABA / e0_positive / candidate − gate = −5288 [−12618, +1945] × 10⁻⁶</title>
+<rect x="345" y="472" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="362" y="492" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>mixed_ABA / e1_positive / candidate − gate = +13983 [+5075, +22937] × 10⁻⁶</title>
+<rect x="389" y="472" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="406" y="492" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<rect x="446" y="485" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="490" y="485" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="534" y="485" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="485" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="485" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="485" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>mixed_ABA / e0_negative / candidate − gate = +125 [−70, +321] × 10⁻⁶</title>
+<rect x="737" y="472" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="754" y="492" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_ABA / e1_negative / candidate − gate = −422 [−630, −216] × 10⁻⁶</title>
+<rect x="781" y="472" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="492" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<rect x="838" y="485" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="882" y="485" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="926" y="485" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="485" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="485" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="485" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1161" y="485" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<text x="67" y="554" font-size="18" fill="#172f46" font-weight="400" text-anchor="start">Повтор</text>
+<rect x="60" y="588" width="1158" height="1" rx="0" fill="#ccd9e3"/>
+<text x="274" y="539" font-size="17" fill="#476077" font-weight="400" text-anchor="middle">repeat</text>
+<g><title>mixed_repeat / e0_positive / repeat − gate = −17742 [−26619, −9056] × 10⁻⁶</title>
+<rect x="345" y="519" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="362" y="539" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_repeat / e1_positive / repeat − gate = +5768 [−4355, +16313] × 10⁻⁶</title>
+<rect x="389" y="519" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="406" y="539" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>mixed_repeat / e2_positive / repeat − gate = +28067 [+17018, +39614] × 10⁻⁶</title>
+<rect x="433" y="519" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="450" y="539" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_repeat / e3_positive / repeat − gate = +25712 [+14363, +36920] × 10⁻⁶</title>
+<rect x="477" y="519" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="494" y="539" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<rect x="534" y="532" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="532" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="532" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="532" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>mixed_repeat / e0_negative / repeat − gate = +521 [+276, +764] × 10⁻⁶</title>
+<rect x="737" y="519" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="754" y="539" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_repeat / e1_negative / repeat − gate = −368 [−618, −118] × 10⁻⁶</title>
+<rect x="781" y="519" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="539" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_repeat / e2_negative / repeat − gate = −667 [−961, −372] × 10⁻⁶</title>
+<rect x="825" y="519" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="842" y="539" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_repeat / e3_negative / repeat − gate = −360 [−666, −49] × 10⁻⁶</title>
+<rect x="869" y="519" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="886" y="539" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<rect x="926" y="532" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="532" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="532" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="532" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>mixed_repeat / brier / repeat − gate = −732 [−879, −585] × 10⁻⁶</title>
+<rect x="1148" y="519" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="1165" y="539" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<text x="274" y="572" font-size="17" fill="#172f46" font-weight="700" text-anchor="middle">ER</text>
+<g><title>mixed_repeat / e0_positive / candidate − gate = −5288 [−12618, +1945] × 10⁻⁶</title>
+<rect x="345" y="552" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="362" y="572" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>mixed_repeat / e1_positive / candidate − gate = +13983 [+5075, +22937] × 10⁻⁶</title>
+<rect x="389" y="552" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="406" y="572" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_repeat / e2_positive / candidate − gate = +24387 [+15116, +33879] × 10⁻⁶</title>
+<rect x="433" y="552" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="450" y="572" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_repeat / e3_positive / candidate − gate = +21097 [+10999, +31309] × 10⁻⁶</title>
+<rect x="477" y="552" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="494" y="572" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<rect x="534" y="565" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="565" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="565" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="565" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>mixed_repeat / e0_negative / candidate − gate = +125 [−70, +321] × 10⁻⁶</title>
+<rect x="737" y="552" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="754" y="572" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_repeat / e1_negative / candidate − gate = −422 [−630, −216] × 10⁻⁶</title>
+<rect x="781" y="552" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="572" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_repeat / e2_negative / candidate − gate = −583 [−840, −325] × 10⁻⁶</title>
+<rect x="825" y="552" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="842" y="572" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_repeat / e3_negative / candidate − gate = −380 [−661, −99] × 10⁻⁶</title>
+<rect x="869" y="552" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="886" y="572" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<rect x="926" y="565" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="565" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="565" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="565" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>mixed_repeat / brier / candidate − gate = −1134 [−1255, −1011] × 10⁻⁶</title>
+<rect x="1148" y="552" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="1165" y="572" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<text x="67" y="634" font-size="18" fill="#172f46" font-weight="400" text-anchor="start">Другой сосед</text>
+<rect x="60" y="668" width="1158" height="1" rx="0" fill="#ccd9e3"/>
+<text x="274" y="619" font-size="17" fill="#476077" font-weight="400" text-anchor="middle">repeat</text>
+<g><title>mixed_neighbor / e0_positive / repeat − gate = −17742 [−26619, −9056] × 10⁻⁶</title>
+<rect x="345" y="599" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="362" y="619" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_neighbor / e1_positive / repeat − gate = +5768 [−4355, +16313] × 10⁻⁶</title>
+<rect x="389" y="599" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="406" y="619" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>mixed_neighbor / e2_positive / repeat − gate = +18717 [+6092, +30745] × 10⁻⁶</title>
+<rect x="433" y="599" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="450" y="619" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_neighbor / e3_positive / repeat − gate = +35439 [+23332, +47431] × 10⁻⁶</title>
+<rect x="477" y="599" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="494" y="619" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<rect x="534" y="612" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="612" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="612" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="612" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>mixed_neighbor / e0_negative / repeat − gate = +521 [+276, +764] × 10⁻⁶</title>
+<rect x="737" y="599" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="754" y="619" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_neighbor / e1_negative / repeat − gate = −368 [−618, −118] × 10⁻⁶</title>
+<rect x="781" y="599" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="619" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_neighbor / e2_negative / repeat − gate = −576 [−896, −261] × 10⁻⁶</title>
+<rect x="825" y="599" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="842" y="619" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_neighbor / e3_negative / repeat − gate = −641 [−983, −302] × 10⁻⁶</title>
+<rect x="869" y="599" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="886" y="619" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<rect x="926" y="612" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="612" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="612" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="612" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>mixed_neighbor / brier / repeat − gate = −864 [−1012, −718] × 10⁻⁶</title>
+<rect x="1148" y="599" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="1165" y="619" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<text x="274" y="652" font-size="17" fill="#172f46" font-weight="700" text-anchor="middle">ER</text>
+<g><title>mixed_neighbor / e0_positive / candidate − gate = −5288 [−12618, +1945] × 10⁻⁶</title>
+<rect x="345" y="632" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="362" y="652" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>mixed_neighbor / e1_positive / candidate − gate = +13983 [+5075, +22937] × 10⁻⁶</title>
+<rect x="389" y="632" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="406" y="652" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_neighbor / e2_positive / candidate − gate = +11895 [+2340, +21564] × 10⁻⁶</title>
+<rect x="433" y="632" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="450" y="652" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_neighbor / e3_positive / candidate − gate = +24894 [+13417, +36238] × 10⁻⁶</title>
+<rect x="477" y="632" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="494" y="652" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<rect x="534" y="645" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="645" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="645" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="645" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>mixed_neighbor / e0_negative / candidate − gate = +125 [−70, +321] × 10⁻⁶</title>
+<rect x="737" y="632" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="754" y="652" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_neighbor / e1_negative / candidate − gate = −422 [−630, −216] × 10⁻⁶</title>
+<rect x="781" y="632" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="652" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_neighbor / e2_negative / candidate − gate = −342 [−592, −95] × 10⁻⁶</title>
+<rect x="825" y="632" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="842" y="652" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_neighbor / e3_negative / candidate − gate = −537 [−847, −230] × 10⁻⁶</title>
+<rect x="869" y="632" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="886" y="652" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<rect x="926" y="645" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="645" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="645" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="645" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>mixed_neighbor / brier / candidate − gate = −1209 [−1327, −1093] × 10⁻⁶</title>
+<rect x="1148" y="632" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="1165" y="652" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<text x="67" y="714" font-size="18" fill="#172f46" font-weight="400" text-anchor="start">Три соседа</text>
+<rect x="60" y="748" width="1158" height="1" rx="0" fill="#ccd9e3"/>
+<text x="274" y="699" font-size="17" fill="#476077" font-weight="400" text-anchor="middle">repeat</text>
+<g><title>mixed_async / e0_positive / repeat − gate = −17742 [−26619, −9056] × 10⁻⁶</title>
+<rect x="345" y="679" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="362" y="699" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e1_positive / repeat − gate = +5768 [−4355, +16313] × 10⁻⁶</title>
+<rect x="389" y="679" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="406" y="699" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>mixed_async / e2_positive / repeat − gate = +18097 [+5786, +30104] × 10⁻⁶</title>
+<rect x="433" y="679" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="450" y="699" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_async / e3_positive / repeat − gate = +28554 [+17449, +39835] × 10⁻⁶</title>
+<rect x="477" y="679" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="494" y="699" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_async / e4_positive / repeat − gate = +21683 [+9381, +34234] × 10⁻⁶</title>
+<rect x="521" y="679" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="538" y="699" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_async / e5_positive / repeat − gate = +24275 [+11745, +36725] × 10⁻⁶</title>
+<rect x="565" y="679" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="582" y="699" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_async / e6_positive / repeat − gate = +23391 [+11050, +35335] × 10⁻⁶</title>
+<rect x="609" y="679" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="626" y="699" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_async / e7_positive / repeat − gate = +27235 [+14548, +40009] × 10⁻⁶</title>
+<rect x="653" y="679" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="670" y="699" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_async / e0_negative / repeat − gate = +521 [+276, +764] × 10⁻⁶</title>
+<rect x="737" y="679" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="754" y="699" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e1_negative / repeat − gate = −368 [−618, −118] × 10⁻⁶</title>
+<rect x="781" y="679" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="699" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e2_negative / repeat − gate = −369 [−690, −46] × 10⁻⁶</title>
+<rect x="825" y="679" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="842" y="699" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e3_negative / repeat − gate = −473 [−792, −148] × 10⁻⁶</title>
+<rect x="869" y="679" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="886" y="699" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e4_negative / repeat − gate = −514 [−842, −190] × 10⁻⁶</title>
+<rect x="913" y="679" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="930" y="699" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e5_negative / repeat − gate = −377 [−727, −22] × 10⁻⁶</title>
+<rect x="957" y="679" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="974" y="699" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e6_negative / repeat − gate = −337 [−632, −39] × 10⁻⁶</title>
+<rect x="1001" y="679" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="1018" y="699" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e7_negative / repeat − gate = −400 [−741, −43] × 10⁻⁶</title>
+<rect x="1045" y="679" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="1062" y="699" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / brier / repeat − gate = −510 [−655, −363] × 10⁻⁶</title>
+<rect x="1148" y="679" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="1165" y="699" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<text x="274" y="732" font-size="17" fill="#172f46" font-weight="700" text-anchor="middle">ER</text>
+<g><title>mixed_async / e0_positive / candidate − gate = −5288 [−12618, +1945] × 10⁻⁶</title>
+<rect x="345" y="712" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="362" y="732" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>mixed_async / e1_positive / candidate − gate = +13983 [+5075, +22937] × 10⁻⁶</title>
+<rect x="389" y="712" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="406" y="732" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_async / e2_positive / candidate − gate = +7847 [−2025, +17680] × 10⁻⁶</title>
+<rect x="433" y="712" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="450" y="732" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>mixed_async / e3_positive / candidate − gate = +13043 [+2674, +23247] × 10⁻⁶</title>
+<rect x="477" y="712" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="494" y="732" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_async / e4_positive / candidate − gate = +10254 [+537, +19990] × 10⁻⁶</title>
+<rect x="521" y="712" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="538" y="732" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>mixed_async / e5_positive / candidate − gate = +14508 [+3706, +25249] × 10⁻⁶</title>
+<rect x="565" y="712" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="582" y="732" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_async / e6_positive / candidate − gate = +14107 [+3990, +24008] × 10⁻⁶</title>
+<rect x="609" y="712" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="626" y="732" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_async / e7_positive / candidate − gate = +15812 [+5102, +26479] × 10⁻⁶</title>
+<rect x="653" y="712" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="670" y="732" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>mixed_async / e0_negative / candidate − gate = +125 [−70, +321] × 10⁻⁶</title>
+<rect x="737" y="712" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="754" y="732" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e1_negative / candidate − gate = −422 [−630, −216] × 10⁻⁶</title>
+<rect x="781" y="712" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="732" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e2_negative / candidate − gate = −170 [−430, +88] × 10⁻⁶</title>
+<rect x="825" y="712" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="842" y="732" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e3_negative / candidate − gate = −198 [−466, +74] × 10⁻⁶</title>
+<rect x="869" y="712" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="886" y="732" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e4_negative / candidate − gate = −328 [−594, −66] × 10⁻⁶</title>
+<rect x="913" y="712" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="930" y="732" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e5_negative / candidate − gate = −171 [−466, +126] × 10⁻⁶</title>
+<rect x="957" y="712" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="974" y="732" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e6_negative / candidate − gate = −208 [−471, +48] × 10⁻⁶</title>
+<rect x="1001" y="712" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="1018" y="732" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / e7_negative / candidate − gate = −182 [−466, +101] × 10⁻⁶</title>
+<rect x="1045" y="712" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="1062" y="732" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>mixed_async / brier / candidate − gate = −1081 [−1205, −960] × 10⁻⁶</title>
+<rect x="1148" y="712" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="1165" y="732" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<rect x="52" y="756" width="1176" height="38" rx="4" fill="#e6eef4"/>
+<text x="67" y="782" font-size="18" fill="#172f46" font-weight="700" text-anchor="start">balanced     /     Выровненные частоты A и B</text>
+<text x="67" y="842" font-size="18" fill="#172f46" font-weight="400" text-anchor="start">Без смен</text>
+<rect x="60" y="876" width="1158" height="1" rx="0" fill="#ccd9e3"/>
+<text x="274" y="827" font-size="17" fill="#476077" font-weight="400" text-anchor="middle">repeat</text>
+<rect x="358" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="402" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="446" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="490" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="534" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="750" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="794" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="838" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="882" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="926" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="820" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_AAA / brier / repeat − gate = +973 [+774, +1180] × 10⁻⁶</title>
+<rect x="1148" y="807" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="1165" y="827" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<text x="274" y="860" font-size="17" fill="#172f46" font-weight="700" text-anchor="middle">ER</text>
+<rect x="358" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="402" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="446" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="490" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="534" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="750" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="794" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="838" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="882" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="926" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="853" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_AAA / brier / candidate − gate = −131 [−182, −85] × 10⁻⁶</title>
+<rect x="1148" y="840" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="1165" y="860" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<text x="67" y="922" font-size="18" fill="#172f46" font-weight="400" text-anchor="start">Одна пара</text>
+<rect x="60" y="956" width="1158" height="1" rx="0" fill="#ccd9e3"/>
+<text x="274" y="907" font-size="17" fill="#476077" font-weight="400" text-anchor="middle">repeat</text>
+<g><title>balanced_ABA / e0_positive / repeat − gate = +63832 [+54903, +72906] × 10⁻⁶</title>
+<rect x="345" y="887" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="362" y="907" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_ABA / e1_positive / repeat − gate = +61977 [+51854, +72687] × 10⁻⁶</title>
+<rect x="389" y="887" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="406" y="907" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<rect x="446" y="900" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="490" y="900" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="534" y="900" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="900" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="900" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="900" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_ABA / e0_negative / repeat − gate = +1420 [+986, +1848] × 10⁻⁶</title>
+<rect x="737" y="887" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="754" y="907" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_ABA / e1_negative / repeat − gate = −765 [−1386, −136] × 10⁻⁶</title>
+<rect x="781" y="887" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="907" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<rect x="838" y="900" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="882" y="900" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="926" y="900" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="900" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="900" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="900" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_ABA / brier / repeat − gate = +1582 [+1402, +1778] × 10⁻⁶</title>
+<rect x="1148" y="887" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="1165" y="907" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<text x="274" y="940" font-size="17" fill="#172f46" font-weight="700" text-anchor="middle">ER</text>
+<g><title>balanced_ABA / e0_positive / candidate − gate = +10186 [+7801, +12698] × 10⁻⁶</title>
+<rect x="345" y="920" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="362" y="940" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_ABA / e1_positive / candidate − gate = +5468 [+4005, +6949] × 10⁻⁶</title>
+<rect x="389" y="920" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="406" y="940" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<rect x="446" y="933" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="490" y="933" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="534" y="933" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="933" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="933" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="933" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_ABA / e0_negative / candidate − gate = +1271 [+935, +1597] × 10⁻⁶</title>
+<rect x="737" y="920" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="754" y="940" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>balanced_ABA / e1_negative / candidate − gate = +84 [−175, +362] × 10⁻⁶</title>
+<rect x="781" y="920" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="940" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<rect x="838" y="933" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="882" y="933" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="926" y="933" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="933" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="933" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="933" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_ABA / brier / candidate − gate = +254 [+182, +325] × 10⁻⁶</title>
+<rect x="1148" y="920" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="1165" y="940" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<text x="67" y="1002" font-size="18" fill="#172f46" font-weight="400" text-anchor="start">Повтор</text>
+<rect x="60" y="1036" width="1158" height="1" rx="0" fill="#ccd9e3"/>
+<text x="274" y="987" font-size="17" fill="#476077" font-weight="400" text-anchor="middle">repeat</text>
+<g><title>balanced_repeat / e0_positive / repeat − gate = +63832 [+54903, +72906] × 10⁻⁶</title>
+<rect x="345" y="967" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="362" y="987" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_repeat / e1_positive / repeat − gate = +61977 [+51854, +72687] × 10⁻⁶</title>
+<rect x="389" y="967" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="406" y="987" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_repeat / e2_positive / repeat − gate = +35707 [+29544, +42351] × 10⁻⁶</title>
+<rect x="433" y="967" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="450" y="987" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_repeat / e3_positive / repeat − gate = +29132 [+24093, +34521] × 10⁻⁶</title>
+<rect x="477" y="967" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="494" y="987" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<rect x="534" y="980" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="980" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="980" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="980" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_repeat / e0_negative / repeat − gate = +1420 [+986, +1848] × 10⁻⁶</title>
+<rect x="737" y="967" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="754" y="987" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_repeat / e1_negative / repeat − gate = −765 [−1386, −136] × 10⁻⁶</title>
+<rect x="781" y="967" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="987" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>balanced_repeat / e2_negative / repeat − gate = +2069 [+1459, +2673] × 10⁻⁶</title>
+<rect x="825" y="967" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="842" y="987" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_repeat / e3_negative / repeat − gate = +1109 [+671, +1550] × 10⁻⁶</title>
+<rect x="869" y="967" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="886" y="987" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<rect x="926" y="980" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="980" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="980" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="980" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_repeat / brier / repeat − gate = +2149 [+1972, +2337] × 10⁻⁶</title>
+<rect x="1148" y="967" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="1165" y="987" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<text x="274" y="1020" font-size="17" fill="#172f46" font-weight="700" text-anchor="middle">ER</text>
+<g><title>balanced_repeat / e0_positive / candidate − gate = +10186 [+7801, +12698] × 10⁻⁶</title>
+<rect x="345" y="1000" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="362" y="1020" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_repeat / e1_positive / candidate − gate = +5468 [+4005, +6949] × 10⁻⁶</title>
+<rect x="389" y="1000" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="406" y="1020" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_repeat / e2_positive / candidate − gate = +5247 [+4006, +6454] × 10⁻⁶</title>
+<rect x="433" y="1000" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="450" y="1020" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_repeat / e3_positive / candidate − gate = +6027 [+4633, +7451] × 10⁻⁶</title>
+<rect x="477" y="1000" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="494" y="1020" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<rect x="534" y="1013" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="1013" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="1013" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="1013" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_repeat / e0_negative / candidate − gate = +1271 [+935, +1597] × 10⁻⁶</title>
+<rect x="737" y="1000" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="754" y="1020" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>balanced_repeat / e1_negative / candidate − gate = +84 [−175, +362] × 10⁻⁶</title>
+<rect x="781" y="1000" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="1020" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>balanced_repeat / e2_negative / candidate − gate = +542 [+281, +807] × 10⁻⁶</title>
+<rect x="825" y="1000" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="842" y="1020" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>balanced_repeat / e3_negative / candidate − gate = +235 [+46, +434] × 10⁻⁶</title>
+<rect x="869" y="1000" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="886" y="1020" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<rect x="926" y="1013" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="1013" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="1013" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="1013" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_repeat / brier / candidate − gate = +433 [+364, +502] × 10⁻⁶</title>
+<rect x="1148" y="1000" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="1165" y="1020" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<text x="67" y="1082" font-size="18" fill="#172f46" font-weight="400" text-anchor="start">Другой сосед</text>
+<rect x="60" y="1116" width="1158" height="1" rx="0" fill="#ccd9e3"/>
+<text x="274" y="1067" font-size="17" fill="#476077" font-weight="400" text-anchor="middle">repeat</text>
+<g><title>balanced_neighbor / e0_positive / repeat − gate = +63832 [+54903, +72906] × 10⁻⁶</title>
+<rect x="345" y="1047" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="362" y="1067" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_neighbor / e1_positive / repeat − gate = +61977 [+51854, +72687] × 10⁻⁶</title>
+<rect x="389" y="1047" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="406" y="1067" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_neighbor / e2_positive / repeat − gate = +43900 [+37031, +51357] × 10⁻⁶</title>
+<rect x="433" y="1047" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="450" y="1067" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_neighbor / e3_positive / repeat − gate = +31648 [+26598, +36852] × 10⁻⁶</title>
+<rect x="477" y="1047" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="494" y="1067" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<rect x="534" y="1060" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="1060" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="1060" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="1060" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_neighbor / e0_negative / repeat − gate = +1420 [+986, +1848] × 10⁻⁶</title>
+<rect x="737" y="1047" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="754" y="1067" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_neighbor / e1_negative / repeat − gate = −765 [−1386, −136] × 10⁻⁶</title>
+<rect x="781" y="1047" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="1067" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>balanced_neighbor / e2_negative / repeat − gate = +3243 [+2669, +3805] × 10⁻⁶</title>
+<rect x="825" y="1047" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="842" y="1067" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_neighbor / e3_negative / repeat − gate = −776 [−1252, −290] × 10⁻⁶</title>
+<rect x="869" y="1047" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="886" y="1067" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<rect x="926" y="1060" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="1060" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="1060" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="1060" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_neighbor / brier / repeat − gate = +1901 [+1724, +2091] × 10⁻⁶</title>
+<rect x="1148" y="1047" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="1165" y="1067" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<text x="274" y="1100" font-size="17" fill="#172f46" font-weight="700" text-anchor="middle">ER</text>
+<g><title>balanced_neighbor / e0_positive / candidate − gate = +10186 [+7801, +12698] × 10⁻⁶</title>
+<rect x="345" y="1080" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="362" y="1100" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_neighbor / e1_positive / candidate − gate = +5468 [+4005, +6949] × 10⁻⁶</title>
+<rect x="389" y="1080" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="406" y="1100" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_neighbor / e2_positive / candidate − gate = +5659 [+3892, +7421] × 10⁻⁶</title>
+<rect x="433" y="1080" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="450" y="1100" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_neighbor / e3_positive / candidate − gate = +7329 [+5708, +9083] × 10⁻⁶</title>
+<rect x="477" y="1080" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="494" y="1100" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<rect x="534" y="1093" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="578" y="1093" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="622" y="1093" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="666" y="1093" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_neighbor / e0_negative / candidate − gate = +1271 [+935, +1597] × 10⁻⁶</title>
+<rect x="737" y="1080" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="754" y="1100" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>balanced_neighbor / e1_negative / candidate − gate = +84 [−175, +362] × 10⁻⁶</title>
+<rect x="781" y="1080" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="1100" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>balanced_neighbor / e2_negative / candidate − gate = +1586 [+1273, +1904] × 10⁻⁶</title>
+<rect x="825" y="1080" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="842" y="1100" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_neighbor / e3_negative / candidate − gate = +68 [−175, +319] × 10⁻⁶</title>
+<rect x="869" y="1080" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="886" y="1100" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<rect x="926" y="1093" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="970" y="1093" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1014" y="1093" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<rect x="1058" y="1093" width="8" height="2" rx="0" fill="#ccd9e3"/>
+<g><title>balanced_neighbor / brier / candidate − gate = +368 [+296, +440] × 10⁻⁶</title>
+<rect x="1148" y="1080" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="1165" y="1100" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<text x="67" y="1162" font-size="18" fill="#172f46" font-weight="400" text-anchor="start">Три соседа</text>
+<rect x="60" y="1196" width="1158" height="1" rx="0" fill="#ccd9e3"/>
+<text x="274" y="1147" font-size="17" fill="#476077" font-weight="400" text-anchor="middle">repeat</text>
+<g><title>balanced_async / e0_positive / repeat − gate = +63832 [+54903, +72906] × 10⁻⁶</title>
+<rect x="345" y="1127" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="362" y="1147" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e1_positive / repeat − gate = +61977 [+51854, +72687] × 10⁻⁶</title>
+<rect x="389" y="1127" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="406" y="1147" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e2_positive / repeat − gate = +49549 [+41561, +58312] × 10⁻⁶</title>
+<rect x="433" y="1127" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="450" y="1147" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e3_positive / repeat − gate = +49240 [+43479, +55267] × 10⁻⁶</title>
+<rect x="477" y="1127" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="494" y="1147" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e4_positive / repeat − gate = +57209 [+48829, +66260] × 10⁻⁶</title>
+<rect x="521" y="1127" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="538" y="1147" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e5_positive / repeat − gate = +42607 [+36368, +48840] × 10⁻⁶</title>
+<rect x="565" y="1127" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="582" y="1147" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e6_positive / repeat − gate = +62366 [+53948, +71412] × 10⁻⁶</title>
+<rect x="609" y="1127" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="626" y="1147" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e7_positive / repeat − gate = +38838 [+33605, +44346] × 10⁻⁶</title>
+<rect x="653" y="1127" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="670" y="1147" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e0_negative / repeat − gate = +1420 [+986, +1848] × 10⁻⁶</title>
+<rect x="737" y="1127" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="754" y="1147" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e1_negative / repeat − gate = −765 [−1386, −136] × 10⁻⁶</title>
+<rect x="781" y="1127" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="1147" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>balanced_async / e2_negative / repeat − gate = +4542 [+3869, +5207] × 10⁻⁶</title>
+<rect x="825" y="1127" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="842" y="1147" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e3_negative / repeat − gate = −1298 [−1836, −779] × 10⁻⁶</title>
+<rect x="869" y="1127" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="886" y="1147" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>balanced_async / e4_negative / repeat − gate = +3301 [+2649, +3953] × 10⁻⁶</title>
+<rect x="913" y="1127" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="930" y="1147" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e5_negative / repeat − gate = −918 [−1434, −408] × 10⁻⁶</title>
+<rect x="957" y="1127" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="974" y="1147" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>balanced_async / e6_negative / repeat − gate = +2568 [+2043, +3086] × 10⁻⁶</title>
+<rect x="1001" y="1127" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="1018" y="1147" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e7_negative / repeat − gate = −697 [−1129, −252] × 10⁻⁶</title>
+<rect x="1045" y="1127" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="1062" y="1147" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>balanced_async / brier / repeat − gate = +2507 [+2328, +2693] × 10⁻⁶</title>
+<rect x="1148" y="1127" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="1165" y="1147" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<text x="274" y="1180" font-size="17" fill="#172f46" font-weight="700" text-anchor="middle">ER</text>
+<g><title>balanced_async / e0_positive / candidate − gate = +10186 [+7801, +12698] × 10⁻⁶</title>
+<rect x="345" y="1160" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="362" y="1180" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e1_positive / candidate − gate = +5468 [+4005, +6949] × 10⁻⁶</title>
+<rect x="389" y="1160" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="406" y="1180" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e2_positive / candidate − gate = +8781 [+5966, +11602] × 10⁻⁶</title>
+<rect x="433" y="1160" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="450" y="1180" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e3_positive / candidate − gate = +11962 [+9881, +14112] × 10⁻⁶</title>
+<rect x="477" y="1160" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="494" y="1180" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e4_positive / candidate − gate = +11379 [+8250, +14499] × 10⁻⁶</title>
+<rect x="521" y="1160" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="538" y="1180" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e5_positive / candidate − gate = +11506 [+9215, +13819] × 10⁻⁶</title>
+<rect x="565" y="1160" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="582" y="1180" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e6_positive / candidate − gate = +13422 [+10700, +16318] × 10⁻⁶</title>
+<rect x="609" y="1160" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="626" y="1180" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e7_positive / candidate − gate = +8951 [+7090, +10803] × 10⁻⁶</title>
+<rect x="653" y="1160" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="670" y="1180" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e0_negative / candidate − gate = +1271 [+935, +1597] × 10⁻⁶</title>
+<rect x="737" y="1160" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="754" y="1180" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>balanced_async / e1_negative / candidate − gate = +84 [−175, +362] × 10⁻⁶</title>
+<rect x="781" y="1160" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="798" y="1180" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>balanced_async / e2_negative / candidate − gate = +2436 [+2078, +2797] × 10⁻⁶</title>
+<rect x="825" y="1160" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="842" y="1180" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e3_negative / candidate − gate = −245 [−473, −13] × 10⁻⁶</title>
+<rect x="869" y="1160" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="886" y="1180" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>balanced_async / e4_negative / candidate − gate = +2049 [+1691, +2411] × 10⁻⁶</title>
+<rect x="913" y="1160" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="930" y="1180" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<g><title>balanced_async / e5_negative / candidate − gate = −210 [−472, +49] × 10⁻⁶</title>
+<rect x="957" y="1160" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="974" y="1180" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>balanced_async / e6_negative / candidate − gate = +1070 [+782, +1363] × 10⁻⁶</title>
+<rect x="1001" y="1160" width="34" height="28" rx="4" fill="#ffedc1"/>
+<text x="1018" y="1180" font-size="18" fill="#ad6600" font-weight="700" text-anchor="middle">?</text>
+</g>
+<g><title>balanced_async / e7_negative / candidate − gate = −107 [−344, +131] × 10⁻⁶</title>
+<rect x="1045" y="1160" width="34" height="28" rx="4" fill="#d0f0e7"/>
+<text x="1062" y="1180" font-size="18" fill="#137769" font-weight="700" text-anchor="middle">✓</text>
+</g>
+<g><title>balanced_async / brier / candidate − gate = +603 [+527, +678] × 10⁻⁶</title>
+<rect x="1148" y="1160" width="34" height="28" rx="4" fill="#ffdfd6"/>
+<text x="1165" y="1180" font-size="18" fill="#b33e2b" font-weight="700" text-anchor="middle">↑</text>
+</g>
+<text x="65" y="1235" font-size="18" fill="#476077" font-weight="400" text-anchor="start">1–2 — первая смена и возврат. Затем идут пары по источникам. Прочерк означает отсутствие условия.</text>
+<text x="65" y="1271" font-size="18" fill="#476077" font-weight="400" text-anchor="start">Каждое окно длится 1024 такта. Первые две границы в четырёх сценариях каждой среды совпадают.</text>
+<text x="65" y="1307" font-size="18" fill="#476077" font-weight="400" text-anchor="start">Допуски для верхней границы 95% интервала — 0,001 при AC и 1/1024 без AC.</text>
+<text x="65" y="1343" font-size="18" fill="#476077" font-weight="400" text-anchor="start">Последний столбец оценивает весь период из 8192 тактов. Допуск составляет 0,0001.</text>
+</g></svg>

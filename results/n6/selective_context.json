@@ -1,0 +1,3797 @@
+{
+  "counts": {
+    "repeat": {
+      "positive": {
+        "inside": 4,
+        "uncertain": 4,
+        "above": 28
+      },
+      "negative": {
+        "inside": 26,
+        "above": 9,
+        "uncertain": 1
+      },
+      "brier": {
+        "inside": 3,
+        "above": 5
+      }
+    },
+    "candidate": {
+      "positive": {
+        "uncertain": 6,
+        "above": 30
+      },
+      "negative": {
+        "inside": 28,
+        "uncertain": 5,
+        "above": 3
+      },
+      "brier": {
+        "inside": 4,
+        "above": 4
+      }
+    }
+  },
+  "transitions": {
+    "inside_uncertain": 4,
+    "inside_inside": 29,
+    "uncertain_above": 4,
+    "above_above": 33,
+    "above_uncertain": 7,
+    "above_inside": 2,
+    "uncertain_inside": 1
+  },
+  "guards": {
+    "mixed_AAA": {},
+    "mixed_ABA": {
+      "e0_positive": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.017741560803432824,
+          "low": -0.026618889528204237,
+          "high": -0.009056027478008087,
+          "wins": 98,
+          "losses": 158
+        },
+        "candidate": "uncertain",
+        "candidate_gate": {
+          "mean": -0.005288125567127829,
+          "low": -0.012618449629884084,
+          "high": 0.0019449279550135235,
+          "wins": 126,
+          "losses": 130
+        },
+        "candidate_repeat": {
+          "mean": 0.012453435236304995,
+          "low": 0.006331811913255508,
+          "high": 0.018704602794996892,
+          "wins": 143,
+          "losses": 112
+        }
+      },
+      "e0_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": 0.0005205615490988966,
+          "low": 0.00027595418627368064,
+          "high": 0.00076372368789728,
+          "wins": 151,
+          "losses": 105
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": 0.00012511873741522588,
+          "low": -6.968572358503166e-05,
+          "high": 0.00032106663238153955,
+          "wins": 143,
+          "losses": 113
+        },
+        "candidate_repeat": {
+          "mean": -0.0003954428116836707,
+          "low": -0.0005807845479164646,
+          "high": -0.00021331769629756022,
+          "wins": 105,
+          "losses": 150
+        }
+      },
+      "e1_positive": {
+        "repeat": "uncertain",
+        "repeat_gate": {
+          "mean": 0.0057678452425314,
+          "low": -0.004354652081824365,
+          "high": 0.016312569729279622,
+          "wins": 138,
+          "losses": 118
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.013982681744578633,
+          "low": 0.005074965687225721,
+          "high": 0.022936512104159167,
+          "wins": 148,
+          "losses": 108
+        },
+        "candidate_repeat": {
+          "mean": 0.008214836502047233,
+          "low": 0.00040405422156616493,
+          "high": 0.016130067366573443,
+          "wins": 144,
+          "losses": 111
+        }
+      },
+      "e1_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0003681549391651376,
+          "low": -0.000618487802574286,
+          "high": -0.00011823982995351373,
+          "wins": 112,
+          "losses": 144
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.0004218310690683468,
+          "low": -0.0006299540612042495,
+          "high": -0.00021582642535379536,
+          "wins": 106,
+          "losses": 150
+        },
+        "candidate_repeat": {
+          "mean": -5.367612990320918e-05,
+          "low": -0.0002597036301886459,
+          "high": 0.000145945957341544,
+          "wins": 111,
+          "losses": 144
+        }
+      }
+    },
+    "mixed_repeat": {
+      "brier": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0007318543065317064,
+          "low": -0.0008785253230229488,
+          "high": -0.0005847530344635302,
+          "wins": 71,
+          "losses": 185
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.0011343642799347797,
+          "low": -0.001254847979896082,
+          "high": -0.0010114743631546726,
+          "wins": 30,
+          "losses": 226
+        },
+        "candidate_repeat": {
+          "mean": -0.0004025099734030733,
+          "low": -0.0005153747385241635,
+          "high": -0.00029157391041602663,
+          "wins": 82,
+          "losses": 174
+        }
+      },
+      "e0_positive": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.017741560803432824,
+          "low": -0.026618889528204237,
+          "high": -0.009056027478008087,
+          "wins": 98,
+          "losses": 158
+        },
+        "candidate": "uncertain",
+        "candidate_gate": {
+          "mean": -0.005288125567127829,
+          "low": -0.012618449629884084,
+          "high": 0.0019449279550135235,
+          "wins": 126,
+          "losses": 130
+        },
+        "candidate_repeat": {
+          "mean": 0.012453435236304995,
+          "low": 0.006331811913255508,
+          "high": 0.018704602794996892,
+          "wins": 143,
+          "losses": 112
+        }
+      },
+      "e0_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": 0.0005205615490988966,
+          "low": 0.00027595418627368064,
+          "high": 0.00076372368789728,
+          "wins": 151,
+          "losses": 105
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": 0.00012511873741522588,
+          "low": -6.968572358503166e-05,
+          "high": 0.00032106663238153955,
+          "wins": 143,
+          "losses": 113
+        },
+        "candidate_repeat": {
+          "mean": -0.0003954428116836707,
+          "low": -0.0005807845479164646,
+          "high": -0.00021331769629756022,
+          "wins": 105,
+          "losses": 150
+        }
+      },
+      "e1_positive": {
+        "repeat": "uncertain",
+        "repeat_gate": {
+          "mean": 0.0057678452425314,
+          "low": -0.004354652081824365,
+          "high": 0.016312569729279622,
+          "wins": 138,
+          "losses": 118
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.013982681744578633,
+          "low": 0.005074965687225721,
+          "high": 0.022936512104159167,
+          "wins": 148,
+          "losses": 108
+        },
+        "candidate_repeat": {
+          "mean": 0.008214836502047233,
+          "low": 0.00040405422156616493,
+          "high": 0.016130067366573443,
+          "wins": 144,
+          "losses": 111
+        }
+      },
+      "e1_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0003681549391651376,
+          "low": -0.000618487802574286,
+          "high": -0.00011823982995351373,
+          "wins": 112,
+          "losses": 144
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.0004218310690683468,
+          "low": -0.0006299540612042495,
+          "high": -0.00021582642535379536,
+          "wins": 106,
+          "losses": 150
+        },
+        "candidate_repeat": {
+          "mean": -5.367612990320918e-05,
+          "low": -0.0002597036301886459,
+          "high": 0.000145945957341544,
+          "wins": 111,
+          "losses": 144
+        }
+      },
+      "e2_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.028066972369288644,
+          "low": 0.017018424717033707,
+          "high": 0.03961423411794827,
+          "wins": 159,
+          "losses": 97
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.024387295911839923,
+          "low": 0.015115672687906426,
+          "high": 0.03387884850167984,
+          "wins": 161,
+          "losses": 95
+        },
+        "candidate_repeat": {
+          "mean": -0.0036796764574487228,
+          "low": -0.012562813525726756,
+          "high": 0.005059846025338031,
+          "wins": 126,
+          "losses": 130
+        }
+      },
+      "e2_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0006669244451644532,
+          "low": -0.0009608612068729509,
+          "high": -0.0003720979051284412,
+          "wins": 103,
+          "losses": 153
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.0005831296074126025,
+          "low": -0.0008404033813411557,
+          "high": -0.000324696430385435,
+          "wins": 94,
+          "losses": 162
+        },
+        "candidate_repeat": {
+          "mean": 8.379483775185075e-05,
+          "low": -0.00013582518974438002,
+          "high": 0.00030634281525591137,
+          "wins": 130,
+          "losses": 126
+        }
+      },
+      "e3_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.025711657599277692,
+          "low": 0.014363306368917634,
+          "high": 0.03692046768519654,
+          "wins": 160,
+          "losses": 96
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.02109663765451774,
+          "low": 0.010998853363264043,
+          "high": 0.031309171039294294,
+          "wins": 151,
+          "losses": 105
+        },
+        "candidate_repeat": {
+          "mean": -0.004615019944759952,
+          "low": -0.013110610434986226,
+          "high": 0.004149063330112406,
+          "wins": 120,
+          "losses": 136
+        }
+      },
+      "e3_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.00036018258437248027,
+          "low": -0.0006662531830927398,
+          "high": -4.894091991992246e-05,
+          "wins": 112,
+          "losses": 144
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.00038047412139960494,
+          "low": -0.0006610266342722348,
+          "high": -9.862272818328456e-05,
+          "wins": 108,
+          "losses": 148
+        },
+        "candidate_repeat": {
+          "mean": -2.0291537027124667e-05,
+          "low": -0.0002584801760375649,
+          "high": 0.0002199892194010231,
+          "wins": 127,
+          "losses": 129
+        }
+      }
+    },
+    "mixed_neighbor": {
+      "brier": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0008641332706872797,
+          "low": -0.0010117007445428483,
+          "high": -0.0007183245702702842,
+          "wins": 60,
+          "losses": 196
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.0012086720820385574,
+          "low": -0.0013265734795614807,
+          "high": -0.001092669068540186,
+          "wins": 25,
+          "losses": 231
+        },
+        "candidate_repeat": {
+          "mean": -0.00034453881135127786,
+          "low": -0.00045034227575302963,
+          "high": -0.00023738948054408902,
+          "wins": 80,
+          "losses": 176
+        }
+      },
+      "e0_positive": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.017741560803432824,
+          "low": -0.026618889528204237,
+          "high": -0.009056027478008087,
+          "wins": 98,
+          "losses": 158
+        },
+        "candidate": "uncertain",
+        "candidate_gate": {
+          "mean": -0.005288125567127829,
+          "low": -0.012618449629884084,
+          "high": 0.0019449279550135235,
+          "wins": 126,
+          "losses": 130
+        },
+        "candidate_repeat": {
+          "mean": 0.012453435236304995,
+          "low": 0.006331811913255508,
+          "high": 0.018704602794996892,
+          "wins": 143,
+          "losses": 112
+        }
+      },
+      "e0_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": 0.0005205615490988966,
+          "low": 0.00027595418627368064,
+          "high": 0.00076372368789728,
+          "wins": 151,
+          "losses": 105
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": 0.00012511873741522588,
+          "low": -6.968572358503166e-05,
+          "high": 0.00032106663238153955,
+          "wins": 143,
+          "losses": 113
+        },
+        "candidate_repeat": {
+          "mean": -0.0003954428116836707,
+          "low": -0.0005807845479164646,
+          "high": -0.00021331769629756022,
+          "wins": 105,
+          "losses": 150
+        }
+      },
+      "e1_positive": {
+        "repeat": "uncertain",
+        "repeat_gate": {
+          "mean": 0.0057678452425314,
+          "low": -0.004354652081824365,
+          "high": 0.016312569729279622,
+          "wins": 138,
+          "losses": 118
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.013982681744578633,
+          "low": 0.005074965687225721,
+          "high": 0.022936512104159167,
+          "wins": 148,
+          "losses": 108
+        },
+        "candidate_repeat": {
+          "mean": 0.008214836502047233,
+          "low": 0.00040405422156616493,
+          "high": 0.016130067366573443,
+          "wins": 144,
+          "losses": 111
+        }
+      },
+      "e1_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0003681549391651376,
+          "low": -0.000618487802574286,
+          "high": -0.00011823982995351373,
+          "wins": 112,
+          "losses": 144
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.0004218310690683468,
+          "low": -0.0006299540612042495,
+          "high": -0.00021582642535379536,
+          "wins": 106,
+          "losses": 150
+        },
+        "candidate_repeat": {
+          "mean": -5.367612990320918e-05,
+          "low": -0.0002597036301886459,
+          "high": 0.000145945957341544,
+          "wins": 111,
+          "losses": 144
+        }
+      },
+      "e2_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.0187172416000076,
+          "low": 0.006092086200132572,
+          "high": 0.03074485893993457,
+          "wins": 155,
+          "losses": 101
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.011895138351408995,
+          "low": 0.002339955186542946,
+          "high": 0.02156368230867459,
+          "wins": 154,
+          "losses": 102
+        },
+        "candidate_repeat": {
+          "mean": -0.006822103248598608,
+          "low": -0.01740766509432716,
+          "high": 0.004077186793751837,
+          "wins": 108,
+          "losses": 148
+        }
+      },
+      "e2_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0005764483783595757,
+          "low": -0.0008959780922133665,
+          "high": -0.0002614476369480161,
+          "wins": 100,
+          "losses": 156
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.000342367421275043,
+          "low": -0.0005916523041776196,
+          "high": -9.454398324893119e-05,
+          "wins": 112,
+          "losses": 144
+        },
+        "candidate_repeat": {
+          "mean": 0.0002340809570845327,
+          "low": -1.6602160465715695e-05,
+          "high": 0.0004833499816619823,
+          "wins": 140,
+          "losses": 116
+        }
+      },
+      "e3_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.03543874257802024,
+          "low": 0.0233319647571211,
+          "high": 0.047431297732016334,
+          "wins": 170,
+          "losses": 86
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.02489358428401535,
+          "low": 0.013417183939565161,
+          "high": 0.036238110210410825,
+          "wins": 159,
+          "losses": 97
+        },
+        "candidate_repeat": {
+          "mean": -0.010545158294004889,
+          "low": -0.020068541490314194,
+          "high": -0.0009169779074356882,
+          "wins": 110,
+          "losses": 146
+        }
+      },
+      "e3_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0006411947750347629,
+          "low": -0.0009834068969941801,
+          "high": -0.0003019379177602565,
+          "wins": 103,
+          "losses": 153
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.0005371579367341592,
+          "low": -0.0008474804216644998,
+          "high": -0.00023021513425062635,
+          "wins": 106,
+          "losses": 150
+        },
+        "candidate_repeat": {
+          "mean": 0.00010403683830060363,
+          "low": -0.0001690483045711746,
+          "high": 0.0003717825131814968,
+          "wins": 131,
+          "losses": 125
+        }
+      }
+    },
+    "mixed_async": {
+      "brier": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0005098315168716908,
+          "low": -0.0006554043520717639,
+          "high": -0.00036295678607360405,
+          "wins": 87,
+          "losses": 169
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.001080548715740925,
+          "low": -0.0012045839851274837,
+          "high": -0.0009601513246633604,
+          "wins": 36,
+          "losses": 220
+        },
+        "candidate_repeat": {
+          "mean": -0.0005707171988692342,
+          "low": -0.0006790165540422774,
+          "high": -0.0004597306712708607,
+          "wins": 64,
+          "losses": 192
+        }
+      },
+      "e0_positive": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.017741560803432824,
+          "low": -0.026618889528204237,
+          "high": -0.009056027478008087,
+          "wins": 98,
+          "losses": 158
+        },
+        "candidate": "uncertain",
+        "candidate_gate": {
+          "mean": -0.005288125567127829,
+          "low": -0.012618449629884084,
+          "high": 0.0019449279550135235,
+          "wins": 126,
+          "losses": 130
+        },
+        "candidate_repeat": {
+          "mean": 0.012453435236304995,
+          "low": 0.006331811913255508,
+          "high": 0.018704602794996892,
+          "wins": 143,
+          "losses": 112
+        }
+      },
+      "e0_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": 0.0005205615490988966,
+          "low": 0.00027595418627368064,
+          "high": 0.00076372368789728,
+          "wins": 151,
+          "losses": 105
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": 0.00012511873741522588,
+          "low": -6.968572358503166e-05,
+          "high": 0.00032106663238153955,
+          "wins": 143,
+          "losses": 113
+        },
+        "candidate_repeat": {
+          "mean": -0.0003954428116836707,
+          "low": -0.0005807845479164646,
+          "high": -0.00021331769629756022,
+          "wins": 105,
+          "losses": 150
+        }
+      },
+      "e1_positive": {
+        "repeat": "uncertain",
+        "repeat_gate": {
+          "mean": 0.0057678452425314,
+          "low": -0.004354652081824365,
+          "high": 0.016312569729279622,
+          "wins": 138,
+          "losses": 118
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.013982681744578633,
+          "low": 0.005074965687225721,
+          "high": 0.022936512104159167,
+          "wins": 148,
+          "losses": 108
+        },
+        "candidate_repeat": {
+          "mean": 0.008214836502047233,
+          "low": 0.00040405422156616493,
+          "high": 0.016130067366573443,
+          "wins": 144,
+          "losses": 111
+        }
+      },
+      "e1_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0003681549391651376,
+          "low": -0.000618487802574286,
+          "high": -0.00011823982995351373,
+          "wins": 112,
+          "losses": 144
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.0004218310690683468,
+          "low": -0.0006299540612042495,
+          "high": -0.00021582642535379536,
+          "wins": 106,
+          "losses": 150
+        },
+        "candidate_repeat": {
+          "mean": -5.367612990320918e-05,
+          "low": -0.0002597036301886459,
+          "high": 0.000145945957341544,
+          "wins": 111,
+          "losses": 144
+        }
+      },
+      "e2_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.01809730503155142,
+          "low": 0.005786270348843423,
+          "high": 0.030104241095697204,
+          "wins": 163,
+          "losses": 93
+        },
+        "candidate": "uncertain",
+        "candidate_gate": {
+          "mean": 0.007846607122257813,
+          "low": -0.002025087015864349,
+          "high": 0.017680112955648898,
+          "wins": 147,
+          "losses": 109
+        },
+        "candidate_repeat": {
+          "mean": -0.010250697909293605,
+          "low": -0.020001565121401325,
+          "high": -0.0005654619953513582,
+          "wins": 112,
+          "losses": 144
+        }
+      },
+      "e2_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0003685903069905038,
+          "low": -0.0006902867342638065,
+          "high": -4.635257222647697e-05,
+          "wins": 108,
+          "losses": 148
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.0001702811187102581,
+          "low": -0.0004302153409163208,
+          "high": 8.787019731037158e-05,
+          "wins": 124,
+          "losses": 132
+        },
+        "candidate_repeat": {
+          "mean": 0.0001983091882802457,
+          "low": -1.7283354419022932e-05,
+          "high": 0.00041545467351439215,
+          "wins": 136,
+          "losses": 120
+        }
+      },
+      "e3_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.028554277905818923,
+          "low": 0.017449093705531372,
+          "high": 0.039834538040125864,
+          "wins": 161,
+          "losses": 95
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.013043409777701041,
+          "low": 0.002674099874157363,
+          "high": 0.023246728620251744,
+          "wins": 145,
+          "losses": 111
+        },
+        "candidate_repeat": {
+          "mean": -0.01551086812811788,
+          "low": -0.02467337386487592,
+          "high": -0.006334601803448014,
+          "wins": 99,
+          "losses": 157
+        }
+      },
+      "e3_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0004728573029167565,
+          "low": -0.0007922779997727595,
+          "high": -0.00014843421530031736,
+          "wins": 109,
+          "losses": 147
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.00019816592881876887,
+          "low": -0.0004655401546934192,
+          "high": 7.351464910227379e-05,
+          "wins": 119,
+          "losses": 137
+        },
+        "candidate_repeat": {
+          "mean": 0.0002746913740979876,
+          "low": 6.016393594196167e-06,
+          "high": 0.0005576901444266516,
+          "wins": 142,
+          "losses": 114
+        }
+      },
+      "e4_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.021682745952017014,
+          "low": 0.009380639238059502,
+          "high": 0.034233882741409746,
+          "wins": 155,
+          "losses": 101
+        },
+        "candidate": "uncertain",
+        "candidate_gate": {
+          "mean": 0.01025435226908873,
+          "low": 0.0005373632213472484,
+          "high": 0.019990474605147607,
+          "wins": 151,
+          "losses": 105
+        },
+        "candidate_repeat": {
+          "mean": -0.011428393682928284,
+          "low": -0.022108483052391603,
+          "high": -0.0013229563013188062,
+          "wins": 118,
+          "losses": 138
+        }
+      },
+      "e4_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0005142174008748869,
+          "low": -0.0008415683818663557,
+          "high": -0.00019017714192271791,
+          "wins": 114,
+          "losses": 142
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.0003279983263891894,
+          "low": -0.0005943170119562275,
+          "high": -6.597393850797596e-05,
+          "wins": 110,
+          "losses": 146
+        },
+        "candidate_repeat": {
+          "mean": 0.00018621907448569742,
+          "low": -6.495006728256597e-05,
+          "high": 0.0004440895526456528,
+          "wins": 134,
+          "losses": 122
+        }
+      },
+      "e5_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.024274882935582307,
+          "low": 0.011745438436578085,
+          "high": 0.03672452256735823,
+          "wins": 165,
+          "losses": 91
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.014508480075006687,
+          "low": 0.0037055711074499517,
+          "high": 0.025249365843195946,
+          "wins": 147,
+          "losses": 109
+        },
+        "candidate_repeat": {
+          "mean": -0.009766402860575622,
+          "low": -0.019065434635816107,
+          "high": -0.0007867067998066725,
+          "wins": 114,
+          "losses": 142
+        }
+      },
+      "e5_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.00037660886762271533,
+          "low": -0.0007270046986929781,
+          "high": -2.1553399983355673e-05,
+          "wins": 106,
+          "losses": 150
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.00017051606048714107,
+          "low": -0.00046566918272671325,
+          "high": 0.00012626738913817487,
+          "wins": 118,
+          "losses": 138
+        },
+        "candidate_repeat": {
+          "mean": 0.00020609280713557423,
+          "low": -6.670900083768017e-05,
+          "high": 0.000486869417654344,
+          "wins": 143,
+          "losses": 113
+        }
+      },
+      "e6_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.023390513452267288,
+          "low": 0.011049816567734221,
+          "high": 0.03533465058824688,
+          "wins": 148,
+          "losses": 108
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.014106875126606582,
+          "low": 0.003989760263442948,
+          "high": 0.024008057918425953,
+          "wins": 148,
+          "losses": 108
+        },
+        "candidate_repeat": {
+          "mean": -0.009283638325660705,
+          "low": -0.01901181817793034,
+          "high": 0.00026265902052985087,
+          "wins": 112,
+          "losses": 144
+        }
+      },
+      "e6_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0003371749439913197,
+          "low": -0.0006318666878482384,
+          "high": -3.891751385351454e-05,
+          "wins": 109,
+          "losses": 147
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.00020802452413712944,
+          "low": -0.0004709582511939306,
+          "high": 4.8285460866684865e-05,
+          "wins": 109,
+          "losses": 147
+        },
+        "candidate_repeat": {
+          "mean": 0.00012915041985419028,
+          "low": -0.0001026263520327898,
+          "high": 0.00036358077902267884,
+          "wins": 130,
+          "losses": 126
+        }
+      },
+      "e7_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.02723479217628021,
+          "low": 0.014548374081171453,
+          "high": 0.040008778229246485,
+          "wins": 161,
+          "losses": 95
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.01581203568870294,
+          "low": 0.005102441206229202,
+          "high": 0.026479277857316512,
+          "wins": 157,
+          "losses": 99
+        },
+        "candidate_repeat": {
+          "mean": -0.01142275648757727,
+          "low": -0.021503947896234128,
+          "high": -0.001202883503664928,
+          "wins": 115,
+          "losses": 141
+        }
+      },
+      "e7_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0003999157184840561,
+          "low": -0.0007413941361565778,
+          "high": -4.2644608360301466e-05,
+          "wins": 114,
+          "losses": 142
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.0001820009272302792,
+          "low": -0.0004659089019767249,
+          "high": 0.00010125937735153575,
+          "wins": 117,
+          "losses": 139
+        },
+        "candidate_repeat": {
+          "mean": 0.00021791479125377692,
+          "low": -6.375235816745348e-05,
+          "high": 0.0005030953785823312,
+          "wins": 132,
+          "losses": 124
+        }
+      }
+    },
+    "balanced_AAA": {
+      "brier": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.0009728899695428359,
+          "low": 0.0007736312701948361,
+          "high": 0.0011801943920025904,
+          "wins": 207,
+          "losses": 39
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.00013139107845651227,
+          "low": -0.0001817298427102918,
+          "high": -8.525145932405305e-05,
+          "wins": 71,
+          "losses": 89
+        },
+        "candidate_repeat": {
+          "mean": -0.0011042810479993481,
+          "low": -0.0013091013625600631,
+          "high": -0.0009131820129783018,
+          "wins": 9,
+          "losses": 235
+        }
+      }
+    },
+    "balanced_ABA": {
+      "brier": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.0015820528894635944,
+          "low": 0.0014018265655247064,
+          "high": 0.0017778079574725862,
+          "wins": 240,
+          "losses": 16
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.00025377712875241835,
+          "low": 0.00018184666341520623,
+          "high": 0.00032497191340405125,
+          "wins": 170,
+          "losses": 55
+        },
+        "candidate_repeat": {
+          "mean": -0.001328275760711176,
+          "low": -0.001508465417671143,
+          "high": -0.0011615419905241775,
+          "wins": 19,
+          "losses": 237
+        }
+      },
+      "e0_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.06383157583830497,
+          "low": 0.05490273972197814,
+          "high": 0.07290553532481485,
+          "wins": 237,
+          "losses": 19
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.010186053665334675,
+          "low": 0.007801395463461447,
+          "high": 0.012698498515553071,
+          "wins": 162,
+          "losses": 43
+        },
+        "candidate_repeat": {
+          "mean": -0.053645522172970285,
+          "low": -0.062461536097007705,
+          "high": -0.045091128943113554,
+          "wins": 25,
+          "losses": 226
+        }
+      },
+      "e0_negative": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.0014197085680592082,
+          "low": 0.0009858678893969097,
+          "high": 0.001847943573329882,
+          "wins": 223,
+          "losses": 33
+        },
+        "candidate": "uncertain",
+        "candidate_gate": {
+          "mean": 0.0012710655140244513,
+          "low": 0.0009350726497346651,
+          "high": 0.0015973393454245372,
+          "wins": 162,
+          "losses": 39
+        },
+        "candidate_repeat": {
+          "mean": -0.00014864305403475687,
+          "low": -0.0005057754025873807,
+          "high": 0.00022090283684950092,
+          "wins": 44,
+          "losses": 204
+        }
+      },
+      "e1_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.06197730729240861,
+          "low": 0.05185398965868494,
+          "high": 0.07268736724220291,
+          "wins": 223,
+          "losses": 33
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.005467690885220492,
+          "low": 0.004005017702594997,
+          "high": 0.006948811968402356,
+          "wins": 173,
+          "losses": 46
+        },
+        "candidate_repeat": {
+          "mean": -0.056509616407188115,
+          "low": -0.0669405619520239,
+          "high": -0.046722356977047706,
+          "wins": 39,
+          "losses": 216
+        }
+      },
+      "e1_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0007654152394620618,
+          "low": -0.0013858568561776116,
+          "high": -0.00013605536750084377,
+          "wins": 118,
+          "losses": 138
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": 8.375162614846609e-05,
+          "low": -0.00017482758189066755,
+          "high": 0.000361569079662493,
+          "wins": 107,
+          "losses": 111
+        },
+        "candidate_repeat": {
+          "mean": 0.0008491668656105279,
+          "low": 0.00021018962460837018,
+          "high": 0.0014968103616128058,
+          "wins": 117,
+          "losses": 138
+        }
+      }
+    },
+    "balanced_repeat": {
+      "brier": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.0021494340731319436,
+          "low": 0.0019720556264127493,
+          "high": 0.0023365026562207555,
+          "wins": 252,
+          "losses": 4
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.0004333822745962201,
+          "low": 0.0003639980554663529,
+          "high": 0.0005016960674213546,
+          "wins": 208,
+          "losses": 40
+        },
+        "candidate_repeat": {
+          "mean": -0.0017160517985357236,
+          "low": -0.0018992635543575033,
+          "high": -0.0015423316184289778,
+          "wins": 10,
+          "losses": 246
+        }
+      },
+      "e0_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.06383157583830497,
+          "low": 0.05490273972197814,
+          "high": 0.07290553532481485,
+          "wins": 237,
+          "losses": 19
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.010186053665334675,
+          "low": 0.007801395463461447,
+          "high": 0.012698498515553071,
+          "wins": 162,
+          "losses": 43
+        },
+        "candidate_repeat": {
+          "mean": -0.053645522172970285,
+          "low": -0.062461536097007705,
+          "high": -0.045091128943113554,
+          "wins": 25,
+          "losses": 226
+        }
+      },
+      "e0_negative": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.0014197085680592082,
+          "low": 0.0009858678893969097,
+          "high": 0.001847943573329882,
+          "wins": 223,
+          "losses": 33
+        },
+        "candidate": "uncertain",
+        "candidate_gate": {
+          "mean": 0.0012710655140244513,
+          "low": 0.0009350726497346651,
+          "high": 0.0015973393454245372,
+          "wins": 162,
+          "losses": 39
+        },
+        "candidate_repeat": {
+          "mean": -0.00014864305403475687,
+          "low": -0.0005057754025873807,
+          "high": 0.00022090283684950092,
+          "wins": 44,
+          "losses": 204
+        }
+      },
+      "e1_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.06197730729240861,
+          "low": 0.05185398965868494,
+          "high": 0.07268736724220291,
+          "wins": 223,
+          "losses": 33
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.005467690885220492,
+          "low": 0.004005017702594997,
+          "high": 0.006948811968402356,
+          "wins": 173,
+          "losses": 46
+        },
+        "candidate_repeat": {
+          "mean": -0.056509616407188115,
+          "low": -0.0669405619520239,
+          "high": -0.046722356977047706,
+          "wins": 39,
+          "losses": 216
+        }
+      },
+      "e1_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0007654152394620618,
+          "low": -0.0013858568561776116,
+          "high": -0.00013605536750084377,
+          "wins": 118,
+          "losses": 138
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": 8.375162614846609e-05,
+          "low": -0.00017482758189066755,
+          "high": 0.000361569079662493,
+          "wins": 107,
+          "losses": 111
+        },
+        "candidate_repeat": {
+          "mean": 0.0008491668656105279,
+          "low": 0.00021018962460837018,
+          "high": 0.0014968103616128058,
+          "wins": 117,
+          "losses": 138
+        }
+      },
+      "e2_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.035707263812987784,
+          "low": 0.02954374117190564,
+          "high": 0.042351469007263116,
+          "wins": 218,
+          "losses": 38
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.005246709316237678,
+          "low": 0.004006148522504252,
+          "high": 0.006453982816604371,
+          "wins": 184,
+          "losses": 54
+        },
+        "candidate_repeat": {
+          "mean": -0.030460554496750104,
+          "low": -0.03711432240221117,
+          "high": -0.024381180203822506,
+          "wins": 55,
+          "losses": 201
+        }
+      },
+      "e2_negative": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.002069486360923474,
+          "low": 0.0014586645082300808,
+          "high": 0.0026730113219890946,
+          "wins": 185,
+          "losses": 71
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": 0.0005423851719989291,
+          "low": 0.0002805611287289949,
+          "high": 0.0008069958752555863,
+          "wins": 127,
+          "losses": 111
+        },
+        "candidate_repeat": {
+          "mean": -0.0015271011889245447,
+          "low": -0.0021265407747702216,
+          "high": -0.0009173301718634688,
+          "wins": 91,
+          "losses": 165
+        }
+      },
+      "e3_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.029131691125551005,
+          "low": 0.024092906227313186,
+          "high": 0.03452091043240523,
+          "wins": 210,
+          "losses": 46
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.006027429040132763,
+          "low": 0.004632638453135532,
+          "high": 0.007450654063079988,
+          "wins": 209,
+          "losses": 39
+        },
+        "candidate_repeat": {
+          "mean": -0.02310426208541824,
+          "low": -0.02842392650527093,
+          "high": -0.018136517033618675,
+          "wins": 67,
+          "losses": 189
+        }
+      },
+      "e3_negative": {
+        "repeat": "uncertain",
+        "repeat_gate": {
+          "mean": 0.00110937106758762,
+          "low": 0.0006714878303089121,
+          "high": 0.0015502079948734458,
+          "wins": 173,
+          "losses": 83
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": 0.00023533604311346077,
+          "low": 4.570950528656308e-05,
+          "high": 0.00043354722632049316,
+          "wins": 132,
+          "losses": 115
+        },
+        "candidate_repeat": {
+          "mean": -0.0008740350244741592,
+          "low": -0.001297682704036212,
+          "high": -0.0004530319766386334,
+          "wins": 92,
+          "losses": 164
+        }
+      }
+    },
+    "balanced_neighbor": {
+      "brier": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.0019010084225160287,
+          "low": 0.0017236680726281672,
+          "high": 0.002090739804979619,
+          "wins": 248,
+          "losses": 8
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.0003678476368789244,
+          "low": 0.00029571890544877573,
+          "high": 0.00044002941868521593,
+          "wins": 200,
+          "losses": 52
+        },
+        "candidate_repeat": {
+          "mean": -0.0015331607856371044,
+          "low": -0.0017106000333239162,
+          "high": -0.0013671739490389195,
+          "wins": 13,
+          "losses": 243
+        }
+      },
+      "e0_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.06383157583830497,
+          "low": 0.05490273972197814,
+          "high": 0.07290553532481485,
+          "wins": 237,
+          "losses": 19
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.010186053665334675,
+          "low": 0.007801395463461447,
+          "high": 0.012698498515553071,
+          "wins": 162,
+          "losses": 43
+        },
+        "candidate_repeat": {
+          "mean": -0.053645522172970285,
+          "low": -0.062461536097007705,
+          "high": -0.045091128943113554,
+          "wins": 25,
+          "losses": 226
+        }
+      },
+      "e0_negative": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.0014197085680592082,
+          "low": 0.0009858678893969097,
+          "high": 0.001847943573329882,
+          "wins": 223,
+          "losses": 33
+        },
+        "candidate": "uncertain",
+        "candidate_gate": {
+          "mean": 0.0012710655140244513,
+          "low": 0.0009350726497346651,
+          "high": 0.0015973393454245372,
+          "wins": 162,
+          "losses": 39
+        },
+        "candidate_repeat": {
+          "mean": -0.00014864305403475687,
+          "low": -0.0005057754025873807,
+          "high": 0.00022090283684950092,
+          "wins": 44,
+          "losses": 204
+        }
+      },
+      "e1_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.06197730729240861,
+          "low": 0.05185398965868494,
+          "high": 0.07268736724220291,
+          "wins": 223,
+          "losses": 33
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.005467690885220492,
+          "low": 0.004005017702594997,
+          "high": 0.006948811968402356,
+          "wins": 173,
+          "losses": 46
+        },
+        "candidate_repeat": {
+          "mean": -0.056509616407188115,
+          "low": -0.0669405619520239,
+          "high": -0.046722356977047706,
+          "wins": 39,
+          "losses": 216
+        }
+      },
+      "e1_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0007654152394620618,
+          "low": -0.0013858568561776116,
+          "high": -0.00013605536750084377,
+          "wins": 118,
+          "losses": 138
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": 8.375162614846609e-05,
+          "low": -0.00017482758189066755,
+          "high": 0.000361569079662493,
+          "wins": 107,
+          "losses": 111
+        },
+        "candidate_repeat": {
+          "mean": 0.0008491668656105279,
+          "low": 0.00021018962460837018,
+          "high": 0.0014968103616128058,
+          "wins": 117,
+          "losses": 138
+        }
+      },
+      "e2_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.043899859303723254,
+          "low": 0.03703103947518051,
+          "high": 0.05135702959879249,
+          "wins": 212,
+          "losses": 44
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.005658553571832065,
+          "low": 0.003891825764921401,
+          "high": 0.007420749321607599,
+          "wins": 189,
+          "losses": 53
+        },
+        "candidate_repeat": {
+          "mean": -0.03824130573189119,
+          "low": -0.04541989708223979,
+          "high": -0.031708946372654104,
+          "wins": 50,
+          "losses": 206
+        }
+      },
+      "e2_negative": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.003242577588890675,
+          "low": 0.0026686185278329746,
+          "high": 0.003804855242481998,
+          "wins": 215,
+          "losses": 41
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.0015858737829446638,
+          "low": 0.0012726760232439137,
+          "high": 0.0019042971111903786,
+          "wins": 158,
+          "losses": 82
+        },
+        "candidate_repeat": {
+          "mean": -0.0016567038059460111,
+          "low": -0.00222128458757952,
+          "high": -0.0010793172192836756,
+          "wins": 77,
+          "losses": 179
+        }
+      },
+      "e3_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.03164799423374135,
+          "low": 0.026597871963855813,
+          "high": 0.03685206722576436,
+          "wins": 217,
+          "losses": 39
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.007328536738850137,
+          "low": 0.005708217925532225,
+          "high": 0.009083250584338181,
+          "wins": 214,
+          "losses": 38
+        },
+        "candidate_repeat": {
+          "mean": -0.02431945749489121,
+          "low": -0.02960152787334978,
+          "high": -0.019339442437028787,
+          "wins": 61,
+          "losses": 195
+        }
+      },
+      "e3_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0007761339886312165,
+          "low": -0.0012523948046393274,
+          "high": -0.0002902066251140932,
+          "wins": 127,
+          "losses": 129
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": 6.844901736926557e-05,
+          "low": -0.0001748522377286262,
+          "high": 0.00031889552206412514,
+          "wins": 126,
+          "losses": 125
+        },
+        "candidate_repeat": {
+          "mean": 0.0008445830060004821,
+          "low": 0.00038407021436292756,
+          "high": 0.0013139994064861023,
+          "wins": 117,
+          "losses": 139
+        }
+      }
+    },
+    "balanced_async": {
+      "brier": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.0025072588540025337,
+          "low": 0.0023279811327884224,
+          "high": 0.0026927603746573457,
+          "wins": 255,
+          "losses": 1
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.0006034321860610444,
+          "low": 0.000526802709985549,
+          "high": 0.0006778867326930808,
+          "wins": 227,
+          "losses": 28
+        },
+        "candidate_repeat": {
+          "mean": -0.0019038266679414892,
+          "low": -0.002074168741783901,
+          "high": -0.001740703769153534,
+          "wins": 6,
+          "losses": 250
+        }
+      },
+      "e0_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.06383157583830497,
+          "low": 0.05490273972197814,
+          "high": 0.07290553532481485,
+          "wins": 237,
+          "losses": 19
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.010186053665334675,
+          "low": 0.007801395463461447,
+          "high": 0.012698498515553071,
+          "wins": 162,
+          "losses": 43
+        },
+        "candidate_repeat": {
+          "mean": -0.053645522172970285,
+          "low": -0.062461536097007705,
+          "high": -0.045091128943113554,
+          "wins": 25,
+          "losses": 226
+        }
+      },
+      "e0_negative": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.0014197085680592082,
+          "low": 0.0009858678893969097,
+          "high": 0.001847943573329882,
+          "wins": 223,
+          "losses": 33
+        },
+        "candidate": "uncertain",
+        "candidate_gate": {
+          "mean": 0.0012710655140244513,
+          "low": 0.0009350726497346651,
+          "high": 0.0015973393454245372,
+          "wins": 162,
+          "losses": 39
+        },
+        "candidate_repeat": {
+          "mean": -0.00014864305403475687,
+          "low": -0.0005057754025873807,
+          "high": 0.00022090283684950092,
+          "wins": 44,
+          "losses": 204
+        }
+      },
+      "e1_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.06197730729240861,
+          "low": 0.05185398965868494,
+          "high": 0.07268736724220291,
+          "wins": 223,
+          "losses": 33
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.005467690885220492,
+          "low": 0.004005017702594997,
+          "high": 0.006948811968402356,
+          "wins": 173,
+          "losses": 46
+        },
+        "candidate_repeat": {
+          "mean": -0.056509616407188115,
+          "low": -0.0669405619520239,
+          "high": -0.046722356977047706,
+          "wins": 39,
+          "losses": 216
+        }
+      },
+      "e1_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0007654152394620618,
+          "low": -0.0013858568561776116,
+          "high": -0.00013605536750084377,
+          "wins": 118,
+          "losses": 138
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": 8.375162614846609e-05,
+          "low": -0.00017482758189066755,
+          "high": 0.000361569079662493,
+          "wins": 107,
+          "losses": 111
+        },
+        "candidate_repeat": {
+          "mean": 0.0008491668656105279,
+          "low": 0.00021018962460837018,
+          "high": 0.0014968103616128058,
+          "wins": 117,
+          "losses": 138
+        }
+      },
+      "e2_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.049548814141333886,
+          "low": 0.04156100257080331,
+          "high": 0.058311759975910135,
+          "wins": 214,
+          "losses": 42
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.00878075483966344,
+          "low": 0.0059657659877917785,
+          "high": 0.01160240948842758,
+          "wins": 193,
+          "losses": 60
+        },
+        "candidate_repeat": {
+          "mean": -0.04076805930167045,
+          "low": -0.04907438129518284,
+          "high": -0.03316234166361576,
+          "wins": 55,
+          "losses": 201
+        }
+      },
+      "e2_negative": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.0045421305968944775,
+          "low": 0.003869270826123479,
+          "high": 0.005206655374896005,
+          "wins": 216,
+          "losses": 40
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.0024362947929402455,
+          "low": 0.002077819928599089,
+          "high": 0.002797416816915181,
+          "wins": 202,
+          "losses": 50
+        },
+        "candidate_repeat": {
+          "mean": -0.002105835803954232,
+          "low": -0.00280064181231919,
+          "high": -0.0014106446999301281,
+          "wins": 79,
+          "losses": 177
+        }
+      },
+      "e3_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.04924013413949965,
+          "low": 0.043478525327041315,
+          "high": 0.05526712534315561,
+          "wins": 242,
+          "losses": 14
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.011961983754028937,
+          "low": 0.009881385546859207,
+          "high": 0.014112375245884634,
+          "wins": 227,
+          "losses": 28
+        },
+        "candidate_repeat": {
+          "mean": -0.037278150385470714,
+          "low": -0.043319456546396996,
+          "high": -0.03152735410476111,
+          "wins": 29,
+          "losses": 227
+        }
+      },
+      "e3_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0012984487765100245,
+          "low": -0.0018356709978148752,
+          "high": -0.0007789250039311893,
+          "wins": 94,
+          "losses": 162
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.00024515755848837965,
+          "low": -0.0004726743821460653,
+          "high": -1.306645528935009e-05,
+          "wins": 100,
+          "losses": 155
+        },
+        "candidate_repeat": {
+          "mean": 0.001053291218021645,
+          "low": 0.0005153698034346034,
+          "high": 0.0015981868337319352,
+          "wins": 155,
+          "losses": 101
+        }
+      },
+      "e4_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.057208846966971545,
+          "low": 0.04882860198025772,
+          "high": 0.06625977526489576,
+          "wins": 219,
+          "losses": 37
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.011379294969696937,
+          "low": 0.008250239239026545,
+          "high": 0.014498772723852702,
+          "wins": 210,
+          "losses": 42
+        },
+        "candidate_repeat": {
+          "mean": -0.045829551997274606,
+          "low": -0.05434168697780099,
+          "high": -0.037737551576840125,
+          "wins": 53,
+          "losses": 203
+        }
+      },
+      "e4_negative": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.0033008303138754172,
+          "low": 0.0026489748220726124,
+          "high": 0.003952624944451271,
+          "wins": 199,
+          "losses": 57
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.002049446480800788,
+          "low": 0.0016910436863655474,
+          "high": 0.002410505454355834,
+          "wins": 188,
+          "losses": 63
+        },
+        "candidate_repeat": {
+          "mean": -0.0012513838330746293,
+          "low": -0.0018792476487998744,
+          "high": -0.0006131535765932189,
+          "wins": 86,
+          "losses": 170
+        }
+      },
+      "e5_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.04260706704404292,
+          "low": 0.03636770545071734,
+          "high": 0.04883984864728756,
+          "wins": 218,
+          "losses": 38
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.011505570188747325,
+          "low": 0.009215077147911113,
+          "high": 0.013819308462247059,
+          "wins": 220,
+          "losses": 35
+        },
+        "candidate_repeat": {
+          "mean": -0.0311014968552956,
+          "low": -0.03735101336753664,
+          "high": -0.025083789879928143,
+          "wins": 60,
+          "losses": 196
+        }
+      },
+      "e5_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.000917840938386166,
+          "low": -0.0014337606388464283,
+          "high": -0.0004075094400407501,
+          "wins": 108,
+          "losses": 148
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.00020997275191311416,
+          "low": -0.0004717623382351125,
+          "high": 4.927411773227845e-05,
+          "wins": 109,
+          "losses": 146
+        },
+        "candidate_repeat": {
+          "mean": 0.0007078681864730519,
+          "low": 0.00022913758018897615,
+          "high": 0.0011949793178594775,
+          "wins": 137,
+          "losses": 119
+        }
+      },
+      "e6_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.06236632799702894,
+          "low": 0.05394776695079708,
+          "high": 0.07141170776065693,
+          "wins": 224,
+          "losses": 32
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.013421608253312263,
+          "low": 0.010700064967012724,
+          "high": 0.016317892276933317,
+          "wins": 210,
+          "losses": 43
+        },
+        "candidate_repeat": {
+          "mean": -0.04894471974371667,
+          "low": -0.057598365699918844,
+          "high": -0.04080319559059185,
+          "wins": 56,
+          "losses": 200
+        }
+      },
+      "e6_negative": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.0025681928620451804,
+          "low": 0.0020426923192599445,
+          "high": 0.00308624291185611,
+          "wins": 202,
+          "losses": 54
+        },
+        "candidate": "uncertain",
+        "candidate_gate": {
+          "mean": 0.0010701882475590379,
+          "low": 0.0007815900730734221,
+          "high": 0.0013629939669807713,
+          "wins": 154,
+          "losses": 99
+        },
+        "candidate_repeat": {
+          "mean": -0.0014980046144861424,
+          "low": -0.002043066900046206,
+          "high": -0.0009288146862699208,
+          "wins": 78,
+          "losses": 178
+        }
+      },
+      "e7_positive": {
+        "repeat": "above",
+        "repeat_gate": {
+          "mean": 0.03883775312532939,
+          "low": 0.033604850794858296,
+          "high": 0.044346153633398416,
+          "wins": 218,
+          "losses": 38
+        },
+        "candidate": "above",
+        "candidate_gate": {
+          "mean": 0.008950633465480572,
+          "low": 0.007090263348308835,
+          "high": 0.010803055483820207,
+          "wins": 222,
+          "losses": 33
+        },
+        "candidate_repeat": {
+          "mean": -0.029887119659848815,
+          "low": -0.03526710359625196,
+          "high": -0.02478567295064887,
+          "wins": 56,
+          "losses": 200
+        }
+      },
+      "e7_negative": {
+        "repeat": "inside",
+        "repeat_gate": {
+          "mean": -0.0006974827572619644,
+          "low": -0.0011293318030185192,
+          "high": -0.0002524138026548996,
+          "wins": 133,
+          "losses": 123
+        },
+        "candidate": "inside",
+        "candidate_gate": {
+          "mean": -0.0001065176117513069,
+          "low": -0.0003439821187170362,
+          "high": 0.00013054836272056875,
+          "wins": 105,
+          "losses": 150
+        },
+        "candidate_repeat": {
+          "mean": 0.0005909651455106575,
+          "low": 0.00013377120340658783,
+          "high": 0.00103992732540369,
+          "wins": 110,
+          "losses": 146
+        }
+      }
+    }
+  },
+  "candidate_gate": {
+    "mixed_AAA": {
+      "brier": {
+        "mean": -0.0013905851878974617,
+        "low": -0.001515620583315613,
+        "high": -0.0012650677596424717,
+        "wins": 20,
+        "losses": 236
+      },
+      "first": {
+        "mean": -0.0014635831536301143,
+        "low": -0.0016280408077932983,
+        "high": -0.0012995916928033521,
+        "wins": 30,
+        "losses": 226
+      }
+    },
+    "mixed_ABA": {
+      "brier": {
+        "mean": -0.001258061380074181,
+        "low": -0.0013806844856388396,
+        "high": -0.0011385326777208743,
+        "wins": 29,
+        "losses": 227
+      },
+      "first": {
+        "mean": -0.001128478852418439,
+        "low": -0.001292587148775797,
+        "high": -0.0009646415618995586,
+        "wins": 47,
+        "losses": 209
+      }
+    },
+    "mixed_repeat": {
+      "brier": {
+        "mean": -0.0011343642799347797,
+        "low": -0.001254847979896082,
+        "high": -0.0010114743631546726,
+        "wins": 30,
+        "losses": 226
+      },
+      "first": {
+        "mean": -0.001128478852418439,
+        "low": -0.001292587148775797,
+        "high": -0.0009646415618995586,
+        "wins": 47,
+        "losses": 209
+      }
+    },
+    "mixed_neighbor": {
+      "brier": {
+        "mean": -0.0012086720820385574,
+        "low": -0.0013265734795614807,
+        "high": -0.001092669068540186,
+        "wins": 25,
+        "losses": 231
+      },
+      "first": {
+        "mean": -0.001128478852418439,
+        "low": -0.001292587148775797,
+        "high": -0.0009646415618995586,
+        "wins": 47,
+        "losses": 209
+      }
+    },
+    "mixed_async": {
+      "brier": {
+        "mean": -0.001080548715740925,
+        "low": -0.0012045839851274837,
+        "high": -0.0009601513246633604,
+        "wins": 36,
+        "losses": 220
+      },
+      "first": {
+        "mean": -0.001128478852418439,
+        "low": -0.001292587148775797,
+        "high": -0.0009646415618995586,
+        "wins": 47,
+        "losses": 209
+      }
+    },
+    "balanced_AAA": {
+      "brier": {
+        "mean": -0.00013139107845651227,
+        "low": -0.0001817298427102918,
+        "high": -8.525145932405305e-05,
+        "wins": 71,
+        "losses": 89
+      },
+      "first": {
+        "mean": -8.794834203529461e-05,
+        "low": -0.0001630987659487228,
+        "high": -2.101759067864763e-05,
+        "wins": 89,
+        "losses": 58
+      }
+    },
+    "balanced_ABA": {
+      "brier": {
+        "mean": 0.00025377712875241835,
+        "low": 0.00018184666341520623,
+        "high": 0.00032497191340405125,
+        "wins": 170,
+        "losses": 55
+      },
+      "first": {
+        "mean": 0.000534110967877893,
+        "low": 0.00042365695909900227,
+        "high": 0.0006453119609237575,
+        "wins": 184,
+        "losses": 35
+      }
+    },
+    "balanced_repeat": {
+      "brier": {
+        "mean": 0.0004333822745962201,
+        "low": 0.0003639980554663529,
+        "high": 0.0005016960674213546,
+        "wins": 208,
+        "losses": 40
+      },
+      "first": {
+        "mean": 0.000534110967877893,
+        "low": 0.00042365695909900227,
+        "high": 0.0006453119609237575,
+        "wins": 184,
+        "losses": 35
+      }
+    },
+    "balanced_neighbor": {
+      "brier": {
+        "mean": 0.0003678476368789244,
+        "low": 0.00029571890544877573,
+        "high": 0.00044002941868521593,
+        "wins": 200,
+        "losses": 52
+      },
+      "first": {
+        "mean": 0.000534110967877893,
+        "low": 0.00042365695909900227,
+        "high": 0.0006453119609237575,
+        "wins": 184,
+        "losses": 35
+      }
+    },
+    "balanced_async": {
+      "brier": {
+        "mean": 0.0006034321860610444,
+        "low": 0.000526802709985549,
+        "high": 0.0006778867326930808,
+        "wins": 227,
+        "losses": 28
+      },
+      "first": {
+        "mean": 0.000534110967877893,
+        "low": 0.00042365695909900227,
+        "high": 0.0006453119609237575,
+        "wins": 184,
+        "losses": 35
+      }
+    }
+  },
+  "controls_gate": {
+    "repeat": {
+      "first": {
+        "mean": -0.0006554169129701849,
+        "low": -0.0008447955305299128,
+        "high": -0.00046910007546293773,
+        "wins": 86,
+        "losses": 170
+      },
+      "late": {
+        "mean": -0.0014264781520893844,
+        "low": -0.0016328004260097073,
+        "high": -0.0012213709131142878,
+        "wins": 49,
+        "losses": 207
+      },
+      "brier": {
+        "mean": -0.0010409475325297848,
+        "low": -0.0011932175827847804,
+        "high": -0.0008907938670946337,
+        "wins": 51,
+        "losses": 205
+      },
+      "changes": {
+        "mean": -134.171875,
+        "low": -136.71875,
+        "high": -131.64052734375,
+        "wins": 0,
+        "losses": 256
+      }
+    },
+    "skip": {
+      "first": {
+        "mean": 0.0002546663069539689,
+        "low": 0.0001849377749103861,
+        "high": 0.00032630825204569885,
+        "wins": 167,
+        "losses": 88
+      },
+      "late": {
+        "mean": 8.296671311660832e-05,
+        "low": 2.63265226023563e-05,
+        "high": 0.00013955108776992725,
+        "wins": 154,
+        "losses": 101
+      },
+      "brier": {
+        "mean": 0.0001688165100352886,
+        "low": 0.00012506508813399053,
+        "high": 0.00021344232440191242,
+        "wins": 180,
+        "losses": 75
+      },
+      "changes": {
+        "mean": -7.171875,
+        "low": -7.8515625,
+        "high": -6.5,
+        "wins": 22,
+        "losses": 230
+      }
+    },
+    "delay": {
+      "first": {
+        "mean": 0.0010824081119243387,
+        "low": 0.0009727307321463095,
+        "high": 0.0011901734704800539,
+        "wins": 232,
+        "losses": 24
+      },
+      "late": {
+        "mean": 0.00033655977711522845,
+        "low": 0.00023808307259540946,
+        "high": 0.00043670850343074344,
+        "wins": 166,
+        "losses": 90
+      },
+      "brier": {
+        "mean": 0.0007094839445197833,
+        "low": 0.0006351244428965991,
+        "high": 0.0007834831567609224,
+        "wins": 230,
+        "losses": 26
+      },
+      "changes": {
+        "mean": -12.46875,
+        "low": -13.4140625,
+        "high": -11.51953125,
+        "wins": 11,
+        "losses": 241
+      }
+    },
+    "rate": {
+      "first": {
+        "mean": 0.002974049051330099,
+        "low": 0.002637296202205259,
+        "high": 0.0033141302998765227,
+        "wins": 218,
+        "losses": 38
+      },
+      "late": {
+        "mean": -0.00012477249817067308,
+        "low": -0.0004006088829231769,
+        "high": 0.00016004997225149697,
+        "wins": 127,
+        "losses": 129
+      },
+      "brier": {
+        "mean": 0.0014246382765797131,
+        "low": 0.0011826559978967957,
+        "high": 0.0016654010448101154,
+        "wins": 195,
+        "losses": 61
+      },
+      "changes": {
+        "mean": -114.5,
+        "low": -116.8984375,
+        "high": -112.10537109375,
+        "wins": 0,
+        "losses": 256
+      }
+    },
+    "candidate": {
+      "first": {
+        "mean": -0.001128478852418439,
+        "low": -0.001292587148775797,
+        "high": -0.0009646415618995586,
+        "wins": 47,
+        "losses": 209
+      },
+      "late": {
+        "mean": -0.0013876439077299238,
+        "low": -0.0015619468809841997,
+        "high": -0.0012174614453613843,
+        "wins": 35,
+        "losses": 221
+      },
+      "brier": {
+        "mean": -0.001258061380074181,
+        "low": -0.0013806844856388396,
+        "high": -0.0011385326777208743,
+        "wins": 29,
+        "losses": 227
+      },
+      "changes": {
+        "mean": -114.90625,
+        "low": -117.23046875,
+        "high": -112.640625,
+        "wins": 0,
+        "losses": 256
+      }
+    }
+  },
+  "pilot_factorial": {
+    "mixed_ABA": {
+      "brier": {
+        "E": {
+          "mean": 0.0002717679166351049,
+          "low": -6.450545105184311e-05,
+          "high": 0.0006112481784596311,
+          "wins": 13,
+          "losses": 11
+        },
+        "R": {
+          "mean": 3.623809400894277e-05,
+          "low": -0.00021278746417894233,
+          "high": 0.0002761276054967264,
+          "wins": 12,
+          "losses": 10
+        },
+        "E_after_R": {
+          "mean": 0.00029336925224251846,
+          "low": 9.451895114254497e-06,
+          "high": 0.0005694463570993599,
+          "wins": 16,
+          "losses": 8
+        },
+        "R_after_E": {
+          "mean": 5.7839429616356304e-05,
+          "low": -0.00015576935453148844,
+          "high": 0.00026784997827134784,
+          "wins": 13,
+          "losses": 9
+        },
+        "interaction": {
+          "mean": 2.1601335607413532e-05,
+          "low": -0.00019782889964755612,
+          "high": 0.0002381394002801563,
+          "wins": 11,
+          "losses": 11
+        },
+        "hit_condition": {
+          "mean": 0.000318411366941225,
+          "low": 0.00014100894754600577,
+          "high": 0.000505435795932868,
+          "wins": 14,
+          "losses": 8
+        }
+      },
+      "late": {
+        "E": {
+          "mean": 5.944664826119968e-05,
+          "low": -0.00033678539738230884,
+          "high": 0.0004485328328477478,
+          "wins": 13,
+          "losses": 11
+        },
+        "R": {
+          "mean": 0.00019172145133936926,
+          "low": -0.00015143867082513844,
+          "high": 0.0005262652511361477,
+          "wins": 15,
+          "losses": 7
+        },
+        "E_after_R": {
+          "mean": 4.5959055092346705e-05,
+          "low": -0.0003155515740601291,
+          "high": 0.00039301350034766385,
+          "wins": 13,
+          "losses": 11
+        },
+        "R_after_E": {
+          "mean": 0.00017823385817051628,
+          "low": -0.00018462305769925187,
+          "high": 0.0005314692485514109,
+          "wins": 15,
+          "losses": 7
+        },
+        "interaction": {
+          "mean": -1.3487593168852972e-05,
+          "low": -0.00033479100493639675,
+          "high": 0.0002996332213946489,
+          "wins": 10,
+          "losses": 12
+        },
+        "hit_condition": {
+          "mean": 0.000437274264499128,
+          "low": 0.00016950923068214486,
+          "high": 0.0007382900743066995,
+          "wins": 14,
+          "losses": 8
+        }
+      },
+      "e0_positive": {
+        "E": {
+          "mean": 0.0027560905104854574,
+          "low": -0.01682020251433617,
+          "high": 0.02213482281030556,
+          "wins": 12,
+          "losses": 12
+        },
+        "R": {
+          "mean": -0.016647997026518646,
+          "low": -0.02894446408999483,
+          "high": -0.0062566280952302735,
+          "wins": 4,
+          "losses": 13
+        },
+        "E_after_R": {
+          "mean": 0.0044990789022353594,
+          "low": -0.015287864841122597,
+          "high": 0.02381438121504726,
+          "wins": 14,
+          "losses": 10
+        },
+        "R_after_E": {
+          "mean": -0.014905008634768744,
+          "low": -0.027075815237197303,
+          "high": -0.00405241011463618,
+          "wins": 3,
+          "losses": 10
+        },
+        "interaction": {
+          "mean": 0.0017429883917499018,
+          "low": -0.007260362357664851,
+          "high": 0.010522664436224044,
+          "wins": 9,
+          "losses": 8
+        },
+        "hit_condition": {
+          "mean": 0.024036508954870587,
+          "low": 0.011180505071292023,
+          "high": 0.03878835431110046,
+          "wins": 13,
+          "losses": 5
+        }
+      },
+      "e0_negative": {
+        "E": {
+          "mean": -0.00011883408667528055,
+          "low": -0.000689600655514046,
+          "high": 0.0003362242095788835,
+          "wins": 14,
+          "losses": 10
+        },
+        "R": {
+          "mean": 0.0003442627649937302,
+          "low": 8.148904225538587e-05,
+          "high": 0.0006491040793184383,
+          "wins": 12,
+          "losses": 5
+        },
+        "E_after_R": {
+          "mean": -0.00025369592190614465,
+          "low": -0.0008228256492394885,
+          "high": 0.00019868425260841492,
+          "wins": 11,
+          "losses": 13
+        },
+        "R_after_E": {
+          "mean": 0.0002094009297628662,
+          "low": 6.762349588687557e-07,
+          "high": 0.0004300819248650986,
+          "wins": 9,
+          "losses": 3
+        },
+        "interaction": {
+          "mean": -0.00013486183523086405,
+          "low": -0.0003847709149483789,
+          "high": 5.23882205281547e-05,
+          "wins": 8,
+          "losses": 9
+        },
+        "hit_condition": {
+          "mean": -0.0003860808903048236,
+          "low": -0.0006801106164831596,
+          "high": -0.00013504673752272523,
+          "wins": 6,
+          "losses": 12
+        }
+      },
+      "e1_positive": {
+        "E": {
+          "mean": -0.0067843676172118185,
+          "low": -0.03257448530103052,
+          "high": 0.018064794594793692,
+          "wins": 12,
+          "losses": 12
+        },
+        "R": {
+          "mean": -0.022852715775524213,
+          "low": -0.04239178692026752,
+          "high": -0.0038280758003832265,
+          "wins": 6,
+          "losses": 13
+        },
+        "E_after_R": {
+          "mean": 0.009028781158928842,
+          "low": -0.011319759741173899,
+          "high": 0.02758183773823892,
+          "wins": 15,
+          "losses": 9
+        },
+        "R_after_E": {
+          "mean": -0.007039566999383555,
+          "low": -0.018900664238570924,
+          "high": 0.004968770490008427,
+          "wins": 8,
+          "losses": 9
+        },
+        "interaction": {
+          "mean": 0.01581314877614066,
+          "low": -0.0012265014507284121,
+          "high": 0.03405516605095033,
+          "wins": 12,
+          "losses": 7
+        },
+        "hit_condition": {
+          "mean": 0.018558387005803815,
+          "low": 0.003973778299309014,
+          "high": 0.03546554868095132,
+          "wins": 9,
+          "losses": 12
+        }
+      },
+      "e1_negative": {
+        "E": {
+          "mean": 0.00016646331806723395,
+          "low": -0.0005374810308712273,
+          "high": 0.0009062046190946244,
+          "wins": 12,
+          "losses": 12
+        },
+        "R": {
+          "mean": 0.0005673527197091253,
+          "low": 8.743279240490031e-05,
+          "high": 0.0011564567270879887,
+          "wins": 12,
+          "losses": 7
+        },
+        "E_after_R": {
+          "mean": -0.00027643245406411596,
+          "low": -0.0007809392723044266,
+          "high": 0.00024380543405737006,
+          "wins": 8,
+          "losses": 16
+        },
+        "R_after_E": {
+          "mean": 0.00012445694757777542,
+          "low": -0.00011831244264407032,
+          "high": 0.00037970743600152494,
+          "wins": 9,
+          "losses": 8
+        },
+        "interaction": {
+          "mean": -0.0004428957721313499,
+          "low": -0.0010773140240730491,
+          "high": 6.82293254268489e-05,
+          "wins": 6,
+          "losses": 13
+        },
+        "hit_condition": {
+          "mean": -0.0002720686230636643,
+          "low": -0.0005922686140249027,
+          "high": 4.0444805711999385e-05,
+          "wins": 10,
+          "losses": 11
+        }
+      }
+    },
+    "balanced_ABA": {
+      "brier": {
+        "E": {
+          "mean": 0.0010993550091574669,
+          "low": 0.0005993294271748132,
+          "high": 0.0016947235896287867,
+          "wins": 22,
+          "losses": 2
+        },
+        "R": {
+          "mean": 0.0004503089903214487,
+          "low": 4.251561283925597e-05,
+          "high": 0.000907383236178398,
+          "wins": 14,
+          "losses": 7
+        },
+        "E_after_R": {
+          "mean": 0.0005991420662893516,
+          "low": 0.00039408024977959853,
+          "high": 0.0008190385607271412,
+          "wins": 21,
+          "losses": 3
+        },
+        "R_after_E": {
+          "mean": -4.990395254666656e-05,
+          "low": -0.00022245124689098268,
+          "high": 6.194627033615082e-05,
+          "wins": 5,
+          "losses": 4
+        },
+        "interaction": {
+          "mean": -0.0005002129428681153,
+          "low": -0.001044791902613416,
+          "high": -4.4782030105661385e-05,
+          "wins": 8,
+          "losses": 13
+        },
+        "hit_condition": {
+          "mean": -0.0003783604334759512,
+          "low": -0.000521769516553975,
+          "high": -0.0002445474719045216,
+          "wins": 0,
+          "losses": 17
+        }
+      },
+      "late": {
+        "E": {
+          "mean": 0.0005669974413492043,
+          "low": 0.0002606627950962121,
+          "high": 0.0009595973541144356,
+          "wins": 21,
+          "losses": 3
+        },
+        "R": {
+          "mean": 0.0003066911388128775,
+          "low": 2.285067078898427e-05,
+          "high": 0.0006477870595828588,
+          "wins": 13,
+          "losses": 8
+        },
+        "E_after_R": {
+          "mean": 0.00023519537875318723,
+          "low": 0.00013203826060061136,
+          "high": 0.00033827261747659,
+          "wins": 21,
+          "losses": 3
+        },
+        "R_after_E": {
+          "mean": -2.5110923783139602e-05,
+          "low": -7.53677755822269e-05,
+          "high": 7.58686439956488e-06,
+          "wins": 3,
+          "losses": 6
+        },
+        "interaction": {
+          "mean": -0.0003318020625960171,
+          "low": -0.0007058834737106318,
+          "high": -3.43465007241442e-05,
+          "wins": 7,
+          "losses": 14
+        },
+        "hit_condition": {
+          "mean": -0.0001686308485683056,
+          "low": -0.00024208398656596543,
+          "high": -0.00010367572885808162,
+          "wins": 0,
+          "losses": 17
+        }
+      },
+      "e0_positive": {
+        "E": {
+          "mean": 0.04750819257313176,
+          "low": 0.018266296768326015,
+          "high": 0.08367731063361425,
+          "wins": 20,
+          "losses": 2
+        },
+        "R": {
+          "mean": 0.0421349902938123,
+          "low": 0.01827904165804169,
+          "high": 0.07151173097476715,
+          "wins": 16,
+          "losses": 0
+        },
+        "E_after_R": {
+          "mean": 0.009127588737487334,
+          "low": 0.003084324059300499,
+          "high": 0.015715671120692793,
+          "wins": 20,
+          "losses": 2
+        },
+        "R_after_E": {
+          "mean": 0.0037543864581678823,
+          "low": -0.0037470154415157734,
+          "high": 0.011615838229741538,
+          "wins": 6,
+          "losses": 1
+        },
+        "interaction": {
+          "mean": -0.03838060383564442,
+          "low": -0.07210220540314519,
+          "high": -0.0125793261097085,
+          "wins": 1,
+          "losses": 14
+        },
+        "hit_condition": {
+          "mean": -0.003671450734738551,
+          "low": -0.006075577690092204,
+          "high": -0.0015584181584942822,
+          "wins": 5,
+          "losses": 12
+        }
+      },
+      "e0_negative": {
+        "E": {
+          "mean": -0.00027595610843059415,
+          "low": -0.001571633159835371,
+          "high": 0.0005108999879381587,
+          "wins": 18,
+          "losses": 4
+        },
+        "R": {
+          "mean": -0.00033074537397379867,
+          "low": -0.0011352119757365622,
+          "high": 9.887608026465555e-05,
+          "wins": 14,
+          "losses": 2
+        },
+        "E_after_R": {
+          "mean": -0.0003290094999905569,
+          "low": -0.0016071173387450163,
+          "high": 0.0004402052743523274,
+          "wins": 18,
+          "losses": 3
+        },
+        "R_after_E": {
+          "mean": -0.00038379876553376146,
+          "low": -0.0011782410601386185,
+          "high": 2.6493702232829658e-05,
+          "wins": 5,
+          "losses": 2
+        },
+        "interaction": {
+          "mean": -5.305339155996274e-05,
+          "low": -0.00010596150066383043,
+          "high": -1.2035937667484848e-05,
+          "wins": 2,
+          "losses": 13
+        },
+        "hit_condition": {
+          "mean": -0.0013030760722494374,
+          "low": -0.0022486990689616487,
+          "high": -0.0005516928315589139,
+          "wins": 4,
+          "losses": 13
+        }
+      },
+      "e1_positive": {
+        "E": {
+          "mean": 0.04131599316720603,
+          "low": 0.012841898660098213,
+          "high": 0.07578810664957722,
+          "wins": 19,
+          "losses": 5
+        },
+        "R": {
+          "mean": 0.032683441055381915,
+          "low": 0.0056688227320152345,
+          "high": 0.06502789940661972,
+          "wins": 13,
+          "losses": 5
+        },
+        "E_after_R": {
+          "mean": 0.008580400405268909,
+          "low": 0.004405403123921411,
+          "high": 0.012889317932491753,
+          "wins": 20,
+          "losses": 4
+        },
+        "R_after_E": {
+          "mean": -5.215170655520265e-05,
+          "low": -0.0023755062994803232,
+          "high": 0.0021740200263873004,
+          "wins": 5,
+          "losses": 3
+        },
+        "interaction": {
+          "mean": -0.03273559276193712,
+          "low": -0.0656506360366087,
+          "high": -0.005592167808832902,
+          "wins": 5,
+          "losses": 13
+        },
+        "hit_condition": {
+          "mean": -0.005838548912395515,
+          "low": -0.008473840144872792,
+          "high": -0.00336942669764193,
+          "wins": 2,
+          "losses": 15
+        }
+      },
+      "e1_negative": {
+        "E": {
+          "mean": -0.0005456263573317565,
+          "low": -0.002231911830501376,
+          "high": 0.0010542836573093778,
+          "wins": 15,
+          "losses": 9
+        },
+        "R": {
+          "mean": -0.0017388495951336602,
+          "low": -0.003317134679065405,
+          "high": -0.0003840779904579617,
+          "wins": 10,
+          "losses": 8
+        },
+        "E_after_R": {
+          "mean": 0.0010823207738460663,
+          "low": 2.1445918036024708e-05,
+          "high": 0.0021221670313757756,
+          "wins": 20,
+          "losses": 4
+        },
+        "R_after_E": {
+          "mean": -0.00011090246395583763,
+          "low": -0.0004093573525656851,
+          "high": 4.9745805741177716e-05,
+          "wins": 7,
+          "losses": 1
+        },
+        "interaction": {
+          "mean": 0.001627947131177823,
+          "low": 0.00031398545441385395,
+          "high": 0.0031888034035742,
+          "wins": 9,
+          "losses": 9
+        },
+        "hit_condition": {
+          "mean": -7.010876351283991e-05,
+          "low": -0.0005622773281664094,
+          "high": 0.0003611643833478605,
+          "wins": 9,
+          "losses": 8
+        }
+      }
+    },
+    "mixed_repeat": {
+      "brier": {
+        "E": {
+          "mean": 0.000460361535385653,
+          "low": 0.00011697802188497164,
+          "high": 0.0008014387391106256,
+          "wins": 15,
+          "losses": 9
+        },
+        "R": {
+          "mean": 3.587225415652961e-05,
+          "low": -0.00022523021791555055,
+          "high": 0.00029429205294409066,
+          "wins": 12,
+          "losses": 11
+        },
+        "E_after_R": {
+          "mean": 0.0005060378991692387,
+          "low": 0.00019407532479049546,
+          "high": 0.0007951034903832501,
+          "wins": 18,
+          "losses": 6
+        },
+        "R_after_E": {
+          "mean": 8.154861794011532e-05,
+          "low": -0.00013292522993861193,
+          "high": 0.00028231992771497836,
+          "wins": 14,
+          "losses": 8
+        },
+        "interaction": {
+          "mean": 4.5676363783585715e-05,
+          "low": -0.00015584359255877713,
+          "high": 0.00025320815253680317,
+          "wins": 12,
+          "losses": 11
+        },
+        "hit_condition": {
+          "mean": 0.0001956990319626472,
+          "low": 4.905690019127552e-05,
+          "high": 0.0003610980371054259,
+          "wins": 13,
+          "losses": 10
+        }
+      },
+      "late": {
+        "E": {
+          "mean": 0.00043663388576229795,
+          "low": -2.337494927821844e-06,
+          "high": 0.0008583434031905269,
+          "wins": 17,
+          "losses": 7
+        },
+        "R": {
+          "mean": 0.0001909897716345412,
+          "low": -0.00017104524788288537,
+          "high": 0.0005709581961213332,
+          "wins": 15,
+          "losses": 8
+        },
+        "E_after_R": {
+          "mean": 0.000471296348945796,
+          "low": 2.386504498444682e-05,
+          "high": 0.0008780117042631885,
+          "wins": 18,
+          "losses": 6
+        },
+        "R_after_E": {
+          "mean": 0.00022565223481803924,
+          "low": -0.0001486121789008543,
+          "high": 0.0005849763034414801,
+          "wins": 15,
+          "losses": 7
+        },
+        "interaction": {
+          "mean": 3.466246318349804e-05,
+          "low": -0.000288198982618767,
+          "high": 0.00034819366892993044,
+          "wins": 11,
+          "losses": 12
+        },
+        "hit_condition": {
+          "mean": 0.00019184959454197266,
+          "low": 2.7146325444783936e-05,
+          "high": 0.00040019559908890544,
+          "wins": 14,
+          "losses": 9
+        }
+      },
+      "e0_positive": {
+        "E": {
+          "mean": 0.0027560905104854574,
+          "low": -0.01682020251433617,
+          "high": 0.02213482281030556,
+          "wins": 12,
+          "losses": 12
+        },
+        "R": {
+          "mean": -0.016647997026518646,
+          "low": -0.02894446408999483,
+          "high": -0.0062566280952302735,
+          "wins": 4,
+          "losses": 13
+        },
+        "E_after_R": {
+          "mean": 0.0044990789022353594,
+          "low": -0.015287864841122597,
+          "high": 0.02381438121504726,
+          "wins": 14,
+          "losses": 10
+        },
+        "R_after_E": {
+          "mean": -0.014905008634768744,
+          "low": -0.027075815237197303,
+          "high": -0.00405241011463618,
+          "wins": 3,
+          "losses": 10
+        },
+        "interaction": {
+          "mean": 0.0017429883917499018,
+          "low": -0.007260362357664851,
+          "high": 0.010522664436224044,
+          "wins": 9,
+          "losses": 8
+        },
+        "hit_condition": {
+          "mean": 0.024036508954870587,
+          "low": 0.011180505071292023,
+          "high": 0.03878835431110046,
+          "wins": 13,
+          "losses": 5
+        }
+      },
+      "e0_negative": {
+        "E": {
+          "mean": -0.00011883408667528055,
+          "low": -0.000689600655514046,
+          "high": 0.0003362242095788835,
+          "wins": 14,
+          "losses": 10
+        },
+        "R": {
+          "mean": 0.0003442627649937302,
+          "low": 8.148904225538587e-05,
+          "high": 0.0006491040793184383,
+          "wins": 12,
+          "losses": 5
+        },
+        "E_after_R": {
+          "mean": -0.00025369592190614465,
+          "low": -0.0008228256492394885,
+          "high": 0.00019868425260841492,
+          "wins": 11,
+          "losses": 13
+        },
+        "R_after_E": {
+          "mean": 0.0002094009297628662,
+          "low": 6.762349588687557e-07,
+          "high": 0.0004300819248650986,
+          "wins": 9,
+          "losses": 3
+        },
+        "interaction": {
+          "mean": -0.00013486183523086405,
+          "low": -0.0003847709149483789,
+          "high": 5.23882205281547e-05,
+          "wins": 8,
+          "losses": 9
+        },
+        "hit_condition": {
+          "mean": -0.0003860808903048236,
+          "low": -0.0006801106164831596,
+          "high": -0.00013504673752272523,
+          "wins": 6,
+          "losses": 12
+        }
+      },
+      "e1_positive": {
+        "E": {
+          "mean": -0.0067843676172118185,
+          "low": -0.03257448530103052,
+          "high": 0.018064794594793692,
+          "wins": 12,
+          "losses": 12
+        },
+        "R": {
+          "mean": -0.022852715775524213,
+          "low": -0.04239178692026752,
+          "high": -0.0038280758003832265,
+          "wins": 6,
+          "losses": 13
+        },
+        "E_after_R": {
+          "mean": 0.009028781158928842,
+          "low": -0.011319759741173899,
+          "high": 0.02758183773823892,
+          "wins": 15,
+          "losses": 9
+        },
+        "R_after_E": {
+          "mean": -0.007039566999383555,
+          "low": -0.018900664238570924,
+          "high": 0.004968770490008427,
+          "wins": 8,
+          "losses": 9
+        },
+        "interaction": {
+          "mean": 0.01581314877614066,
+          "low": -0.0012265014507284121,
+          "high": 0.03405516605095033,
+          "wins": 12,
+          "losses": 7
+        },
+        "hit_condition": {
+          "mean": 0.018558387005803815,
+          "low": 0.003973778299309014,
+          "high": 0.03546554868095132,
+          "wins": 9,
+          "losses": 12
+        }
+      },
+      "e1_negative": {
+        "E": {
+          "mean": 0.00016646331806723395,
+          "low": -0.0005374810308712273,
+          "high": 0.0009062046190946244,
+          "wins": 12,
+          "losses": 12
+        },
+        "R": {
+          "mean": 0.0005673527197091253,
+          "low": 8.743279240490031e-05,
+          "high": 0.0011564567270879887,
+          "wins": 12,
+          "losses": 7
+        },
+        "E_after_R": {
+          "mean": -0.00027643245406411596,
+          "low": -0.0007809392723044266,
+          "high": 0.00024380543405737006,
+          "wins": 8,
+          "losses": 16
+        },
+        "R_after_E": {
+          "mean": 0.00012445694757777542,
+          "low": -0.00011831244264407032,
+          "high": 0.00037970743600152494,
+          "wins": 9,
+          "losses": 8
+        },
+        "interaction": {
+          "mean": -0.0004428957721313499,
+          "low": -0.0010773140240730491,
+          "high": 6.82293254268489e-05,
+          "wins": 6,
+          "losses": 13
+        },
+        "hit_condition": {
+          "mean": -0.0002720686230636643,
+          "low": -0.0005922686140249027,
+          "high": 4.0444805711999385e-05,
+          "wins": 10,
+          "losses": 11
+        }
+      },
+      "e2_positive": {
+        "E": {
+          "mean": 0.013489851215916842,
+          "low": -0.013024828709482766,
+          "high": 0.0385205984957514,
+          "wins": 14,
+          "losses": 10
+        },
+        "R": {
+          "mean": 0.013619338286674396,
+          "low": -0.008044313233465867,
+          "high": 0.03535211356637123,
+          "wins": 15,
+          "losses": 7
+        },
+        "E_after_R": {
+          "mean": 0.022619813187465396,
+          "low": 0.0012868539141417765,
+          "high": 0.04331601573111984,
+          "wins": 16,
+          "losses": 8
+        },
+        "R_after_E": {
+          "mean": 0.022749300258222954,
+          "low": 0.0053344036168220445,
+          "high": 0.04003742278490926,
+          "wins": 18,
+          "losses": 4
+        },
+        "interaction": {
+          "mean": 0.009129961971548556,
+          "low": -0.01442298704130002,
+          "high": 0.034576865951852165,
+          "wins": 11,
+          "losses": 11
+        },
+        "hit_condition": {
+          "mean": 0.014062997627589344,
+          "low": 0.0016377058924590601,
+          "high": 0.02814854802737902,
+          "wins": 12,
+          "losses": 10
+        }
+      },
+      "e2_negative": {
+        "E": {
+          "mean": -0.00031571292538770863,
+          "low": -0.0010711752998574377,
+          "high": 0.000375343754125139,
+          "wins": 11,
+          "losses": 13
+        },
+        "R": {
+          "mean": -0.000455343380582589,
+          "low": -0.0010149070443197872,
+          "high": 0.0001096068890043943,
+          "wins": 6,
+          "losses": 16
+        },
+        "E_after_R": {
+          "mean": -0.0005791284879017754,
+          "low": -0.001223758217095932,
+          "high": -3.4985417424548064e-05,
+          "wins": 9,
+          "losses": 15
+        },
+        "R_after_E": {
+          "mean": -0.0007187589430966558,
+          "low": -0.0011130463619648708,
+          "high": -0.0003520818566949076,
+          "wins": 5,
+          "losses": 17
+        },
+        "interaction": {
+          "mean": -0.0002634155625140668,
+          "low": -0.000699001292886577,
+          "high": 0.00012736387875225832,
+          "wins": 10,
+          "losses": 12
+        },
+        "hit_condition": {
+          "mean": -0.0002886164145190463,
+          "low": -0.0006154816268058134,
+          "high": 2.7248292157799788e-05,
+          "wins": 9,
+          "losses": 13
+        }
+      },
+      "e3_positive": {
+        "E": {
+          "mean": 0.010644289296774056,
+          "low": -0.01725233103304285,
+          "high": 0.03855031646865526,
+          "wins": 15,
+          "losses": 9
+        },
+        "R": {
+          "mean": 0.01630047632679379,
+          "low": -0.0035927717660895107,
+          "high": 0.03574813957122873,
+          "wins": 15,
+          "losses": 7
+        },
+        "E_after_R": {
+          "mean": 0.010197760584889207,
+          "low": -0.013119091158279486,
+          "high": 0.03549855550392879,
+          "wins": 12,
+          "losses": 12
+        },
+        "R_after_E": {
+          "mean": 0.01585394761490894,
+          "low": 0.0032968541494528296,
+          "high": 0.030732408729156308,
+          "wins": 15,
+          "losses": 7
+        },
+        "interaction": {
+          "mean": -0.00044652871188484894,
+          "low": -0.013938470577183828,
+          "high": 0.015135442615684402,
+          "wins": 7,
+          "losses": 15
+        },
+        "hit_condition": {
+          "mean": 0.01912542490690929,
+          "low": 0.0043851809650621515,
+          "high": 0.03554548138635742,
+          "wins": 11,
+          "losses": 12
+        }
+      },
+      "e3_negative": {
+        "E": {
+          "mean": -0.0003573337583268074,
+          "low": -0.0010579782333702786,
+          "high": 0.00030585937833104955,
+          "wins": 10,
+          "losses": 14
+        },
+        "R": {
+          "mean": -0.0006788453559340582,
+          "low": -0.0012040225707963571,
+          "high": -0.00013065035046780536,
+          "wins": 5,
+          "losses": 17
+        },
+        "E_after_R": {
+          "mean": -0.00015866189849506987,
+          "low": -0.0008413135324976996,
+          "high": 0.0004467279073150988,
+          "wins": 13,
+          "losses": 11
+        },
+        "R_after_E": {
+          "mean": -0.0004801734961023207,
+          "low": -0.000829253943960288,
+          "high": -0.00016286206827702008,
+          "wins": 7,
+          "losses": 15
+        },
+        "interaction": {
+          "mean": 0.00019867185983173756,
+          "low": -0.00029856281984930367,
+          "high": 0.0006619278595653402,
+          "wins": 18,
+          "losses": 4
+        },
+        "hit_condition": {
+          "mean": -0.00035372289088015816,
+          "low": -0.0007883869165107854,
+          "high": 5.020608541311923e-05,
+          "wins": 15,
+          "losses": 8
+        }
+      }
+    },
+    "balanced_repeat": {
+      "brier": {
+        "E": {
+          "mean": 0.001618209650805727,
+          "low": 0.0010234335893820612,
+          "high": 0.0023418784041287885,
+          "wins": 24,
+          "losses": 0
+        },
+        "R": {
+          "mean": 0.0007094427525703358,
+          "low": 0.00020328681550076623,
+          "high": 0.0013181052271935717,
+          "wins": 16,
+          "losses": 5
+        },
+        "E_after_R": {
+          "mean": 0.0008999546463803527,
+          "low": 0.0006909726783166719,
+          "high": 0.0011353855928356415,
+          "wins": 24,
+          "losses": 0
+        },
+        "R_after_E": {
+          "mean": -8.812251855038313e-06,
+          "low": -0.00011802786001780087,
+          "high": 7.23453586101983e-05,
+          "wins": 8,
+          "losses": 2
+        },
+        "interaction": {
+          "mean": -0.0007182550044253742,
+          "low": -0.001388559200333579,
+          "high": -0.00017954764248980052,
+          "wins": 6,
+          "losses": 16
+        },
+        "hit_condition": {
+          "mean": -0.0004570558678995438,
+          "low": -0.0006089001895022113,
+          "high": -0.00031777313495246574,
+          "wins": 0,
+          "losses": 20
+        }
+      },
+      "late": {
+        "E": {
+          "mean": 0.0016047067246457243,
+          "low": 0.0010563591044106622,
+          "high": 0.002276453451360135,
+          "wins": 24,
+          "losses": 0
+        },
+        "R": {
+          "mean": 0.0008249586633106514,
+          "low": 0.00027067806707316684,
+          "high": 0.001537115710821792,
+          "wins": 16,
+          "losses": 5
+        },
+        "E_after_R": {
+          "mean": 0.000836820538935189,
+          "low": 0.0006410965095851632,
+          "high": 0.0010451013759879464,
+          "wins": 23,
+          "losses": 1
+        },
+        "R_after_E": {
+          "mean": 5.7072477600116165e-05,
+          "low": 3.375428458204766e-07,
+          "high": 0.00014890304734929528,
+          "wins": 6,
+          "losses": 4
+        },
+        "interaction": {
+          "mean": -0.0007678861857105352,
+          "low": -0.0014094086810346974,
+          "high": -0.0002480719100588429,
+          "wins": 7,
+          "losses": 15
+        },
+        "hit_condition": {
+          "mean": -0.0003260217174154911,
+          "low": -0.0005278146837792727,
+          "high": -0.00015210819828258764,
+          "wins": 6,
+          "losses": 14
+        }
+      },
+      "e0_positive": {
+        "E": {
+          "mean": 0.04750819257313176,
+          "low": 0.018266296768326015,
+          "high": 0.08367731063361425,
+          "wins": 20,
+          "losses": 2
+        },
+        "R": {
+          "mean": 0.0421349902938123,
+          "low": 0.01827904165804169,
+          "high": 0.07151173097476715,
+          "wins": 16,
+          "losses": 0
+        },
+        "E_after_R": {
+          "mean": 0.009127588737487334,
+          "low": 0.003084324059300499,
+          "high": 0.015715671120692793,
+          "wins": 20,
+          "losses": 2
+        },
+        "R_after_E": {
+          "mean": 0.0037543864581678823,
+          "low": -0.0037470154415157734,
+          "high": 0.011615838229741538,
+          "wins": 6,
+          "losses": 1
+        },
+        "interaction": {
+          "mean": -0.03838060383564442,
+          "low": -0.07210220540314519,
+          "high": -0.0125793261097085,
+          "wins": 1,
+          "losses": 14
+        },
+        "hit_condition": {
+          "mean": -0.003671450734738551,
+          "low": -0.006075577690092204,
+          "high": -0.0015584181584942822,
+          "wins": 5,
+          "losses": 12
+        }
+      },
+      "e0_negative": {
+        "E": {
+          "mean": -0.00027595610843059415,
+          "low": -0.001571633159835371,
+          "high": 0.0005108999879381587,
+          "wins": 18,
+          "losses": 4
+        },
+        "R": {
+          "mean": -0.00033074537397379867,
+          "low": -0.0011352119757365622,
+          "high": 9.887608026465555e-05,
+          "wins": 14,
+          "losses": 2
+        },
+        "E_after_R": {
+          "mean": -0.0003290094999905569,
+          "low": -0.0016071173387450163,
+          "high": 0.0004402052743523274,
+          "wins": 18,
+          "losses": 3
+        },
+        "R_after_E": {
+          "mean": -0.00038379876553376146,
+          "low": -0.0011782410601386185,
+          "high": 2.6493702232829658e-05,
+          "wins": 5,
+          "losses": 2
+        },
+        "interaction": {
+          "mean": -5.305339155996274e-05,
+          "low": -0.00010596150066383043,
+          "high": -1.2035937667484848e-05,
+          "wins": 2,
+          "losses": 13
+        },
+        "hit_condition": {
+          "mean": -0.0013030760722494374,
+          "low": -0.0022486990689616487,
+          "high": -0.0005516928315589139,
+          "wins": 4,
+          "losses": 13
+        }
+      },
+      "e1_positive": {
+        "E": {
+          "mean": 0.04131599316720603,
+          "low": 0.012841898660098213,
+          "high": 0.07578810664957722,
+          "wins": 19,
+          "losses": 5
+        },
+        "R": {
+          "mean": 0.032683441055381915,
+          "low": 0.0056688227320152345,
+          "high": 0.06502789940661972,
+          "wins": 13,
+          "losses": 5
+        },
+        "E_after_R": {
+          "mean": 0.008580400405268909,
+          "low": 0.004405403123921411,
+          "high": 0.012889317932491753,
+          "wins": 20,
+          "losses": 4
+        },
+        "R_after_E": {
+          "mean": -5.215170655520265e-05,
+          "low": -0.0023755062994803232,
+          "high": 0.0021740200263873004,
+          "wins": 5,
+          "losses": 3
+        },
+        "interaction": {
+          "mean": -0.03273559276193712,
+          "low": -0.0656506360366087,
+          "high": -0.005592167808832902,
+          "wins": 5,
+          "losses": 13
+        },
+        "hit_condition": {
+          "mean": -0.005838548912395515,
+          "low": -0.008473840144872792,
+          "high": -0.00336942669764193,
+          "wins": 2,
+          "losses": 15
+        }
+      },
+      "e1_negative": {
+        "E": {
+          "mean": -0.0005456263573317565,
+          "low": -0.002231911830501376,
+          "high": 0.0010542836573093778,
+          "wins": 15,
+          "losses": 9
+        },
+        "R": {
+          "mean": -0.0017388495951336602,
+          "low": -0.003317134679065405,
+          "high": -0.0003840779904579617,
+          "wins": 10,
+          "losses": 8
+        },
+        "E_after_R": {
+          "mean": 0.0010823207738460663,
+          "low": 2.1445918036024708e-05,
+          "high": 0.0021221670313757756,
+          "wins": 20,
+          "losses": 4
+        },
+        "R_after_E": {
+          "mean": -0.00011090246395583763,
+          "low": -0.0004093573525656851,
+          "high": 4.9745805741177716e-05,
+          "wins": 7,
+          "losses": 1
+        },
+        "interaction": {
+          "mean": 0.001627947131177823,
+          "low": 0.00031398545441385395,
+          "high": 0.0031888034035742,
+          "wins": 9,
+          "losses": 9
+        },
+        "hit_condition": {
+          "mean": -7.010876351283991e-05,
+          "low": -0.0005622773281664094,
+          "high": 0.0003611643833478605,
+          "wins": 9,
+          "losses": 8
+        }
+      },
+      "e2_positive": {
+        "E": {
+          "mean": 0.019293175858363827,
+          "low": 0.008066579542520724,
+          "high": 0.032827526603760725,
+          "wins": 17,
+          "losses": 7
+        },
+        "R": {
+          "mean": 0.015510910864322784,
+          "low": 0.003283556524187979,
+          "high": 0.02991845794980901,
+          "wins": 10,
+          "losses": 10
+        },
+        "E_after_R": {
+          "mean": 0.004373946682308643,
+          "low": 0.0013677871617294474,
+          "high": 0.0069907432090628285,
+          "wins": 20,
+          "losses": 4
+        },
+        "R_after_E": {
+          "mean": 0.0005916816882676012,
+          "low": -0.0012151969928748101,
+          "high": 0.0027483904371154435,
+          "wins": 3,
+          "losses": 6
+        },
+        "interaction": {
+          "mean": -0.014919229176055183,
+          "low": -0.028679638795244,
+          "high": -0.0033309631083993188,
+          "wins": 11,
+          "losses": 9
+        },
+        "hit_condition": {
+          "mean": -0.004331472703777017,
+          "low": -0.0064828880152456745,
+          "high": -0.0023899029923527804,
+          "wins": 2,
+          "losses": 17
+        }
+      },
+      "e2_negative": {
+        "E": {
+          "mean": 0.001832118157577958,
+          "low": 0.0002311394849201807,
+          "high": 0.0033820995726949604,
+          "wins": 20,
+          "losses": 4
+        },
+        "R": {
+          "mean": 0.0013472428060616246,
+          "low": -0.0004769906005952693,
+          "high": 0.0030825578975448346,
+          "wins": 17,
+          "losses": 3
+        },
+        "E_after_R": {
+          "mean": 0.000887126918722972,
+          "low": 0.0003152793469145539,
+          "high": 0.0014497223116175452,
+          "wins": 17,
+          "losses": 7
+        },
+        "R_after_E": {
+          "mean": 0.00040225156720663844,
+          "low": 1.0339965522023458e-05,
+          "high": 0.00111231413591733,
+          "wins": 7,
+          "losses": 2
+        },
+        "interaction": {
+          "mean": -0.0009449912388549861,
+          "low": -0.0025507140788825545,
+          "high": 0.000732503022068692,
+          "wins": 3,
+          "losses": 17
+        },
+        "hit_condition": {
+          "mean": 0.0004030335893436385,
+          "low": -8.562745937171416e-05,
+          "high": 0.0008493281337488279,
+          "wins": 15,
+          "losses": 4
+        }
+      },
+      "e3_positive": {
+        "E": {
+          "mean": 0.02272063665026661,
+          "low": 0.00498192152408263,
+          "high": 0.04768221550908538,
+          "wins": 17,
+          "losses": 7
+        },
+        "R": {
+          "mean": 0.018465376364129524,
+          "low": 0.0014950942239207218,
+          "high": 0.04254879314829692,
+          "wins": 11,
+          "losses": 10
+        },
+        "E_after_R": {
+          "mean": 0.0038891663948240527,
+          "low": -0.00048650620143463616,
+          "high": 0.007982919871100646,
+          "wins": 17,
+          "losses": 7
+        },
+        "R_after_E": {
+          "mean": -0.0003660938913130369,
+          "low": -0.0014187911572002723,
+          "high": 0.0005266914253451982,
+          "wins": 3,
+          "losses": 6
+        },
+        "interaction": {
+          "mean": -0.01883147025544256,
+          "low": -0.043083306626284165,
+          "high": -0.0018094758482461604,
+          "wins": 10,
+          "losses": 11
+        },
+        "hit_condition": {
+          "mean": -0.006973871451249323,
+          "low": -0.012201474405502228,
+          "high": -0.003131742284465682,
+          "wins": 2,
+          "losses": 18
+        }
+      },
+      "e3_negative": {
+        "E": {
+          "mean": 0.0014639886619049571,
+          "low": 0.000126691288916512,
+          "high": 0.0029883844958628223,
+          "wins": 15,
+          "losses": 9
+        },
+        "R": {
+          "mean": 0.0016348738164450151,
+          "low": 0.0003960892809836625,
+          "high": 0.0030875512389813885,
+          "wins": 19,
+          "losses": 2
+        },
+        "E_after_R": {
+          "mean": 1.9564300650506096e-05,
+          "low": -0.0003952649651354155,
+          "high": 0.0004807391652787922,
+          "wins": 10,
+          "losses": 14
+        },
+        "R_after_E": {
+          "mean": 0.00019044945519056436,
+          "low": 1.5998217497289488e-05,
+          "high": 0.000488169670341459,
+          "wins": 8,
+          "losses": 1
+        },
+        "interaction": {
+          "mean": -0.0014444243612544508,
+          "low": -0.0027077278040041402,
+          "high": -0.00030490060529921097,
+          "wins": 3,
+          "losses": 18
+        },
+        "hit_condition": {
+          "mean": -0.00030225778463644176,
+          "low": -0.0007461940577837211,
+          "high": 0.00010410255391060464,
+          "wins": 10,
+          "losses": 10
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1120" viewBox="0 0 1280 1120" role="img" aria-labelledby="title desc">
+<title id="title">Когда клетке стоит менять правило передачи</title><desc id="desc">ER допускает раннее принятие и снижает порог различий при повторной победе.</desc>
+<g font-family="Arial, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1280" height="1120" rx="0" fill="#f2f6f9"/>
+<text x="50" y="46" font-size="17" fill="#066c63" font-weight="700" text-anchor="start">ANT     /     N6.8      •      256 СЕТЕЙ</text>
+<text x="1230" y="46" font-size="17" fill="#476077" font-weight="400" text-anchor="end">10 000 парных выборок     /     prefix_half</text>
+<text x="50" y="99" font-size="37" fill="#172f46" font-weight="700" text-anchor="start">Когда клетке стоит менять правило передачи</text>
+<text x="50" y="137" font-size="20" fill="#476077" font-weight="400" text-anchor="start">ER допускает раннее принятие и снижает порог различий при повторной победе.</text>
+<rect x="32" y="166" width="1216" height="470" rx="16" fill="white"/>
+<text x="60" y="209" font-size="26" fill="#172f46" font-weight="700" text-anchor="start">Поздний выигрыш ER в шумной среде</text>
+<text x="1218" y="208" font-size="18" fill="#476077" font-weight="400" text-anchor="end">mixed ABA    /    такты 4097–8192</text>
+<text x="60" y="245" font-size="18" fill="#476077" font-weight="400" text-anchor="start">Миллионные доли Brier. Правее нуля ошибка ER меньше. Линии показывают 95% интервалы.</text>
+<text x="1218" y="284" font-size="17" fill="#476077" font-weight="400" text-anchor="end">Среднее  [95% интервал]</text>
+<rect x="384.0" y="296" width="1" height="299" rx="0" fill="#ccd9e3"/>
+<text x="384.0" y="284" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">−500</text>
+<rect x="487.0" y="296" width="2" height="299" rx="0" fill="#476077"/>
+<text x="487.0" y="284" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">0</text>
+<rect x="590.0" y="296" width="1" height="299" rx="0" fill="#ccd9e3"/>
+<text x="590.0" y="284" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">500</text>
+<rect x="693.0" y="296" width="1" height="299" rx="0" fill="#ccd9e3"/>
+<text x="693.0" y="284" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">1000</text>
+<rect x="796.0" y="296" width="1" height="299" rx="0" fill="#ccd9e3"/>
+<text x="796.0" y="284" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">1500</text>
+<rect x="899.0" y="296" width="1" height="299" rx="0" fill="#ccd9e3"/>
+<text x="899.0" y="284" font-size="16" fill="#476077" font-weight="400" text-anchor="middle">2000</text>
+<text x="60" y="326" font-size="19" fill="#172f46" font-weight="700" text-anchor="start">Исходный gate</text>
+<rect x="737.8" y="318" width="70.96000000000004" height="4" rx="0" fill="#066c63"/>
+<rect x="736.8" y="312" width="2" height="16" rx="0" fill="#066c63"/>
+<rect x="807.76" y="312" width="2" height="16" rx="0" fill="#066c63"/>
+<circle cx="772.85" cy="320" r="8" fill="#066c63"/>
+<text x="1218" y="326" font-size="19" fill="#066c63" font-weight="700" text-anchor="end">+1388   [+1217, +1562]</text>
+<text x="60" y="375" font-size="19" fill="#172f46" font-weight="400" text-anchor="start">Двойная проверка</text>
+<rect x="448.05" y="367" width="61.30000000000001" height="4" rx="0" fill="#ad6600"/>
+<rect x="447.05" y="361" width="2" height="16" rx="0" fill="#ad6600"/>
+<rect x="508.35" y="361" width="2" height="16" rx="0" fill="#ad6600"/>
+<circle cx="479.0" cy="369" r="8" fill="#ad6600"/>
+<text x="1218" y="375" font-size="19" fill="#ad6600" font-weight="700" text-anchor="end">−39   [−189, +108]</text>
+<text x="60" y="424" font-size="19" fill="#172f46" font-weight="400" text-anchor="start">Ожидание без проверки</text>
+<rect x="804.3" y="416" width="75.80000000000007" height="4" rx="0" fill="#066c63"/>
+<rect x="803.3" y="410" width="2" height="16" rx="0" fill="#066c63"/>
+<rect x="879.1" y="410" width="2" height="16" rx="0" fill="#066c63"/>
+<circle cx="842.19" cy="418" r="8" fill="#066c63"/>
+<text x="1218" y="424" font-size="19" fill="#066c63" font-weight="700" text-anchor="end">+1724   [+1540, +1908]</text>
+<text x="60" y="473" font-size="19" fill="#172f46" font-weight="400" text-anchor="start">Случайный отбор</text>
+<rect x="691.51" y="465" width="112.53999999999996" height="4" rx="0" fill="#066c63"/>
+<rect x="690.51" y="459" width="2" height="16" rx="0" fill="#066c63"/>
+<rect x="803.05" y="459" width="2" height="16" rx="0" fill="#066c63"/>
+<circle cx="747.15" cy="467" r="8" fill="#066c63"/>
+<text x="1218" y="473" font-size="19" fill="#066c63" font-weight="700" text-anchor="end">+1263   [+993, +1539]</text>
+<text x="60" y="522" font-size="19" fill="#172f46" font-weight="400" text-anchor="start">Те же пропуски</text>
+<rect x="754.22" y="514" width="71.52999999999997" height="4" rx="0" fill="#066c63"/>
+<rect x="753.22" y="508" width="2" height="16" rx="0" fill="#066c63"/>
+<rect x="824.75" y="508" width="2" height="16" rx="0" fill="#066c63"/>
+<circle cx="789.95" cy="516" r="8" fill="#066c63"/>
+<text x="1218" y="522" font-size="19" fill="#066c63" font-weight="700" text-anchor="end">+1471   [+1297, +1644]</text>
+<rect x="60" y="542" width="1156" height="1" rx="0" fill="#ccd9e3"/>
+<text x="60" y="583" font-size="19" fill="#172f46" font-weight="700" text-anchor="start">Сверх половины выигрыша</text>
+<rect x="600.27" y="575" width="51.379999999999995" height="4" rx="0" fill="#066c63"/>
+<rect x="599.27" y="569" width="2" height="16" rx="0" fill="#066c63"/>
+<rect x="650.65" y="569" width="2" height="16" rx="0" fill="#066c63"/>
+<circle cx="625.93" cy="577" r="8" fill="#066c63"/>
+<text x="1218" y="583" font-size="19" fill="#066c63" font-weight="700" text-anchor="end">+674   [+550, +799]</text>
+<text x="60" y="618" font-size="17" fill="#476077" font-weight="400" text-anchor="start">Последняя строка — выигрыш ER над gate за вычетом половины выигрыша repeat над gate.</text>
+<rect x="32" y="656" width="1216" height="432" rx="16" fill="white"/>
+<text x="60" y="702" font-size="26" fill="#172f46" font-weight="700" text-anchor="start">Какие защитные условия выполнены</text>
+<text x="1218" y="701" font-size="18" fill="#476077" font-weight="400" text-anchor="end">Одинаковые сети и границы для repeat и ER</text>
+<rect x="60" y="729" width="18" height="18" rx="3" fill="#137769"/>
+<text x="89" y="744" font-size="17" fill="#476077" font-weight="400" text-anchor="start">В допуске</text>
+<rect x="271" y="729" width="18" height="18" rx="3" fill="#ad6600"/>
+<text x="300" y="744" font-size="17" fill="#476077" font-weight="400" text-anchor="start">Интервал пересекает границу</text>
+<rect x="671" y="729" width="18" height="18" rx="3" fill="#b33e2b"/>
+<text x="700" y="744" font-size="17" fill="#476077" font-weight="400" text-anchor="start">Весь интервал выше допуска</text>
+<text x="60" y="813" font-size="20" fill="#172f46" font-weight="700" text-anchor="start">AC есть</text>
+<text x="276" y="795" font-size="17" fill="#476077" font-weight="400" text-anchor="start">repeat</text>
+<rect x="375" y="776" width="76.44444444444444" height="26" rx="2" fill="#137769"/>
+<text x="413.22222222222223" y="795" font-size="16" fill="white" font-weight="700" text-anchor="middle">4</text>
+<rect x="451.44444444444446" y="776" width="76.44444444444444" height="26" rx="2" fill="#ad6600"/>
+<text x="489.6666666666667" y="795" font-size="16" fill="white" font-weight="700" text-anchor="middle">4</text>
+<rect x="527.8888888888889" y="776" width="535.1111111111111" height="26" rx="2" fill="#b33e2b"/>
+<text x="795.4444444444445" y="795" font-size="16" fill="white" font-weight="700" text-anchor="middle">28</text>
+<text x="1218" y="795" font-size="18" fill="#172f46" font-weight="700" text-anchor="end">4 из 36</text>
+<text x="276" y="831" font-size="17" fill="#172f46" font-weight="700" text-anchor="start">ER</text>
+<rect x="375" y="812" width="114.66666666666667" height="26" rx="2" fill="#ad6600"/>
+<text x="432.3333333333333" y="831" font-size="16" fill="white" font-weight="700" text-anchor="middle">6</text>
+<rect x="489.6666666666667" y="812" width="573.3333333333334" height="26" rx="2" fill="#b33e2b"/>
+<text x="776.3333333333334" y="831" font-size="16" fill="white" font-weight="700" text-anchor="middle">30</text>
+<text x="1218" y="831" font-size="18" fill="#172f46" font-weight="700" text-anchor="end">0 из 36</text>
+<text x="60" y="905" font-size="20" fill="#172f46" font-weight="700" text-anchor="start">AC отсутствует</text>
+<text x="276" y="887" font-size="17" fill="#476077" font-weight="400" text-anchor="start">repeat</text>
+<rect x="375" y="868" width="496.8888888888889" height="26" rx="2" fill="#137769"/>
+<text x="623.4444444444445" y="887" font-size="16" fill="white" font-weight="700" text-anchor="middle">26</text>
+<rect x="871.8888888888889" y="868" width="19.11111111111111" height="26" rx="2" fill="#ad6600"/>
+<text x="881.4444444444445" y="887" font-size="16" fill="white" font-weight="700" text-anchor="middle">1</text>
+<rect x="891.0" y="868" width="172.0" height="26" rx="2" fill="#b33e2b"/>
+<text x="977.0" y="887" font-size="16" fill="white" font-weight="700" text-anchor="middle">9</text>
+<text x="1218" y="887" font-size="18" fill="#172f46" font-weight="700" text-anchor="end">26 из 36</text>
+<text x="276" y="923" font-size="17" fill="#172f46" font-weight="700" text-anchor="start">ER</text>
+<rect x="375" y="904" width="535.1111111111111" height="26" rx="2" fill="#137769"/>
+<text x="642.5555555555555" y="923" font-size="16" fill="white" font-weight="700" text-anchor="middle">28</text>
+<rect x="910.1111111111111" y="904" width="95.55555555555556" height="26" rx="2" fill="#ad6600"/>
+<text x="957.8888888888889" y="923" font-size="16" fill="white" font-weight="700" text-anchor="middle">5</text>
+<rect x="1005.6666666666666" y="904" width="57.333333333333336" height="26" rx="2" fill="#b33e2b"/>
+<text x="1034.3333333333333" y="923" font-size="16" fill="white" font-weight="700" text-anchor="middle">3</text>
+<text x="1218" y="923" font-size="18" fill="#172f46" font-weight="700" text-anchor="end">28 из 36</text>
+<text x="60" y="997" font-size="20" fill="#172f46" font-weight="700" text-anchor="start">Общий Brier</text>
+<text x="276" y="979" font-size="17" fill="#476077" font-weight="400" text-anchor="start">repeat</text>
+<rect x="375" y="960" width="258.0" height="26" rx="2" fill="#137769"/>
+<text x="504.0" y="979" font-size="16" fill="white" font-weight="700" text-anchor="middle">3</text>
+<rect x="633.0" y="960" width="430.0" height="26" rx="2" fill="#b33e2b"/>
+<text x="848.0" y="979" font-size="16" fill="white" font-weight="700" text-anchor="middle">5</text>
+<text x="1218" y="979" font-size="18" fill="#172f46" font-weight="700" text-anchor="end">3 из 8</text>
+<text x="276" y="1015" font-size="17" fill="#172f46" font-weight="700" text-anchor="start">ER</text>
+<rect x="375" y="996" width="344.0" height="26" rx="2" fill="#137769"/>
+<text x="547.0" y="1015" font-size="16" fill="white" font-weight="700" text-anchor="middle">4</text>
+<rect x="719.0" y="996" width="344.0" height="26" rx="2" fill="#b33e2b"/>
+<text x="891.0" y="1015" font-size="16" fill="white" font-weight="700" text-anchor="middle">4</text>
+<text x="1218" y="1015" font-size="18" fill="#172f46" font-weight="700" text-anchor="end">4 из 8</text>
+<text x="60" y="1064" font-size="17" fill="#476077" font-weight="400" text-anchor="start">Проверки зависимы. Для принятия ER должны выполняться оба критерия выигрыша и все 80 условий.</text>
+</g></svg>
