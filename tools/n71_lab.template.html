@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>ANT N7.1 · Память после смены правила</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f6f5ef;--paper:#fffef9;--ink:#173b37;--muted:#48655e;--teal:#087769;--russet:#af4628;--rule:#d7e1d9}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.48 system-ui,Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1170px;margin:auto;padding:22px 28px 36px}
+header,.row,.legend,.mark,.switch{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header,footer{font-size:13px;color:var(--muted);padding:10px 0 18px;border-bottom:1px solid #bdcfc6}
+.mark,.eyebrow,h3{font-size:13px;font-weight:750;letter-spacing:1.2px;color:var(--teal)}
+.mark{font-size:17px;color:var(--ink)}
+h1{font:normal clamp(33px,4.6vw,55px)/1.06 Georgia,serif;max-width:950px;margin:30px 0 14px;letter-spacing:-1.6px}
+h2{font-size:21px;line-height:1.27;letter-spacing:-.4px;margin:0 0 8px}
+h3{margin:0 0 16px}
+p{margin:6px 0 14px;color:var(--muted)}
+.lead{font-size:17px;max-width:900px;margin-bottom:24px}
+.badge{border-radius:6px;padding:6px 10px;background:#f3e4d9;color:#85351f;font-weight:700}
+.panel{background:var(--paper);border:1px solid var(--rule);padding:22px;border-radius:17px;min-width:0}
+.grid{display:grid;grid-template-columns:1.06fr 1fr;gap:16px;margin:16px 0}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px;align-items:end}
+label,.small,.legend,th,footer{font-size:13px;color:var(--muted)}
+label{font-weight:650;display:block}
+button,select{font:600 14px system-ui,Arial,sans-serif;min-height:41px;color:inherit;cursor:pointer}
+select{display:block;border-radius:8px;background:#f7faf6;border:1px solid #b6cfc2;padding:8px 12px;width:100%;margin-top:7px}
+.switch{gap:3px;background:#ecf1eb;padding:3px;border-radius:10px;margin-top:5px}
+button{flex:1;border:0;background:none;border-radius:8px;min-width:70px}
+button:hover{background:#d9eae3}
+button[aria-pressed=true]{color:white;background:#174c44}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ac6e22;outline-offset:2px}
+#explain{margin:14px 0 0;font-size:14px}
+.legend{gap:18px;margin:17px 0 10px}
+.legend b:before{content:'';display:inline-block;width:17px;vertical-align:middle;border-top:3px solid;margin-right:6px}
+.legend b:nth-child(2):before{border-top-style:dashed}
+.source{color:var(--teal)}.peer{color:var(--russet)}
+.chart{display:block;width:100%;height:auto}
+input{display:block;width:100%;margin:12px 0 15px;accent-color:var(--teal);cursor:pointer}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 14px}
+.value{padding:10px 13px;background:#edf4ee;border-radius:10px}
+.value.peer{background:#f7eee8}
+.value strong{display:block;font-size:26px}
+.value span{font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border-bottom:1px solid #e3e9e2;padding:11px 0;text-align:right;line-height:1.35}
+td:first-child,th:first-child{text-align:left;padding-right:6px}
+td:nth-child(2),td:nth-child(3){font-weight:680}
+td small{display:block;font-size:11px;color:var(--muted);white-space:nowrap}
+.hint{margin:15px 0 0;background:#ecf4ef;padding:12px;border-radius:10px;color:#265d52;font-size:14px}
+.stack{display:flex;overflow:hidden;border-radius:9px;height:38px;color:white;margin-top:20px;font-weight:700}
+.stack div{display:grid;place-items:center}
+.groups{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:18px}
+.groups p{font-size:14px;margin-bottom:0}
+.groups b{display:block;font-size:17px;line-height:1.3}
+footer{border:0;max-width:960px;padding-top:18px}
+@media(max-width:920px){.grid{grid-template-columns:1fr}.chart{max-width:610px;margin:auto}.filters{grid-template-columns:1fr}}
+@media(max-width:620px){main{padding:12px}.panel{padding:14px}.groups{grid-template-columns:1fr;gap:12px}h1{margin-top:22px}
+header{gap:5px}table,th{font-size:12px}td small{font-size:10px}td:first-child{max-width:105px}
+button{font-size:13px}button,select{min-height:42px}.value{padding:9px}.value strong{font-size:21px}.legend{gap:9px}.lead{font-size:16px}}
+@media(max-width:370px){td small{font-size:9px}table,th{font-size:11px}td:first-child{max-width:75px}}
+</style>
+<main>
+<header>
+<div class="mark"><svg width="29" height="29" viewBox="0 0 30 30" aria-hidden="true" id="logo"></svg>ANT <span class="eyebrow">N7.1</span></div>
+<span>256 сетей · 9 вариантов памяти</span>
+<span class="badge" id="verdict"></span>
+</header>
+<h1>Когда полезно забыть старый сигнал?</h1>
+<p class="lead">Два редких образа появляются одинаково часто. Только один меняет температуру. Через 256 эпизодов они меняются ролями. Сеть об этом узнаёт только по последствиям.</p>
+<section class="panel">
+<div class="filters">
+<label>С чем сравнить правило «Повтор + польза»<select id="policy"></select></label>
+<div><label id="period">Период для таблицы</label>
+<div class="switch" role="group" aria-labelledby="period">
+<button data-phase="both" aria-pressed="true">Обе фазы</button>
+<button data-phase="before" aria-pressed="false">До смены</button>
+<button data-phase="after" aria-pressed="false">После</button>
+</div></div></div>
+<p id="explain"></p>
+</section>
+<div class="grid">
+<section class="panel">
+<h3>01 &nbsp; / &nbsp; ПОСЛЕ СМЕНЫ РОЛЕЙ</h3>
+<h2>Сколько сетей отказались от старой связи</h2>
+<p class="small">Считаем первый момент, когда два блока подряд дают не больше одной старой реакции из 16 проб в каждом. Шаг наблюдения равен 8 эпизодам.</p>
+<div class="legend"><b class="source">Повтор + польза</b><b class="peer" id="other"></b></div>
+<svg class="chart" viewBox="0 0 508 265" id="cdf" role="img" aria-label="Доля сетей, уже выполнивших условие отказа от прежней реакции"></svg>
+<label class="row" for="time">Эпизоды после смены <strong id="number"></strong></label>
+<input type="range" min="0" max="256" step="8" value="48" id="time">
+<div class="values" aria-live="polite">
+<div class="value source"><span>Повтор + польза</span><strong id="left"></strong></div>
+<div class="value peer"><span id="other2"></span><strong id="right"></strong></div>
+</div>
+<p class="small" id="deadline"></p>
+</section>
+<section class="panel">
+<h3>02 &nbsp; / &nbsp; <span id="phaseCaption"></span></h3>
+<h2>Что остаётся в памяти</h2>
+<p class="small">У правила «Повтор + польза» срок записи растёт с 40 до 96 эпизодов, если физический эффект повторился и приблизил температуру к норме.</p>
+<table><thead><tr><th>Показатель</th><th class="source">Правило</th><th class="peer">Контроль</th><th>Разница<br>95% ДИ</th></tr></thead>
+<tbody id="table"></tbody></table>
+<p class="small">Разница равна значению правила минус контроль. Для отклонения плюс означает экономию. Вторая лента управления предлагает редкие образы в четыре раза чаще. Для долей разница дана в процентных пунктах.</p>
+<div class="hint" id="quota"></div>
+</section>
+</div>
+<section class="panel">
+<h3>03 &nbsp; / &nbsp; ДОПОЛНИТЕЛЬНЫЙ РАЗБОР</h3>
+<h2>Почему полезная связь пропадала во время паузы</h2>
+<p>В каждом из 512 замеров проверяем, могло ли хотя бы одно наблюдение пройти оба условия и дожить до проверки. Время проверки равно последнему появлению действующего образа плюс 40 эпизодов.</p>
+<div class="stack" id="stack"></div>
+<div class="groups" id="groups"></div>
+<p class="hint" id="residual"></p>
+</section>
+<footer>Данные N7.1 зафиксированы. Переключатели меняют представление результатов. Для всех вариантов использовались общие потоки. Интервалы построены по 10 000 парных выборок сетей, без поправки на множественность. Две фазы одной сети зависимы. Условия решения проверялись на совокупном результате. Опыты с термостатом не меняют правило передачи ANT N6.8.</footer>
+</main>
+<script id="data" type="application/json">__PAYLOAD__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {labels,cdf,stats,diagnostic}=JSON.parse($('data').textContent);
+const explain={
+ fixed:'У всех записей срок 40 эпизодов. Продлений нет.',
+ slow:'У всех записей срок 96 эпизодов. Этот вариант проверяет пользу общего замедления забывания.',
+ all:'Продлеваются все записи, после которых отклонение сократилось. Повтор не требуется.',
+ uniform:'Случайный выбор среди записей с пользой. Квота совпадает у каждой клетки в каждом блоке.',
+ blind:'Случайный выбор из всех записей. Число продлений совпадает у каждой клетки в каждом блоке.',
+ confidence:'Случайный выбор среди повторов физического эффекта. У каждой клетки та же квота.',
+ shuffle:'Сигналы пользы перемешаны внутри восьмёрки эпизодов. Приоритет получают повторы с большей перемешанной пользой, пока не заполнится квота.',
+ permuted:'Сигналы пользы перемешаны внутри блока из восьми эпизодов. Продлеваются повторы с положительной перемешанной пользой без выравнивания числа продлений.'
+};
+let phase='both';
+const policy=$('policy');
+const net=stats.networks;
+const model='confirmed';
+const num=(x,p=2)=>x.toFixed(p).replace('.',',').replace('-','−');
+const delta=(x,p)=> (x>0?'+':'')+num(x,p);
+const ratio=v=>num(v*100,1)+'%';
+const value=(v,p)=>p===2?num(v*100,p)+'%':num(v,p);
+const green='#087769', brown='#af4628';
+$('logo').innerHTML=Array.from({length:16},(_,i)=>'<circle cx="'+(3+8*(i%4))+'" cy="'+(3+8*Math.floor(i/4))+'" r="2.6" fill="'+([2,5,9].includes(i)?brown:green)+'"/>').join('');
+$('verdict').textContent='Выполнено '+stats.passed+' из '+Object.keys(stats.checks).length+' условий';
+for(const k of Object.keys(explain))policy.add(new Option(labels[k]+' · '+k,k));
+function chart(){
+ const key=policy.value,t=Number($('time').value),i=t/8;
+ const x=n=>47+444*n/256, y=n=>224-205*n/net;
+ let svg='';
+ for(const k of [0,25,50,75,100]){
+  const yy=y(net*k/100);
+  svg+='<path d="M47 '+yy+'H491" stroke="#d6e3db"/><text x="40" y="'+(yy+5)+'" text-anchor="end">'+k+'%</text>';
+ }
+ for(const n of [0,64,128,192,256])svg+='<text x="'+x(n)+'" y="249" text-anchor="middle">'+n+'</text>';
+ svg+='<path d="M'+x(t)+' 14V224" stroke="#617c73" stroke-width="1.6" stroke-dasharray="3 4"/>';
+ for(const m of [model,key]){
+  const color=m===model?green:brown;
+  const path=cdf[m].map((v,j)=>j?'H'+x(j*8)+'V'+y(v):'M47 224').join('');
+  svg+='<path d="'+path+'" fill="none" stroke="'+color+'" stroke-width="3.5" stroke-linejoin="round" '+(m===key?'stroke-dasharray="7 4"':'')+'/>';
+  svg+='<circle cx="'+x(t)+'" cy="'+y(cdf[m][i])+'" r="5" fill="'+color+'" stroke="white" stroke-width="1.5"/>';
+ }
+ $('cdf').innerHTML='<g font-size="14" fill="#496761">'+svg+'</g>';
+ $('number').textContent=t+' / 256';
+ for(const [id,m] of [['left',model],['right',key]]){
+  const n=cdf[m][i];
+  $(id).textContent=n+' · '+ratio(n/net);
+ }
+ const missing=net-cdf[key][32];
+ $('deadline').textContent=missing===0 && cdf[model][32]===net ?
+  'Все сети в обоих вариантах успели отказаться от старой связи за время опыта.' :
+  'К концу опыта остались сети со старой реакцией. У правила их '+(net-cdf[model][32])+', у контроля '+missing+'. При расчёте среднего срока им засчитано 256 эпизодов.';
+}
+function render(){
+ const key=policy.value, a=stats.means[phase][model], b=stats.means[phase][key];
+ $('other').textContent=$('other2').textContent=labels[key];
+ $('explain').textContent=explain[key];
+ $('phaseCaption').textContent={both:'ОБЕ ФАЗЫ',before:'ДО СМЕНЫ',after:'ПОСЛЕ СМЕНЫ'}[phase];
+ const fields=[['retention','После паузы',2],['strong','В ходе опыта',2],['neutral','Ложные на нейтральный образ',2],
+ ['background','Ложные на фон',2],['cost','Отклонение',4],['stress','Отклонение на второй ленте',4]];
+ if(phase==='after')fields.push(['forget','Срок отказа, эп.',1]);
+ $('table').innerHTML=fields.map(([k,name,p])=>{
+  const z=stats.contrasts[phase][key][k], q=p===2?100:1;
+  return '<tr><td>'+name+'</td><td class="source">'+value(a[k],p)+'</td><td class="peer">'+value(b[k],p)+'</td><td>'+delta(z.mean*q,p)+'<small>['+num(z.low*q,p)+' … '+num(z.high*q,p)+']</small></td></tr>';
+ }).join('');
+ $('quota').textContent='Продлений за фазу в среднем по сети у правила '+num(a.extensions,1)+', у контроля '+num(b.extensions,1)+'. Для ответа после паузы нужен верный знак и сила не ниже 0,10.';
+ chart();
+}
+for(const b of document.querySelectorAll('button[data-phase]'))b.onclick=()=>{
+ phase=b.dataset.phase;
+ for(const c of document.querySelectorAll('button[data-phase]'))c.setAttribute('aria-pressed',String(c===b));
+ render();
+};
+policy.onchange=render;
+$('time').oninput=chart;
+const notes=[
+ ['Нет улучшения','В пределах доступного срока ни один отклик действующего образа не приблизил температуру к норме.','#a24730'],
+ ['Слишком редкий повтор','Улучшение было, но перед ним прошло не меньше 40 эпизодов с предыдущего появления образа.','#925f19'],
+ ['Оба условия возможны','Доля сильных верных ответов в этой группе составила '+num(100*diagnostic.groups.candidate.mean_retention.confirmed)+'%.',green]
+];
+for(const [j,g] of Object.values(diagnostic.groups).entries()){
+ const [heading,note,color]=notes[j];
+ $('stack').innerHTML+='<div style="background:'+color+';flex:'+g.phases+'">'+g.phases+'</div>';
+ $('groups').innerHTML+='<div><b style="color:'+color+'">'+heading+' · '+g.phases+'</b><p>'+note+'</p></div>';
+}
+$('residual').textContent='В '+diagnostic.accounted+' из '+diagnostic.blank+' случаев без сильного верного ответа условия продления исключили все подходящие наблюдения. В оставшемся случае направление было верным во всех 16 пробах, но отклик не достиг порога.';
+render();
+</script>
+</html>

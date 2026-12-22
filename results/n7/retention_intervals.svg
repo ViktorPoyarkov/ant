@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 752" width="1200" height="752" role="img" aria-labelledby="title desc">
+<title id="title">N7.1. Эффект продления по повтору и пользе</title>
+<desc id="desc">Слева выигрыш в сохранении после паузы, справа снижение отклонения. Внизу три проверки побочных эффектов. Интервалы 95 процентов.</desc>
+<rect width="1200" height="752" fill="#f7f7ef"/>
+<g font-family="Arial,DejaVu Sans,sans-serif" fill="#163b38">
+<text x="40" y="43" font-size="15" fill="#087966" font-weight="700" text-anchor="start">ANT    /    N7.1      •      256 СЕТЕЙ      /      ПАРНЫЕ ИНТЕРВАЛЫ 95%</text>
+<text x="1160" y="44" font-size="18" fill="#af4729" font-weight="700" text-anchor="end">Выполнено 5 из 13 условий</text>
+<text x="40" y="90" font-size="33" fill="#163b38" font-weight="700" text-anchor="start">Что даёт продление по повтору и пользе</text>
+<text x="40" y="125" font-size="18" fill="#496761" font-weight="400" text-anchor="start">Для выигрыша весь интервал должен быть правее нуля. Зелёный цвет отмечает выполненные условия.</text>
+<text x="40" y="177" font-size="18" fill="#496761" font-weight="700" text-anchor="start">Сравнение</text>
+<rect x="30" y="227" width="1140" height="48" rx="6" fill="#eaf0e9"/>
+<text x="41" y="257" font-size="18" fill="#163b38" font-weight="700" text-anchor="start">Срок 40</text>
+<text x="206" y="256" font-size="14" fill="#496761" font-weight="400" text-anchor="start">fixed</text>
+<text x="41" y="310" font-size="18" fill="#163b38" font-weight="700" text-anchor="start">По пользе</text>
+<text x="206" y="309" font-size="14" fill="#496761" font-weight="400" text-anchor="start">uniform</text>
+<rect x="30" y="333" width="1140" height="48" rx="6" fill="#eaf0e9"/>
+<text x="41" y="363" font-size="18" fill="#163b38" font-weight="700" text-anchor="start">Случайно</text>
+<text x="206" y="362" font-size="14" fill="#496761" font-weight="400" text-anchor="start">blind</text>
+<text x="41" y="416" font-size="18" fill="#163b38" font-weight="700" text-anchor="start">По повтору</text>
+<text x="206" y="415" font-size="14" fill="#496761" font-weight="400" text-anchor="start">confidence</text>
+<rect x="30" y="439" width="1140" height="48" rx="6" fill="#eaf0e9"/>
+<text x="41" y="469" font-size="18" fill="#163b38" font-weight="700" text-anchor="start">Перестановка</text>
+<text x="206" y="468" font-size="14" fill="#496761" font-weight="400" text-anchor="start">shuffle</text>
+<text x="340" y="177" font-size="19" fill="#163b38" font-weight="700" text-anchor="start">Верный ответ после паузы, п. п.</text>
+<path d="M340.00 220 L340.00 488" stroke="#d4e0da" stroke-width="1" stroke-linecap="round"/>
+<text x="340.0" y="209" font-size="14" fill="#496761" font-weight="400" text-anchor="middle">−40</text>
+<path d="M437.45 220 L437.45 488" stroke="#74938b" stroke-width="2" stroke-linecap="round"/>
+<text x="437.45" y="209" font-size="14" fill="#496761" font-weight="400" text-anchor="middle">0</text>
+<path d="M534.91 220 L534.91 488" stroke="#d4e0da" stroke-width="1" stroke-linecap="round"/>
+<text x="534.91" y="209" font-size="14" fill="#496761" font-weight="400" text-anchor="middle">40</text>
+<path d="M608.00 220 L608.00 488" stroke="#d4e0da" stroke-width="1" stroke-linecap="round"/>
+<text x="608.0" y="209" font-size="14" fill="#496761" font-weight="400" text-anchor="middle">70</text>
+<path d="M572.30 251 L592.49 251" stroke="#087966" stroke-width="3" stroke-linecap="round"/>
+<path d="M572.30 245 L572.30 257" stroke="#087966" stroke-width="2" stroke-linecap="round"/>
+<path d="M592.49 245 L592.49 257" stroke="#087966" stroke-width="2" stroke-linecap="round"/>
+<circle cx="582.44" cy="251" r="6.5" fill="#087966"/>
+<text x="718" y="257" font-size="18" fill="#087966" font-weight="700" text-anchor="end">+59,51</text>
+<path d="M397.39 304 L410.84 304" stroke="#af4729" stroke-width="3" stroke-linecap="round"/>
+<path d="M397.39 298 L397.39 310" stroke="#af4729" stroke-width="2" stroke-linecap="round"/>
+<path d="M410.84 298 L410.84 310" stroke="#af4729" stroke-width="2" stroke-linecap="round"/>
+<circle cx="404.32" cy="304" r="6.5" fill="#af4729"/>
+<text x="718" y="310" font-size="18" fill="#af4729" font-weight="700" text-anchor="end">−13,60</text>
+<path d="M352.22 357 L372.83 357" stroke="#af4729" stroke-width="3" stroke-linecap="round"/>
+<path d="M352.22 351 L352.22 363" stroke="#af4729" stroke-width="2" stroke-linecap="round"/>
+<path d="M372.83 351 L372.83 363" stroke="#af4729" stroke-width="2" stroke-linecap="round"/>
+<circle cx="362.63" cy="357" r="6.5" fill="#af4729"/>
+<text x="718" y="363" font-size="18" fill="#af4729" font-weight="700" text-anchor="end">−30,71</text>
+<path d="M377.76 410 L396.29 410" stroke="#af4729" stroke-width="3" stroke-linecap="round"/>
+<path d="M377.76 404 L377.76 416" stroke="#af4729" stroke-width="2" stroke-linecap="round"/>
+<path d="M396.29 404 L396.29 416" stroke="#af4729" stroke-width="2" stroke-linecap="round"/>
+<circle cx="387.19" cy="410" r="6.5" fill="#af4729"/>
+<text x="718" y="416" font-size="18" fill="#af4729" font-weight="700" text-anchor="end">−20,63</text>
+<path d="M415.71 463 L437.19 463" stroke="#af4729" stroke-width="3" stroke-linecap="round"/>
+<path d="M415.71 457 L415.71 469" stroke="#af4729" stroke-width="2" stroke-linecap="round"/>
+<path d="M437.19 457 L437.19 469" stroke="#af4729" stroke-width="2" stroke-linecap="round"/>
+<circle cx="426.45" cy="463" r="6.5" fill="#af4729"/>
+<text x="718" y="469" font-size="18" fill="#af4729" font-weight="700" text-anchor="end">−4,52</text>
+<text x="770" y="177" font-size="19" fill="#163b38" font-weight="700" text-anchor="start">Снижение отклонения, ед.</text>
+<path d="M770.00 220 L770.00 488" stroke="#d4e0da" stroke-width="1" stroke-linecap="round"/>
+<text x="770.0" y="209" font-size="14" fill="#496761" font-weight="400" text-anchor="middle">−0,01</text>
+<path d="M837.00 220 L837.00 488" stroke="#74938b" stroke-width="2" stroke-linecap="round"/>
+<text x="837.0" y="209" font-size="14" fill="#496761" font-weight="400" text-anchor="middle">0</text>
+<path d="M904.00 220 L904.00 488" stroke="#d4e0da" stroke-width="1" stroke-linecap="round"/>
+<text x="904.0" y="209" font-size="14" fill="#496761" font-weight="400" text-anchor="middle">0,01</text>
+<path d="M971.00 220 L971.00 488" stroke="#d4e0da" stroke-width="1" stroke-linecap="round"/>
+<text x="971.0" y="209" font-size="14" fill="#496761" font-weight="400" text-anchor="middle">0,02</text>
+<path d="M1038.00 220 L1038.00 488" stroke="#d4e0da" stroke-width="1" stroke-linecap="round"/>
+<text x="1038.0" y="209" font-size="14" fill="#496761" font-weight="400" text-anchor="middle">0,03</text>
+<path d="M956.15 251 L1011.16 251" stroke="#087966" stroke-width="3" stroke-linecap="round"/>
+<path d="M956.15 245 L956.15 257" stroke="#087966" stroke-width="2" stroke-linecap="round"/>
+<path d="M1011.16 245 L1011.16 257" stroke="#087966" stroke-width="2" stroke-linecap="round"/>
+<circle cx="983.55" cy="251" r="6.5" fill="#087966"/>
+<text x="1148" y="257" font-size="18" fill="#087966" font-weight="700" text-anchor="end">+0,0219</text>
+<path d="M896.86 304 L940.10 304" stroke="#087966" stroke-width="3" stroke-linecap="round"/>
+<path d="M896.86 298 L896.86 310" stroke="#087966" stroke-width="2" stroke-linecap="round"/>
+<path d="M940.10 298 L940.10 310" stroke="#087966" stroke-width="2" stroke-linecap="round"/>
+<circle cx="917.97" cy="304" r="6.5" fill="#087966"/>
+<text x="1148" y="310" font-size="18" fill="#087966" font-weight="700" text-anchor="end">+0,0121</text>
+<path d="M889.45 357 L934.48 357" stroke="#087966" stroke-width="3" stroke-linecap="round"/>
+<path d="M889.45 351 L889.45 363" stroke="#087966" stroke-width="2" stroke-linecap="round"/>
+<path d="M934.48 351 L934.48 363" stroke="#087966" stroke-width="2" stroke-linecap="round"/>
+<circle cx="911.73" cy="357" r="6.5" fill="#087966"/>
+<text x="1148" y="363" font-size="18" fill="#087966" font-weight="700" text-anchor="end">+0,0112</text>
+<path d="M808.22 410 L844.21 410" stroke="#af4729" stroke-width="3" stroke-linecap="round"/>
+<path d="M808.22 404 L808.22 416" stroke="#af4729" stroke-width="2" stroke-linecap="round"/>
+<path d="M844.21 404 L844.21 416" stroke="#af4729" stroke-width="2" stroke-linecap="round"/>
+<circle cx="826.73" cy="410" r="6.5" fill="#af4729"/>
+<text x="1148" y="416" font-size="18" fill="#af4729" font-weight="700" text-anchor="end">−0,0015</text>
+<path d="M818.19 463 L852.29 463" stroke="#af4729" stroke-width="3" stroke-linecap="round"/>
+<path d="M818.19 457 L818.19 469" stroke="#af4729" stroke-width="2" stroke-linecap="round"/>
+<path d="M852.29 457 L852.29 469" stroke="#af4729" stroke-width="2" stroke-linecap="round"/>
+<circle cx="835.21" cy="463" r="6.5" fill="#af4729"/>
+<text x="1148" y="469" font-size="18" fill="#af4729" font-weight="700" text-anchor="end">−0,0003</text>
+<path d="M40.00 511 L1160.00 511" stroke="#bfcec6" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="551" font-size="23" fill="#163b38" font-weight="700" text-anchor="start">Побочные эффекты относительно срока 40</text>
+<text x="40" y="598" font-size="18" fill="#163b38" font-weight="700" text-anchor="start">Сильные ответы на фон</text>
+<text x="40" y="636" font-size="27" fill="#087966" font-weight="700" text-anchor="start">−1,22 п. п.</text>
+<text x="40" y="666" font-size="15" fill="#496761" font-weight="400" text-anchor="start">Верхняя граница −1,05 при допуске +2</text>
+<text x="423" y="598" font-size="18" fill="#163b38" font-weight="700" text-anchor="start">Ответы на нейтральный образ</text>
+<text x="423" y="636" font-size="27" fill="#af4729" font-weight="700" text-anchor="start">+4,84 п. п.</text>
+<text x="423" y="666" font-size="15" fill="#496761" font-weight="400" text-anchor="start">Верхняя граница +5,41 при допуске +2</text>
+<text x="806" y="598" font-size="18" fill="#163b38" font-weight="700" text-anchor="start">Задержка смены реакции</text>
+<text x="806" y="636" font-size="27" fill="#af4729" font-weight="700" text-anchor="start">+25,625 эп.</text>
+<text x="806" y="666" font-size="15" fill="#496761" font-weight="400" text-anchor="start">Верхняя граница +29,00 при допуске +8</text>
+<text x="40" y="721" font-size="16" fill="#496761" font-weight="400" text-anchor="start">10 000 выборок сетей с возвращением. Обе фазы имеют равный вес. Срок отказа измерен после обмена ролями.</text>
+</g>
+</svg>
