@@ -1,0 +1,119 @@
+{
+  "revision": "355f126",
+  "scope": "descriptive replay of two existing N7.1 policies, no N7.2 trials",
+  "networks": 256,
+  "phase_measurements": 512,
+  "cohorts": {
+    "no_improvement": {
+      "n": 123,
+      "has_repeat_ignoring_benefit": 107,
+      "has_local_match_ignoring_benefit": 107,
+      "blank": 123
+    },
+    "no_recent_repeat": {
+      "n": 81,
+      "has_repeat_ignoring_benefit": 66,
+      "has_local_match_ignoring_benefit": 66,
+      "blank": 81
+    },
+    "candidate": {
+      "n": 308,
+      "has_repeat_ignoring_benefit": 308,
+      "has_local_match_ignoring_benefit": 308,
+      "blank": 1
+    }
+  },
+  "all_zero_phases": 205,
+  "first_zero": {
+    "mean": 17.36328125,
+    "minimum": 1,
+    "maximum": 32,
+    "at_most_48": 256
+  },
+  "second_zero": {
+    "mean": 48.40234375,
+    "minimum": 33,
+    "maximum": 64,
+    "at_most_48": 124
+  },
+  "earliest_first": {
+    "mean": 28.8125,
+    "minimum": 16,
+    "maximum": 40,
+    "at_most_48": 256
+  },
+  "earliest_second": {
+    "mean": 60.0,
+    "minimum": 48,
+    "maximum": 72,
+    "at_most_48": 68
+  },
+  "fixed": {
+    "retained": 0.0,
+    "strong_time": 39.84375,
+    "strong_passed_48": 231,
+    "strong_passed_96": 255,
+    "sign_time": 200.90625,
+    "sign_reached": 107,
+    "over_sign_limit_at_stop": 241,
+    "sign_on_last_block": 0.710205078125,
+    "strong_on_last_block": 0.0107421875,
+    "old_only": 0.0,
+    "new_only": 0.710205078125,
+    "both": 0.0,
+    "late_sign": 0.7785528273809523,
+    "late_strong": 0.026681082589285716,
+    "strong_return": 142,
+    "stopped_before_second_zero": 192,
+    "natural": {
+      "cost": 0.816192626953125,
+      "late_n": 1280,
+      "late_nonzero": 987,
+      "late_strong": 35,
+      "late_take": 342,
+      "late_weak_taken": 331
+    },
+    "stress": {
+      "cost": 0.9864654541015625,
+      "late_n": 5120,
+      "late_nonzero": 3972,
+      "late_strong": 166,
+      "late_take": 1080,
+      "late_weak_taken": 1032
+    }
+  },
+  "confirmed": {
+    "retained": 0.5950927734375,
+    "strong_time": 65.46875,
+    "strong_passed_48": 109,
+    "strong_passed_96": 226,
+    "sign_time": 236.4375,
+    "sign_reached": 38,
+    "over_sign_limit_at_stop": 247,
+    "sign_on_last_block": 0.755615234375,
+    "strong_on_last_block": 0.012451171875,
+    "old_only": 0.0,
+    "new_only": 0.755615234375,
+    "both": 0.0,
+    "late_sign": 0.8090239025297619,
+    "late_strong": 0.028378441220238096,
+    "strong_return": 133,
+    "stopped_before_second_zero": 88,
+    "natural": {
+      "cost": 0.7943191528320312,
+      "late_n": 1280,
+      "late_nonzero": 1033,
+      "late_strong": 37,
+      "late_take": 356,
+      "late_weak_taken": 344
+    },
+    "stress": {
+      "cost": 0.960052490234375,
+      "late_n": 5120,
+      "late_nonzero": 4137,
+      "late_strong": 181,
+      "late_take": 1136,
+      "late_weak_taken": 1082
+    }
+  }
+}
