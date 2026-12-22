@@ -1,5 +1,7 @@
 # ANT · Adaptive Neural Tissue
 
+**[N6.8 · Когда принимать новое правило](docs/n6/selective_results.md).** На 256 новых сетях ER снизил позднюю ошибку в mixed ABA на 2,07% относительно gate и сохранил 97,3% среднего выигрыша repeat. Выполнены 32 из 80 защитных условий. При истинных AC ни одно из 36 условий не прошло. Оставляем gate с prefix_half. [График](results/n6/selective_intervals.svg) · [Все защиты](results/n6/selective_guards.svg) · [Роль соседей и цена ошибок](docs/n6/selective_followup.md) · [Воспроизведение](docs/n6/selective_reproduction.md).
+
 **[N6.7 · Повторная проверка правила передачи](docs/n6/recheck_results.md).** На 256 сетях повторная проверка снизила поздний Brier в шумной среде mixed ABA на 2,35%. При второй смене ухудшился прогноз истинных AC. Пройдены 33 из 80 защитных проверок. Базовым остаётся gate с prefix_half. [График](results/n6/recheck_intervals.svg) · [Протокол](docs/n6/recheck_protocol.md) · [Воспроизведение](docs/n6/recheck_reproduction.md).
 
 **[N6.6 · Короткая память импульсов](docs/n6/prefix_results.md).** На 256 сетях при обучении всех клеток прошли 15 условий из 15. Средняя поправка с весом ½ снизила ошибку относительно уровней на 0,17% в mixed и на 4,77% в balanced. При обучении одной позиции оба критерия замены port не выполнены. [График](results/n6/prefix_intervals.svg) · [Протокол](docs/n6/prefix_protocol.md) · [Воспроизведение](docs/n6/prefix_reproduction.md).
