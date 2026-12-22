@@ -2,8 +2,8 @@
 
 [Отчёт N7.0](research/n7/pilot/ANT_N7_REPORT.md) · [Лаборатория](research/n7/pilot/ANT_N7_LAB.html) · [Пилот](research/n7/pilot/README.md) · [База N6.8](docs/n6/selective_results.md).
 
-## Воспроизведение и отладка N7.1
+## N7.1 · подтверждение закончено
 
-База c40f982, поставка ecaee3b. Входной архив сохранён вне Git. На двух машинах в artifacts/n70-replay-v1 завершены все пять стадий, журналы artifacts/n70-replay-v1.log. На Linux 16 совпадений побайтно, на Windows 6 побайтно и 10 с расхождением не больше 5,56 × 10⁻¹⁷. Прошли 28 отдельных тестов и проверка демонстрации на Windows.
+[Протокол](docs/n7/retention_protocol.md) e4e16b2. Код 74a0449. Оба прогона завершены и проверены на Windows и Linux в artifacts/n71-dev-v1 и artifacts/n71-confirm-v1, запускать снова не нужно. Совпали SHA-256 всех десяти файлов. Исходный пилот ecaee3b повторён в artifacts/n70-replay-v1 на обеих машинах.
 
-[Протокол N7.1](docs/n7/retention_protocol.md) зафиксирован в e4e16b2. Отладка в artifacts/n71-dev-v1 на 16 сетях. 12 новых тестов прошли на Windows. Запускать из корня проекта командой `python -Bu -m ant.n71.experiment run artifacts/n71-dev-v1 --stage dev --workers 6`. Для прерванного опыта после проверки процессов добавить `--resume`. Готовый опыт с complete.json только проверять через verify. Затем на том же коде провести подтверждение в artifacts/n71-confirm-v1 без --stage dev, сравнить машины, проверить все тесты и независимые интервалы, опубликовать отчёт, данные, графики и воспроизведение, синхронизировать GitHub и сервер и снять автоматическое возобновление этой сессии.
+Итог 5 из 13. Сохраняем фиксированный срок. Опубликованы [данные](results/n7/retention-confirm/summary.json) и [поясняющий разбор](results/n7/opportunity.json). Завершить проверку `python -m tools.verify_n71 --compare artifacts`, все тесты, лабораторию и документацию, сверить GitHub и сервер и снять автоматизацию сессии N7.

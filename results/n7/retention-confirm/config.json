@@ -1,0 +1,29 @@
+{
+  "name": "ANT-N7.1-confirm",
+  "stage": "confirm",
+  "seeds": [
+    7201000,
+    7201255
+  ],
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 717101,
+  "policies": [
+    "fixed",
+    "slow",
+    "all",
+    "confirmed",
+    "uniform",
+    "blind",
+    "confidence",
+    "shuffle",
+    "permuted"
+  ],
+  "block": 8,
+  "phase": 256,
+  "probes": 16,
+  "depth": 8,
+  "base": 40,
+  "extended": 96,
+  "threshold": 0.1,
+  "dependencies": "5a4a4501172ee7e1d0d919426710561d784732b1fe02445e6e009c3168fe27dc"
+}

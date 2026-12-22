@@ -1,0 +1,73 @@
+{
+  "scope": "exploratory, two dependent phases per network",
+  "groups": {
+    "no_improvement": {
+      "phases": 123,
+      "blank_confirmed": 123,
+      "mean_retention": {
+        "fixed": 0.0,
+        "slow": 1.0,
+        "all": 0.0,
+        "confirmed": 0.0,
+        "uniform": 0.0,
+        "blind": 0.8434959349593496,
+        "confidence": 0.6438008130081301,
+        "shuffle": 0.47052845528455284,
+        "permuted": 0.3795731707317073
+      },
+      "before": 63
+    },
+    "no_recent_repeat": {
+      "phases": 81,
+      "blank_confirmed": 81,
+      "mean_retention": {
+        "fixed": 0.0,
+        "slow": 1.0,
+        "all": 0.9992283950617284,
+        "confirmed": 0.0,
+        "uniform": 0.841820987654321,
+        "blind": 0.8271604938271605,
+        "confidence": 0.5694444444444444,
+        "shuffle": 0.38425925925925924,
+        "permuted": 0.3194444444444444
+      },
+      "before": 39
+    },
+    "candidate": {
+      "phases": 308,
+      "blank_confirmed": 1,
+      "mean_retention": {
+        "fixed": 0.0,
+        "slow": 1.0,
+        "all": 0.999797077922078,
+        "confirmed": 0.9892451298701299,
+        "uniform": 0.9939123376623377,
+        "blind": 0.945413961038961,
+        "confidence": 0.9253246753246753,
+        "shuffle": 0.7753652597402597,
+        "permuted": 0.572849025974026
+      },
+      "before": 154
+    }
+  },
+  "residual": [
+    {
+      "seed": 7201025,
+      "phase": "after",
+      "retained_sign": 1.0
+    }
+  ],
+  "grants": {
+    "fixed": 0,
+    "slow": 11606377,
+    "all": 4824004,
+    "confirmed": 2343729,
+    "uniform": 2343729,
+    "blind": 2343729,
+    "confidence": 2343729,
+    "shuffle": 2343729,
+    "permuted": 2110562
+  },
+  "blank": 205,
+  "accounted": 204
+}
