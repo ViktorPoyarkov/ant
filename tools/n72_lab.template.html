@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ANT N7.2 · Два способа принять решение</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#163b37;font:16px/1.48 system-ui,Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1160px;margin:auto;padding:26px}
+header,.row,.key,.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{border-bottom:1px solid #becec4;padding-bottom:18px}
+.brand{font-weight:760;font-size:18px;letter-spacing:1.5px}
+small,footer,label,.note{color:#48655e;font-size:14px}
+.tag{font-weight:650;color:#874528;background:#f4e5d9;padding:6px 12px;border-radius:7px;font-size:14px}
+h1{font:normal clamp(32px,4.2vw,52px)/1.04 Georgia,serif;letter-spacing:-1.6px;margin:28px 0 14px}
+h2{font-size:22px;line-height:1.25;margin:8px 0 13px;letter-spacing:-.45px}
+p{margin:8px 0 16px;color:#48655e}
+.intro{max-width:930px}
+section{background:#fffef9;border:1px solid #d8e3d9;border-radius:16px;padding:20px;min-width:0}
+.filters{display:grid;grid-template-columns:1.18fr 1fr .92fr .76fr;gap:12px}
+label,.overline{font-weight:650;display:block}
+.overline{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:#096e5e}
+select{width:100%;padding:9px 8px;color:#163b37;background:#f6faf6;border:1px solid #bfd2c8;border-radius:8px;font:600 14px system-ui;min-height:43px;display:block;margin-top:7px;cursor:pointer}
+select:focus-visible,input:focus-visible{outline:3px solid #b16d2c;outline-offset:2px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+#desc{font-size:15px;margin:14px 0 0}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}
+.tile{background:#edf3ed;padding:13px;border-radius:11px}
+.tile b{display:block;font-size:26px;letter-spacing:-.4px}
+.tile span{font-size:13px}
+.hint{background:#edf3ed;border-radius:9px;padding:12px;font-size:14px;color:#2a5952;margin:14px 0 0}
+td,th{font-size:14px;text-align:right;border-bottom:1px solid #e0e7df;padding:10px 1px;vertical-align:middle}
+td:first-child,th:first-child{text-align:left;padding-right:6px}
+th{color:#48655e;font-size:13px}
+table{width:100%;border-collapse:collapse}
+#details td:nth-child(2),.one{font-weight:680;color:#126c5b}
+#details td:nth-child(3),.two{font-weight:680;color:#a74929}
+#matrix tr[data-current="true"]{background:#edf4ea;font-weight:720}
+#matrix td:first-child,#matrix th:first-child{padding-left:8px}
+#matrix td:last-child,#matrix th:last-child{padding-right:10px}
+#matrix td{padding-top:8px;padding-bottom:8px}
+#curve{width:100%;height:auto;display:block}
+input{width:100%;accent-color:#176e60;margin:10px 0;cursor:pointer}
+.key{font-size:13px;margin:15px 0}
+.key b:before{content:'';margin-right:6px;border-top:3px solid;display:inline-block;width:20px;vertical-align:middle}
+.key b.two:before{border-top-style:dashed}
+footer{padding:18px 0}
+[hidden]{display:none!important}
+@media(max-width:900px){.filters{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}#curve{max-width:560px;margin:auto}section{padding:16px}}
+@media(max-width:580px){main{padding:12px}section{padding:12px}.filters{grid-template-columns:1fr}
+td,th{font-size:12px}h1{margin-top:20px}h2{font-size:20px}.note,.hint,footer{font-size:13px}
+.tile b{font-size:21px}.tile{padding:10px}.tile span{font-size:12px}
+#matrix td,#matrix th{font-size:11px;padding-left:2px;padding-right:2px}#matrix td:first-child,#matrix th:first-child{padding-left:2px;max-width:83px}#matrix td:last-child,#matrix th:last-child{padding-right:2px}#matrix th{overflow-wrap:anywhere}.key{font-size:12px}}
+</style>
+<main>
+<header>
+<div class="brand"><svg width="30" height="30" viewBox="0 0 30 30" id="logo" aria-hidden="true"></svg>ANT · N7.2</div>
+<small>256 сетей · 6 сценариев · 8 правил памяти</small><div class="tag" id="verdict"></div>
+</header>
+<h1>Когда стоит доверять слабому прогнозу?</h1>
+<p class="intro">Один редкий образ меняет температуру, второй ничего не делает. После 256 эпизодов одну и ту же память проверяем в шести разных условиях. Каждый способ выбора действия ведёт собственную цепочку температур.</p>
+<section>
+<div class="filters">
+<label>Что изменилось<select id="scenario"></select></label>
+<label>Память клетки<select id="memory"></select></label>
+<label>Частота редких образов<select id="stream"><option value="natural">Обычная</option><option value="stress">В четыре раза чаще</option></select></label>
+<label>Цена пустого действия<select id="fee"><option value="0">Без платы</option><option value="1">0,01</option><option value="5">0,05</option><option value="10">0,10</option></select></label>
+</div>
+<p id="desc"></p>
+</section>
+<div class="grid">
+<section>
+<div class="overline">01 &nbsp; / &nbsp; Проверочные пробы</div>
+<h2>Что сеть помнит во второй фазе</h2>
+<div class="metrics" id="metrics"></div>
+<p class="note" id="survival"></p>
+<div class="hint" id="rule"></div>
+</section>
+<section>
+<div class="overline">02 &nbsp; / &nbsp; Предложения действий</div>
+<h2>Что происходит с температурой</h2>
+<table id="details"><thead><tr><th>Вторая фаза</th><th class="one">По знаку</th><th class="two">Порог 0,10</th></tr></thead>
+<tbody id="actions"></tbody></table>
+<p class="hint" id="explanation"></p>
+</section>
+<section>
+<div class="overline">03 &nbsp; / &nbsp; Прежний источник</div>
+<h2 id="withdrawTitle">Когда старый ответ исчезает</h2>
+<div id="withdraw">
+<p class="note">Доля сетей, уже давших два блока подряд с максимум одной прежней реакцией из 16 в каждом. Позднее реакция может вернуться.</p>
+<div class="key"><b class="one">По силе от 0,10</b><b class="two">По любому старому знаку</b></div>
+<svg id="curve" viewBox="0 0 498 243" role="img" aria-label="Доля сетей, достигших двух критериев отказа от прежнего ответа"></svg>
+<label for="time" class="row">Эпизоды после изменения <b id="counter"></b></label>
+<input id="time" type="range" min="0" max="256" step="8" value="48">
+<div id="progress" class="note" aria-live="polite"></div>
+</div>
+<p id="same" class="note"></p>
+<div class="hint" id="late"></div>
+</section>
+<section>
+<div class="overline">04 &nbsp; / &nbsp; Восемь правил</div>
+<h2>Сравнение во второй фазе</h2>
+<p class="note">Слева верный сильный ответ после паузы. Справа средняя цена шага с учётом выбранной платы.</p>
+<table id="matrix"><thead><tr><th>Память</th><th>Сохранено</th><th class="one">По знаку</th><th class="two">Порог 0,10</th></tr></thead>
+<tbody id="policies"></tbody></table>
+</section>
+</div>
+<footer>Средние по 256 сетям. Плата за принятие предложения с нулевым физическим эффектом не меняет температуру. После паузы берётся отдельная проба через 40 эпизодов от последнего предъявления действующего образа. В сценарии без нового источника такого образа нет. Решение о смене базового правила проверялось отдельно по 16 условиям, с бесплатными нейтральными действиями и обычной частотой. Это модель работы памяти и регулятора.</footer>
+</main>
+<script id="data" type="application/json">__N72__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {means,names,cases,cdf,networks,passed}=JSON.parse($('data').textContent);
+const events={
+swap:['Обмен ролями','Прежний источник теперь нейтрален. Его эффект перешёл ко второму редкому образу.'],
+quiet:['Оба нейтральны','Оба образа нейтральны. Сравните поздний отклик с обменом ролями на тех же сенсорных пробах.'],
+reverse:['Обратный эффект','Если источник нагревал, теперь он охлаждает, и наоборот. Второй образ нейтрален.'],
+stable:['Без изменений','Действие источника сохраняется. При холоде и жаре сеть должна выбирать противоположные действия.'],
+glitch:['Разовая ошибка','Первый учебный результат прежнего источника ошибочно равен нулю. Физическое действие осталось прежним.'],
+missing:['Нет измерений','Учебные последствия прежнего источника скрыты всю вторую фазу. Сам источник по-прежнему действует.']};
+const rules={
+fixed:'Срок хранения всех записей равен 40 эпизодам.',
+slow:'Срок всех записей равен 96 эпизодам.',
+blind:'Случайные продления в пределах общей квоты.',
+confidence:'Случайные продления среди повторов, включая два нуля.',
+confirmed:'Срок растёт до 96 эпизодов, если физический результат повторился и помог вернуться к норме.',
+effect:'В равной квоте участвуют повторы ненулевых изменений. Нагрев можно запомнить, даже когда телу жарко.'};
+const fmt=(v,n=2)=>v.toFixed(n).replace('.',',');
+const pct=v=>v==null?'—':fmt(100*v,1)+'%';
+const prefix=g=>$('stream').value+'_'+g+'_';
+const cost=(r,g)=>r[prefix(g)+($('fee').value==='0'?'cost':'fee'+$('fee').value)];
+const scenario=$('scenario'),memory=$('memory');
+for(const c of cases)scenario.add(new Option(events[c][0],c));
+for(const k of Object.keys(names))memory.add(new Option(names[k],k));
+memory.value='effect_guard';
+$('verdict').textContent='Выполнено '+passed+' из 16 условий';
+$('logo').innerHTML=Array.from({length:16},(_,i)=>'<circle cx="'+(3+i%4*8)+'" cy="'+(3+Math.floor(i/4)*8)+'" r="2.7" fill="'+([2,5,9].includes(i)?'#b75733':'#145e55')+'"/>').join('');
+function curve(){
+ const m=memory.value, c=scenario.value, t=+$('time').value;
+ const series=['forget','sign_time'].map(k=>cdf[c+'-'+m+'-'+k]);
+ if(!series[0])return;
+ const x=i=>46+13.6*i,y=a=>212-193*a/networks;
+ let svg='';
+ for(const p of [0,25,50,75,100]){
+  const yy=y(networks*p/100);
+  svg+='<path d="M46 '+yy+'H481" stroke="#d4e2d9"/><text x="40" y="'+(yy+5)+'" text-anchor="end">'+p+'%</text>';
+ }
+ for(const j of [0,8,16,24,32])svg+='<text x="'+x(j)+'" y="235" text-anchor="middle">'+j*8+'</text>';
+ svg+='<path d="M'+x(t/8)+' 14V212" stroke="#779085" stroke-dasharray="3 3"/>';
+ series.forEach((s,i)=>{
+  const color=i?'#a74929':'#126c5b';
+  const d=s.map((n,j)=>j?'H'+x(j)+'V'+y(n):'M46 212').join('');
+  svg+='<path d="'+d+'" fill="none" stroke-width="3.5" stroke="'+color+'" '+(i?'stroke-dasharray="6 4"':'')+'/>';
+  svg+='<circle cx="'+x(t/8)+'" cy="'+y(s[t/8])+'" r="5" fill="'+color+'" stroke="white"/>';
+ });
+ $('curve').innerHTML='<g font-size="14" fill="#48655e">'+svg+'</g>';
+ $('counter').textContent=t+' / 256';
+ $('progress').textContent='По критерию силы прошло '+series[0][t/8]+' из '+networks+' сетей, по знаку — '+series[1][t/8]+'.';
+}
+function draw(){
+ const c=scenario.value, m=memory.value,r=means[c][m],v=means[c];
+ const neutral=['swap','quiet'].includes(c);
+ const changed=neutral||c==='reverse';
+ $('desc').textContent=events[c][1];
+ const tile=(n,s)=>'<div class="tile"><span>'+s+'</span><b>'+n+'</b></div>';
+ $('metrics').innerHTML=tile(pct(r.retention),'Сохранено после паузы')+tile(pct(r.strong),'Верно в холоде и жаре при пороге')+
+ tile(pct(r.late_sign),'Прежний знак в конце')+tile(pct(r.late_strong),'Сильный старый ответ в конце');
+ $('survival').textContent=c==='quiet'?'Во второй фазе нет действующего редкого образа. Две верхние доли не определены.':
+ 'В среднем за фазу назначено '+fmt(r.extensions,1)+' продления. К замеру после паузы '+fmt(r.alive,1)+' записи живут благодаря продлению, включая '+fmt(r.relevant,1)+' от действующего редкого образа.';
+ $('rule').textContent=rules[m.replace('_guard','')]+(m.endsWith('_guard')?' При противоречии адрес временно замолкает. Повтор нового результата отменяет прежние несовместимые записи.':'');
+ const fields=[['Принят прежний образ в конце','acceptance',pct],['Отказ от полезных предложений','refusal',pct],
+ ['В том числе среди полезных редких','refusal_s',pct],['Среднее отклонение','cost',n=>fmt(n,4)],
+ ['Цена шага с платой',null,n=>fmt(n,4)]];
+ $('actions').innerHTML=fields.map(([label,k,f])=>'<tr><td>'+label+'</td>'+['sign','threshold'].map(g=>'<td>'+f(k?r[prefix(g)+k]:cost(r,g))+'</td>').join('')+'</tr>').join('');
+ $('explanation').textContent='Принятие прежнего образа измерено на шагах 97–256. '+(neutral?'В этом сценарии он ничего не меняет.':'В этом сценарии он физически действует.')+' Доли отказов считаются среди полезных возможностей каждой цепочки.';
+ $('withdraw').hidden=!changed;
+ $('withdrawTitle').textContent=changed?'Когда старый ответ исчезает':'Проверка при неизменной физике';
+ $('same').hidden=changed;
+ $('same').textContent='Сильный верный отклик на прежний источник за фазу составил '+pct(r.correct_old)+'. При полных измерениях без сбоя тот же вариант даёт '+pct(means.stable[m].correct_old)+'.';
+ $('late').textContent='К концу опыта оцениваем 21 снимок от 96 до 256. При обмене ролями старый знак встречается в '+pct(means.swap[m].late_sign)+' проб, при двух нейтральных образах — в '+pct(means.quiet[m].late_sign)+'.';
+ $('policies').innerHTML=Object.keys(names).map(k=>'<tr data-current="'+(k===m)+'"><td>'+names[k]+'</td><td>'+pct(v[k].retention)+'</td><td class="one">'+fmt(cost(v[k],'sign'),4)+'</td><td class="two">'+fmt(cost(v[k],'threshold'),4)+'</td></tr>').join('');
+ curve();
+}
+for(const el of document.querySelectorAll('select'))el.onchange=draw;
+$('time').oninput=curve;
+draw();
+</script>
+</html>

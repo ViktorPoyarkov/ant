@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="781" viewBox="0 0 1240 781" role="img" aria-labelledby="title desc">
+<title id="title">N7.2. Сохранение, нейтральные действия и цена управления</title>
+<desc id="desc">Восемь правил хранения при двух способах принятия решения. На графике показаны средние на 256 новых сетях.</desc>
+<rect width="1240" height="781" fill="#f7f7f1"/>
+<g font-family="Arial,DejaVu Sans,sans-serif" fill="#183c39">
+<text x="35" y="44" font-size="16" font-weight="700" fill="#145e55" text-anchor="start">ANT    /    N7.2      •      256 СЕТЕЙ</text>
+<text x="1200" y="44" font-size="18" font-weight="700" fill="#b75733" text-anchor="end">Выполнено 8 из 16 условий</text>
+<text x="35" y="96" font-size="38" font-weight="700" fill="#183c39" text-anchor="start">Что сеть помнит и когда действует</text>
+<text x="35" y="134" font-size="19" font-weight="400" fill="#183c39" text-anchor="start">Обычная частота событий. Каждое правило сравнивается на одних и тех же входах.</text>
+<rect x="36" y="165" width="30.00" height="9" rx="4.5" fill="#145e55"/>
+<text x="78" y="176" font-size="17" font-weight="600" fill="#145e55" text-anchor="start">Любой ненулевой прогноз</text>
+<rect x="365" y="165" width="30.00" height="9" rx="4.5" fill="#b75733"/>
+<text x="407" y="176" font-size="17" font-weight="600" fill="#b75733" text-anchor="start">Прогноз от 0,10 по модулю</text>
+<text x="35" y="227" font-size="21" font-weight="700" fill="#183c39" text-anchor="start">Память</text>
+<text x="35" y="252" font-size="16" font-weight="400" fill="#4b6961" text-anchor="start">правило продления</text>
+<text x="277" y="227" font-size="21" font-weight="700" fill="#183c39" text-anchor="start">После паузы</text>
+<text x="277" y="252" font-size="16" font-weight="400" fill="#4b6961" text-anchor="start">сильный верный ответ</text>
+<text x="565" y="227" font-size="21" font-weight="700" fill="#183c39" text-anchor="start">Старый образ</text>
+<text x="565" y="252" font-size="16" font-weight="400" fill="#4b6961" text-anchor="start">принят после смены</text>
+<text x="892" y="227" font-size="21" font-weight="700" fill="#183c39" text-anchor="start">Отклонение</text>
+<text x="892" y="252" font-size="16" font-weight="400" fill="#4b6961" text-anchor="start">меньше — лучше</text>
+<text x="35" y="298" font-size="18" font-weight="700" fill="#183c39" text-anchor="start">Срок 40</text>
+<rect x="277" y="286" width="161.00" height="12" rx="6.0" fill="#d7e1dc"/>
+<rect x="277" y="286" width="0.00" height="12" rx="6.0" fill="#366c89"/>
+<text x="524" y="298" font-size="17" font-weight="600" fill="#2d5a74" text-anchor="end">0,0%</text>
+<rect x="565" y="278" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="278" width="53.02" height="8" rx="4.0" fill="#145e55"/>
+<text x="849" y="288" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">27,2%</text>
+<rect x="892" y="278" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="278" width="117.60" height="8" rx="4.0" fill="#145e55"/>
+<text x="1176" y="288" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">0,8230</text>
+<rect x="565" y="298" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="298" width="1.07" height="8" rx="4.0" fill="#b75733"/>
+<text x="849" y="308" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">0,5%</text>
+<rect x="892" y="298" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="298" width="131.69" height="8" rx="4.0" fill="#b75733"/>
+<text x="1176" y="308" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">0,9216</text>
+<rect x="23" y="319" width="1194.00" height="50" rx="25.0" fill="#e9f0e9"/>
+<text x="35" y="350" font-size="18" font-weight="700" fill="#183c39" text-anchor="start">Срок 96</text>
+<rect x="277" y="338" width="161.00" height="12" rx="6.0" fill="#d7e1dc"/>
+<rect x="277" y="338" width="161.00" height="12" rx="6.0" fill="#366c89"/>
+<text x="524" y="350" font-size="17" font-weight="600" fill="#2d5a74" text-anchor="end">100,0%</text>
+<rect x="565" y="330" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="330" width="62.31" height="8" rx="4.0" fill="#145e55"/>
+<text x="849" y="340" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">32,0%</text>
+<rect x="892" y="330" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="330" width="113.45" height="8" rx="4.0" fill="#145e55"/>
+<text x="1176" y="340" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">0,7940</text>
+<rect x="565" y="350" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="350" width="3.35" height="8" rx="4.0" fill="#b75733"/>
+<text x="849" y="360" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">1,7%</text>
+<rect x="892" y="350" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="350" width="127.80" height="8" rx="4.0" fill="#b75733"/>
+<text x="1176" y="360" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">0,8944</text>
+<text x="35" y="402" font-size="18" font-weight="700" fill="#183c39" text-anchor="start">Случайный выбор</text>
+<rect x="277" y="390" width="161.00" height="12" rx="6.0" fill="#d7e1dc"/>
+<rect x="277" y="390" width="145.18" height="12" rx="6.0" fill="#366c89"/>
+<text x="524" y="402" font-size="17" font-weight="600" fill="#2d5a74" text-anchor="end">90,2%</text>
+<rect x="565" y="382" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="382" width="56.67" height="8" rx="4.0" fill="#145e55"/>
+<text x="849" y="392" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">29,1%</text>
+<rect x="892" y="382" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="382" width="115.65" height="8" rx="4.0" fill="#145e55"/>
+<text x="1176" y="392" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">0,8094</text>
+<rect x="565" y="402" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="402" width="1.52" height="8" rx="4.0" fill="#b75733"/>
+<text x="849" y="412" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">0,8%</text>
+<rect x="892" y="402" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="402" width="130.15" height="8" rx="4.0" fill="#b75733"/>
+<text x="1176" y="412" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">0,9108</text>
+<rect x="23" y="423" width="1194.00" height="50" rx="25.0" fill="#e9f0e9"/>
+<text x="35" y="454" font-size="18" font-weight="700" fill="#183c39" text-anchor="start">Любые повторы</text>
+<rect x="277" y="442" width="161.00" height="12" rx="6.0" fill="#d7e1dc"/>
+<rect x="277" y="442" width="124.98" height="12" rx="6.0" fill="#366c89"/>
+<text x="524" y="454" font-size="17" font-weight="600" fill="#2d5a74" text-anchor="end">77,6%</text>
+<rect x="565" y="434" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="434" width="53.32" height="8" rx="4.0" fill="#145e55"/>
+<text x="849" y="444" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">27,3%</text>
+<rect x="892" y="434" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="434" width="114.21" height="8" rx="4.0" fill="#145e55"/>
+<text x="1176" y="444" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">0,7993</text>
+<rect x="565" y="454" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="454" width="0.91" height="8" rx="4.0" fill="#b75733"/>
+<text x="849" y="464" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">0,5%</text>
+<rect x="892" y="454" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="454" width="127.45" height="8" rx="4.0" fill="#b75733"/>
+<text x="1176" y="464" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">0,8920</text>
+<text x="35" y="506" font-size="18" font-weight="700" fill="#183c39" text-anchor="start">Повтор и польза</text>
+<rect x="277" y="494" width="161.00" height="12" rx="6.0" fill="#d7e1dc"/>
+<rect x="277" y="494" width="89.27" height="12" rx="6.0" fill="#366c89"/>
+<text x="524" y="506" font-size="17" font-weight="600" fill="#2d5a74" text-anchor="end">55,4%</text>
+<rect x="565" y="486" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="486" width="53.63" height="8" rx="4.0" fill="#145e55"/>
+<text x="849" y="496" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">27,5%</text>
+<rect x="892" y="486" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="486" width="114.12" height="8" rx="4.0" fill="#145e55"/>
+<text x="1176" y="496" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">0,7987</text>
+<rect x="565" y="506" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="506" width="1.07" height="8" rx="4.0" fill="#b75733"/>
+<text x="849" y="516" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">0,5%</text>
+<rect x="892" y="506" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="506" width="127.38" height="8" rx="4.0" fill="#b75733"/>
+<text x="1176" y="516" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">0,8914</text>
+<rect x="23" y="527" width="1194.00" height="50" rx="25.0" fill="#e9f0e9"/>
+<text x="35" y="558" font-size="18" font-weight="700" fill="#183c39" text-anchor="start">Повтор эффекта</text>
+<rect x="277" y="546" width="161.00" height="12" rx="6.0" fill="#d7e1dc"/>
+<rect x="277" y="546" width="129.97" height="12" rx="6.0" fill="#366c89"/>
+<text x="524" y="558" font-size="17" font-weight="600" fill="#2d5a74" text-anchor="end">80,7%</text>
+<rect x="565" y="538" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="538" width="53.17" height="8" rx="4.0" fill="#145e55"/>
+<text x="849" y="548" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">27,3%</text>
+<rect x="892" y="538" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="538" width="114.12" height="8" rx="4.0" fill="#145e55"/>
+<text x="1176" y="548" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">0,7987</text>
+<rect x="565" y="558" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="558" width="1.07" height="8" rx="4.0" fill="#b75733"/>
+<text x="849" y="568" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">0,5%</text>
+<rect x="892" y="558" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="558" width="126.87" height="8" rx="4.0" fill="#b75733"/>
+<text x="1176" y="568" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">0,8879</text>
+<text x="35" y="610" font-size="18" font-weight="700" fill="#183c39" text-anchor="start">Польза с отменой</text>
+<rect x="277" y="598" width="161.00" height="12" rx="6.0" fill="#d7e1dc"/>
+<rect x="277" y="598" width="89.27" height="12" rx="6.0" fill="#366c89"/>
+<text x="524" y="610" font-size="17" font-weight="600" fill="#2d5a74" text-anchor="end">55,4%</text>
+<rect x="565" y="590" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="590" width="54.69" height="8" rx="4.0" fill="#145e55"/>
+<text x="849" y="600" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">28,0%</text>
+<rect x="892" y="590" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="590" width="199.33" height="8" rx="4.0" fill="#145e55"/>
+<text x="1176" y="600" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">1,3950</text>
+<rect x="565" y="610" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="610" width="0.76" height="8" rx="4.0" fill="#b75733"/>
+<text x="849" y="620" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">0,4%</text>
+<rect x="892" y="610" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="610" width="200.00" height="8" rx="4.0" fill="#b75733"/>
+<text x="1176" y="620" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">1,3997</text>
+<rect x="23" y="631" width="1194.00" height="50" rx="25.0" fill="#e9f0e9"/>
+<text x="35" y="662" font-size="18" font-weight="700" fill="#183c39" text-anchor="start">Эффект с отменой</text>
+<rect x="277" y="650" width="161.00" height="12" rx="6.0" fill="#d7e1dc"/>
+<rect x="277" y="650" width="129.97" height="12" rx="6.0" fill="#366c89"/>
+<text x="524" y="662" font-size="17" font-weight="600" fill="#2d5a74" text-anchor="end">80,7%</text>
+<rect x="565" y="642" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="642" width="54.08" height="8" rx="4.0" fill="#145e55"/>
+<text x="849" y="652" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">27,7%</text>
+<rect x="892" y="642" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="642" width="198.68" height="8" rx="4.0" fill="#145e55"/>
+<text x="1176" y="652" font-size="16" font-weight="600" fill="#145e55" text-anchor="end">1,3904</text>
+<rect x="565" y="662" width="195.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="565" y="662" width="0.76" height="8" rx="4.0" fill="#b75733"/>
+<text x="849" y="672" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">0,4%</text>
+<rect x="892" y="662" width="200.00" height="8" rx="4.0" fill="#dae3dd"/>
+<rect x="892" y="662" width="199.72" height="8" rx="4.0" fill="#b75733"/>
+<text x="1176" y="672" font-size="16" font-weight="600" fill="#b75733" text-anchor="end">1,3977</text>
+<text x="35" y="723" font-size="17" font-weight="400" fill="#183c39" text-anchor="start">Память и отклонение усреднены по двум фазам. Старый образ после обмена не меняет температуру.</text>
+<text x="35" y="752" font-size="17" font-weight="400" fill="#183c39" text-anchor="start">Для него показана доля принятых предложений на шагах 97–256 второй фазы. Нейтральное действие бесплатно.</text>
+</g>
+</svg>
