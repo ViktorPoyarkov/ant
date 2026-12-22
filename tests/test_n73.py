@@ -7,10 +7,10 @@ from ant.n73.memory import (BASE, BLOCK, LONG, UNTESTED, Cell, Symbol, addresses
                             comparison, identifiability, local_group, read)
 from ant.n73.primary import Trial, fingerprint, locked
 from ant.n73.secondary import Opportunities, codes, contexts, lamp, lamp_predict, lamp_visibility
-from ant.n73.transfer import Bank, phase
+from ant.n73.transfer import Bank, Stats, phase
 from ant.n73.world import World, packets
 from ant.n71.world import Environment
-from ant.n72.world import Tape
+from ant.n72.world import Proposal, Tape
 
 
 def learned(cell, event, group, delta):
@@ -133,6 +133,14 @@ class Scenarios(unittest.TestCase):
         self.assertEqual(by["effect_linear"]["live"],42)
         self.assertEqual(by["effect_linear"]["cost"],.55859375)
         self.assertEqual(by["effect_linear"]["p_n"],192)
+
+    def test_R_late_counter_includes_still_active_sources(self):
+        active = Stats()
+        active.step(Proposal(4, (), -1), 1, 1, True)
+        self.assertEqual((active.counts["late"],active.counts["late_n"]), (1,1))
+        neutral = Stats()
+        neutral.step(Proposal(4, (), -1), 1, 0, True)
+        self.assertEqual((neutral.counts["late"],neutral.counts["late_n"]), (1,1))
 
 
 class Prediction(unittest.TestCase):

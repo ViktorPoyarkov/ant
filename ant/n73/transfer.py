@@ -90,6 +90,9 @@ class Stats:
         c["missed"] += useful and not take
         c["harm"] += take and e*delta > 0
         c["takes"] += take
+        if old_late:
+            c["late"] += take
+            c["late_n"] += 1
         if offer.cue < 4:
             c["p_wrong"] += z*delta < 0
             c["p_blank"] += z == 0
@@ -102,9 +105,6 @@ class Stats:
         else:
             c["neutral"] += take
             c["background"] += take and offer.cue >= 8
-            if old_late:
-                c["late"] += take
-                c["late_n"] += 1
         if offer.cue >= 8:
             c["n_offer"] += 1
             c["n_fp"] += abs(z) >= LIMIT
