@@ -50,8 +50,8 @@ def match_old(artifact, packed, published):
                     compare(x["quota_sha256"],y["quota_sha256"])
                     checks+=2
                 if phase!="before":
-                    compare(x["late_sign"],336*y["late_sign"])
-                    compare(x["late_strong"],336*y["late_strong"])
+                    compare(x["late_sign"]/336,y["late_sign"])
+                    compare(x["late_strong"]/336,y["late_strong"])
                     checks+=2
                 checks_rows+=1
     count_phase=0
