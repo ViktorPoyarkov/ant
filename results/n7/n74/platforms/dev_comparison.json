@@ -1,0 +1,21 @@
+{
+  "split": "dev",
+  "tables": 9,
+  "identical_tables": [
+    "raw/973030000.csv.gz",
+    "failures/973030000.csv.gz",
+    "groups.csv.gz",
+    "networks.csv.gz",
+    "storage.csv.gz",
+    "suppression.csv.gz",
+    "controls.csv.gz",
+    "budgets.csv.gz"
+  ],
+  "identical_decoded_states": {
+    "snapshots/973030000.jsonl.gz": "458012a69e816b72810c429bb50ba405331673d6e610495d49903a0dbde9bfbc"
+  },
+  "different_snapshot_encoding": [
+    "snapshots/973030000.jsonl.gz"
+  ],
+  "differences_requiring_csv_check": []
+}

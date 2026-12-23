@@ -1,0 +1,125 @@
+{
+  "split": "confirm",
+  "tables": {
+    "raw/974031000.csv.gz": {
+      "rows": 231424,
+      "sha256": "aca51e1ac12db04631f6d410a14df411fc12fd4f10b3d535648028007e69a6c7"
+    },
+    "snapshots/974031000.jsonl.gz": {
+      "rows": 2144,
+      "sha256": "39eca3127245a1c8f8ae36ecbef278629f7c9a7b812683aaf39a06163caf48f3"
+    },
+    "failures/974031000.csv.gz": {
+      "rows": 17264,
+      "sha256": "c878f6fe9e224d421d723dfe5f94ca566926a41e6c746b2404c2f3fb94835f19"
+    },
+    "groups.csv.gz": {
+      "rows": 1272832,
+      "sha256": "91a504d98e4b54070eeba273f09b10c05a8e4022b1f4f3a971971af10213e669"
+    },
+    "networks.csv.gz": {
+      "rows": 5632,
+      "sha256": "d2acf679245ad33b148cbc2daecac4e6cb642e69536d723e4d0887534458bf88"
+    },
+    "storage.csv.gz": {
+      "rows": 2816,
+      "sha256": "f8678b6d1f8bca37741d258245cc6527874bfc5efa96ae1ab874de25dcce46ca"
+    },
+    "suppression.csv.gz": {
+      "rows": 57856,
+      "sha256": "a8ebdb5a429bb1403c261e28348dcb3a20d5cf1fb99e3fafc7a793a894dc10b5"
+    },
+    "controls.csv.gz": {
+      "rows": 512,
+      "sha256": "3061c1758a4e8b2ac1ea1e6ec52c057f502d30700342a7f7b3de5c7c1cdd025b"
+    },
+    "budgets.csv.gz": {
+      "rows": 2304,
+      "sha256": "e49f5e57f991b89890e11f24fbb5bb3cc1abc405e0e43a01d9bcab5b351cc2b0"
+    },
+    "raw/974031032.csv.gz": {
+      "rows": 231424,
+      "sha256": "452b9238250b68e0177bc5b2db1cf5b6e16d26d73c00d3c720d1ef24e9f8a9ac"
+    },
+    "snapshots/974031032.jsonl.gz": {
+      "rows": 2144,
+      "sha256": "00ce79b1427411de9c4abdf169705e88f197a9c344a36f785a67c00d7837978d"
+    },
+    "failures/974031032.csv.gz": {
+      "rows": 16864,
+      "sha256": "830189cd2f235ebeb6c48a237c87aabafedb03810e18217f0274a979e9e8a69c"
+    },
+    "raw/974031064.csv.gz": {
+      "rows": 231424,
+      "sha256": "9b88f9be50ba7dcfb88dd175c68502f5f9db0fa3689f97ee60798d96f157b951"
+    },
+    "snapshots/974031064.jsonl.gz": {
+      "rows": 2144,
+      "sha256": "27e1fa6bdd63cbcdaea3d5ca75726d81c1646031aec718ece5dabcdcff720653"
+    },
+    "failures/974031064.csv.gz": {
+      "rows": 19296,
+      "sha256": "248e897df9842bb0187a52780bb8bb1e29c741a9edd49b97aaead28e9f2444af"
+    },
+    "raw/974031096.csv.gz": {
+      "rows": 231424,
+      "sha256": "6b8d2485727edbd5d4e1b630a95b2893fad403372ef692c0088424e0307171f8"
+    },
+    "snapshots/974031096.jsonl.gz": {
+      "rows": 2144,
+      "sha256": "dbe59cadc12b6b712089e2b1c0f2c39d27a2b934105a5d5bac623e124184bad2"
+    },
+    "failures/974031096.csv.gz": {
+      "rows": 17264,
+      "sha256": "89149b58829aae2cae6ae7cf9550e77909b48f257cf8616f9c79366ca6becbfe"
+    },
+    "raw/974031128.csv.gz": {
+      "rows": 231424,
+      "sha256": "aa770a65e1569d6e09117ec1573558d04842381d30ac10b5f974eeb49eb36a1c"
+    },
+    "snapshots/974031128.jsonl.gz": {
+      "rows": 2144,
+      "sha256": "3a78cabbca381959464c3172ec7cede08cfaa96e410e14375cbb2add61bbe524"
+    },
+    "failures/974031128.csv.gz": {
+      "rows": 17568,
+      "sha256": "a32336267ebde827815773a497f4151a8f598e09f11f8059dd3f9e5afe4ef8f5"
+    },
+    "raw/974031160.csv.gz": {
+      "rows": 231424,
+      "sha256": "02f6102f1f15e4d0574cadb623658d0f0f3aecaec9b0f603efb25d23a888bb67"
+    },
+    "snapshots/974031160.jsonl.gz": {
+      "rows": 2144,
+      "sha256": "12cdc99c0b74ee23df437e9386ef051a8635dc14254fe9477f14c76c2a5658de"
+    },
+    "failures/974031160.csv.gz": {
+      "rows": 15712,
+      "sha256": "53b027cf8dae540c393388605dfbd38c20aeb3cc69dba10c1e9c1896f777a725"
+    },
+    "raw/974031192.csv.gz": {
+      "rows": 231424,
+      "sha256": "8e57373368cdf8b4c257115d2100102ecd6e0396baea9a556d99a77da72618d6"
+    },
+    "snapshots/974031192.jsonl.gz": {
+      "rows": 2144,
+      "sha256": "a5cfa329adc5f076ab8e1739c84033c8ccb9346e47308299c2895ad67ae001bd"
+    },
+    "failures/974031192.csv.gz": {
+      "rows": 17808,
+      "sha256": "7ee9bc2491f375c6315fe661699ff69109463ac947ba4c812e55be431b7c4b13"
+    },
+    "raw/974031224.csv.gz": {
+      "rows": 231424,
+      "sha256": "38a7ca90bdfb8ae33daa5fe54a1d3bee5e82e28433d8b065b129b1eca4af4fb1"
+    },
+    "snapshots/974031224.jsonl.gz": {
+      "rows": 2144,
+      "sha256": "5b1ae646a03a78d54991171f6ff68fc15d24a850ecda0d8d0d3d272abdb7ba1d"
+    },
+    "failures/974031224.csv.gz": {
+      "rows": 18480,
+      "sha256": "8a78eb8fef9896eb35044a8270794fcf9af2db6136c044e99ba5e16d87b5e6ec"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "split": "confirm",
+  "tables": 30,
+  "identical_tables": [
+    "raw/974031000.csv.gz",
+    "failures/974031000.csv.gz",
+    "groups.csv.gz",
+    "networks.csv.gz",
+    "storage.csv.gz",
+    "suppression.csv.gz",
+    "controls.csv.gz",
+    "budgets.csv.gz",
+    "raw/974031032.csv.gz",
+    "failures/974031032.csv.gz",
+    "raw/974031064.csv.gz",
+    "failures/974031064.csv.gz",
+    "raw/974031096.csv.gz",
+    "failures/974031096.csv.gz",
+    "raw/974031128.csv.gz",
+    "failures/974031128.csv.gz",
+    "raw/974031160.csv.gz",
+    "failures/974031160.csv.gz",
+    "raw/974031192.csv.gz",
+    "failures/974031192.csv.gz",
+    "raw/974031224.csv.gz",
+    "failures/974031224.csv.gz"
+  ],
+  "identical_decoded_states": {
+    "snapshots/974031000.jsonl.gz": "810fc7f368de2b6b8d700b7afe234a0e3c07a950ecd3db320ef003d9af309bd0",
+    "snapshots/974031032.jsonl.gz": "46bfc5b556fb05a13aff8e1aca974fec22a0cbcbab194b1c54eee4b75dae4bbc",
+    "snapshots/974031064.jsonl.gz": "70205203ebc15fe45db5352bd249f0d7e3783cb1b3ced51950d4ac26e367c440",
+    "snapshots/974031096.jsonl.gz": "0035c29bed885cbcc26105f92a2ee85a0fdcbcac4b81f1fb72ae926a707b71b7",
+    "snapshots/974031128.jsonl.gz": "6059f4f3839d4f34ffabce444be47bbe750841a53ac6cf219b62951481815505",
+    "snapshots/974031160.jsonl.gz": "be4fb3861dca9f70b77df424a8162eac28d149ac24a7cb57ef39a314c806796c",
+    "snapshots/974031192.jsonl.gz": "b576cc9c2eb73cbd14c4a1aba66f6fb8f50212925f81f30c2b88db85a4912ad7",
+    "snapshots/974031224.jsonl.gz": "fc305a28a03109ddfd87fddc18faa6a2b690a4f538fc1ee8d3459d5fc3d469cf"
+  },
+  "different_snapshot_encoding": [
+    "snapshots/974031000.jsonl.gz",
+    "snapshots/974031032.jsonl.gz",
+    "snapshots/974031064.jsonl.gz",
+    "snapshots/974031096.jsonl.gz",
+    "snapshots/974031128.jsonl.gz",
+    "snapshots/974031160.jsonl.gz",
+    "snapshots/974031192.jsonl.gz",
+    "snapshots/974031224.jsonl.gz"
+  ],
+  "differences_requiring_csv_check": []
+}

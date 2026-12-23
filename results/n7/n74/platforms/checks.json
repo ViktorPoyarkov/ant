@@ -1,0 +1,62 @@
+{
+  "windows": {
+    "repository_tests": "Ran 301 tests in 212.771s",
+    "archived_pilot_tests": "Ran 13 tests in 0.351s",
+    "archive_integrity": [
+      "SHA-256 valid: 13 files",
+      "All six dev files are byte-identical."
+    ],
+    "development_validation": [
+      "Verified dev 9 files, 418784 rows, 1092 lost return probes",
+      "Independent pilot oracle: 32 networks, 323229 local query views",
+      "Archived N7.3 raw rows: 76800 archived pilot groups: 34656 independent network readings: 704"
+    ],
+    "confirmation_runtime": [
+      "Complete confirm seconds 692.07"
+    ],
+    "confirmation_validation": [
+      "Verified confirm 30 files, 3350752 rows, 8766 lost return probes",
+      "Prepared confirm 256 networks. Passed 12 of 13",
+      "Raw, groups and network metrics verified through 974031031",
+      "Raw, groups and network metrics verified through 974031063",
+      "Raw, groups and network metrics verified through 974031095",
+      "Raw, groups and network metrics verified through 974031127",
+      "Raw, groups and network metrics verified through 974031159",
+      "Raw, groups and network metrics verified through 974031191",
+      "Raw, groups and network metrics verified through 974031223",
+      "Raw, groups and network metrics verified through 974031255",
+      "Independent pilot oracle: 2 networks, 20389 local query views",
+      "Archived N7.3 raw rows: 0 archived pilot groups: 0 independent network readings: 5632"
+    ]
+  },
+  "linux": {
+    "repository_tests": "Ran 301 tests in 189.382s",
+    "archived_pilot_tests": "Ran 13 tests in 0.383s",
+    "archive_integrity": [
+      "SHA-256 valid: 13 files",
+      "All six dev files are byte-identical."
+    ],
+    "development_validation": [
+      "Verified dev 9 files, 418784 rows, 1092 lost return probes",
+      "Independent pilot oracle: 32 networks, 323229 local query views",
+      "Archived N7.3 raw rows: 76800 archived pilot groups: 34656 independent network readings: 704"
+    ],
+    "confirmation_runtime": [
+      "Complete confirm seconds 766.28"
+    ],
+    "confirmation_validation": [
+      "Verified confirm 30 files, 3350752 rows, 8766 lost return probes",
+      "Prepared confirm 256 networks. Passed 12 of 13",
+      "Raw, groups and network metrics verified through 974031031",
+      "Raw, groups and network metrics verified through 974031063",
+      "Raw, groups and network metrics verified through 974031095",
+      "Raw, groups and network metrics verified through 974031127",
+      "Raw, groups and network metrics verified through 974031159",
+      "Raw, groups and network metrics verified through 974031191",
+      "Raw, groups and network metrics verified through 974031223",
+      "Raw, groups and network metrics verified through 974031255",
+      "Independent pilot oracle: 2 networks, 20389 local query views",
+      "Archived N7.3 raw rows: 0 archived pilot groups: 0 independent network readings: 5632"
+    ]
+  }
+}

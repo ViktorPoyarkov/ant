@@ -1,0 +1,2985 @@
+{
+  "rare": {
+    "seed": 973030000,
+    "case": "shared",
+    "pattern": "11",
+    "truth": 1,
+    "rep": 3,
+    "tape_sha256": "e59f391032d2961090acece064f5dd3bcb50bcb0b5363bdbdfe81f8440d6b735",
+    "snapshot": {
+      "step": 64,
+      "time": 65,
+      "state_sha256": "81c1a6defe9900b030e26518d4fafa2727b73f9dde7f16c44215f708110da953",
+      "H": 0.10987985015945959,
+      "tri": 0.08687464201636415,
+      "released": 0.10987985015945959,
+      "first": [
+        1,
+        "11"
+      ],
+      "first_single": null,
+      "cells": [
+        {
+          "cell": 0,
+          "code": 22082,
+          "h": 0.2727366255144033,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 1,
+          "compatible": 3,
+          "newest": [
+            [
+              6,
+              0
+            ],
+            [
+              32,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              2,
+              [
+                6,
+                0
+              ],
+              [
+                11,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                6,
+                0
+              ],
+              [
+                11,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                64,
+                1
+              ]
+            ]
+          ],
+          "first": "older_compatible",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.10392068111101435
+        },
+        {
+          "cell": 1,
+          "code": 13421,
+          "h": 0.4,
+          "tri": 0.4,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 0,
+          "newest": [],
+          "pair_latest": [
+            [
+              1,
+              [
+                64,
+                1
+              ]
+            ],
+            [
+              2
+            ],
+            [
+              3,
+              [
+                64,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                4,
+                0
+              ],
+              [
+                8,
+                0
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08687464201636415
+        },
+        {
+          "cell": 2,
+          "code": 15059,
+          "h": 0.0,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 0,
+          "newest": [],
+          "pair_latest": [
+            [
+              1
+            ],
+            [
+              2,
+              [
+                4,
+                0
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                4,
+                0
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                14,
+                0
+              ]
+            ]
+          ],
+          "first": "own_missing_when_measured",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08687464201636415
+        },
+        {
+          "cell": 3,
+          "code": 9995,
+          "h": 0.037482,
+          "tri": 0.037482,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 1,
+          "newest": [
+            [
+              64,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                11,
+                0
+              ],
+              [
+                21,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                6,
+                0
+              ],
+              [
+                9,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                14,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                6,
+                0
+              ],
+              [
+                11,
+                0
+              ]
+            ]
+          ],
+          "first": "one_of_two_latest",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08687464201636415
+        },
+        {
+          "cell": 4,
+          "code": 6161,
+          "h": 0.0029835390946502055,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 1,
+          "compatible": 4,
+          "newest": [
+            [
+              6,
+              0
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                6,
+                0
+              ],
+              [
+                11,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                6,
+                0
+              ],
+              [
+                11,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                11,
+                0
+              ],
+              [
+                21,
+                0
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08706111320977979
+        },
+        {
+          "cell": 5,
+          "code": 13097,
+          "h": 0.0,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 0,
+          "newest": [],
+          "pair_latest": [
+            [
+              1
+            ],
+            [
+              2,
+              [
+                25,
+                0
+              ],
+              [
+                30,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                11,
+                0
+              ],
+              [
+                21,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                11,
+                0
+              ],
+              [
+                20,
+                0
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08687464201636415
+        },
+        {
+          "cell": 6,
+          "code": 17243,
+          "h": 0.004362880886426593,
+          "tri": 0.004362880886426593,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 0,
+          "newest": [],
+          "pair_latest": [
+            [
+              1,
+              [
+                4,
+                0
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                4,
+                0
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                11,
+                0
+              ],
+              [
+                20,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                11,
+                0
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08687464201636415
+        },
+        {
+          "cell": 7,
+          "code": 5852,
+          "h": 0.0,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 0,
+          "newest": [],
+          "pair_latest": [
+            [
+              1,
+              [
+                6,
+                0
+              ],
+              [
+                9,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                6,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                11,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                6,
+                0
+              ],
+              [
+                11,
+                0
+              ]
+            ]
+          ],
+          "first": "own_missing_when_measured",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08687464201636415
+        },
+        {
+          "cell": 8,
+          "code": 0,
+          "h": 0.0,
+          "tri": 0.0,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 0,
+          "newest": [],
+          "pair_latest": [],
+          "first": "query_missing",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08687464201636415
+        },
+        {
+          "cell": 9,
+          "code": 20812,
+          "h": 0.0,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 0,
+          "newest": [],
+          "pair_latest": [
+            [
+              1,
+              [
+                25,
+                0
+              ],
+              [
+                30,
+                0
+              ]
+            ],
+            [
+              2
+            ],
+            [
+              4,
+              [
+                8,
+                0
+              ],
+              [
+                23,
+                0
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08687464201636415
+        },
+        {
+          "cell": 10,
+          "code": 14493,
+          "h": 0.09236316568047337,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 1,
+          "compatible": 1,
+          "newest": [
+            [
+              4,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                4,
+                0
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                24,
+                0
+              ],
+              [
+                64,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                8,
+                0
+              ],
+              [
+                23,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                4,
+                0
+              ],
+              [
+                8,
+                0
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.09264733987139373
+        },
+        {
+          "cell": 11,
+          "code": 2659,
+          "h": 0.2775462962962963,
+          "tri": 0.2775462962962963,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 1,
+          "newest": [
+            [
+              64,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                6,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                64,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                4,
+                0
+              ],
+              [
+                8,
+                0
+              ]
+            ]
+          ],
+          "first": "one_of_two_latest",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08687464201636415
+        },
+        {
+          "cell": 12,
+          "code": 0,
+          "h": 0.0,
+          "tri": 0.0,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 0,
+          "newest": [],
+          "pair_latest": [],
+          "first": "own_missing_when_measured",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08687464201636415
+        },
+        {
+          "cell": 13,
+          "code": 8549,
+          "h": 0.26331360946745563,
+          "tri": 0.26331360946745563,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 0,
+          "newest": [],
+          "pair_latest": [
+            [
+              1
+            ],
+            [
+              2,
+              [
+                64,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                6,
+                0
+              ],
+              [
+                11,
+                0
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08687464201636415
+        },
+        {
+          "cell": 14,
+          "code": 6890,
+          "h": 0.08951170783387011,
+          "tri": 0.08951170783387011,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 1,
+          "newest": [
+            [
+              64,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                24,
+                0
+              ],
+              [
+                64,
+                1
+              ]
+            ],
+            [
+              2
+            ],
+            [
+              3,
+              [
+                6,
+                0
+              ],
+              [
+                11,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                11,
+                0
+              ],
+              [
+                21,
+                0
+              ]
+            ]
+          ],
+          "first": "one_of_two_latest",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08687464201636415
+        },
+        {
+          "cell": 15,
+          "code": 1241,
+          "h": 0.31777777777777777,
+          "tri": 0.31777777777777777,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 1,
+          "newest": [
+            [
+              64,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                64,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                11,
+                0
+              ],
+              [
+                21,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                11,
+                0
+              ],
+              [
+                21,
+                0
+              ]
+            ]
+          ],
+          "first": "one_of_two_latest",
+          "first_single": "no_measured_effect",
+          "release_this_cell": 0.08687464201636415
+        }
+      ]
+    }
+  },
+  "late": {
+    "seed": 973030001,
+    "case": "A_to_B",
+    "pattern": "10",
+    "truth": 1,
+    "rep": 1,
+    "original_tape_sha256": "f0e4b243e682c348eacf553d00a853ad977dd6c54d5cc717386a8b7bb8d8ee47",
+    "first": {
+      "step": 8,
+      "time": 137,
+      "state_sha256": "4d263b900d903b98b147c9544728fad1bab013eaff0e87e0c8a154f93b6e882f",
+      "H": 0.10302958194093902,
+      "tri": 0.06522989325783826,
+      "released": 0.10302958194093902,
+      "first": [
+        130,
+        "11"
+      ],
+      "first_single": [
+        131,
+        "10"
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "code": 14750,
+          "h": 0.14337821193184713,
+          "tri": 0.14337821193184713,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 6,
+          "newest": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                1,
+                1
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                5,
+                1
+              ],
+              [
+                7,
+                1
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "port_conflict",
+          "release_this_cell": 0.06522989325783826
+        },
+        {
+          "cell": 1,
+          "code": 19867,
+          "h": 0.14979391391393898,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 1,
+          "compatible": 4,
+          "newest": [
+            [
+              8,
+              0
+            ],
+            [
+              22,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                5,
+                1
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                8,
+                0
+              ],
+              [
+                19,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                5,
+                1
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "own_missing_when_measured",
+          "release_this_cell": 0.07459201287745945
+        },
+        {
+          "cell": 2,
+          "code": 18084,
+          "h": 0.05731597496756715,
+          "tri": 0.05731597496756715,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 6,
+          "newest": [
+            [
+              1,
+              1
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                1,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          ],
+          "first": "own_missing_when_measured",
+          "first_single": "too_few_shared_ports",
+          "release_this_cell": 0.06522989325783826
+        },
+        {
+          "cell": 3,
+          "code": 26716,
+          "h": 0.037829069157448506,
+          "tri": 0.037829069157448506,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 5,
+          "newest": [
+            [
+              1,
+              1
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "own_missing_when_measured",
+          "release_this_cell": 0.06522989325783826
+        },
+        {
+          "cell": 4,
+          "code": 25334,
+          "h": 0.05349215192803243,
+          "tri": 0.05349215192803243,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 7,
+          "newest": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                1,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "one_of_two_latest",
+          "release_this_cell": 0.06522989325783826
+        },
+        {
+          "cell": 5,
+          "code": 11358,
+          "h": 0.005160563770646164,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 1,
+          "compatible": 5,
+          "newest": [
+            [
+              19,
+              0
+            ],
+            [
+              26,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                8,
+                0
+              ],
+              [
+                19,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                8,
+                0
+              ],
+              [
+                19,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                8,
+                0
+              ],
+              [
+                9,
+                0
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "port_conflict",
+          "release_this_cell": 0.06555242849350365
+        },
+        {
+          "cell": 6,
+          "code": 7266,
+          "h": 0.015130375882455634,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 1,
+          "compatible": 3,
+          "newest": [
+            [
+              8,
+              0
+            ],
+            [
+              22,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                8,
+                0
+              ],
+              [
+                9,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                8,
+                0
+              ],
+              [
+                9,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "own_missing_when_measured",
+          "release_this_cell": 0.06617554175049174
+        },
+        {
+          "cell": 7,
+          "code": 25889,
+          "h": 0.12584104956009112,
+          "tri": 0.12584104956009112,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 6,
+          "newest": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "too_few_shared_ports",
+          "release_this_cell": 0.06522989325783826
+        },
+        {
+          "cell": 8,
+          "code": 6387,
+          "h": 0.008210636722247483,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 1,
+          "compatible": 5,
+          "newest": [
+            [
+              10,
+              0
+            ],
+            [
+              19,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                2,
+                0
+              ],
+              [
+                9,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                8,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                8,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "port_conflict",
+          "release_this_cell": 0.06574305805297873
+        },
+        {
+          "cell": 9,
+          "code": 5873,
+          "h": 0.06892726044004013,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 1,
+          "compatible": 4,
+          "newest": [
+            [
+              8,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                8,
+                0
+              ],
+              [
+                19,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                8,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                8,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ]
+          ],
+          "first": "own_missing_when_measured",
+          "first_single": "outside_current_addresses",
+          "release_this_cell": 0.06953784703534077
+        },
+        {
+          "cell": 10,
+          "code": 17169,
+          "h": 0.04994201498284674,
+          "tri": 0.04994201498284674,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 4,
+          "newest": [
+            [
+              1,
+              1
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                8,
+                0
+              ],
+              [
+                9,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                8,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "port_conflict",
+          "release_this_cell": 0.06522989325783826
+        },
+        {
+          "cell": 11,
+          "code": 13004,
+          "h": 0.07311389928717275,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 1,
+          "compatible": 5,
+          "newest": [
+            [
+              8,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                8,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                8,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          ],
+          "first": "own_missing_when_measured",
+          "first_single": "own_missing_when_measured",
+          "release_this_cell": 0.06979951196328657
+        },
+        {
+          "cell": 12,
+          "code": 14235,
+          "h": 0.037609488617278086,
+          "tri": 0.037609488617278086,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 5,
+          "newest": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                2,
+                0
+              ],
+              [
+                9,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                1
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                1
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                10,
+                0
+              ],
+              [
+                22,
+                0
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "outside_current_addresses",
+          "release_this_cell": 0.06522989325783826
+        },
+        {
+          "cell": 13,
+          "code": 18123,
+          "h": 0.28445836891311066,
+          "tri": 0.0,
+          "pair_zero": 1,
+          "gate": 1,
+          "compatible": 4,
+          "newest": [
+            [
+              10,
+              0
+            ],
+            [
+              22,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                8,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                5,
+                1
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                10,
+                0
+              ],
+              [
+                22,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                5,
+                1
+              ],
+              [
+                7,
+                1
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "port_conflict",
+          "release_this_cell": 0.08300854131490769
+        },
+        {
+          "cell": 14,
+          "code": 14092,
+          "h": 0.3479654121889074,
+          "tri": 0.3479654121889074,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 5,
+          "newest": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                5,
+                1
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "own_missing_when_measured",
+          "release_this_cell": 0.06522989325783826
+        },
+        {
+          "cell": 15,
+          "code": 14627,
+          "h": 0.19030491879139366,
+          "tri": 0.19030491879139366,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 5,
+          "newest": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                1
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "port_conflict",
+          "release_this_cell": 0.06522989325783826
+        }
+      ]
+    },
+    "later": {
+      "step": 16,
+      "time": 145,
+      "state_sha256": "6757c8e52b2f1b49ec96fb3d7af8c1821b081046afa7ff581ec18a005e336cb0",
+      "H": 0.30584169810183737,
+      "tri": 0.30584169810183737,
+      "released": 0.30584169810183737,
+      "first": [
+        130,
+        "11"
+      ],
+      "first_single": [
+        131,
+        "10"
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "code": 14750,
+          "h": 0.518201373698745,
+          "tri": 0.518201373698745,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 6,
+          "newest": [
+            [
+              6,
+              1
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                6,
+                1
+              ],
+              [
+                9,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "port_conflict",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 1,
+          "code": 19867,
+          "h": 0.4939120458716587,
+          "tri": 0.4939120458716587,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 5,
+          "newest": [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "own_missing_when_measured",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 2,
+          "code": 18084,
+          "h": 0.2270587895960591,
+          "tri": 0.2270587895960591,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 7,
+          "newest": [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                0
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          ],
+          "first": "own_missing_when_measured",
+          "first_single": "overwritten",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 3,
+          "code": 26716,
+          "h": 0.22041353117730353,
+          "tri": 0.22041353117730353,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 6,
+          "newest": [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                0
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "own_missing_when_measured",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 4,
+          "code": 25334,
+          "h": 0.21042698443364394,
+          "tri": 0.21042698443364394,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 8,
+          "newest": [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                0
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                0
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "older_compatible",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 5,
+          "code": 11358,
+          "h": 0.1301898501539246,
+          "tri": 0.1301898501539246,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 5,
+          "newest": [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                0
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                0
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                0
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "port_conflict",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 6,
+          "code": 7266,
+          "h": 0.06559540451303085,
+          "tri": 0.06559540451303085,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 5,
+          "newest": [
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                2,
+                0
+              ],
+              [
+                16,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                6,
+                1
+              ],
+              [
+                13,
+                1
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "own_missing_when_measured",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 7,
+          "code": 25889,
+          "h": 0.4814137466305935,
+          "tri": 0.4814137466305935,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 7,
+          "newest": [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                0,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                6,
+                1
+              ],
+              [
+                13,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "too_few_shared_ports",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 8,
+          "code": 6387,
+          "h": 0.061121854326222504,
+          "tri": 0.061121854326222504,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 5,
+          "newest": [
+            [
+              6,
+              1
+            ],
+            [
+              18,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                1,
+                0
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                6,
+                1
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                6,
+                1
+              ],
+              [
+                16,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                0
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "port_conflict",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 9,
+          "code": 5873,
+          "h": 0.21112354150461304,
+          "tri": 0.21112354150461304,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 5,
+          "newest": [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                1,
+                0
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                3,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                0
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                0
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          ],
+          "first": "own_missing_when_measured",
+          "first_single": "outside_current_addresses",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 10,
+          "code": 17169,
+          "h": 0.13997565371630222,
+          "tri": 0.13997565371630222,
+          "pair_zero": 1,
+          "gate": 0,
+          "compatible": 5,
+          "newest": [
+            [
+              5,
+              1
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                2,
+                0
+              ],
+              [
+                16,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                5,
+                1
+              ],
+              [
+                9,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                0
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                5,
+                1
+              ],
+              [
+                16,
+                0
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "port_conflict",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 11,
+          "code": 13004,
+          "h": 0.27566198400385156,
+          "tri": 0.27566198400385156,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 7,
+          "newest": [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                0,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                0,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                5,
+                1
+              ],
+              [
+                16,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                6,
+                1
+              ],
+              [
+                16,
+                0
+              ]
+            ]
+          ],
+          "first": "own_missing_when_measured",
+          "first_single": "own_missing_when_measured",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 12,
+          "code": 14235,
+          "h": 0.16761961617076365,
+          "tri": 0.16761961617076365,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 5,
+          "newest": [
+            [
+              6,
+              1
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                6,
+                1
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                6,
+                1
+              ],
+              [
+                9,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                6,
+                1
+              ],
+              [
+                9,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                6,
+                1
+              ],
+              [
+                18,
+                0
+              ]
+            ]
+          ],
+          "first": "outside_current_addresses",
+          "first_single": "outside_current_addresses",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 13,
+          "code": 18123,
+          "h": 0.580056569567668,
+          "tri": 0.580056569567668,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 3,
+          "newest": [
+            [
+              6,
+              1
+            ],
+            [
+              18,
+              0
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                3,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                6,
+                1
+              ],
+              [
+                18,
+                0
+              ]
+            ],
+            [
+              4,
+              [
+                3,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "port_conflict",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 14,
+          "code": 14092,
+          "h": 0.5900014145637987,
+          "tri": 0.5900014145637987,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 7,
+          "newest": [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                5,
+                1
+              ],
+              [
+                9,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                3,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                3,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "own_missing_when_measured",
+          "release_this_cell": 0.30584169810183737
+        },
+        {
+          "cell": 15,
+          "code": 14627,
+          "h": 0.52069480970122,
+          "tri": 0.52069480970122,
+          "pair_zero": 0,
+          "gate": 0,
+          "compatible": 4,
+          "newest": [
+            [
+              6,
+              1
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "pair_latest": [
+            [
+              1,
+              [
+                0,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              2,
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              3,
+              [
+                3,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              4,
+              [
+                6,
+                1
+              ],
+              [
+                9,
+                1
+              ]
+            ]
+          ],
+          "first": "port_conflict",
+          "first_single": "port_conflict",
+          "release_this_cell": 0.30584169810183737
+        }
+      ]
+    }
+  },
+  "selection": "first seed and probe as specified before confirmation",
+  "available": {
+    "rare": true,
+    "late": true
+  }
+}

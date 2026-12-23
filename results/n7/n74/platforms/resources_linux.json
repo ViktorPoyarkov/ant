@@ -1,0 +1,20 @@
+{
+  "system": "Linux",
+  "python": "3.14.4",
+  "resident_bytes": 8003,
+  "variants": {
+    "H": {
+      "extra_peak_bytes": 1768,
+      "retained_bytes": 208,
+      "queries": 4096,
+      "seconds": 0.31511648185551167
+    },
+    "tri": {
+      "extra_peak_bytes": 1560,
+      "retained_bytes": 0,
+      "queries": 4096,
+      "seconds": 0.531796065159142
+    }
+  },
+  "scope": "warmed one-cell lookups, excludes the outer network and diagnostic caches"
+}

@@ -1,0 +1,150 @@
+{
+  "split": "confirm",
+  "networks": 256,
+  "estimates": [
+    {
+      "id": "A1",
+      "metric": "fp",
+      "left": "tri",
+      "right": "N",
+      "mean": -0.23394775390625,
+      "limit": -0.03,
+      "upper": -0.2198486328125,
+      "method": "percentile",
+      "passed": true
+    },
+    {
+      "id": "A2",
+      "metric": "miss",
+      "left": "tri",
+      "right": "N",
+      "mean": 0.0,
+      "limit": 0.03,
+      "upper": 0.021487201601234296,
+      "method": "bounded_max",
+      "passed": true
+    },
+    {
+      "id": "A3",
+      "metric": "AND",
+      "left": "tri",
+      "right": null,
+      "mean": 0.046488444010416664,
+      "limit": 0.1,
+      "upper": 0.049275716145833336,
+      "method": "percentile",
+      "passed": true
+    },
+    {
+      "id": "A4",
+      "metric": "MAE",
+      "left": "tri",
+      "right": "G",
+      "mean": -0.029463593914701512,
+      "limit": 0.0,
+      "upper": -0.02912928630402685,
+      "method": "percentile",
+      "passed": true
+    },
+    {
+      "id": "A5",
+      "metric": "A5",
+      "left": "tri",
+      "right": null,
+      "mean": 0.12530517578125,
+      "limit": 0.15,
+      "upper": 0.130645751953125,
+      "method": "percentile",
+      "passed": true
+    },
+    {
+      "id": "A6",
+      "metric": "W",
+      "left": "N",
+      "right": "tri",
+      "mean": 0.0,
+      "limit": 0.05,
+      "upper": 0.021487201601234296,
+      "method": "bounded_max",
+      "passed": true
+    },
+    {
+      "id": "T1",
+      "metric": "A5",
+      "left": "tri",
+      "right": "H",
+      "mean": -0.12237548828125,
+      "limit": -0.03,
+      "upper": -0.11358642578125,
+      "method": "percentile",
+      "passed": true
+    },
+    {
+      "id": "T2",
+      "metric": "new_miss",
+      "left": "tri",
+      "right": null,
+      "mean": 0.0,
+      "limit": 0.03,
+      "upper": 0.021487201601234296,
+      "method": "bounded_max",
+      "passed": true
+    },
+    {
+      "id": "T3",
+      "metric": "shared_64_recall",
+      "left": "H",
+      "right": "tri",
+      "mean": 0.0322265625,
+      "limit": 0.05,
+      "upper": 0.0396728515625,
+      "method": "percentile",
+      "passed": true
+    },
+    {
+      "id": "T4",
+      "metric": "shared_64_ber",
+      "left": "tri",
+      "right": "H",
+      "mean": 0.0145263671875,
+      "limit": 0.03,
+      "upper": 0.018341064453125,
+      "method": "percentile",
+      "passed": true
+    },
+    {
+      "id": "T5",
+      "metric": "back_32",
+      "left": "tri",
+      "right": null,
+      "mean": 0.12530517578125,
+      "limit": 0.15,
+      "upper": 0.1304931640625,
+      "method": "percentile",
+      "passed": true
+    },
+    {
+      "id": "T6",
+      "metric": "back_8_miss",
+      "left": "tri",
+      "right": "H",
+      "mean": 0.04876708984375,
+      "limit": 0.05,
+      "upper": 0.05670166015625,
+      "method": "percentile",
+      "passed": false
+    },
+    {
+      "id": "T7",
+      "metric": "old_nonzero",
+      "left": "tri",
+      "right": "H",
+      "mean": -0.15875244140625,
+      "limit": -0.05,
+      "upper": -0.1402587890625,
+      "method": "percentile",
+      "passed": true
+    }
+  ],
+  "numeric_only": false
+}

@@ -20,9 +20,9 @@ plt.rcParams.update({"font.family":"DejaVu Sans","font.size":10,
                      "grid.color":"#dce7dc","svg.hashsalt":"ant-n74-1"})
 
 
-def heading(fig,title,question):
+def heading(fig,title,caption,caption_y=.918):
     fig.suptitle(title,x=.09,y=.97,fontsize=19,ha="left",fontweight="bold")
-    fig.text(.09,.918,question,ha="left",color=MUTED,fontsize=10)
+    fig.text(.09,caption_y,caption,ha="left",color=MUTED,fontsize=10)
 
 
 def grid(ax,title,ylabel):
@@ -42,7 +42,7 @@ def draw_trajectory(s):
     f,axes=plt.subplots(2,2,figsize=(11.5,7.6),sharey=True)
     f.subplots_adjust(top=.835,left=.09,right=.975,bottom=.10,hspace=.48,wspace=.23)
     heading(f,"Ошибка при смене и возврате правила",
-            "В каждой точке по 32 отдельные пробы 10 и 01 на сеть. У активного и нейтрального входов равный вес.")
+            "По 32 пробы каждого образа (10, 01) на сеть. У активного и нейтрального входов равный вес.")
     data=curve_index(s)
     for row,(part,steps) in enumerate((("post",(0,8,16,32,64)),("return",(0,1,2,4,8,16,24,32)))):
         for col,case in enumerate(("A_to_B","B_to_A")):
@@ -70,7 +70,7 @@ def draw_errors(s):
     f,axs=plt.subplots(1,2,figsize=(11.3,4.9),sharey=True)
     f.subplots_adjust(top=.768,left=.09,right=.975,bottom=.18,wspace=.20)
     heading(f,"После возврата. Пропуски и ложные ответы",
-            "Объединены два направления возврата. Вертикальная линия показывает обязательную проверку пропусков T6.")
+            "Объединены два направления возврата. Пунктир на восьмом эпизоде отмечает проверку T6.",caption_y=.865)
     marks=(0,1,2,4,8,16,24,32)
     for ax,field,label in zip(axs,("miss","fp"),("Пропуск вернувшегося источника","Ответ на утративший эффект источник"),strict=True):
         grid(ax,label,"Доля проб" if field=="miss" else None)
@@ -80,16 +80,17 @@ def draw_errors(s):
         ax.axvline(8,color="#738981",lw=1,ls=":")
         ax.set_xticks(marks,labels=[str(k) if k!=1 else "" for k in marks])
         ax.set_xlabel("Эпизоды после возврата")
-    axs[1].legend(frameon=False,loc="upper right",ncols=3)
+    axs[1].legend(frameon=False,loc="lower left",ncols=3)
     return f
 
 
 def draw_rare(s):
     f,axs=plt.subplots(1,2,figsize=(11.3,4.9))
-    f.subplots_adjust(top=.765,left=.09,right=.975,bottom=.18,wspace=.26)
-    heading(f,"Редкое 11 среди похожих входов", "Слева узнавание на общем алфавите. Справа распределение распознавания через 64 эпизода.")
+    f.subplots_adjust(top=.765,left=.09,right=.975,bottom=.22,wspace=.26)
+    heading(f,"Редкое 11 среди похожих входов",
+            "Слева изменение узнавания с возрастом. Справа распределение узнавания через 64 эпизода.",caption_y=.865)
     a,b=axs
-    grid(a,"После одного измеренного эффекта","Доля верных сильных проб")
+    grid(a,"После одного измеренного эффекта","Доля распознанных предъявлений 11")
     ages=(8,32,64)
     for model in ("H","tri","pair2","protect"):
         a.plot(ages,[s["arms"][model][f"shared_{k}_recall"] for k in ages],color=PALETTE[model],
@@ -98,7 +99,8 @@ def draw_rare(s):
            lw=1.8,ls="--",marker="o",ms=3,label="tri, отдельный алфавит")
     a.set_xticks(ages)
     a.set_xlabel("Возраст первого события")
-    a.legend(frameon=False,ncols=2,fontsize=9)
+    handles,labels=a.get_legend_handles_labels()
+    f.legend(handles,labels,frameon=False,ncols=5,fontsize=9,loc="lower left",bbox_to_anchor=(.086,.013))
     b.set_axisbelow(True)
     b.set_title("Сети по числу распознанных проб",loc="left",pad=9)
     b.set_ylabel("Число сетей")

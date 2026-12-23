@@ -1,0 +1,41 @@
+{
+  "split": "dev",
+  "tables": {
+    "raw/973030000.csv.gz": {
+      "rows": 231424,
+      "sha256": "9fa9e4cf88eda2172d1133aa6d5f520d7c77d178905e2a5c0dd3a36f92d55c58"
+    },
+    "snapshots/973030000.jsonl.gz": {
+      "rows": 2144,
+      "sha256": "79287ae6e3e58a0de1fab89060c5c1999d2e0beae68cfdf9b2c8a675d2bef346"
+    },
+    "failures/973030000.csv.gz": {
+      "rows": 17472,
+      "sha256": "c876e9727c36cca5b6d168112c1fefffe71b2a08549b419156b2cf8068bb6979"
+    },
+    "groups.csv.gz": {
+      "rows": 159104,
+      "sha256": "8d3fc4681434742fd154689975798d603531d4d1a3ae245f20a38f4aefdb2964"
+    },
+    "networks.csv.gz": {
+      "rows": 704,
+      "sha256": "bb5d83de3515b6d5cf7f679052e478816fc83201e286135980f41c5c7ea07f9d"
+    },
+    "storage.csv.gz": {
+      "rows": 352,
+      "sha256": "e93182c1dc3bbc811648c3764ad3fd1c199a3dada741986ecb104ba1556131fc"
+    },
+    "suppression.csv.gz": {
+      "rows": 7232,
+      "sha256": "115f7e2f355fd3e3975f60c8d8955d25c87c0490630ca7489442ce12ad3feab7"
+    },
+    "controls.csv.gz": {
+      "rows": 64,
+      "sha256": "01bf058a867013dd88e916430ea8210ecac6e451c19e475f6e9deb85ce3ab660"
+    },
+    "budgets.csv.gz": {
+      "rows": 288,
+      "sha256": "adb521aaeb6d4b63ea406f84de67e6e87574dcb43754ce700f92fdaa80364c3a"
+    }
+  }
+}
