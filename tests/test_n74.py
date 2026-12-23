@@ -73,6 +73,13 @@ class StreamGate(unittest.TestCase):
 
 
 class FrozenTrial(unittest.TestCase):
+    def test_published_H_rounding_and_landing(self):
+        snap=next(s for s in ordinary(World(973030000),"A") if s.step==64)
+        raw,_,_=OpenSnapshot(snap,.10).measure()
+        row=next(v for v in raw if v["pattern"]=="00" and v["rep"]==1)
+        self.assertEqual(row["H"],0.14266684759940026)
+        self.assertEqual(row["tape_sha256"],"bb7210dd2789de2a5aa1704f94a1c7279ba812f01a7e52d24e4207d443b7d8bb")
+
     def test_full_probe_freeze_and_matched_suppression(self):
         snap=next(islice(ordinary(World(973030000),"A"),3,None))
         before=fingerprint(snap.model.cells)

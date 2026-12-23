@@ -32,6 +32,15 @@ def sign_wrong(z, effect):
     return effect*z<=0 if effect else z!=0
 
 
+def network_mean(values):
+    # Preserve the original N7.3 order and its rounding. Builtin sum on
+    # recent CPython releases compensates roundoff.
+    total=0.0
+    for value in values:
+        total+=value
+    return total/16
+
+
 def context_class(query, sample):
     if not query & 7:
         return "query_missing"
@@ -159,11 +168,12 @@ class OpenSnapshot:
         errors=[]
         frame_stats=[]
         for j,((p,rep,commands,stamp),votes) in enumerate(zip(stimuli,reads,strict=True)):
-            eff=[sum(z)/16 for z in zip(*(row.values for row in votes),strict=True)]
+            eff=[network_mean(z) for z in zip(*(row.values for row in votes),strict=True)]
             h=eff[h_idx]
             original=h
-            fake=sum(r.values[h_idx] if not r.fake_gate else 0.0 for r in votes)/16
-            matched=sum(r.values[h_idx] if j not in mask else 0.0 for r,mask in zip(votes,next_matched,strict=True))/16
+            fake=network_mean(r.values[h_idx] if not r.fake_gate else 0.0 for r in votes)
+            matched=network_mean(r.values[h_idx] if j not in mask else 0.0
+                                 for r,mask in zip(votes,next_matched,strict=True))
             eff.extend((fake,matched,original))
             out=dict(seed=m.w.seed,scenario=snap.case,segment=snap.segment,step=snap.step,pattern=p.pattern,
                      rep=rep,d=m.w.d,truth=p.effect,tape_sha256=stamp)
@@ -173,14 +183,14 @@ class OpenSnapshot:
                       and rejected(eff[ro.INDEX["tri"]],p.effect,.10))
             if audit and lost and snap.segment=="return":
                 restored=self.counterfactual(commands)
-                if sum(restored)/16!=h:
+                if network_mean(restored)!=h:
                     raise ValueError("lifting all gates differs from H")
                 z=[v.values[ro.INDEX["tri"]] for v in votes]
-                single=[sum(a if i==k else v for k,(a,v) in enumerate(zip(restored,z,strict=True)))/16
+                single=[network_mean(a if i==k else v for k,(a,v) in enumerate(zip(restored,z,strict=True)))
                         for i in range(16)]
                 for c in explain(m.cells,snap,commands,votes,single):
                     row={k:v for k,v in out.items() if k not in ro.ARMS}
-                    row.update(state_sha256=state,net_h=h,net_tri=out["tri"],net_released=sum(restored)/16,
+                    row.update(state_sha256=state,net_h=h,net_tri=out["tri"],net_released=network_mean(restored),
                                first_when=snap.first[0] if snap.first else None,
                                first_single_when=snap.first_single[0] if snap.first_single else None,
                                **c)
