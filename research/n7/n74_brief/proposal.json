@@ -1,0 +1,26 @@
+{
+  "stage": "N7.4 proposal 1",
+  "base": "ea5c58dfb757cc45f35c7176f894e273ae280cc6",
+  "candidate": "tri",
+  "reference": "H",
+  "dev": [973030000, 973030031],
+  "confirm": [974031000, 974031255],
+  "bootstrap": 40000,
+  "resample_seed": 974032001,
+  "alpha": 0.05,
+  "criteria": [
+    ["A1", "fp", "tri", "N", -0.03, 1],
+    ["A2", "miss", "tri", "N", 0.03, 1],
+    ["A3", "AND", "tri", null, 0.10, 1],
+    ["A4", "MAE", "tri", "G", 0.0, 2],
+    ["A5", "A5", "tri", null, 0.15, 1],
+    ["A6", "W", "N", "tri", 0.05, 1],
+    ["T1", "A5", "tri", "H", -0.03, 1],
+    ["T2", "new_miss", "tri", null, 0.03, 1],
+    ["T3", "shared_64_recall", "H", "tri", 0.05, 1],
+    ["T4", "shared_64_ber", "tri", "H", 0.03, 1],
+    ["T5", "back_32", "tri", null, 0.15, 1],
+    ["T6", "back_8_miss", "tri", "H", 0.05, 1],
+    ["T7", "old_nonzero", "tri", "H", -0.05, 1]
+  ]
+}

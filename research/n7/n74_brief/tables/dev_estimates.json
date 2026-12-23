@@ -1,0 +1,110 @@
+{
+  "split": "dev",
+  "networks": 32,
+  "estimates": [
+    {
+      "id": "A1",
+      "metric": "fp",
+      "left": "tri",
+      "right": "N",
+      "mean": -0.23974609375,
+      "limit": -0.03
+    },
+    {
+      "id": "A2",
+      "metric": "miss",
+      "left": "tri",
+      "right": "N",
+      "mean": 0.0,
+      "limit": 0.03
+    },
+    {
+      "id": "A3",
+      "metric": "AND",
+      "left": "tri",
+      "right": null,
+      "mean": 0.044759114583333336,
+      "limit": 0.1
+    },
+    {
+      "id": "A4",
+      "metric": "MAE",
+      "left": "tri",
+      "right": "G",
+      "mean": -0.029642878318127893,
+      "limit": 0.0
+    },
+    {
+      "id": "A5",
+      "metric": "A5",
+      "left": "tri",
+      "right": null,
+      "mean": 0.130615234375,
+      "limit": 0.15
+    },
+    {
+      "id": "A6",
+      "metric": "W",
+      "left": "N",
+      "right": "tri",
+      "mean": 0.0,
+      "limit": 0.05
+    },
+    {
+      "id": "T1",
+      "metric": "A5",
+      "left": "tri",
+      "right": "H",
+      "mean": -0.109375,
+      "limit": -0.03
+    },
+    {
+      "id": "T2",
+      "metric": "new_miss",
+      "left": "tri",
+      "right": null,
+      "mean": 0.0,
+      "limit": 0.03
+    },
+    {
+      "id": "T3",
+      "metric": "shared_64_recall",
+      "left": "H",
+      "right": "tri",
+      "mean": 0.0263671875,
+      "limit": 0.05
+    },
+    {
+      "id": "T4",
+      "metric": "shared_64_ber",
+      "left": "tri",
+      "right": "H",
+      "mean": 0.01123046875,
+      "limit": 0.03
+    },
+    {
+      "id": "T5",
+      "metric": "back_32",
+      "left": "tri",
+      "right": null,
+      "mean": 0.125,
+      "limit": 0.15
+    },
+    {
+      "id": "T6",
+      "metric": "back_8_miss",
+      "left": "tri",
+      "right": "H",
+      "mean": 0.05810546875,
+      "limit": 0.05
+    },
+    {
+      "id": "T7",
+      "metric": "old_nonzero",
+      "left": "tri",
+      "right": "H",
+      "mean": -0.15771484375,
+      "limit": -0.05
+    }
+  ]
+}

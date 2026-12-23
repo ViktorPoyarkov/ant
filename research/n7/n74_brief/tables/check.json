@@ -1,0 +1,38 @@
+{
+  "revision": "ea5c58dfb757cc45f35c7176f894e273ae280cc6",
+  "dev_sha256_raw": "fd980770bf4f95836ff7dea9361a5be10a3b7ac6081c593c467c5ed77145f5f5",
+  "seeds": [
+    973030000,
+    973030031
+  ],
+  "networks": 32,
+  "exact_original_rows": 76800,
+  "arms": [
+    "N",
+    "G",
+    "H",
+    "H15",
+    "frequency",
+    "count",
+    "zeros",
+    "own2",
+    "match2",
+    "pair2",
+    "local",
+    "protect",
+    "blind",
+    "pool",
+    "context",
+    "tri",
+    "last",
+    "full2",
+    "recent"
+  ],
+  "stress_ages": [
+    8,
+    32,
+    64
+  ],
+  "probes_per_group": 32,
+  "exploratory": true
+}

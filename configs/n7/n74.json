@@ -1,0 +1,13 @@
+{
+  "proposal": "proposal 1",
+  "candidate": "tri",
+  "reference": "H",
+  "detection_threshold": 0.1,
+  "H_W_threshold": 0.1,
+  "H_W_grid_thousandths": [50, 300, 5],
+  "H_W_max_absolute_recall_gap": 0.01,
+  "return_checkpoints": [0, 1, 2, 4, 8, 16, 24, 32],
+  "shuffle": "permute contexts among the distinct live episodes of the query; exact active-vote matching per cell and checkpoint",
+  "state_encoding": "N7.3 local state bytes, XOR from the preceding snapshot on the same lineage, zlib and base64",
+  "shard_size": 32
+}
