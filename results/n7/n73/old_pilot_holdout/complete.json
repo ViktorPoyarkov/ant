@@ -1,0 +1,9 @@
+{
+  "split": "old_pilot_holdout",
+  "tables": {
+    "transfer.csv.gz": {
+      "rows": 4096,
+      "sha256": "8d3a0259414ec8cc7dcbcf3c11687d1575bd2eb7fc426ed45ad5f9b2b90c543c"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "split": "dev",
+  "tables": {
+    "primary.csv.gz": {
+      "rows": 76800,
+      "sha256": "fd980770bf4f95836ff7dea9361a5be10a3b7ac6081c593c467c5ed77145f5f5"
+    },
+    "dynamics.csv.gz": {
+      "rows": 40320,
+      "sha256": "acd046758e2168d6ecc43b106f9b64e96b13573ba7f05d0516407f0da5889f28"
+    },
+    "recovery.csv.gz": {
+      "rows": 192,
+      "sha256": "a94373be2ae7c10e8736b77162f2dd8c40eeb1e062b8fe6495c845e9c0b475a4"
+    },
+    "alive.csv.gz": {
+      "rows": 160,
+      "sha256": "4a4f77eede2584e5e103ee068e5d399294501f5e2d2656f7405cc569bfc7e733"
+    },
+    "budgets.csv.gz": {
+      "rows": 608,
+      "sha256": "543af9a6fe689c8f2d76f97136b6208586ce5f45b78a1e04fad326518dcfab62"
+    },
+    "identifiable.csv.gz": {
+      "rows": 192,
+      "sha256": "339b6e0d9668eb009014a966f3881b28cafc50ef04504723ba9e0be927ead202"
+    },
+    "transfer.csv.gz": {
+      "rows": 2304,
+      "sha256": "ebd5dab687e0c9263c33010e6a529ba9243d771973e1069aed59381734621736"
+    },
+    "lamp.csv.gz": {
+      "rows": 2304,
+      "sha256": "edb49a478ed1110228097e759186bff5dc11d58b4313944fddf6b67564279e7c"
+    },
+    "lamp_commands.csv.gz": {
+      "rows": 3072,
+      "sha256": "6488186f664c136c05fa3481d7b95f31054a0437d2e7a132b4c3c924c3839e69"
+    },
+    "lamp_frozen.csv.gz": {
+      "rows": 1536,
+      "sha256": "56c7979145402eeb78b4be9b56e92ff4bafcb12ace3982091b9d9ce0777ad9dc"
+    },
+    "context.csv.gz": {
+      "rows": 576,
+      "sha256": "79a0ef258895c92efabeeed9ec6b7d57b24ccd200bfac671a64dc57e92a12ec4"
+    },
+    "context_frozen.csv.gz": {
+      "rows": 512,
+      "sha256": "db3fd367ad1d47bbd71276be96c3c7338d202d73132b63eff130423255743dca"
+    }
+  }
+}

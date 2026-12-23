@@ -1,0 +1,86 @@
+{
+  "split": "confirm",
+  "n": 256,
+  "rows_per_seed": 2400,
+  "protocol_sha256": "5a0ea1195213c9aacab1b49bb0ef4224a0e2ec35fbf1c097391b23b54568a620",
+  "estimates": {
+    "fp_H": 0.330322265625,
+    "fp_N": 0.44317626953125,
+    "miss_H": 0.0,
+    "miss_N": 0.0,
+    "mae_H": 0.1456748634136593,
+    "mae_G": 0.16298959205393018,
+    "recall_H": 0.77783203125,
+    "recall_N": 0.77783203125,
+    "A1": -0.11285400390625,
+    "A2": 0.0,
+    "A3": 0.08949788411458333,
+    "A4": -0.017314728640270897,
+    "A5": 0.24932861328125,
+    "A6": 0.0
+  },
+  "input_sha256": "d967283c02c91dbe4e6926a499fa43bc775b442958ac95c3863b76ae84882ab0",
+  "checks": [
+    {
+      "id": "A1",
+      "metric": "fp_H_minus_N",
+      "limit": -0.03,
+      "maximum": 1,
+      "mean": -0.11285400390625,
+      "upper": -0.10150146484375,
+      "method": "percentile",
+      "passed": true
+    },
+    {
+      "id": "A2",
+      "metric": "miss_H_minus_N",
+      "limit": 0.03,
+      "maximum": 1,
+      "mean": 0.0,
+      "upper": 0.01852735829776131,
+      "method": "bounded_max",
+      "passed": true
+    },
+    {
+      "id": "A3",
+      "metric": "and_balanced_error_H",
+      "limit": 0.1,
+      "maximum": 1,
+      "mean": 0.08949788411458333,
+      "upper": 0.09311930338541667,
+      "method": "percentile",
+      "passed": true
+    },
+    {
+      "id": "A4",
+      "metric": "mae_H_minus_G",
+      "limit": 0.0,
+      "maximum": 2,
+      "mean": -0.017314728640270897,
+      "upper": -0.017127883757095574,
+      "method": "percentile",
+      "passed": true
+    },
+    {
+      "id": "A5",
+      "metric": "switch_error_H",
+      "limit": 0.15,
+      "maximum": 1,
+      "mean": 0.24932861328125,
+      "upper": 0.259796142578125,
+      "method": "percentile",
+      "passed": false
+    },
+    {
+      "id": "A6",
+      "metric": "retention_N_minus_H",
+      "limit": 0.05,
+      "maximum": 1,
+      "mean": 0.0,
+      "upper": 0.01852735829776131,
+      "method": "bounded_max",
+      "passed": true
+    }
+  ],
+  "six_bounds_only": false
+}

@@ -1,0 +1,9 @@
+{
+  "split": "old",
+  "tables": {
+    "transfer.csv.gz": {
+      "rows": 18432,
+      "sha256": "df41c601b06c066027c2a5e679533c80131816126e8285910aa138763d21a1e7"
+    }
+  }
+}

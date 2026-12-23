@@ -1,0 +1,53 @@
+{
+  "split": "confirm",
+  "tables": {
+    "primary.csv.gz": {
+      "rows": 614400,
+      "sha256": "d967283c02c91dbe4e6926a499fa43bc775b442958ac95c3863b76ae84882ab0"
+    },
+    "dynamics.csv.gz": {
+      "rows": 322560,
+      "sha256": "94abfcfed69225c5ee0a63ff4b71e01818852cabcf9d37b660a2259840d3c169"
+    },
+    "recovery.csv.gz": {
+      "rows": 1536,
+      "sha256": "516b6c68928ec1884d0fe1b8ef01e6c40c3553c68f3140d9fb3c498a1aa745af"
+    },
+    "alive.csv.gz": {
+      "rows": 1280,
+      "sha256": "821f290e94f4465c4f095180434286025c8fcefc300213d12580d91aa149a8e1"
+    },
+    "budgets.csv.gz": {
+      "rows": 4864,
+      "sha256": "65b5ce7b26836af9bee4e1b38f883993932457105c7d217e4e9389139370c580"
+    },
+    "identifiable.csv.gz": {
+      "rows": 1536,
+      "sha256": "e2e7694b459147132cf785d2c9fcd2f5607b640b19e9997a5e5ff35d7796f884"
+    },
+    "transfer.csv.gz": {
+      "rows": 18432,
+      "sha256": "1938d150ac07a0af371ca83dedf0a70516a5c69b4f530a1966c3fbb7138367da"
+    },
+    "lamp.csv.gz": {
+      "rows": 18432,
+      "sha256": "76cfcf61f6daada77052820ee2a8f51bc5f2e26430bb5d5de5681faf112f93d3"
+    },
+    "lamp_commands.csv.gz": {
+      "rows": 24576,
+      "sha256": "b4d74d95e4500efb1f9885f345902b64690109dcbd63790162bfb59dde63204d"
+    },
+    "lamp_frozen.csv.gz": {
+      "rows": 12288,
+      "sha256": "00866103f81598d3e5f200aacf443057a5ff000863fc64679607e05c0dbb2ca6"
+    },
+    "context.csv.gz": {
+      "rows": 4608,
+      "sha256": "ff4f530cb6e595cc679f25f877a8202f49348a9037d062ce379e30c5d0bceb6c"
+    },
+    "context_frozen.csv.gz": {
+      "rows": 4096,
+      "sha256": "3771bc80fb914d04c5255a0109b9f903323d5723e16a87ce2d7e678b23e9816b"
+    }
+  }
+}

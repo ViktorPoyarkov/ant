@@ -1,0 +1,20 @@
+{
+  "original_rows": 5376,
+  "original_fields": 79360,
+  "archive_phase_rows": 1536,
+  "archive_phase_fields": 19968,
+  "archive_holdout": {
+    "rows": 2048,
+    "fields": 36864
+  },
+  "archive_pilot": {
+    "rows": 2048,
+    "fields": 36864
+  },
+  "archive_controls": {
+    "rows": 2048,
+    "fields": 36864
+  },
+  "quota_old": 2351244,
+  "quota_holdout": 2363496
+}

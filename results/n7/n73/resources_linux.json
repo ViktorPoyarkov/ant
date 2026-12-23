@@ -1,0 +1,15 @@
+{
+  "system": "Linux",
+  "version": "3.14.4",
+  "bytes_A_state": 8003,
+  "incremental_peak_probe_bytes": 1992,
+  "retained_after_probe_bytes": 432,
+  "one_cell_probes": 2112,
+  "one_cell_seconds": 0.11059476528316736,
+  "bytes_lamp_ledger": 419,
+  "bytes_context_ledgers": 1257,
+  "slots": 1200,
+  "occupied": 92,
+  "observed_messages": 1856,
+  "scope": "Single-cell probe loop with warm pure caches, current native Python version"
+}

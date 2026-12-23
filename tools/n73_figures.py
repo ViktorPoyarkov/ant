@@ -198,11 +198,13 @@ def cli():
         dest=args.out/(name+".svg")
         buf=BytesIO()
         f.savefig(buf,format="svg",metadata={"Date":None})
+        # Matplotlib terminates each SVG path segment with a space before the newline.
+        svg=b"\n".join(line.rstrip() for line in buf.getvalue().splitlines())+b"\n"
         if args.check:
-            if dest.read_bytes()!=buf.getvalue():
+            if dest.read_bytes()!=svg:
                 raise ValueError(f"figure differs: {dest}")
         else:
-            dest.write_bytes(buf.getvalue())
+            dest.write_bytes(svg)
         if args.preview:
             args.preview.mkdir(exist_ok=True,parents=True)
             f.savefig(args.preview/(name+".png"),dpi=115)

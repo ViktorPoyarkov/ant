@@ -1,0 +1,56 @@
+{
+  "split": "confirm",
+  "unit": "decompressed tables",
+  "identical": [
+    "primary.csv.gz",
+    "dynamics.csv.gz",
+    "recovery.csv.gz",
+    "alive.csv.gz",
+    "budgets.csv.gz",
+    "identifiable.csv.gz",
+    "transfer.csv.gz",
+    "lamp_frozen.csv.gz",
+    "context.csv.gz",
+    "context_frozen.csv.gz"
+  ],
+  "numeric": {
+    "lamp.csv.gz": {
+      "cells": 3,
+      "rows": 3,
+      "maximum": 5.551115123125783e-17,
+      "first": {
+        "line": 5532,
+        "field": "brier",
+        "left": "0.3090218591395922",
+        "right": "0.30902185913959224",
+        "key": [
+          "973031076",
+          "2",
+          "1",
+          "mixed",
+          "early"
+        ]
+      }
+    },
+    "lamp_commands.csv.gz": {
+      "cells": 3,
+      "rows": 3,
+      "maximum": 1.1102230246251565e-16,
+      "first": {
+        "line": 7008,
+        "field": "brier",
+        "left": "0.26282293349616914",
+        "right": "0.2628229334961692",
+        "key": [
+          "973031072",
+          "3",
+          "1",
+          "mixed",
+          "1"
+        ]
+      }
+    }
+  },
+  "tolerance": 1e-12,
+  "all_integer_counts_exact": true
+}
