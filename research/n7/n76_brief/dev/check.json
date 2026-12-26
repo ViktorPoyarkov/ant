@@ -1,0 +1,32 @@
+{
+  "split": "dev",
+  "networks": 32,
+  "legacy_rows": 131072,
+  "fork_rows": 129024,
+  "arms": [
+    "N",
+    "G",
+    "H",
+    "tri",
+    "recent",
+    "open_only",
+    "mixed",
+    "ordered",
+    "reverse",
+    "midpoint",
+    "cover",
+    "width",
+    "soft",
+    "half",
+    "clash",
+    "gap",
+    "witness"
+  ],
+  "original_projection": "00d3eb4131f6f059f71b009bf65c7f127065989cd213f213ea2fc02b983d8999",
+  "raw_sha256": {
+    "legacy": "475bd2d9af06a7ea8bc154403ec4b9d5c4f45228d8b5557e1233dbb72ff6e879",
+    "fork": "5a0cf970470a460fc0399dbf4db955fa752c5d9d700b49bc914c083498d22c84",
+    "triplets": "745381c346b51a6f9c82ba9232b5bb8b50df6b84f44063f23303ffb7d63b4c60"
+  },
+  "protocol_sha256": "8d0d2fe3187b656ea0b52897c4a8584e4c3138f4b79b98313274627a9f6f4be7"
+}

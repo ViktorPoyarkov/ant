@@ -1,0 +1,206 @@
+{
+  "stage": "ANT N7.5",
+  "status": "proposal",
+  "base": "c55bb2f11bf3136a7de6f00ae592af86544f5ebe",
+  "dev": [
+    973030000,
+    973030031
+  ],
+  "confirm": [
+    975031000,
+    975031255
+  ],
+  "arms": [
+    "N",
+    "G",
+    "H",
+    "tri",
+    "recent",
+    "open_only",
+    "mixed",
+    "ordered",
+    "reverse",
+    "midpoint"
+  ],
+  "steps": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    24,
+    32,
+    64
+  ],
+  "theta": 0.1,
+  "probes": 32,
+  "resamples": 40000,
+  "alpha": 0.05,
+  "resample_seed": 975032001,
+  "newer_weight": 2,
+  "older_weight": 1,
+  "candidate_rules": {
+    "M": "mixed",
+    "O": "ordered"
+  },
+  "legacy_criteria": [
+    [
+      "A1",
+      "fp",
+      "self",
+      "N",
+      -0.03,
+      1
+    ],
+    [
+      "A2",
+      "miss",
+      "self",
+      "N",
+      0.03,
+      1
+    ],
+    [
+      "A3",
+      "AND",
+      "self",
+      null,
+      0.1,
+      1
+    ],
+    [
+      "A4",
+      "MAE",
+      "self",
+      "G",
+      0.0,
+      2
+    ],
+    [
+      "A5",
+      "A5",
+      "self",
+      null,
+      0.15,
+      1
+    ],
+    [
+      "A6",
+      "W",
+      "N",
+      "self",
+      0.05,
+      1
+    ],
+    [
+      "T1",
+      "A5",
+      "self",
+      "H",
+      -0.03,
+      1
+    ],
+    [
+      "T2",
+      "new_miss",
+      "self",
+      null,
+      0.03,
+      1
+    ],
+    [
+      "T3",
+      "shared_64_recall",
+      "H",
+      "self",
+      0.05,
+      1
+    ],
+    [
+      "T4",
+      "shared_64_ber",
+      "self",
+      "H",
+      0.03,
+      1
+    ],
+    [
+      "T5",
+      "back_32",
+      "self",
+      null,
+      0.15,
+      1
+    ],
+    [
+      "T6",
+      "back_8_miss",
+      "self",
+      "H",
+      0.05,
+      1
+    ],
+    [
+      "T7",
+      "old_nonzero",
+      "self",
+      "H",
+      -0.05,
+      1
+    ]
+  ],
+  "extra_criteria": [
+    [
+      "P1",
+      "return8_rank",
+      null,
+      "self",
+      -0.5,
+      0
+    ],
+    [
+      "P2",
+      "return8_fp",
+      "self",
+      "tri",
+      0,
+      1
+    ]
+  ],
+  "order_criteria": [
+    [
+      "E1",
+      "return8_rank",
+      "mixed",
+      "ordered",
+      0,
+      1
+    ],
+    [
+      "E2",
+      "return8_rank",
+      "reverse",
+      "ordered",
+      0,
+      1
+    ],
+    [
+      "E3",
+      "return8_rank",
+      "midpoint",
+      "ordered",
+      0,
+      1
+    ],
+    [
+      "E4",
+      "return8_fp",
+      "ordered",
+      "mixed",
+      0,
+      1
+    ]
+  ],
+  "family_size": 34
+}

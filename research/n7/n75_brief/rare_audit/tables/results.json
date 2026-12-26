@@ -1,0 +1,51 @@
+{
+  "actual_later_inputs": {
+    "01": 98,
+    "10": 44
+  },
+  "changed_cells_per_lost_probe": {
+    "1": 7,
+    "2": 25,
+    "3": 4,
+    "5": 2,
+    "6": 4,
+    "7": 1,
+    "8": 4
+  },
+  "changed_local_votes_in_lost_probes": 142,
+  "common_ports_old_vs_new": {
+    "equal": 72,
+    "fewer": 14,
+    "more": 56
+  },
+  "lost_probes": 47,
+  "networks": 32,
+  "networks_with_lost_hits": 19,
+  "scope": "N7.5 dev, shared +64",
+  "signals": {
+    "01": {
+      "above_to_below": 2,
+      "below_to_above": 0,
+      "mixed_active": 4,
+      "n": 1024,
+      "ordered_active": 2,
+      "reduced_strength": 89
+    },
+    "10": {
+      "above_to_below": 1,
+      "below_to_above": 0,
+      "mixed_active": 8,
+      "n": 1024,
+      "ordered_active": 7,
+      "reduced_strength": 46
+    },
+    "11": {
+      "above_to_below": 47,
+      "below_to_above": 0,
+      "mixed_active": 796,
+      "n": 1024,
+      "ordered_active": 749,
+      "reduced_strength": 647
+    }
+  }
+}

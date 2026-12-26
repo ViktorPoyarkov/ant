@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANT N7.6 · Когда опыт опровергает правило?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162f3a;background:#f5f5ef;font:16px/1.48 "Segoe UI",Arial,"DejaVu Sans",sans-serif;--a:#126d63;--b:#694896;--line:#d4dcd7;--muted:#49616a}main{max-width:1070px;margin:auto;padding:30px 32px 50px}header,section{margin-bottom:25px}header{padding:20px 0 4px}h1,h2,p{margin:0}h1{font:normal clamp(33px,4.5vw,55px)/1.09 Georgia,serif;letter-spacing:-1.4px;max-width:870px;margin:16px 0}h2{font:normal 29px/1.16 Georgia,serif;letter-spacing:-.4px;margin:0 0 10px}p{max-width:850px}header p,.hint{color:var(--muted)}.cap{font-weight:750;letter-spacing:1.7px;text-transform:uppercase;font-size:12px;color:var(--a)}.ribbon{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;border-bottom:1px solid #adbdb7;padding-bottom:14px}.tag{font-size:13px;color:#544327;border:1px solid #d6bc86;padding:4px 9px;border-radius:5px;background:#fef7e5;font-weight:600}.card{background:white;border:1px solid var(--line);border-radius:14px;padding:25px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:30px}.ctrl{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-end;margin:22px 0;border-block:1px solid var(--line);padding:18px 0}label,.label{display:block;font-size:13px;font-weight:650;color:var(--muted);margin-bottom:6px}select,button{padding:9px 13px;background:#fff;border:1px solid #b9c8c4;border-radius:7px;color:#183442;font:inherit;cursor:pointer;font-weight:550;font-size:15px;min-height:42px}select{max-width:100%}.ctrl>div{max-width:100%}button:hover{border-color:#1c524a}button[aria-pressed=true]{background:#163c47;color:white;border-color:#163c47}.switch{display:flex;gap:5px;flex-wrap:wrap}.switch button{min-width:42px;padding-inline:10px}.scenario{font-size:14px;color:var(--muted);min-height:44px}.metric{font-weight:700;font-size:18px;margin-bottom:4px}.bar{margin:17px 0 0}.bar div:first-child{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--muted)}.bar b{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums}.rail{background:#edf1ee;height:12px;border-radius:4px;overflow:hidden;margin-top:3px}.rail i{display:block;height:100%;border-radius:4px}.delta{margin-top:13px;font-size:14px;font-weight:570;color:#384b55}.verdict{padding:14px 16px;background:#ebf4f1;color:#224a43;margin-top:22px;border-radius:7px}.hint{font-size:14px;margin-top:9px}.flow{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:15px;margin:19px 0 0;color:#395460}.flow b{font-size:19px;color:#1b584f}.tablebox{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right;font-size:15px}td,th{border-bottom:1px solid #e1e7e4;padding:10px 12px}td:first-child,th:first-child{text-align:left;padding-left:9px}th{font-weight:630;font-size:13px;color:var(--muted)}.main{background:#e8f4f0;font-weight:680}.examples{display:flex;gap:7px;margin:16px 0;flex-wrap:wrap}.example{padding:16px 0 2px}.summary{font-size:18px;font-weight:650;margin-bottom:8px}footer{font-size:13px;color:var(--muted)}strong{font-weight:650}a{color:var(--a)}.small{font-size:13px;color:var(--muted)}@media(max-width:680px){main{padding:13px 12px 30px}.card{padding:17px 14px}.pair{grid-template-columns:1fr;gap:20px}h1{letter-spacing:-1px}.ctrl{gap:12px}.scenario{min-height:0}.bar{margin-top:11px}.ctrl>div:last-child{width:100%}.ribbon{gap:9px}td,th{padding:9px 8px;font-size:13px}.pair>div+div{border-top:1px solid var(--line);padding-top:16px}.tablebox td:first-child,.tablebox th:first-child{position:sticky;left:0;background:white}.tablebox .main td:first-child{background:#e8f4f0}}@media print{.card{break-inside:avoid}.tablebox{overflow:visible}body{background:white}main{padding:0}td,th{font-size:11px;padding:5px}}
+.ctrl,.switch,.examples{gap:0}.ctrl>div{margin:6px 18px 6px 0}.switch button,.examples button{margin:2px 4px 2px 0}.ctrl select{margin-block:2px}.ctrl{padding:12px 0}.ctrl>div:last-child{margin-right:0}.flow>*{margin-right:6px}.ribbon>*{margin-bottom:4px}
+@media(max-width:680px){.ctrl>div{margin-right:9px}.switch button{min-width:36px;padding-inline:8px}.pair>div+div{margin-top:4px}.cap{letter-spacing:1px}}
+</style></head>
+<body><main>
+<div class="ribbon"><span class="cap">ANT &nbsp; / &nbsp; N7.6 &nbsp; · &nbsp; Пилот</span><span class="tag">32 отладочные сети</span></div>
+<header><h1>Когда новый опыт опровергает старое правило?</h1><p>Один раз сочетание A и B изменило температуру. Затем прошли 64 эпизода без этого сочетания. Теперь клетка получает новые измерения с нулевым эффектом. Стоит ли ей менять прогноз?</p></header>
+<section class="card"><h2>Два продолжения одной истории</h2>
+<p>Сравните ошибки на одном и том же запросе AB. Чем короче полоса, тем лучше. На каждом шаге в каждой ветви по 1 024 пробы на 32 сетях.</p>
+<div class="ctrl">
+<div><label for="mode">Датчики</label><select id="mode"><option value="noisy">Обычный шум</option><option value="clean">Точные</option><option value="blind">Различие скрыто</option></select></div>
+<div><label for="arm">Сравнить с ordered</label><select id="arm"></select></div>
+<div><span class="label">Новых эпизодов</span><div class="switch" id="steps"><button aria-pressed="true">1</button><button>2</button><button>4</button><button>8</button><button id="avg">Среднее</button></div></div></div>
+<div id="panel" aria-live="polite"></div>
+<p class="hint" id="explain"></p>
+</section>
+<section class="card"><h2>Сколько удалось сохранить?</h2>
+<p>При чтении по времени исчезли 47 ответов, которые давало равное взвешивание. <strong>Во всех 47 случаях запись участвовала в расчёте.</strong> Изменился их вклад в решение.</p>
+<div class="flow"><span><b>38</b> ответов вернул cover</span><span>·</span><span><b>15</b> вернул witness</span><span>·</span><span><b>7</b> вернул clash</span></div>
+<div class="tablebox" style="margin-top:14px"><table><thead><tr><th>Чтение</th><th>Узнавание ↑</th><th>Первый нуль ↓</th><th>Ошибка J ↓</th><th>Ложные +8 ↓</th></tr></thead><tbody id="fixed"></tbody></table></div>
+<p class="hint">Таблица фиксирована для обычного шума. Узнавание измерено до новых эпизодов. Первый нуль — ошибка после одного AB без эффекта. J усредняет ошибки двух продолжений по четырём шагам. Последний столбец относится к возврату старого правила в задаче N7.5.</p>
+</section>
+<section class="card"><h2>Что увидела клетка</h2>
+<p>Вариант witness при неполном совпадении ищет в памяти ещё один эпизод с нулевым эффектом. Он должен быть совместим с новым наблюдением и отличаться от старого хотя бы по одному видимому порту.</p>
+<div class="examples"><button id="good" aria-pressed="true">Успешное узнавание</button><button id="bad" aria-pressed="false">Ложная тревога</button></div>
+<div id="story" aria-live="polite"></div></section>
+<footer>ANT N7.6 &nbsp;·&nbsp; 23 декабря 2026 &nbsp;·&nbsp; Пилот на прежних сетях 973030000–973030031. Варианты выбраны по этим данным. Для независимой проверки предусмотрены 256 новых сетей. Базовое чтение H сохранено.</footer>
+</main>
+<script>
+const data={"H": {"shared_64_recall": 0.7734375, "zero1": 0.2822265625, "joint_err": 0.2001953125, "return8_fp": 1.0, "side_err": 0.314697265625}, "mixed": {"shared_64_recall": 0.77734375, "zero1": 0.4912109375, "joint_err": 0.2303466796875, "return8_fp": 0.89404296875, "side_err": 0.297607421875}, "ordered": {"shared_64_recall": 0.7314453125, "zero1": 0.2119140625, "joint_err": 0.21435546875, "return8_fp": 0.77490234375, "side_err": 0.368408203125}, "cover": {"shared_64_recall": 0.7685546875, "zero1": 0.3134765625, "joint_err": 0.202880859375, "return8_fp": 0.83935546875, "side_err": 0.3095703125}, "width": {"shared_64_recall": 0.7509765625, "zero1": 0.279296875, "joint_err": 0.2091064453125, "return8_fp": 0.81689453125, "side_err": 0.33447265625}, "soft": {"shared_64_recall": 0.77734375, "zero1": 0.4912109375, "joint_err": 0.2303466796875, "return8_fp": 0.9052734375, "side_err": 0.297607421875}, "half": {"shared_64_recall": 0.75, "zero1": 0.3388671875, "joint_err": 0.2152099609375, "return8_fp": 0.853515625, "side_err": 0.32861328125}, "clash": {"shared_64_recall": 0.73828125, "zero1": 0.2236328125, "joint_err": 0.20849609375, "return8_fp": 0.78759765625, "side_err": 0.35302734375}, "gap": {"shared_64_recall": 0.7578125, "zero1": 0.3017578125, "joint_err": 0.20849609375, "return8_fp": 0.8330078125, "side_err": 0.32421875}, "witness": {"shared_64_recall": 0.74609375, "zero1": 0.236328125, "joint_err": 0.2030029296875, "return8_fp": 0.79931640625, "side_err": 0.335693359375}},fork={"ordered": {"noisy": {"side": {"1": 0.27734375, "2": 0.33984375, "4": 0.384765625, "8": 0.4716796875}, "same": {"1": 0.0244140625, "2": 0.001953125, "4": 0.0009765625, "8": 0.0}, "zero": {"1": 0.2119140625, "2": 0.029296875, "4": 0.0, "8": 0.0}, "flip": {"1": 0.6328125, "2": 0.2900390625, "4": 0.0068359375, "8": 0.0}}, "blind": {"side": {"1": 0.30859375, "2": 0.3720703125, "4": 0.4462890625, "8": 0.509765625}, "zero": {"1": 0.69140625, "2": 0.6279296875, "4": 0.5537109375, "8": 0.490234375}}, "clean": {"side": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "same": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "zero": {"1": 0.875, "2": 0.0, "4": 0.0, "8": 0.0}, "flip": {"1": 1.0, "2": 0.0, "4": 0.0, "8": 0.0}}}, "witness": {"noisy": {"side": {"1": 0.2568359375, "2": 0.3134765625, "4": 0.3466796875, "8": 0.42578125}, "same": {"1": 0.0244140625, "2": 0.001953125, "4": 0.0009765625, "8": 0.0}, "zero": {"1": 0.236328125, "2": 0.044921875, "4": 0.0, "8": 0.0}, "flip": {"1": 0.634765625, "2": 0.29296875, "4": 0.0068359375, "8": 0.0}}, "blind": {"side": {"1": 0.265625, "2": 0.3046875, "4": 0.3828125, "8": 0.4833984375}, "zero": {"1": 0.734375, "2": 0.6953125, "4": 0.6171875, "8": 0.5166015625}}, "clean": {"side": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "same": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "zero": {"1": 0.875, "2": 0.0, "4": 0.0, "8": 0.0}, "flip": {"1": 1.0, "2": 0.0, "4": 0.0, "8": 0.0}}}, "cover": {"noisy": {"side": {"1": 0.2275390625, "2": 0.2890625, "4": 0.3251953125, "8": 0.396484375}, "same": {"1": 0.0224609375, "2": 0.0009765625, "4": 0.0009765625, "8": 0.0}, "zero": {"1": 0.3134765625, "2": 0.0712890625, "4": 0.0, "8": 0.0}, "flip": {"1": 0.640625, "2": 0.2958984375, "4": 0.0068359375, "8": 0.0}}, "blind": {"side": {"1": 0.2392578125, "2": 0.287109375, "4": 0.3720703125, "8": 0.4716796875}, "zero": {"1": 0.7607421875, "2": 0.712890625, "4": 0.6279296875, "8": 0.5283203125}}, "clean": {"side": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "same": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "zero": {"1": 0.875, "2": 0.0, "4": 0.0, "8": 0.0}, "flip": {"1": 1.0, "2": 0.0, "4": 0.0, "8": 0.0}}}, "clash": {"noisy": {"side": {"1": 0.26953125, "2": 0.3291015625, "4": 0.3623046875, "8": 0.451171875}, "same": {"1": 0.0244140625, "2": 0.001953125, "4": 0.0009765625, "8": 0.0}, "zero": {"1": 0.2236328125, "2": 0.0322265625, "4": 0.0, "8": 0.0}, "flip": {"1": 0.6328125, "2": 0.291015625, "4": 0.0068359375, "8": 0.0}}, "blind": {"side": {"1": 0.302734375, "2": 0.3681640625, "4": 0.443359375, "8": 0.5029296875}, "zero": {"1": 0.697265625, "2": 0.6318359375, "4": 0.556640625, "8": 0.4970703125}}, "clean": {"side": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "same": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "zero": {"1": 0.875, "2": 0.0, "4": 0.0, "8": 0.0}, "flip": {"1": 1.0, "2": 0.0, "4": 0.0, "8": 0.0}}}, "width": {"noisy": {"side": {"1": 0.25390625, "2": 0.314453125, "4": 0.349609375, "8": 0.419921875}, "same": {"1": 0.0224609375, "2": 0.001953125, "4": 0.0009765625, "8": 0.0}, "zero": {"1": 0.279296875, "2": 0.0556640625, "4": 0.0, "8": 0.0}, "flip": {"1": 0.638671875, "2": 0.2958984375, "4": 0.0068359375, "8": 0.0}}, "blind": {"side": {"1": 0.263671875, "2": 0.3095703125, "4": 0.3876953125, "8": 0.482421875}, "zero": {"1": 0.736328125, "2": 0.6904296875, "4": 0.6123046875, "8": 0.517578125}}, "clean": {"side": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "same": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "zero": {"1": 0.875, "2": 0.0, "4": 0.0, "8": 0.0}, "flip": {"1": 1.0, "2": 0.0, "4": 0.0, "8": 0.0}}}, "gap": {"noisy": {"side": {"1": 0.240234375, "2": 0.3017578125, "4": 0.3408203125, "8": 0.4140625}, "same": {"1": 0.0224609375, "2": 0.0009765625, "4": 0.0009765625, "8": 0.0}, "zero": {"1": 0.3017578125, "2": 0.0693359375, "4": 0.0, "8": 0.0}, "flip": {"1": 0.640625, "2": 0.2958984375, "4": 0.0068359375, "8": 0.0}}, "blind": {"side": {"1": 0.2470703125, "2": 0.291015625, "4": 0.3779296875, "8": 0.4765625}, "zero": {"1": 0.7529296875, "2": 0.708984375, "4": 0.6220703125, "8": 0.5234375}}, "clean": {"side": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "same": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "zero": {"1": 0.875, "2": 0.0, "4": 0.0, "8": 0.0}, "flip": {"1": 1.0, "2": 0.0, "4": 0.0, "8": 0.0}}}, "half": {"noisy": {"side": {"1": 0.25, "2": 0.3046875, "4": 0.3369140625, "8": 0.4228515625}, "same": {"1": 0.0224609375, "2": 0.001953125, "4": 0.0009765625, "8": 0.0}, "zero": {"1": 0.3388671875, "2": 0.068359375, "4": 0.0, "8": 0.0}, "flip": {"1": 0.6376953125, "2": 0.294921875, "4": 0.0068359375, "8": 0.0}}, "blind": {"side": {"1": 0.2666015625, "2": 0.3203125, "4": 0.4140625, "8": 0.490234375}, "zero": {"1": 0.7333984375, "2": 0.6796875, "4": 0.5859375, "8": 0.509765625}}, "clean": {"side": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "same": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "zero": {"1": 1.0, "2": 0.0, "4": 0.0, "8": 0.0}, "flip": {"1": 1.0, "2": 0.0, "4": 0.0, "8": 0.0}}}, "soft": {"noisy": {"side": {"1": 0.21875, "2": 0.27734375, "4": 0.31640625, "8": 0.3779296875}, "same": {"1": 0.0224609375, "2": 0.0009765625, "4": 0.0009765625, "8": 0.0}, "zero": {"1": 0.4912109375, "2": 0.1611328125, "4": 0.0, "8": 0.0}, "flip": {"1": 0.6416015625, "2": 0.2958984375, "4": 0.0078125, "8": 0.0}}, "blind": {"side": {"1": 0.234375, "2": 0.2744140625, "4": 0.369140625, "8": 0.470703125}, "zero": {"1": 0.765625, "2": 0.7255859375, "4": 0.630859375, "8": 0.529296875}}, "clean": {"side": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "same": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "zero": {"1": 1.0, "2": 0.0, "4": 0.0, "8": 0.0}, "flip": {"1": 1.0, "2": 0.0, "4": 0.0, "8": 0.0}}}, "mixed": {"noisy": {"side": {"1": 0.21875, "2": 0.27734375, "4": 0.31640625, "8": 0.3779296875}, "same": {"1": 0.03125, "2": 0.00390625, "4": 0.0009765625, "8": 0.0}, "zero": {"1": 0.4912109375, "2": 0.1611328125, "4": 0.0, "8": 0.0}, "flip": {"1": 0.76953125, "2": 0.38671875, "4": 0.009765625, "8": 0.0}}, "blind": {"side": {"1": 0.234375, "2": 0.2744140625, "4": 0.369140625, "8": 0.470703125}, "zero": {"1": 0.765625, "2": 0.7255859375, "4": 0.630859375, "8": 0.529296875}}, "clean": {"side": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "same": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "zero": {"1": 1.0, "2": 0.0, "4": 0.0, "8": 0.0}, "flip": {"1": 1.0, "2": 0.0, "4": 0.0, "8": 0.0}}}, "H": {"noisy": {"side": {"1": 0.228515625, "2": 0.2890625, "4": 0.330078125, "8": 0.4111328125}, "same": {"1": 0.0302734375, "2": 0.00390625, "4": 0.0009765625, "8": 0.0}, "zero": {"1": 0.2822265625, "2": 0.060546875, "4": 0.0, "8": 0.0}, "flip": {"1": 0.857421875, "2": 0.486328125, "4": 0.0068359375, "8": 0.0}}, "blind": {"side": {"1": 0.212890625, "2": 0.232421875, "4": 0.2353515625, "8": 0.2197265625}, "zero": {"1": 0.787109375, "2": 0.767578125, "4": 0.7646484375, "8": 0.7802734375}}, "clean": {"side": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "same": {"1": 0.0, "2": 0.0, "4": 0.0, "8": 0.0}, "zero": {"1": 0.78125, "2": 0.0, "4": 0.0, "8": 0.0}, "flip": {"1": 1.0, "2": 0.0, "4": 0.0, "8": 0.0}}}},cases=[
+  {
+    "seed": 973030000,
+    "phase": "start",
+    "k": 0,
+    "rep": 12,
+    "d": 1,
+    "truth": 1,
+    "changes": [
+      {
+        "cell": 1,
+        "query": [
+          5,
+          5,
+          3,
+          2,
+          3
+        ],
+        "old": {
+          "event": 1,
+          "local": [
+            5,
+            5,
+            3,
+            2,
+            0
+          ],
+          "outcome": 1,
+          "observer_pattern": "11"
+        },
+        "new": {
+          "event": 57,
+          "local": [
+            5,
+            0,
+            3,
+            0,
+            3
+          ],
+          "outcome": 0,
+          "observer_pattern": "01"
+        },
+        "clash": false,
+        "example": {
+          "event": 42,
+          "local": [
+            5,
+            1,
+            3,
+            4,
+            3
+          ],
+          "outcome": 0,
+          "observer_pattern": "01"
+        },
+        "ordered": 0.1111111111111111,
+        "witness": 0.25
+      },
+      {
+        "cell": 4,
+        "query": [
+          1,
+          2,
+          6,
+          4,
+          3
+        ],
+        "old": {
+          "event": 1,
+          "local": [
+            1,
+            2,
+            6,
+            0,
+            3
+          ],
+          "outcome": 1,
+          "observer_pattern": "11"
+        },
+        "new": {
+          "event": 59,
+          "local": [
+            1,
+            2,
+            0,
+            4,
+            0
+          ],
+          "outcome": 0,
+          "observer_pattern": "10"
+        },
+        "clash": false,
+        "example": {
+          "event": 54,
+          "local": [
+            1,
+            2,
+            6,
+            4,
+            1
+          ],
+          "outcome": 0,
+          "observer_pattern": "10"
+        },
+        "ordered": 0.1111111111111111,
+        "witness": 0.25
+      }
+    ],
+    "z": {
+      "N": 0.1115,
+      "G": 0.1135566005395575,
+      "H": 0.11312416247032892,
+      "tri": 0.11237429231797434,
+      "recent": 0.10322579947168137,
+      "open_only": 0.10322579947168137,
+      "mixed": 0.10322579947168137,
+      "ordered": 0.08586468836057025,
+      "reverse": 0.12753135502723692,
+      "midpoint": 0.10669802169390359,
+      "cover": 0.10322579947168137,
+      "width": 0.10322579947168137,
+      "soft": 0.10322579947168137,
+      "half": 0.09454524391612582,
+      "clash": 0.08586468836057025,
+      "gap": 0.10322579947168137,
+      "witness": 0.10322579947168137
+    }
+  },
+  {
+    "seed": 973030002,
+    "phase": "zero",
+    "k": 1,
+    "rep": 7,
+    "d": -1,
+    "truth": 0,
+    "changes": [
+      {
+        "cell": 2,
+        "query": [
+          2,
+          2,
+          5,
+          3,
+          0
+        ],
+        "old": {
+          "event": 1,
+          "local": [
+            2,
+            2,
+            0,
+            3,
+            5
+          ],
+          "outcome": -1,
+          "observer_pattern": "11"
+        },
+        "new": {
+          "event": 66,
+          "local": [
+            2,
+            2,
+            5,
+            3,
+            6
+          ],
+          "outcome": 0,
+          "observer_pattern": "11"
+        },
+        "clash": true,
+        "example": null,
+        "ordered": -0.1111111111111111,
+        "witness": -0.25
+      },
+      {
+        "cell": 10,
+        "query": [
+          3,
+          5,
+          2,
+          5,
+          2
+        ],
+        "old": {
+          "event": 1,
+          "local": [
+            3,
+            0,
+            2,
+            5,
+            2
+          ],
+          "outcome": -1,
+          "observer_pattern": "11"
+        },
+        "new": {
+          "event": 66,
+          "local": [
+            3,
+            5,
+            2,
+            5,
+            0
+          ],
+          "outcome": 0,
+          "observer_pattern": "11"
+        },
+        "clash": false,
+        "example": {
+          "event": 65,
+          "local": [
+            3,
+            5,
+            0,
+            5,
+            6
+          ],
+          "outcome": 0,
+          "observer_pattern": "10"
+        },
+        "ordered": -0.1111111111111111,
+        "witness": -0.25
+      }
+    ],
+    "z": {
+      "N": -0.08594550736961451,
+      "G": -0.09912986409213302,
+      "H": -0.08815488877621935,
+      "tri": -0.06894469300320882,
+      "recent": -0.16274225576779797,
+      "open_only": -0.14353205999478744,
+      "mixed": -0.14353205999478744,
+      "ordered": -0.08276817110589858,
+      "reverse": -0.22860150443923188,
+      "midpoint": -0.15568483777256523,
+      "cover": -0.12617094888367636,
+      "width": -0.10012928221700969,
+      "soft": -0.14353205999478744,
+      "half": -0.11315011555034303,
+      "clash": -0.09144872666145414,
+      "gap": -0.1174903933281208,
+      "witness": -0.10012928221700969
+    }
+  }
+]
+;
+const $=id=>document.getElementById(id),pc=x=>(x*100).toFixed(2).replace('.',',')+'%',pp=x=>(x>0?'+':'')+(x*100).toFixed(2).replace('.',',')+' п. п.';
+const notes={witness:'При пробеле в наблюдении клетка ищет другой нулевой эпизод, объясняющий этот пробел. При прямом конфликте старой и новой записей она сразу смягчает влияние нуля.',cover:'Клетка смягчает нуль, если новый эпизод не воспроизводит все известные признаки прежнего.',width:'Клетка сравнивает только количество видимых соседей.',clash:'Поправка допускается только при расхождении известных символов.',gap:'Поправка допускается только при нехватке признака без явного расхождения.',half:'Всем спорным парам с новым нулём назначается одна промежуточная поправка.',soft:'Для спорных пар с новым нулём всегда действуют равные веса.',mixed:'Равный вес нуля и эффекта при обоих направлениях изменения.',H:'Базовое чтение ANT с локальным сравнением гипотез.'};
+Object.keys(notes).forEach(a=>$('arm').add(new Option(a,a)));
+let step='1';
+function refresh(){
+ const m=$('mode').value,a=$('arm').value;
+ let err=(ar,b)=>{let x=fork[ar][m][b];return step=='avg'?Object.values(x).reduce((t,v)=>v+t,0)/4:x[step]};
+ let box=(b,t,u)=>{let x=err('ordered',b),y=err(a,b);
+ let bar=(ar,n,color)=>'<div class="bar"><div><span>'+ar+'</span><b style="color:'+color+'">'+pc(n)+'</b></div><div class="rail"><i style="width:'+n*100+'%;background:'+color+'"></i></div></div>';
+ return '<div><div class="metric">'+t+'</div><div class="scenario">'+u+'</div>'+bar('ordered',x,'#694896')+bar(a,y,'#126d63')+'<div class="delta">Изменение ошибки &nbsp; '+pp(y-x)+'</div></div>'};
+ let means=ar=>(err(ar,'side')+err(ar,'zero'))/2;
+ $('panel').innerHTML='<div class="pair">'+box('side','Пропущен действующий сигнал','Предъявляли A или B отдельно. Вместе они по-прежнему дают эффект.')+box('zero','Сохранён устаревший сигнал','Предъявляли оба сигнала вместе. Эффект действительно исчез.')+'</div><div class="verdict">Средняя ошибка двух ветвей &nbsp; <strong>'+pc(means('ordered'))+' → '+pc(means(a))+'</strong> &nbsp; ('+pp(means(a)-means('ordered'))+')</div>';
+ $('explain').textContent=m=='blind'?'У клеток одинаковая история наблюдений. Правильные ответы в двух мирах различаются. Здесь оба метода дают 50% средней ошибки.':notes[a]+(m=='clean'?' Повторы одного точного кадра совпадают.':'');
+}
+$('mode').onchange=$('arm').onchange=refresh;
+document.querySelectorAll('#steps button').forEach(btn=>btn.onclick=()=>{step=btn.id=='avg'?'avg':btn.textContent;document.querySelectorAll('#steps button').forEach(b=>b.setAttribute('aria-pressed',b==btn));refresh()});
+$('fixed').innerHTML=['ordered','cover','witness','clash','width','gap','half','soft','mixed','H'].map(a=>'<tr class="'+(a=='witness'?'main':'')+'"><td>'+a+'</td>'+['shared_64_recall','zero1','joint_err','return8_fp'].map(k=>'<td>'+pc(data[a][k])+'</td>').join('')+'</tr>').join('');
+function story(i){
+ let r=cases[i],v=r.changes.find(c=>!c.clash&&c.example),n=x=>x.toFixed(5).replace('.',',');
+ $('good').setAttribute('aria-pressed',!i);$('bad').setAttribute('aria-pressed',!!i);
+ let row=(a,x)=>'<tr><td>'+a+'</td>'+x.map(d=>'<td>'+(d||'·')+'</td>').join('')+'</tr>';
+ $('story').innerHTML='<div class="small">Сеть '+r.seed+' · проба '+r.rep+' · клетка '+v.cell+'</div><div class="tablebox"><table><thead><tr><th>Эпизод</th><th>Свой</th><th>Порт 1</th><th>Порт 2</th><th>Порт 3</th><th>Порт 4</th></tr></thead><tbody>'+row('Эффект №'+v.old.event,v.old.local)+row('Нуль №'+v.new.event,v.new.local)+row('Другой нуль №'+v.example.event,v.example.local)+row('Запрос',v.query)+'</tbody></table></div><p class="hint">Точка обозначает пропуск датчика. Цифры — локальные коды.</p><div class="example"><div class="summary">Выход сети &nbsp; '+n(r.z.ordered)+' → '+n(r.z.witness)+'</div><p>'+(i?'На порту 4 пропуск. Эпизод 65 подсказал возможное объяснение. Однако в эпизоде 66 сочетание AB действительно перестало давать эффект. Сеть ошибочно превысила порог по модулю.':'У нового нуля скрыты порты 1 и 3. В эпизоде 42 на этих портах были другие значения, чем в эпизоде 1. Две клетки вернули прежнему опыту больший вес. Ответ сети пересёк порог 0,10 правильно.')+'</p></div>';
+}
+$('good').onclick=()=>story(0);$('bad').onclick=()=>story(1);story(0);refresh();
+</script></body></html>

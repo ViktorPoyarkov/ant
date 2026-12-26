@@ -1,0 +1,22 @@
+{
+  "split": "dev",
+  "seed_range": [
+    973030000,
+    973030031
+  ],
+  "raw_sha256": "00d3eb4131f6f059f71b009bf65c7f127065989cd213f213ea2fc02b983d8999",
+  "raw_rows": 131072,
+  "arms": [
+    "N",
+    "G",
+    "H",
+    "tri",
+    "recent",
+    "open_only",
+    "mixed",
+    "ordered",
+    "reverse",
+    "midpoint"
+  ],
+  "protocol_sha256": "dbd281ba38b1a2b93147c9f5f41caacbf22bd1bdd01da7a4d64ca15b4ad3d147"
+}
