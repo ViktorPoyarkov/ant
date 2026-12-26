@@ -1,0 +1,57 @@
+{
+  "stage": "n75",
+  "python": "3.14.4",
+  "system": "Windows-11-10.0.26300-SP0",
+  "zlib": "1.3.1.zlib-ng",
+  "resident_bytes": 8003,
+  "probes": 1536,
+  "full_panel_cases": 3,
+  "scope": "Local calls on one fixed shared snapshot, no observer cache. Existing code-address caches warmed.",
+  "variants": {
+    "H": {
+      "retained_bytes": 160,
+      "peak_bytes": 1720,
+      "median_ns_per_read": 40544.514973958336,
+      "samples_ns_per_read": [
+        39509.928385416664,
+        42136.165364583336,
+        41084.5703125,
+        42407.405598958336,
+        40544.514973958336,
+        40231.184895833336,
+        39795.247395833336
+      ],
+      "measured_calls": 43008
+    },
+    "ordered": {
+      "retained_bytes": 0,
+      "peak_bytes": 1720,
+      "median_ns_per_read": 42725.944010416664,
+      "samples_ns_per_read": [
+        42713.362630208336,
+        41937.727864583336,
+        44845.458984375,
+        42842.67578125,
+        40877.376302083336,
+        45342.220052083336,
+        42725.944010416664
+      ],
+      "measured_calls": 43008
+    },
+    "mixed": {
+      "retained_bytes": 0,
+      "peak_bytes": 1720,
+      "median_ns_per_read": 41986.946614583336,
+      "samples_ns_per_read": [
+        41358.186848958336,
+        41986.946614583336,
+        40968.668619791664,
+        40684.733072916664,
+        48410.986328125,
+        45577.376302083336,
+        44292.024739583336
+      ],
+      "measured_calls": 43008
+    }
+  }
+}

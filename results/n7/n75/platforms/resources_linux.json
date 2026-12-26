@@ -1,0 +1,57 @@
+{
+  "stage": "n75",
+  "python": "3.14.4",
+  "system": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+  "zlib": "1.3.1",
+  "resident_bytes": 8003,
+  "probes": 1536,
+  "full_panel_cases": 3,
+  "scope": "Local calls on one fixed shared snapshot, no observer cache. Existing code-address caches warmed.",
+  "variants": {
+    "H": {
+      "retained_bytes": 160,
+      "peak_bytes": 1720,
+      "median_ns_per_read": 66421.48307291667,
+      "samples_ns_per_read": [
+        64536.6640625,
+        66421.48307291667,
+        66893.70686848958,
+        67787.70703125,
+        67707.65087890625,
+        63710.04052734375,
+        63956.632486979164
+      ],
+      "measured_calls": 43008
+    },
+    "ordered": {
+      "retained_bytes": 0,
+      "peak_bytes": 1720,
+      "median_ns_per_read": 67311.87125651042,
+      "samples_ns_per_read": [
+        66590.0,
+        64982.53173828125,
+        71673.2470703125,
+        68882.73795572917,
+        66407.1455078125,
+        67311.87125651042,
+        70309.24267578125
+      ],
+      "measured_calls": 43008
+    },
+    "mixed": {
+      "retained_bytes": 0,
+      "peak_bytes": 1720,
+      "median_ns_per_read": 68404.31510416667,
+      "samples_ns_per_read": [
+        66924.23502604167,
+        68643.93701171875,
+        68095.1943359375,
+        70497.97737630208,
+        63838.75048828125,
+        68404.31510416667,
+        75381.65641276042
+      ],
+      "measured_calls": 43008
+    }
+  }
+}

@@ -1,0 +1,3873 @@
+{
+  "manifest": {
+    "inputs": {
+      "stage": "n75",
+      "split": "confirm",
+      "seeds": [
+        975031000,
+        975031001,
+        975031002,
+        975031003,
+        975031004,
+        975031005,
+        975031006,
+        975031007,
+        975031008,
+        975031009,
+        975031010,
+        975031011,
+        975031012,
+        975031013,
+        975031014,
+        975031015,
+        975031016,
+        975031017,
+        975031018,
+        975031019,
+        975031020,
+        975031021,
+        975031022,
+        975031023,
+        975031024,
+        975031025,
+        975031026,
+        975031027,
+        975031028,
+        975031029,
+        975031030,
+        975031031,
+        975031032,
+        975031033,
+        975031034,
+        975031035,
+        975031036,
+        975031037,
+        975031038,
+        975031039,
+        975031040,
+        975031041,
+        975031042,
+        975031043,
+        975031044,
+        975031045,
+        975031046,
+        975031047,
+        975031048,
+        975031049,
+        975031050,
+        975031051,
+        975031052,
+        975031053,
+        975031054,
+        975031055,
+        975031056,
+        975031057,
+        975031058,
+        975031059,
+        975031060,
+        975031061,
+        975031062,
+        975031063,
+        975031064,
+        975031065,
+        975031066,
+        975031067,
+        975031068,
+        975031069,
+        975031070,
+        975031071,
+        975031072,
+        975031073,
+        975031074,
+        975031075,
+        975031076,
+        975031077,
+        975031078,
+        975031079,
+        975031080,
+        975031081,
+        975031082,
+        975031083,
+        975031084,
+        975031085,
+        975031086,
+        975031087,
+        975031088,
+        975031089,
+        975031090,
+        975031091,
+        975031092,
+        975031093,
+        975031094,
+        975031095,
+        975031096,
+        975031097,
+        975031098,
+        975031099,
+        975031100,
+        975031101,
+        975031102,
+        975031103,
+        975031104,
+        975031105,
+        975031106,
+        975031107,
+        975031108,
+        975031109,
+        975031110,
+        975031111,
+        975031112,
+        975031113,
+        975031114,
+        975031115,
+        975031116,
+        975031117,
+        975031118,
+        975031119,
+        975031120,
+        975031121,
+        975031122,
+        975031123,
+        975031124,
+        975031125,
+        975031126,
+        975031127,
+        975031128,
+        975031129,
+        975031130,
+        975031131,
+        975031132,
+        975031133,
+        975031134,
+        975031135,
+        975031136,
+        975031137,
+        975031138,
+        975031139,
+        975031140,
+        975031141,
+        975031142,
+        975031143,
+        975031144,
+        975031145,
+        975031146,
+        975031147,
+        975031148,
+        975031149,
+        975031150,
+        975031151,
+        975031152,
+        975031153,
+        975031154,
+        975031155,
+        975031156,
+        975031157,
+        975031158,
+        975031159,
+        975031160,
+        975031161,
+        975031162,
+        975031163,
+        975031164,
+        975031165,
+        975031166,
+        975031167,
+        975031168,
+        975031169,
+        975031170,
+        975031171,
+        975031172,
+        975031173,
+        975031174,
+        975031175,
+        975031176,
+        975031177,
+        975031178,
+        975031179,
+        975031180,
+        975031181,
+        975031182,
+        975031183,
+        975031184,
+        975031185,
+        975031186,
+        975031187,
+        975031188,
+        975031189,
+        975031190,
+        975031191,
+        975031192,
+        975031193,
+        975031194,
+        975031195,
+        975031196,
+        975031197,
+        975031198,
+        975031199,
+        975031200,
+        975031201,
+        975031202,
+        975031203,
+        975031204,
+        975031205,
+        975031206,
+        975031207,
+        975031208,
+        975031209,
+        975031210,
+        975031211,
+        975031212,
+        975031213,
+        975031214,
+        975031215,
+        975031216,
+        975031217,
+        975031218,
+        975031219,
+        975031220,
+        975031221,
+        975031222,
+        975031223,
+        975031224,
+        975031225,
+        975031226,
+        975031227,
+        975031228,
+        975031229,
+        975031230,
+        975031231,
+        975031232,
+        975031233,
+        975031234,
+        975031235,
+        975031236,
+        975031237,
+        975031238,
+        975031239,
+        975031240,
+        975031241,
+        975031242,
+        975031243,
+        975031244,
+        975031245,
+        975031246,
+        975031247,
+        975031248,
+        975031249,
+        975031250,
+        975031251,
+        975031252,
+        975031253,
+        975031254,
+        975031255
+      ],
+      "modules": {
+        "n71": "d7e2b4879467aba4d2f2bf70088f8597ce5d999c11460d49ac32901ab718311b",
+        "n73": "c71e51e6090645d23e5875a9e774378910c0d43a2763f880986c006b09d7d162",
+        "n74": "38143f0129510ce3724595c34c4a752c34bc1fd5846a470c1f55b69565c2e499",
+        "n75": "0b2b3229e4184ec0d874ee9c6f12c0b27245dafb77b992a96aed7bc4805af902"
+      },
+      "files": {
+        "research/n7/n75_brief/protocol.json": "dbd281ba38b1a2b93147c9f5f41caacbf22bd1bdd01da7a4d64ca15b4ad3d147",
+        "research/n7/n75_brief/limits.py": "02ba20101c4d58c3ce7d0c8e03ef4fccb155cf851948047869b9382d43cf0f2e",
+        "research/n7/n75_brief/score.py": "ae2e504b19736077b2f6428a89eb8a890776f7a6eb183699adda3ab7d9834a03"
+      }
+    },
+    "revision": "ef905502b41aebb8743cda7259a43c6d8f5630ed"
+  },
+  "complete": {
+    "stage": "n75",
+    "split": "confirm",
+    "tables": {
+      "raw.csv.gz": {
+        "rows": 1048576,
+        "sha256": "19c0278b36c60a4f45f1561673da4bf148c08f62a528b672c41e1126b750c390"
+      },
+      "stress.csv.gz": {
+        "rows": 46080,
+        "sha256": "3213d61a65f89bb598ef6f6f444e126c2aef471941378f9c9e09e39522b6fbe9"
+      },
+      "controls.csv.gz": {
+        "rows": 512,
+        "sha256": "689d263a72b9a51c72a483977b0f09e798794c13791f3907df9b7d90fc0562bc"
+      },
+      "snapshots.jsonl.gz": {
+        "rows": 16640,
+        "sha256": "b8f0224f49d673f601e60dcae988df7eb98510b26b957f5007175a610b18f702"
+      },
+      "tapes.jsonl.gz": {
+        "rows": 256,
+        "sha256": "9d68080aed25dce3e1a89cc9569629cd16569f899935b0c1fe097a115a1d2293"
+      }
+    }
+  },
+  "restored_snapshots": 16640,
+  "probe_signatures": 1048576,
+  "decoded_states_sha256": "daed9503f0452dca66a7179d2581277ade543aff793dd1b5e66ffc27ab3e97c2",
+  "examples": {
+    "flip_gain": {
+      "key": {
+        "seed": "975031000",
+        "scenario": "A_to_B",
+        "phase": "flip",
+        "step": "8",
+        "pattern": "10",
+        "rep": "1",
+        "d": "-1",
+        "truth": "1"
+      },
+      "state_sha256": "2a623a016d78b24982ff7dc233ae2b86f8b42b83a80ee80fdb68ff7ab0f8840d",
+      "tape_sha256": "de377391bd355f9fe5de769e5998728df1f80072416a198852183cb835876c7d",
+      "forecasts": {
+        "mixed": 0.054183576533510185,
+        "ordered": 0.1027946876446213
+      },
+      "changed_cells": [
+        {
+          "cell": 3,
+          "query": [
+            6,
+            3,
+            6,
+            6,
+            4
+          ],
+          "older": {
+            "episode": 128,
+            "age": 9,
+            "outcome": 0,
+            "packet": [
+              6,
+              3,
+              6,
+              6,
+              4
+            ],
+            "observed_pattern": "10"
+          },
+          "newer": {
+            "episode": 133,
+            "age": 4,
+            "outcome": 1,
+            "packet": [
+              6,
+              3,
+              6,
+              6,
+              4
+            ],
+            "observed_pattern": "10"
+          },
+          "alternative": null,
+          "first": [
+            false,
+            false,
+            false
+          ],
+          "local": {
+            "mixed": 0.25,
+            "ordered": 0.4444444444444444
+          }
+        },
+        {
+          "cell": 8,
+          "query": [
+            3,
+            0,
+            0,
+            3,
+            3
+          ],
+          "older": {
+            "episode": 128,
+            "age": 9,
+            "outcome": 0,
+            "packet": [
+              3,
+              1,
+              3,
+              3,
+              3
+            ],
+            "observed_pattern": "10"
+          },
+          "newer": {
+            "episode": 133,
+            "age": 4,
+            "outcome": 1,
+            "packet": [
+              3,
+              1,
+              2,
+              3,
+              3
+            ],
+            "observed_pattern": "10"
+          },
+          "alternative": null,
+          "first": [
+            false,
+            false,
+            false
+          ],
+          "local": {
+            "mixed": 0.25,
+            "ordered": 0.4444444444444444
+          }
+        },
+        {
+          "cell": 9,
+          "query": [
+            3,
+            1,
+            1,
+            3,
+            5
+          ],
+          "older": {
+            "episode": 128,
+            "age": 9,
+            "outcome": 0,
+            "packet": [
+              3,
+              1,
+              1,
+              3,
+              5
+            ],
+            "observed_pattern": "10"
+          },
+          "newer": {
+            "episode": 133,
+            "age": 4,
+            "outcome": 1,
+            "packet": [
+              3,
+              1,
+              0,
+              3,
+              5
+            ],
+            "observed_pattern": "10"
+          },
+          "alternative": null,
+          "first": [
+            false,
+            false,
+            false
+          ],
+          "local": {
+            "mixed": 0.25,
+            "ordered": 0.4444444444444444
+          }
+        },
+        {
+          "cell": 11,
+          "query": [
+            3,
+            6,
+            3,
+            5,
+            3
+          ],
+          "older": {
+            "episode": 128,
+            "age": 9,
+            "outcome": 0,
+            "packet": [
+              3,
+              6,
+              3,
+              5,
+              3
+            ],
+            "observed_pattern": "10"
+          },
+          "newer": {
+            "episode": 133,
+            "age": 4,
+            "outcome": 1,
+            "packet": [
+              3,
+              6,
+              3,
+              5,
+              3
+            ],
+            "observed_pattern": "10"
+          },
+          "alternative": null,
+          "first": [
+            false,
+            false,
+            false
+          ],
+          "local": {
+            "mixed": 0.25,
+            "ordered": 0.4444444444444444
+          }
+        }
+      ]
+    },
+    "rare_loss": {
+      "key": {
+        "seed": "975031001",
+        "scenario": "shared",
+        "phase": "shared",
+        "step": "64",
+        "pattern": "11",
+        "rep": "11",
+        "d": "-1",
+        "truth": "-1"
+      },
+      "state_sha256": "f47f1ca29b4cdf7ca9ee2d4aa866d442604041f0d6583191b6d278ab3b6fca53",
+      "tape_sha256": "b90e8cbb163111620bcd9668b0851a0b9e95382fd23a191a49a3d887e2a9f6b4",
+      "forecasts": {
+        "mixed": -0.10904837743874796,
+        "ordered": -0.0830067107720813
+      },
+      "changed_cells": [
+        {
+          "cell": 4,
+          "query": [
+            4,
+            0,
+            3,
+            5,
+            3
+          ],
+          "older": {
+            "episode": 1,
+            "age": 64,
+            "outcome": -1,
+            "packet": [
+              4,
+              5,
+              3,
+              5,
+              3
+            ],
+            "observed_pattern": "11"
+          },
+          "newer": {
+            "episode": 33,
+            "age": 32,
+            "outcome": 0,
+            "packet": [
+              4,
+              5,
+              3,
+              5,
+              3
+            ],
+            "observed_pattern": "01"
+          },
+          "alternative": null,
+          "first": [
+            true,
+            true,
+            true
+          ],
+          "local": {
+            "mixed": -0.25,
+            "ordered": -0.1111111111111111
+          }
+        },
+        {
+          "cell": 9,
+          "query": [
+            6,
+            3,
+            1,
+            3,
+            6
+          ],
+          "older": {
+            "episode": 1,
+            "age": 64,
+            "outcome": -1,
+            "packet": [
+              6,
+              3,
+              1,
+              3,
+              6
+            ],
+            "observed_pattern": "11"
+          },
+          "newer": {
+            "episode": 43,
+            "age": 22,
+            "outcome": 0,
+            "packet": [
+              6,
+              3,
+              0,
+              3,
+              0
+            ],
+            "observed_pattern": "01"
+          },
+          "alternative": null,
+          "first": [
+            true,
+            true,
+            true
+          ],
+          "local": {
+            "mixed": -0.25,
+            "ordered": -0.1111111111111111
+          }
+        },
+        {
+          "cell": 13,
+          "query": [
+            1,
+            6,
+            5,
+            0,
+            4
+          ],
+          "older": {
+            "episode": 1,
+            "age": 64,
+            "outcome": -1,
+            "packet": [
+              1,
+              6,
+              5,
+              2,
+              4
+            ],
+            "observed_pattern": "11"
+          },
+          "newer": {
+            "episode": 58,
+            "age": 7,
+            "outcome": 0,
+            "packet": [
+              1,
+              0,
+              5,
+              4,
+              4
+            ],
+            "observed_pattern": "10"
+          },
+          "alternative": null,
+          "first": [
+            true,
+            true,
+            true
+          ],
+          "local": {
+            "mixed": -0.25,
+            "ordered": -0.1111111111111111
+          }
+        }
+      ]
+    }
+  },
+  "by_sign": [
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "false",
+      "count": 3966
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 2943
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 2986
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 2097
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "false",
+      "count": 4218
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 3220
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 3303
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 2293
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 3967
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 3879
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 88
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 2448
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 2421
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 27
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 334
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 323
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 11
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 1357
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 1342
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 15
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 4222
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 4141
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 81
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 2815
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 2791
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 24
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 386
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 373
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 13
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 1546
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 1532
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 14
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "false",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 3504
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 3510
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 2928
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "false",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 3775
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 3772
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 3315
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 351
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 351
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 88
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 88
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 20
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 20
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 31
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 31
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 398
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 398
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 97
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 97
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 32
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 32
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 39
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 39
+    },
+    {
+      "scenario": "A_to_B",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 3880
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 88
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 2542
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 2510
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 32
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 397
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 385
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 12
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 1471
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 1449
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 22
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 4119
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 105
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 2695
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 2659
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 36
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 428
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 403
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 25
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 1556
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 1535
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 21
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "false",
+      "count": 3965
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 3010
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 3063
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 2148
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "false",
+      "count": 4216
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 3139
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 3185
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 2261
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "flip",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 378
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 378
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 108
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 108
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 17
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 17
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 53
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 53
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 371
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 371
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 87
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 87
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 22
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 22
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 27
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 27
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "01",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "false",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 3500
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 3521
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 3027
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 3968
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": -1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "false",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "H",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "false",
+      "count": 3719
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "mixed",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "false",
+      "count": 3731
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "open_only",
+      "measure": "wrong_sign",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "false",
+      "count": 3140
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "miss",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "n",
+      "count": 4224
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "weak",
+      "count": 0
+    },
+    {
+      "scenario": "B_to_A",
+      "phase": "return",
+      "step": 8,
+      "pattern": "10",
+      "d": 1,
+      "arm": "ordered",
+      "measure": "wrong_sign",
+      "count": 0
+    }
+  ]
+}

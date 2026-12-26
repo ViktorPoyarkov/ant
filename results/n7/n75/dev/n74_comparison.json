@@ -1,0 +1,31 @@
+{
+  "checked": 2720,
+  "different": 0,
+  "maximum_absolute_difference": 0.0,
+  "fields": [
+    "fp",
+    "miss",
+    "AND",
+    "MAE",
+    "W",
+    "shared_64_recall",
+    "shared_64_fp",
+    "shared_64_ber",
+    "A5",
+    "new_miss",
+    "old_nonzero",
+    "back_8_miss",
+    "back_8_fp",
+    "back_8",
+    "back_32_miss",
+    "back_32_fp",
+    "back_32"
+  ],
+  "arms": [
+    "G",
+    "H",
+    "N",
+    "recent",
+    "tri"
+  ]
+}

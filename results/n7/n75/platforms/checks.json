@@ -1,0 +1,30 @@
+{
+  "Windows": {
+    "archived_tests": [
+      "Ran 18 tests in 0.441s"
+    ],
+    "project_tests": [
+      "Ran 306 tests in 198.551s"
+    ],
+    "confirmation": [
+      "Complete n75 confirm seconds 333.75",
+      "Verified n75 confirm 5 tables",
+      "Audit n75 confirm 16640 snapshots, 1048576 signed probes, 2 examples"
+    ],
+    "canonical_restoration": true
+  },
+  "Ubuntu": {
+    "archived_tests": [
+      "Ran 18 tests in 0.503s"
+    ],
+    "project_tests": [
+      "Ran 306 tests in 196.197s"
+    ],
+    "confirmation": [
+      "Complete n75 confirm seconds 432.6",
+      "Verified n75 confirm 5 tables",
+      "Audit n75 confirm 16640 snapshots, 1048576 signed probes, 2 examples"
+    ],
+    "canonical_restoration": true
+  }
+}
