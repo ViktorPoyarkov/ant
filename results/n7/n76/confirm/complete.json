@@ -1,0 +1,26 @@
+{
+  "stage": "n76",
+  "split": "confirm",
+  "tables": {
+    "legacy.csv.gz": {
+      "rows": 1048576,
+      "sha256": "f09eb5918af6d45a9a87b05ca46ab3da07ef5e19308f7635200c4e36e2634c57"
+    },
+    "fork.csv.gz": {
+      "rows": 1032192,
+      "sha256": "49f1ca8582c26e114652f8d5e4540fd13383fc74d948c2047a0d7e10a4515d68"
+    },
+    "triplets.csv.gz": {
+      "rows": 768,
+      "sha256": "f57bc7cb157c415fd94ef9a81d306f3d29e63b76164a85b6ba4a21827d8d4d4d"
+    },
+    "snapshots.jsonl.gz": {
+      "rows": 26112,
+      "sha256": "18985559ef1fada45760b9e19d08ce1c2ee8b8426d692bceded1759f14c317ec"
+    },
+    "tapes.jsonl.gz": {
+      "rows": 256,
+      "sha256": "50eaae70f50ca73efe65e161007d34d3d5576f5d3faa9f7e3e470fd46744f4e1"
+    }
+  }
+}

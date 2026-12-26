@@ -1,0 +1,268 @@
+{
+  "rescued": {
+    "key": {
+      "seed": "976031002",
+      "scenario": "noisy",
+      "phase": "side",
+      "step": "4",
+      "pattern": "11",
+      "rep": "23",
+      "d": "-1",
+      "truth": "-1"
+    },
+    "state_sha256": "a9b169c9ae66b9970b5a3b1ce7a12f2acda44a253d988fb0f7fb3874ea4e82eb",
+    "tape_sha256": "c732d04362a1fcb503dac8df274bddda509f6383c040b1fe59a2d994fce98c9a",
+    "forecasts": {
+      "ordered": -0.09101224395575405,
+      "clash": -0.0996927995113096,
+      "witness": -0.10837335506686516
+    },
+    "changed_cells": [
+      {
+        "cell": 4,
+        "query": [
+          1,
+          2,
+          0,
+          1,
+          0
+        ],
+        "older": {
+          "episode": 1,
+          "age": 68,
+          "outcome": -1,
+          "packet": [
+            1,
+            2,
+            6,
+            1,
+            5
+          ],
+          "observed_pattern": "11"
+        },
+        "newer": {
+          "episode": 61,
+          "age": 8,
+          "outcome": 0,
+          "packet": [
+            1,
+            2,
+            5,
+            1,
+            0
+          ],
+          "observed_pattern": "01"
+        },
+        "alternative": null,
+        "first": [
+          true,
+          true,
+          true
+        ],
+        "local": {
+          "ordered": -0.1111111111111111,
+          "clash": -0.25,
+          "witness": -0.25
+        }
+      },
+      {
+        "cell": 10,
+        "query": [
+          6,
+          6,
+          5,
+          2,
+          3
+        ],
+        "older": {
+          "episode": 1,
+          "age": 68,
+          "outcome": -1,
+          "packet": [
+            6,
+            6,
+            5,
+            2,
+            3
+          ],
+          "observed_pattern": "11"
+        },
+        "newer": {
+          "episode": 61,
+          "age": 8,
+          "outcome": 0,
+          "packet": [
+            6,
+            0,
+            0,
+            2,
+            3
+          ],
+          "observed_pattern": "01"
+        },
+        "alternative": {
+          "episode": 55,
+          "age": 14,
+          "outcome": 0,
+          "packet": [
+            6,
+            3,
+            5,
+            2,
+            3
+          ],
+          "observed_pattern": "01"
+        },
+        "first": [
+          true,
+          true,
+          true
+        ],
+        "local": {
+          "ordered": -0.1111111111111111,
+          "clash": -0.1111111111111111,
+          "witness": -0.25
+        }
+      }
+    ]
+  },
+  "false_retention": {
+    "key": {
+      "seed": "976031002",
+      "scenario": "noisy",
+      "phase": "zero",
+      "step": "1",
+      "pattern": "11",
+      "rep": "1",
+      "d": "-1",
+      "truth": "0"
+    },
+    "state_sha256": "3956fb6509f600799f5603d40dd8518b76d234c3f2be45090daa9b5143218129",
+    "tape_sha256": "e3447a8fbe161a0b6983703f9ef8e3df0b632c3dc437a5bd3ce15ff652122569",
+    "forecasts": {
+      "ordered": -0.09472072546192106,
+      "clash": -0.09472072546192106,
+      "witness": -0.11208183657303217
+    },
+    "changed_cells": [
+      {
+        "cell": 4,
+        "query": [
+          1,
+          2,
+          6,
+          1,
+          5
+        ],
+        "older": {
+          "episode": 1,
+          "age": 65,
+          "outcome": -1,
+          "packet": [
+            1,
+            2,
+            6,
+            1,
+            5
+          ],
+          "observed_pattern": "11"
+        },
+        "newer": {
+          "episode": 66,
+          "age": 0,
+          "outcome": 0,
+          "packet": [
+            1,
+            2,
+            0,
+            1,
+            5
+          ],
+          "observed_pattern": "11"
+        },
+        "alternative": {
+          "episode": 61,
+          "age": 5,
+          "outcome": 0,
+          "packet": [
+            1,
+            2,
+            5,
+            1,
+            0
+          ],
+          "observed_pattern": "01"
+        },
+        "first": [
+          true,
+          true,
+          true
+        ],
+        "local": {
+          "ordered": -0.1111111111111111,
+          "clash": -0.1111111111111111,
+          "witness": -0.25
+        }
+      },
+      {
+        "cell": 9,
+        "query": [
+          2,
+          5,
+          3,
+          6,
+          6
+        ],
+        "older": {
+          "episode": 1,
+          "age": 65,
+          "outcome": -1,
+          "packet": [
+            2,
+            5,
+            3,
+            6,
+            6
+          ],
+          "observed_pattern": "11"
+        },
+        "newer": {
+          "episode": 66,
+          "age": 0,
+          "outcome": 0,
+          "packet": [
+            2,
+            5,
+            3,
+            0,
+            6
+          ],
+          "observed_pattern": "11"
+        },
+        "alternative": {
+          "episode": 61,
+          "age": 5,
+          "outcome": 0,
+          "packet": [
+            2,
+            0,
+            3,
+            5,
+            6
+          ],
+          "observed_pattern": "01"
+        },
+        "first": [
+          true,
+          true,
+          true
+        ],
+        "local": {
+          "ordered": -0.1111111111111111,
+          "clash": -0.1111111111111111,
+          "witness": -0.25
+        }
+      }
+    ]
+  }
+}

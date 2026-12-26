@@ -1,0 +1,19 @@
+{
+  "stage": "n76",
+  "split": "dev",
+  "same_tables_after_decompression": [
+    "fork.csv.gz",
+    "legacy.csv.gz",
+    "tapes.jsonl.gz",
+    "triplets.csv.gz"
+  ],
+  "different_snapshot_encoding": [
+    "snapshots.jsonl.gz"
+  ],
+  "decoded_states_sha256": "cde773fa00ae3bc5f17e70703157b117e36591b01acd5f617a51d19abb7688dd",
+  "restored_snapshots": 3264,
+  "signed_probes": 260096,
+  "numerically_different_rows": 0,
+  "maximum_absolute_difference": 0.0,
+  "binary_decisions_changed": 0
+}

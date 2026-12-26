@@ -1,6 +1,6 @@
 # ANT N7.5 и N7.6 · воспроизведение
 
-[Протокол N7.5](../../research/n7/n75_brief/ANT_N75_RESEARCH_TASK.md) · [Протокол N7.6](../../research/n7/n76_brief/ANT_N76_RESEARCH_TASK.md) · [Фиксация N7.5](n75_registration.md)
+[Протокол N7.5](../../research/n7/n75_brief/ANT_N75_RESEARCH_TASK.md) · [Протокол N7.6](../../research/n7/n76_brief/ANT_N76_RESEARCH_TASK.md) · [Фиксация N7.5](n75_registration.md) · [Фиксация N7.6](n76_registration.md)
 
 ## Восстановление N7.5 и проверка пилотов
 
@@ -29,6 +29,8 @@ python -B -m tools.n7_read_resources n76 artifacts/n76-resources-v1.json
 ```
 
 На разработке используется `--split dev` с другими каталогами и именами выходов. Для нового прогона выберите свободные имена. Для продолжения незавершённого прогона после остановки предыдущего процесса используйте тот же путь и `--resume`. Перед публикацией конечных таблиц каждая готовая сеть читается из подписанной контрольной точки. При наличии `complete.json` можно начать сразу с проверки, скорера или аудита. Подтверждающий запуск сверяет зарегистрированный в Git протокол, диапазон и хеши исходников.
+
+Для сверки платформ используйте `python -B -m tools.n7_platform_match windows-audit.json linux-audit.json comparison.json`. Парные количества сетей воспроизводятся командой `python -B -m tools.n7_trial_report n76 artifacts/n76-confirm-analysis-v1 report.json`. График строится из тех же таблиц в Matplotlib 3.10.8 командой `python -B -m tools.n7_charts n76 artifacts/n76-confirm-analysis-v1 figures`. Для N7.5 замените обозначение этапа и путь к таблицам.
 
 ## Сырые данные и состояния
 
