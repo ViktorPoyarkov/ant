@@ -1,0 +1,110 @@
+{
+  "common": {
+    "audit": {
+      "audited": {
+        "F": 327680,
+        "P": 327680,
+        "T": 1572864,
+        "snapshots": 42240
+      },
+      "split": "confirm",
+      "states_sha256": "90ae08835cc64cf18d8a92fd0b96638e435d1622f76066d4e529b2efb3d10a4f",
+      "tables": {
+        "bridge.csv.gz": {
+          "rows": 327680,
+          "sha256": "227658e3da70af00f881d2f793200ef6226bb4562ac6deefc2b0f5b420bc9d19"
+        },
+        "choice/frozen.csv.gz": {
+          "rows": 327680,
+          "sha256": "d91d96ec327ecbf9e2f02cce1df1be1c401cc6dd5f4f8895ccf43814e8d1f1b9"
+        },
+        "choice/states.jsonl": {
+          "rows": 256,
+          "sha256": "5cc998a859b1e0a44ca49bf64bbb9d6e5558e9a0c66cb1d7be106605459d09bd"
+        },
+        "choice/steps.csv.gz": {
+          "rows": 1572864,
+          "sha256": "7f1ff6f1bade8b72a6446dc6b9a710de782762dc0999ed0d6611ad330621c3e0"
+        },
+        "snapshots.jsonl.gz": {
+          "rows": 42240,
+          "sha256": "4e47b3f98ecdc7b8dfdb8c4e338560ccd207d4de17a105be43a5ccaf7c9918aa"
+        },
+        "tapes.jsonl.gz": {
+          "rows": 256,
+          "sha256": "93a0abae76bb8572e90ea1a411b8a7a6b6a48bbbb02fcdbb516342f5727a8c0a"
+        }
+      }
+    },
+    "input_sha256": "bab723387bf01a11b94af2324cbb12065e65e2bf72c148df6f6bba66dfacc43f",
+    "observer": {
+      "contrasts.csv": "2726c667e937c0c3ecca71b839d6b411348eb6903b75669a18d6dc9689da450d",
+      "counts.json": "9aac5743884abb4235990018582847f6b599facff136c30a977dfa6655f69a2d",
+      "frozen.csv": "423619f1c2d83f39082e4f3d40d1e168cb2f31c1df0af97332afc988d9ec8ebf",
+      "frozen_means.csv": "7056cbc007583b03e404f602bd28a7c79436201770812d2485ce48ab406f0347",
+      "thermal.csv": "7d8bca79566762d82fae51c04c79ded02f1f5a4e2aa1de0c0e7dd6d8461a8f1f",
+      "thermal_means.csv": "db519dfdd7815aace948ad340d48cc16e8f452e00ec0812bb33229da4ea8e60f",
+      "transfer.csv": "4babec51cf95a926fc29b2836962cc84c645f90f21ad40d1c1d37d9d2844ebc0",
+      "transfer_means.csv": "217a9647ccbe7494bc32e6089ab0e7c624c6b8f39746d5e2403fe1b0482c64ca"
+    },
+    "revision": "c9f460b1629391d3dafa0e975d509233f5b1e64a",
+    "transfer_windows_sha256": "8ea9050440d96410a4b47278e84bc67563f545341b83c350f38d94d5f476a19b"
+  },
+  "exact_cross_platform": true,
+  "platform": {
+    "Ubuntu": {
+      "archive_log_sha256": "3be68b17b36e482b3297df0a50df887c84ac499e0b747f5ada9452d3e0306c62",
+      "archive_tests": 15,
+      "python": "3.12.16",
+      "repository_tests": 315,
+      "system": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43"
+    },
+    "Windows": {
+      "archive_log_sha256": "f9356e3eed01c85091628643c007d9c492c92103e57987f725150b39910dc7e5",
+      "archive_tests": 15,
+      "python": "3.12.14",
+      "repository_tests": 315,
+      "system": "Windows-11-10.0.26300-SP0"
+    }
+  },
+  "published_sha256": {
+    "contrasts.csv": "2726c667e937c0c3ecca71b839d6b411348eb6903b75669a18d6dc9689da450d",
+    "counts.json": "9aac5743884abb4235990018582847f6b599facff136c30a977dfa6655f69a2d",
+    "frozen.csv.gz": "e2d606b2c58fba24056838481139f29f37216ef0eb422ba57492f3ae90b918f6",
+    "frozen_means.csv": "7056cbc007583b03e404f602bd28a7c79436201770812d2485ce48ab406f0347",
+    "thermal.csv.gz": "a1f72be25b9fb9b826d320f3e956c8bb550f1f84c30a89004de49c51088ae46e",
+    "thermal_means.csv": "db519dfdd7815aace948ad340d48cc16e8f452e00ec0812bb33229da4ea8e60f",
+    "transfer.csv.gz": "42428cf129b6ee01f3970ce87e015134490b309cc832f814476ca797e259aa3c",
+    "transfer_means.csv": "217a9647ccbe7494bc32e6089ab0e7c624c6b8f39746d5e2403fe1b0482c64ca",
+    "transfer_windows.csv.gz": "80e40760eca54b76c9498fd6f537b85f08d594db8c9d0732215c85ec2bff5bbf",
+    "transfer_windows_totals.csv": "c7a7f83621f77319912258ba15f81ee11922d39e1bba8971502d0d04b572f764"
+  },
+  "raw_location": "artifacts/n78-confirm-v1/raw",
+  "registered_manifest_sha256": "1ca9e7597f1d6b2dbe38fa1695242d816963e8586963e3183eab06f4ec874b83",
+  "registration": "c9f460b1629391d3dafa0e975d509233f5b1e64a",
+  "retrospective": {
+    "metric_checks": 7680,
+    "paired_reading_networks": 512,
+    "summary": {
+      "H": {
+        "early": 31,
+        "old_flip": 642,
+        "old_pre": -734,
+        "with_flip": 0.1822076612903226,
+        "without_flip": -3.2190020161290325
+      },
+      "witness": {
+        "early": 34,
+        "old_flip": 514,
+        "old_pre": -820,
+        "with_flip": 0.14751838235294118,
+        "without_flip": -3.3619025735294117
+      }
+    }
+  },
+  "schema": "ANT N7.8 validation",
+  "seed_range": [
+    978031000,
+    978031255
+  ]
+}

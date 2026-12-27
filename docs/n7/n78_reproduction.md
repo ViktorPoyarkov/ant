@@ -1,6 +1,6 @@
 # ANT N7.8 · воспроизведение
 
-[Задание](../../research/n7/n78_brief/ANT_N78_RESEARCH_TASK.md) · [Протокол](../../research/n7/n78_brief/design.json) · [Регистрация](../../configs/n7/n78_registration.json)
+[Задание](../../research/n7/n78_brief/ANT_N78_RESEARCH_TASK.md) · [Протокол](../../research/n7/n78_brief/design.json) · [Регистрация](../../configs/n7/n78_registration.json) · [Отчёт](n78_results.md) · [Проверка обеих платформ](../../results/n7/n78/verification.json)
 
 Используется CPython 3.12 со стандартной библиотекой. Эталонные журналы и исходный рисунок хранятся в приложении `ANT_N78_CODEX.zip`. Для полного воспроизведения комплекта запустите из распакованного архива.
 

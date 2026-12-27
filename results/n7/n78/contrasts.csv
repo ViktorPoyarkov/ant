@@ -1,0 +1,17 @@
+id,a,b,limit,mean,minus,equal,plus,upper,passed
+F1,zero,fr.learn.32.gap,-0.5,-0.896240234375,254,2,0,-0.86181640625,True
+F2,zero,fr.learn.64.gap,-0.5,-0.87109375,253,3,0,-0.8348388671875,True
+F3,fr.pool.64.gap,fr.learn.64.gap,-0.3,-0.870849609375,253,3,0,-0.8343505859375,True
+F4,fr.counter.64.gap,fr.learn.64.gap,-0.6,-1.7620849609375,256,0,0,-1.7169189453125,True
+F5,zero,fr.learn.48.gap,-0.25,-0.7330322265625,241,15,0,-0.67529296875,True
+T1,act_swap.local.cost,act_swap.cut.cost,0.0,-1.788482666015625,204,2,50,-1.247344970703125,True
+T2,act_swap.local.cost,act_swap.sign.cost,0.0,-2.491455078125,218,0,38,-1.900970458984375,True
+T3,act_swap.local.cost,act_swap.pool.cost,0.0,-2.5235595703125,211,0,45,-1.9921875,True
+T4,act_swap.local.cost,act_swap.timer.cost,0.0,-1.35626220703125,194,1,61,-0.779815673828125,True
+T5,act_swap.local.harms,act_swap.cut.harms,0.03,0.01177978515625,45,30,181,0.01519775390625,True
+S1,stable.local.cost,stable.cut.cost,0.1,-0.422698974609375,61,74,121,-0.087066650390625,True
+S2,wait_swap.local.cost,wait_swap.cut.cost,0.1,-0.32537841796875,61,86,109,-0.052001953125,True
+P1,orig.local.cost,orig.cut.cost,0.0,0.4075520833333333,115,0,141,0.9142049153645834,False
+P2,orig.local.cost,orig.sign.cost,0.0,0.4914347330729167,110,0,146,0.9288736979166666,False
+P3,orig.local.harms,orig.cut.harms,0.03,0.05010986328125,5,2,249,0.054097493489583336,False
+P4,orig.local.cost,orig.pool.cost,0.0,-0.49078369140625,171,1,84,-0.20786539713541666,True
