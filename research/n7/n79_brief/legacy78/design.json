@@ -1,0 +1,146 @@
+{
+  "label": "ANT N7.8 · proposal after N7.7",
+  "parent": "025ca5b3747100c4c87003e12ced61eece318878",
+  "dev": [
+    973030000,
+    973030031
+  ],
+  "proposed_confirm": [
+    978031000,
+    978031255
+  ],
+  "worlds": [
+    "stable",
+    "wait_swap",
+    "act_swap",
+    "neutral"
+  ],
+  "policies": [
+    "cut",
+    "sign",
+    "timer",
+    "pool",
+    "local",
+    "free"
+  ],
+  "length": 256,
+  "switch_after": 128,
+  "threshold": 0.1,
+  "lifetime": 96,
+  "depth": 8,
+  "initial_probes": [
+    8,
+    16,
+    24,
+    32
+  ],
+  "frozen_steps": [
+    0,
+    32,
+    40,
+    48,
+    64
+  ],
+  "frozen_pairs": 32,
+  "resamples": 40000,
+  "resample_seed": 978032001,
+  "family_alpha": 0.05,
+  "comparisons": [
+    [
+      "F1",
+      "zero",
+      "fr.learn.32.gap",
+      -0.5
+    ],
+    [
+      "F2",
+      "zero",
+      "fr.learn.64.gap",
+      -0.5
+    ],
+    [
+      "F3",
+      "fr.pool.64.gap",
+      "fr.learn.64.gap",
+      -0.3
+    ],
+    [
+      "F4",
+      "fr.counter.64.gap",
+      "fr.learn.64.gap",
+      -0.6
+    ],
+    [
+      "F5",
+      "zero",
+      "fr.learn.48.gap",
+      -0.25
+    ],
+    [
+      "T1",
+      "act_swap.local.cost",
+      "act_swap.cut.cost",
+      0.0
+    ],
+    [
+      "T2",
+      "act_swap.local.cost",
+      "act_swap.sign.cost",
+      0.0
+    ],
+    [
+      "T3",
+      "act_swap.local.cost",
+      "act_swap.pool.cost",
+      0.0
+    ],
+    [
+      "T4",
+      "act_swap.local.cost",
+      "act_swap.timer.cost",
+      0.0
+    ],
+    [
+      "T5",
+      "act_swap.local.harms",
+      "act_swap.cut.harms",
+      0.03
+    ],
+    [
+      "S1",
+      "stable.local.cost",
+      "stable.cut.cost",
+      0.1
+    ],
+    [
+      "S2",
+      "wait_swap.local.cost",
+      "wait_swap.cut.cost",
+      0.1
+    ],
+    [
+      "P1",
+      "orig.local.cost",
+      "orig.cut.cost",
+      0.0
+    ],
+    [
+      "P2",
+      "orig.local.cost",
+      "orig.sign.cost",
+      0.0
+    ],
+    [
+      "P3",
+      "orig.local.harms",
+      "orig.cut.harms",
+      0.03
+    ],
+    [
+      "P4",
+      "orig.local.cost",
+      "orig.pool.cost",
+      0.0
+    ]
+  ]
+}
