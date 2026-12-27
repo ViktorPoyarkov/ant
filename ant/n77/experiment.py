@@ -14,7 +14,7 @@ import subprocess
 from time import monotonic
 
 from ant.n5run import atomic, sources
-from ant.n73.experiment import canonical, compressed
+from ant.n73.experiment import compressed
 from ant.n75.dataset import read_json, save_checkpoint
 from .design import ACTIONS, BRIEF, PROTOCOL, RESTART_FIELDS, ROOT, TIMEOUT_FIELDS, seeds
 from .trial import simulate
@@ -102,8 +102,9 @@ def publish(out, split, files):
                 writer.writerow(fields)
                 write[name] = writer.writerow
             else:
-                def jsonl(row, stream=text):
-                    stream.write(canonical(row).decode("ascii") + "\n")
+                def jsonl(row, stream=text, archived_order=name == "states"):
+                    line = json.dumps(row, sort_keys=archived_order, separators=(",", ":"), allow_nan=False)
+                    stream.write(line + "\n")
                 write[name] = jsonl
         for seed, path in files.items():
             data = unpack(path, seed)
