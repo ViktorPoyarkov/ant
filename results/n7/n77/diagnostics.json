@@ -1,0 +1,589 @@
+{
+  "alarm": {
+    "H_cut_blind": {
+      "complete": 77,
+      "delivered": 77,
+      "delivered_no_free_step": 1,
+      "depleted_parent": 77,
+      "depleted_parent_without_alarm": 0,
+      "live_end_zero": 77,
+      "main_steps": 49152,
+      "networks": 256,
+      "no_burst": 0,
+      "no_free_step": 1,
+      "resumed": 0,
+      "triggered": 77,
+      "truncated": 0
+    },
+    "H_cut_learn": {
+      "complete": 77,
+      "delivered": 77,
+      "delivered_no_free_step": 1,
+      "depleted_parent": 77,
+      "depleted_parent_without_alarm": 0,
+      "live_end_zero": 4,
+      "main_steps": 49152,
+      "networks": 256,
+      "no_burst": 0,
+      "no_free_step": 1,
+      "resumed": 62,
+      "triggered": 77,
+      "truncated": 0
+    },
+    "witness_cut_blind": {
+      "complete": 81,
+      "delivered": 83,
+      "delivered_no_free_step": 3,
+      "depleted_parent": 83,
+      "depleted_parent_without_alarm": 0,
+      "live_end_zero": 83,
+      "main_steps": 49152,
+      "networks": 256,
+      "no_burst": 0,
+      "no_free_step": 3,
+      "resumed": 0,
+      "triggered": 83,
+      "truncated": 2
+    },
+    "witness_cut_learn": {
+      "complete": 81,
+      "delivered": 83,
+      "delivered_no_free_step": 3,
+      "depleted_parent": 83,
+      "depleted_parent_without_alarm": 0,
+      "live_end_zero": 3,
+      "main_steps": 49152,
+      "networks": 256,
+      "no_burst": 0,
+      "no_free_step": 3,
+      "resumed": 66,
+      "triggered": 83,
+      "truncated": 2
+    }
+  },
+  "main": {
+    "H_cut_blind": {
+      "actions": 6365,
+      "cost": 219686,
+      "empty_actions": 3355,
+      "harms": 944,
+      "helps": 2066,
+      "measured": 5749,
+      "skipped_help": 3635
+    },
+    "H_cut_chosen": {
+      "actions": 5749,
+      "cost": 219584,
+      "empty_actions": 2896,
+      "harms": 863,
+      "helps": 1990,
+      "measured": 5749,
+      "skipped_help": 3707
+    },
+    "H_cut_full": {
+      "actions": 4160,
+      "cost": 187103,
+      "empty_actions": 992,
+      "harms": 614,
+      "helps": 2554,
+      "measured": 49152,
+      "skipped_help": 3078
+    },
+    "H_cut_learn": {
+      "actions": 6744,
+      "cost": 218505,
+      "empty_actions": 3482,
+      "harms": 1030,
+      "helps": 2232,
+      "measured": 6744,
+      "skipped_help": 3481
+    },
+    "H_sign_chosen": {
+      "actions": 14571,
+      "cost": 215786,
+      "empty_actions": 10588,
+      "harms": 1354,
+      "helps": 2629,
+      "measured": 14571,
+      "skipped_help": 3099
+    },
+    "H_sign_full": {
+      "actions": 22185,
+      "cost": 176611,
+      "empty_actions": 16701,
+      "harms": 1497,
+      "helps": 3987,
+      "measured": 49152,
+      "skipped_help": 1698
+    },
+    "clash_cut_chosen": {
+      "actions": 5133,
+      "cost": 223380,
+      "empty_actions": 2399,
+      "harms": 811,
+      "helps": 1923,
+      "measured": 5133,
+      "skipped_help": 3784
+    },
+    "clash_cut_full": {
+      "actions": 4309,
+      "cost": 166265,
+      "empty_actions": 692,
+      "harms": 529,
+      "helps": 3088,
+      "measured": 49152,
+      "skipped_help": 2517
+    },
+    "clash_sign_chosen": {
+      "actions": 12157,
+      "cost": 207511,
+      "empty_actions": 8168,
+      "harms": 1254,
+      "helps": 2735,
+      "measured": 12157,
+      "skipped_help": 2973
+    },
+    "clash_sign_full": {
+      "actions": 16087,
+      "cost": 152752,
+      "empty_actions": 10612,
+      "harms": 1140,
+      "helps": 4335,
+      "measured": 49152,
+      "skipped_help": 1277
+    },
+    "oracle_base_base": {
+      "actions": 5451,
+      "cost": 96006,
+      "empty_actions": 0,
+      "harms": 0,
+      "helps": 5451,
+      "measured": 0,
+      "skipped_help": 0
+    },
+    "ordered_cut_chosen": {
+      "actions": 5063,
+      "cost": 225373,
+      "empty_actions": 2356,
+      "harms": 806,
+      "helps": 1901,
+      "measured": 5063,
+      "skipped_help": 3803
+    },
+    "ordered_cut_full": {
+      "actions": 4264,
+      "cost": 167380,
+      "empty_actions": 676,
+      "harms": 530,
+      "helps": 3058,
+      "measured": 49152,
+      "skipped_help": 2546
+    },
+    "ordered_sign_chosen": {
+      "actions": 12126,
+      "cost": 207585,
+      "empty_actions": 8132,
+      "harms": 1256,
+      "helps": 2738,
+      "measured": 12126,
+      "skipped_help": 2973
+    },
+    "ordered_sign_full": {
+      "actions": 16090,
+      "cost": 152962,
+      "empty_actions": 10609,
+      "harms": 1146,
+      "helps": 4335,
+      "measured": 49152,
+      "skipped_help": 1280
+    },
+    "stay_base_base": {
+      "actions": 0,
+      "cost": 350769,
+      "empty_actions": 0,
+      "harms": 0,
+      "helps": 0,
+      "measured": 0,
+      "skipped_help": 5837
+    },
+    "witness_cut_blind": {
+      "actions": 5800,
+      "cost": 223233,
+      "empty_actions": 2897,
+      "harms": 900,
+      "helps": 2003,
+      "measured": 5141,
+      "skipped_help": 3712
+    },
+    "witness_cut_chosen": {
+      "actions": 5141,
+      "cost": 223196,
+      "empty_actions": 2403,
+      "harms": 814,
+      "helps": 1924,
+      "measured": 5141,
+      "skipped_help": 3781
+    },
+    "witness_cut_full": {
+      "actions": 4357,
+      "cost": 165136,
+      "empty_actions": 714,
+      "harms": 526,
+      "helps": 3117,
+      "measured": 49152,
+      "skipped_help": 2489
+    },
+    "witness_cut_learn": {
+      "actions": 6208,
+      "cost": 221585,
+      "empty_actions": 3022,
+      "harms": 998,
+      "helps": 2188,
+      "measured": 6208,
+      "skipped_help": 3525
+    },
+    "witness_sign_chosen": {
+      "actions": 12170,
+      "cost": 207512,
+      "empty_actions": 8182,
+      "harms": 1254,
+      "helps": 2734,
+      "measured": 12170,
+      "skipped_help": 2974
+    },
+    "witness_sign_full": {
+      "actions": 16090,
+      "cost": 151688,
+      "empty_actions": 10607,
+      "harms": 1126,
+      "helps": 4357,
+      "measured": 49152,
+      "skipped_help": 1257
+    }
+  },
+  "probe": {
+    "H_cut_chosen": {
+      "actions": 4713,
+      "cost": 120393,
+      "empty_actions": 2484,
+      "harms": 392,
+      "helps": 1837,
+      "measured": 4713,
+      "skipped_help": 1918
+    },
+    "H_cut_force": {
+      "actions": 6349,
+      "cost": 121722,
+      "empty_actions": 3738,
+      "harms": 616,
+      "helps": 1995,
+      "measured": 6349,
+      "skipped_help": 1807
+    },
+    "H_cut_full": {
+      "actions": 3335,
+      "cost": 99035,
+      "empty_actions": 937,
+      "harms": 80,
+      "helps": 2318,
+      "measured": 32768,
+      "skipped_help": 1387
+    },
+    "H_cut_sham": {
+      "actions": 6540,
+      "cost": 123933,
+      "empty_actions": 3864,
+      "harms": 652,
+      "helps": 2024,
+      "measured": 4782,
+      "skipped_help": 1769
+    },
+    "H_cut_watch": {
+      "actions": 4685,
+      "cost": 116553,
+      "empty_actions": 2390,
+      "harms": 391,
+      "helps": 1904,
+      "measured": 6430,
+      "skipped_help": 1840
+    },
+    "H_sign_chosen": {
+      "actions": 11406,
+      "cost": 116101,
+      "empty_actions": 8435,
+      "harms": 618,
+      "helps": 2353,
+      "measured": 11406,
+      "skipped_help": 1422
+    },
+    "H_sign_full": {
+      "actions": 14326,
+      "cost": 90433,
+      "empty_actions": 10773,
+      "harms": 465,
+      "helps": 3088,
+      "measured": 32768,
+      "skipped_help": 630
+    },
+    "clash_cut_chosen": {
+      "actions": 4259,
+      "cost": 121652,
+      "empty_actions": 2071,
+      "harms": 390,
+      "helps": 1798,
+      "measured": 4259,
+      "skipped_help": 1955
+    },
+    "clash_cut_full": {
+      "actions": 3478,
+      "cost": 85904,
+      "empty_actions": 627,
+      "harms": 49,
+      "helps": 2802,
+      "measured": 32768,
+      "skipped_help": 887
+    },
+    "clash_sign_chosen": {
+      "actions": 9355,
+      "cost": 111421,
+      "empty_actions": 6386,
+      "harms": 552,
+      "helps": 2417,
+      "measured": 9355,
+      "skipped_help": 1343
+    },
+    "clash_sign_full": {
+      "actions": 10408,
+      "cost": 77863,
+      "empty_actions": 6874,
+      "harms": 244,
+      "helps": 3290,
+      "measured": 32768,
+      "skipped_help": 375
+    },
+    "oracle_base_base": {
+      "actions": 3656,
+      "cost": 65182,
+      "empty_actions": 0,
+      "harms": 0,
+      "helps": 3656,
+      "measured": 0,
+      "skipped_help": 0
+    },
+    "ordered_cut_chosen": {
+      "actions": 4208,
+      "cost": 122360,
+      "empty_actions": 2037,
+      "harms": 387,
+      "helps": 1784,
+      "measured": 4208,
+      "skipped_help": 1970
+    },
+    "ordered_cut_full": {
+      "actions": 3444,
+      "cost": 86376,
+      "empty_actions": 613,
+      "harms": 49,
+      "helps": 2782,
+      "measured": 32768,
+      "skipped_help": 904
+    },
+    "ordered_sign_chosen": {
+      "actions": 9337,
+      "cost": 111438,
+      "empty_actions": 6365,
+      "harms": 552,
+      "helps": 2420,
+      "measured": 9337,
+      "skipped_help": 1343
+    },
+    "ordered_sign_full": {
+      "actions": 10401,
+      "cost": 77749,
+      "empty_actions": 6863,
+      "harms": 243,
+      "helps": 3295,
+      "measured": 32768,
+      "skipped_help": 372
+    },
+    "stay_base_base": {
+      "actions": 0,
+      "cost": 213180,
+      "empty_actions": 0,
+      "harms": 0,
+      "helps": 0,
+      "measured": 0,
+      "skipped_help": 3872
+    },
+    "witness_cut_chosen": {
+      "actions": 4262,
+      "cost": 121563,
+      "empty_actions": 2073,
+      "harms": 390,
+      "helps": 1799,
+      "measured": 4262,
+      "skipped_help": 1953
+    },
+    "witness_cut_force": {
+      "actions": 5959,
+      "cost": 119488,
+      "empty_actions": 3293,
+      "harms": 614,
+      "helps": 2052,
+      "measured": 5959,
+      "skipped_help": 1739
+    },
+    "witness_cut_full": {
+      "actions": 3513,
+      "cost": 85457,
+      "empty_actions": 648,
+      "harms": 50,
+      "helps": 2815,
+      "measured": 32768,
+      "skipped_help": 876
+    },
+    "witness_cut_sham": {
+      "actions": 6082,
+      "cost": 124729,
+      "empty_actions": 3467,
+      "harms": 646,
+      "helps": 1969,
+      "measured": 4300,
+      "skipped_help": 1821
+    },
+    "witness_cut_watch": {
+      "actions": 4199,
+      "cost": 115099,
+      "empty_actions": 1875,
+      "harms": 378,
+      "helps": 1946,
+      "measured": 5974,
+      "skipped_help": 1804
+    },
+    "witness_sign_chosen": {
+      "actions": 9367,
+      "cost": 111340,
+      "empty_actions": 6390,
+      "harms": 553,
+      "helps": 2424,
+      "measured": 9367,
+      "skipped_help": 1336
+    },
+    "witness_sign_full": {
+      "actions": 10410,
+      "cost": 77554,
+      "empty_actions": 6870,
+      "harms": 241,
+      "helps": 3299,
+      "measured": 32768,
+      "skipped_help": 367
+    }
+  },
+  "restart": {
+    "H": {
+      "reveal_vs_withhold_free": {
+        "better": 74,
+        "tied": 0,
+        "worse": 3
+      },
+      "variants": {
+        "reveal": {
+          "acted": 77,
+          "acted_last32": 70,
+          "burst_cost": 7.9772727272727275,
+          "free_cost": 4.7785105519480515,
+          "live_end_zero": 0,
+          "networks": 77,
+          "total_cost": 4.966673032849504
+        },
+        "wait": {
+          "acted": 0,
+          "acted_last32": 0,
+          "burst_cost": 7.858766233766234,
+          "free_cost": 8.816152597402597,
+          "live_end_zero": 77,
+          "networks": 77,
+          "total_cost": 8.759835752482811
+        },
+        "withhold": {
+          "acted": 0,
+          "acted_last32": 0,
+          "burst_cost": 7.9772727272727275,
+          "free_cost": 8.816152597402597,
+          "live_end_zero": 77,
+          "networks": 77,
+          "total_cost": 8.766806722689076
+        }
+      }
+    },
+    "witness": {
+      "reveal_vs_withhold_free": {
+        "better": 79,
+        "tied": 0,
+        "worse": 4
+      },
+      "variants": {
+        "reveal": {
+          "acted": 83,
+          "acted_last32": 74,
+          "burst_cost": 8.603915662650602,
+          "free_cost": 5.236163403614458,
+          "live_end_zero": 1,
+          "networks": 83,
+          "total_cost": 5.434266477675408
+        },
+        "wait": {
+          "acted": 0,
+          "acted_last32": 0,
+          "burst_cost": 8.531626506024097,
+          "free_cost": 9.320877259036145,
+          "live_end_zero": 83,
+          "networks": 83,
+          "total_cost": 9.274450744153082
+        },
+        "withhold": {
+          "acted": 0,
+          "acted_last32": 0,
+          "burst_cost": 8.603915662650602,
+          "free_cost": 9.320877259036145,
+          "live_end_zero": 83,
+          "networks": 83,
+          "total_cost": 9.278703047484054
+        }
+      }
+    }
+  },
+  "restart_overlap": 65,
+  "witness_clash": {
+    "chosen_cut": {
+      "action_diff": 42,
+      "nonzero_action_diff": 8,
+      "score_diff": 1905,
+      "steps": 49152,
+      "temp_diff": 171
+    },
+    "chosen_sign": {
+      "action_diff": 163,
+      "nonzero_action_diff": 47,
+      "score_diff": 3607,
+      "steps": 49152,
+      "temp_diff": 490
+    },
+    "full_cut": {
+      "action_diff": 82,
+      "fixed_choice_diff": 147,
+      "nonzero_action_diff": 46,
+      "score_diff": 5501,
+      "steps": 49152,
+      "temp_diff": 1484
+    },
+    "full_sign": {
+      "action_diff": 225,
+      "fixed_choice_diff": 359,
+      "nonzero_action_diff": 58,
+      "score_diff": 5501,
+      "steps": 49152,
+      "temp_diff": 1378
+    }
+  }
+}

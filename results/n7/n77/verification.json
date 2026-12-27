@@ -1,0 +1,177 @@
+{
+  "all_raw_and_analysis_identical": true,
+  "analysis_path": "artifacts/n77-confirm-analysis-v1",
+  "common": {
+    "analysis_sha256": {
+      "means.csv": "cb2dcaa8dcd10b3ba9c2e51e36a56b58000c966fc9fd952d992a4ba84079811c",
+      "networks.csv": "02717c5d021dffb7b5dd3076ea92e83fbb3eabd1ecdcf8730f86238e8da5174d",
+      "pairs.csv": "5ff45fef9682569804195165266406b965937f09a9fbef22c1084880d7a39cfb",
+      "phase.csv": "1e619869e7917346c1ddbee293314392555a01f55fec65fbd28b87288ebfd6c2",
+      "restart.csv": "bbb082fa36781de69bdf1efc8792a591cfc366d191957adb0baf3d11dd134898",
+      "results.json": "3ac10e0f3303a0ca76972f993d0fbb84e638c07d90b08bb5ee42b15b4ec956eb",
+      "timeouts.csv": "705d86649239260fd7c66c01d1faf9523c0bbee8b90096b324d74672a5afefba"
+    },
+    "complete": {
+      "split": "confirm",
+      "stage": "n77",
+      "tables": {
+        "actions.csv.gz": {
+          "rows": 1671168,
+          "sha256": "37221cea9d7de3ef9025592cfdda9b599b63f4f8c54370d8a6903328f4e571b2"
+        },
+        "restart.csv": {
+          "rows": 65280,
+          "sha256": "daf4b09f50acbe97d1313d297364dcd1ff793183d15b764c45326b70f8e837d8"
+        },
+        "snapshots.jsonl.gz": {
+          "rows": 17080,
+          "sha256": "d62930104714fa696abe3c72ceed85de60426dccfc2bcdfc0d97dd1eaae4345d"
+        },
+        "states.jsonl": {
+          "rows": 256,
+          "sha256": "ce9623f2fac87a6b92033cb72ca5520cc0793c712d54ad9698cde10d066296a6"
+        },
+        "tapes.jsonl.gz": {
+          "rows": 256,
+          "sha256": "098be1b1e0ada656224133deb4a3c4c7999077d6bfcbf4caae8a3b2b59254f7b"
+        },
+        "timeout.csv": {
+          "rows": 19926,
+          "sha256": "53f4764bc4ea2e251797db2b44c2ccfdc2ddd62c465834762d17602669ae2604"
+        }
+      }
+    },
+    "continuation_actions": 16384,
+    "decoded_states_sha256": "43a5b6a7838416898b72c6050cba405b0003645c14e482e07463e61661921008",
+    "input_signature": "d1b271b67fc73305b0f26ab4b2c1531d35298dc74e50291b214beeb5fdf13e7f",
+    "manifest_sha256": "ff00093938f011a6b1b4fe3665a4f02bf5a31db269be0009ba0e50fee64dee1f",
+    "restored_snapshots": 17080,
+    "revision": "90e1158060212a9a80702f50f321f6942e9b6e48"
+  },
+  "criteria_passed": [
+    "B1",
+    "B2",
+    "C1",
+    "C2",
+    "D1",
+    "D2",
+    "D3",
+    "E4",
+    "E8"
+  ],
+  "pilot": {
+    "archive_tests_per_os": 13,
+    "complete": {
+      "split": "dev",
+      "stage": "n77",
+      "tables": {
+        "actions.csv.gz": {
+          "rows": 208896,
+          "sha256": "f551bd455b6bb2436b963557a52c8d178143c46469f679def3b93e3968c31512"
+        },
+        "restart.csv": {
+          "rows": 8976,
+          "sha256": "ae48188bdf9aa681aa6ee56dc7f42f89b1859c037c91aea7043b149be02f84fb"
+        },
+        "snapshots.jsonl.gz": {
+          "rows": 2164,
+          "sha256": "b28e69ad39c4511e065e58e3d0314c17c35cb1bd8e21dc00588bd6909042dc1c"
+        },
+        "states.jsonl": {
+          "rows": 32,
+          "sha256": "4d0aa09e42487700dc18f70caf21d4310a01871c2bd57a6c0d4fd3009f594fde"
+        },
+        "tapes.jsonl.gz": {
+          "rows": 32,
+          "sha256": "30b7c6cece654bbdb2f5f87d61b044888a838eaa690907d987f730df6b94bcd9"
+        },
+        "timeout.csv": {
+          "rows": 2646,
+          "sha256": "7db4ccfaefe99b615509e918695d7e896134806a74f550edb59ab6920070efb8"
+        }
+      }
+    },
+    "continuation_actions": 2048,
+    "decoded_states_sha256": "b4e1ba6e1c36287cf510c5ee36d9ac80988994b30fe8a4b4a13bc1e1ba2afe90",
+    "platforms": {
+      "Ubuntu": "3.14.4",
+      "Windows": "3.12.14"
+    },
+    "project_tests_per_os": 311,
+    "restored_snapshots": 2164,
+    "revision": "f5f7b60c7c990d6b1a779eb8db3e4f1267ead2e7",
+    "summary_tables": {
+      "means.csv": "2635c775ac6148f9ac0775d6c7bea1297678638947284dbd04556bcda901e9cb",
+      "networks.csv": "b158e98f2b48ef8b54f70616ea144b2f2a620d2914f24c6136b2883d1af30ab5",
+      "pairs.csv": "169988a7c1a4e213d64fd9b8a81a786fb181f8a03eaae8c72b91ebfe5a660b96",
+      "phase.csv": "6eb1120ddd1baab31f81c52c5e356cb40b6ee9d9a63092314ddeb1ab7127c48a",
+      "restart.csv": "d8ee515296ef8a4eec48c48e389cea5d14df7ed521bc152fdb3848f979136da2",
+      "results.json": "44a3a5cbdbe8d7c8de1dadcd926fdd7443351c314d13eb76b77913af0b805638",
+      "timeouts.csv": "81fd78f7892899ade18c72741ac3a1ef912f486d24e897d8928991bcd894f1cd"
+    }
+  },
+  "platform": {
+    "Ubuntu": {
+      "platform": {
+        "python": "3.14.4",
+        "system": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43"
+      },
+      "tests": {
+        "archive": 13,
+        "logs": {
+          "n77-confirm-v1.log": "9df1607d908cde9a7cab7d2e9449ac86f57eefa4d4afa35d5a0db6f8593d9a03",
+          "n77-r0-v1.log": "b6ec99d8e839eace0442cdfad8627c25098c2d1348e4079c21eb1159be2ea577",
+          "n77-tests-v2.log": "9c3830ed352a717baf118e0a8e2d84a281465c05b55bec1a2adce6c7958a10bf"
+        },
+        "repository": 311,
+        "seconds": 183.418
+      }
+    },
+    "Windows": {
+      "platform": {
+        "python": "3.12.14",
+        "system": "Windows-11-10.0.26300-SP0"
+      },
+      "tests": {
+        "archive": 13,
+        "logs": {
+          "n77-confirm-v1.log": "4604f16c8a4202cab4f4a6e55ab2fd7da010c1081d3258acf7e1c19371c46e85",
+          "n77-r0-v1.log": "b1759b402768b5d25151b518e975a0bdde32ae7ba2b8c7bf5cdd5c870674658c",
+          "n77-tests-v2.log": "f07033c61b92e10c9d28600715011df665fb0f761a77875ba64f9e4a796f60b5"
+        },
+        "repository": 311,
+        "seconds": 217.262
+      }
+    }
+  },
+  "published_sha256": {
+    "contrasts_by_network.csv.gz": "b4dc91c9e9abb809ee1677476d037abf2e9accbb33d6302b9a072a7c3fb25497",
+    "diagnostics.json": "f15b5fb09020c30715a79edd34dd35046a1aa4afa4838bbc95b932a952716248",
+    "inactivity.csv": "e57f27be12bf201ba102d4e10ffd6ef8778b9e50812dcb91acc5ab826fe5e09d",
+    "inactivity.svg": "5be4507202c81908c289a41f80146fd20d817bb7d989f65bb4e6b919b2adb18e",
+    "means.csv": "cb2dcaa8dcd10b3ba9c2e51e36a56b58000c966fc9fd952d992a4ba84079811c",
+    "networks.csv.gz": "a50c802672cbdc4ae8eb1fc5cb43488003840d4810bbf1f5123d85ec0beaa731",
+    "pairs.csv.gz": "eb715652681588c54629806aaf2ed448f5b57721b5f3e148202a1afc1dc08865",
+    "phase.csv.gz": "d3d8717c79a4c4d3e421afc9913e9869f9900a159230f865ae8546f06d18a2c3",
+    "restart.csv.gz": "a74a11fb9ccfbdeb209dd94472ef8a080f64cd19bbaf03e3b5d251151dfa91ae",
+    "results.json": "3ac10e0f3303a0ca76972f993d0fbb84e638c07d90b08bb5ee42b15b4ec956eb",
+    "temperature.csv": "8dcb501474533388f6c1588bfb2f7bb9ca7ecce36ee34a98d82a5b57cdd1466a",
+    "temperature.svg": "43937c4648c2f32aaea256374c81a6fa4c7124f8144f538e63d620d331175622",
+    "timeouts.csv.gz": "081e44bcdb326809bdc394d79b4846a6f059d557cd33a8220c7fc4cc0b38b359"
+  },
+  "raw_path": "artifacts/n77-confirm-v1/raw",
+  "registration_git_blob_sha256": "90c9bc7e112aa72c4a6611dcaf0fd2b1834de5a8adb26b72d746ffe7d9a288ac",
+  "report_export": {
+    "matplotlib": "3.10.8",
+    "publication_source_sha256": "c3bad4ea06b79acae65efdf01070d5e3b215402ea58fd28ba0900fb374d33314",
+    "registered_source_sha256": "7cd5a9658d555d0acaed6e5e2c9da4641c7b9ab21221a52020b96d7980b810a6",
+    "update": "Report 128-step probe totals under probe and reserve main for 192-step totals in diagnostics.json. Normalize SVG trailing spaces and line endings. The registered observer, all criteria, the other tables, and chart coordinates match."
+  },
+  "seeds": [
+    977031000,
+    977031255
+  ],
+  "source_archive_sha256": "ec506b18a2169b853a26c49608b9ae56facbf21b46e299af201ff8ad25e3cb77",
+  "source_html_sha256": "60a1a693c18b7a721659d3b4c5d7897ca84baab6682a460b8e35402dbe06a973",
+  "source_task_sha256": "6b65f3ffb4cb74be5e78ec327c21025a72a5e1320118f4235ff6ff3e6907bfd2"
+}

@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter, defaultdict
 import csv
+from io import BytesIO
 from itertools import product
 import json
 from pathlib import Path
@@ -10,7 +11,7 @@ from statistics import fmean
 
 from ant.n73.experiment import compressed
 from ant.n75.dataset import read_json
-from ant.n77.design import LENGTH, PRIMARY, READERS, RECOVERY, RESTART, TIMEOUT
+from ant.n77.design import LENGTH, PRIMARY, PROBES, READERS, RECOVERY, RESTART, TIMEOUT, TRIAL_WINDOW, branch
 from tools.n77_audit import csv_rows
 
 PHASES = ("familiar", *PRIMARY)
@@ -75,10 +76,15 @@ def paired_rows(contrasts, networks, timeouts):
 
 
 def describe(phase_rows, timeouts, restarts, pairs):
-    main = defaultdict(Counter)
+    main, probe = defaultdict(Counter), defaultdict(Counter)
+    short_branches = {branch(config) for config in PROBES}
     for r in phase_rows:
-        if r["phase"] in PRIMARY:
-            main[r["branch"]].update({k: int(r[k]) for k in (*COUNT_FIELDS, "cost")})
+        b, h = r["branch"], r["phase"]
+        counts = {k: int(r[k]) for k in (*COUNT_FIELDS, "cost")}
+        if h in TRIAL_WINDOW:
+            probe[b].update(counts)
+        if h in PRIMARY and b not in short_branches:
+            main[b].update(counts)
 
     alarm, restart, selected = {}, {}, {}
     for reader in READERS:
@@ -127,7 +133,7 @@ def describe(phase_rows, timeouts, restarts, pairs):
             {k: int(r[k]) for k in ("steps", "score_diff", "fixed_choice_diff", "action_diff",
                                     "nonzero_action_diff", "temp_diff") if r[k] != ""}
         )
-    return dict(main=main, alarm=alarm, restart=restart,
+    return dict(main=main, probe=probe, alarm=alarm, restart=restart,
                 restart_overlap=len(set.intersection(*selected.values())), witness_clash=comparisons)
 
 
@@ -179,7 +185,10 @@ def plot_curves(out, curves, boundary, n):
         fig.legend(*axs[0].get_legend_handles_labels(), loc="lower left", bbox_to_anchor=(.076, .047),
                    ncols=len(FACTORS), frameon=False, fontsize=9, columnspacing=1.45)
         name = "temperature.svg" if thermal else "inactivity.svg"
-        fig.savefig(out / name, metadata={"Date": None, "Title": title})
+        with BytesIO() as encoded:
+            fig.savefig(encoded, format="svg", metadata={"Date": None, "Title": title})
+            lines = encoded.getvalue().splitlines()
+        (out / name).write_bytes(b"\n".join(line.rstrip() for line in lines) + b"\n")
         plt.close(fig)
 
 
