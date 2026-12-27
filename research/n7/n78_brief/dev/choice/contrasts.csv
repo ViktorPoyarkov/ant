@@ -1,0 +1,17 @@
+id,a,b,limit,mean,minus,equal,plus
+F1,zero,fr.learn.32.gap,-0.5,-0.869140625,32,0,0
+F2,zero,fr.learn.64.gap,-0.5,-0.9208984375,32,0,0
+F3,fr.pool.64.gap,fr.learn.64.gap,-0.3,-0.9208984375,32,0,0
+F4,fr.counter.64.gap,fr.learn.64.gap,-0.6,-1.76953125,32,0,0
+F5,zero,fr.learn.48.gap,-0.25,-0.74609375,29,3,0
+T1,act_swap.local.cost,act_swap.cut.cost,0.0,-1.555419921875,25,1,6
+T2,act_swap.local.cost,act_swap.sign.cost,0.0,-2.193603515625,28,0,4
+T3,act_swap.local.cost,act_swap.pool.cost,0.0,-2.95068359375,28,0,4
+T4,act_swap.local.cost,act_swap.timer.cost,0.0,-1.517822265625,24,1,7
+T5,act_swap.local.harms,act_swap.cut.harms,0.03,0.013427734375,3,4,25
+S1,stable.local.cost,stable.cut.cost,0.1,0.026123046875,7,12,13
+S2,wait_swap.local.cost,wait_swap.cut.cost,0.1,0.01513671875,5,14,13
+P1,orig.local.cost,orig.cut.cost,0.0,0.24674479166666666,16,0,16
+P2,orig.local.cost,orig.sign.cost,0.0,0.5847981770833334,13,0,19
+P3,orig.local.harms,orig.cut.harms,0.03,0.053385416666666664,0,0,32
+P4,orig.local.cost,orig.pool.cost,0.0,-0.07194010416666667,18,0,14

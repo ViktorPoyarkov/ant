@@ -1,0 +1,9 @@
+{
+  "split": "dev",
+  "n": 32,
+  "closed": 196608,
+  "frozen": 40960,
+  "transfer": 40960,
+  "n77_controls": "3fd35f40b20eefb1517cd12e3a68179cfc86f2f470709225349f93c58a1cdb87",
+  "spec": "c1bc3337fec4a067ae3dbeaca43f387e9d96a0d692e3732baf08ac81021f5cfe"
+}
