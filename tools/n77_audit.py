@@ -61,7 +61,7 @@ def prefix(log, name, phase):
 def expected_path(row, rows, timeout, restart):
     if row["kind"] == "warm":
         return []
-    case = row["case"]
+    case = row["scenario"]
     if row["kind"] == "restart":
         reader, _, version = case.split("_")
         prior = prefix(rows, reader + "_cut_chosen", "flip")
@@ -176,7 +176,7 @@ def audit_network(world, rows, trace, payload, compressed, timeout, restart, sem
     for row, model in restored_snapshots(world, compressed, payload["observed"]):
         if digest(model) != row["original_digest"] or active_cells(model) != row["live_next"]:
             raise ValueError("restored memory differs from its phase digest")
-        case, phase, kind = row["case"], row["segment"], row["kind"]
+        case, phase, kind = row["scenario"], row["segment"], row["kind"]
         if kind == "warm":
             if warm_seen or digest(model) != trace["warm"] or model.episode != LENGTH:
                 raise ValueError("warm checkpoint differs")
