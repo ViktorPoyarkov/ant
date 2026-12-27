@@ -1,10 +1,11 @@
 """Authenticate N7.8 boundaries and replay forecasts from independently restored memory."""
 import argparse
 from collections import defaultdict
+from concurrent.futures import ProcessPoolExecutor
 import csv
 import gzip
 from hashlib import sha256
-from itertools import groupby
+from itertools import batched, groupby
 import json
 from pathlib import Path
 
@@ -106,41 +107,56 @@ def replay_f(probes, rows, decoded):
         compare_row(r, frozen_row(model, mode, t, j, bit, probes[2*j + bit]))
 
 
-def run(folder, split, output, transfer, archived=None):
+def audit_network(packet):
+    seed, t, f, p, rows, payload = packet
+    world = World(seed)
+    t_tape = thermal_tape(world)
+    p_tape = {key:tape(world, key) for key in ("warm", *P_PHASES)}
+    exposure, probes = frozen_tapes(world)
+    for key, plan in (("thermal", t_tape), ("transfer", p_tape), ("exposure", exposure), ("probes", probes)):
+        require(canonical(plan) == canonical(payload[key]), ("source tape differs", seed, key))
+    decoded = {}
+    proof = sha256()
+    for row, model in restore(world, rows, payload["learning"]):
+        key = row["segment"], row["scenario"], row["step"]
+        require(key not in decoded, ("repeated boundary", seed, key))
+        decoded[key] = row, model
+        proof.update(canonical({k:v for k,v in row.items() if k != "xor_b64_zlib"}) + b"\n")
+    replay_t(seed, t, world, t_tape, decoded)
+    replay_f(probes, f, decoded)
+    windows = [(seed, *v) for v in replay_p(p, p_tape, decoded)]
+    return seed, dict(T=len(t), F=len(f), P=len(p), snapshots=len(decoded)), proof.digest(), windows
+
+
+def packets(raw, split):
+    streams = (records(raw / f) for f in ("choice/steps.csv.gz", "choice/frozen.csv.gz", "bridge.csv.gz"))
+    blobs = groupby(jsonl(raw / "snapshots.jsonl.gz"), key=lambda r:r["seed"])
+    for seed, t, f, p, (sid, rows), payload in zip(
+        seeds(split), *streams, blobs, jsonl(raw / "tapes.jsonl.gz"), strict=True
+    ):
+        require(seed == t[0] == f[0] == p[0] == sid == payload["seed"], "seed drift")
+        yield seed, t[1], f[1], p[1], list(rows), payload
+
+
+def run(folder, split, output, transfer, workers, archived=None):
     done = verify(folder, split)
     raw = folder / "raw"
     if archived:
         from ant.n77.experiment import table_sha
         for f in ("choice/steps.csv.gz", "choice/frozen.csv.gz", "bridge.csv.gz", "choice/states.jsonl"):
             require(table_sha(archived / "raw" / f) == done[f]["sha256"], ("archived dev mismatch", f))
-    batch = (records(raw / f) for f in ("choice/steps.csv.gz", "choice/frozen.csv.gz", "bridge.csv.gz"))
-    blobs = groupby(jsonl(raw / "snapshots.jsonl.gz"), key=lambda r:r["seed"])
     proof = sha256()
     totals = defaultdict(int)
     windows = []
-    for seed, t, f, p, (sid, rows), payload in zip(
-        seeds(split), *batch, blobs, jsonl(raw / "tapes.jsonl.gz"), strict=True
-    ):
-        require(seed == t[0] == f[0] == p[0] == sid == payload["seed"], "seed drift")
-        world = World(seed)
-        t_tape = thermal_tape(world)
-        p_tape = {key:tape(world, key) for key in ("warm", *P_PHASES)}
-        exposure, probes = frozen_tapes(world)
-        for key, plan in (("thermal", t_tape), ("transfer", p_tape), ("exposure", exposure), ("probes", probes)):
-            require(canonical(plan) == canonical(payload[key]), ("source tape differs", seed, key))
-        decoded = {}
-        for row, model in restore(world, rows, payload["learning"]):
-            key = row["segment"], row["scenario"], row["step"]
-            require(key not in decoded, ("repeated boundary", seed, key))
-            decoded[key] = row, model
-            proof.update(canonical({k:v for k,v in row.items() if k != "xor_b64_zlib"}) + b"\n")
-        replay_t(seed, t[1], world, t_tape, decoded)
-        replay_f(probes, f[1], decoded)
-        windows.extend((seed, *v) for v in replay_p(p[1], p_tape, decoded))
-        for name,count in (("T",len(t[1])), ("F",len(f[1])), ("P",len(p[1])), ("snapshots",len(decoded))):
-            totals[name] += count
-        if (seed + 1 - seeds(split).start) % 32 == 0:
-            print("Audited N7.8 through", seed, flush=True)
+    with ProcessPoolExecutor(workers) as pool:
+        for batch in batched(packets(raw, split), workers * 2):
+            for seed, counts, signature, transfer_rows in pool.map(audit_network, batch):
+                for key, count in counts.items():
+                    totals[key] += count
+                proof.update(signature)
+                windows.extend(transfer_rows)
+                if (seed + 1 - seeds(split).start) % 8 == 0:
+                    print("Audited N7.8 through", seed, flush=True)
     require(totals["snapshots"] == done["snapshots.jsonl.gz"]["rows"], "missing snapshots")
     with transfer.open("x", encoding="ascii", newline="") as dest:
         w = csv.writer(dest, lineterminator="\n")
@@ -155,6 +171,7 @@ if __name__ == "__main__":
     p.add_argument("output", type=Path)
     p.add_argument("transfer", type=Path)
     p.add_argument("--split", choices=("dev","confirm"), required=True)
+    p.add_argument("--workers", type=int, default=6)
     p.add_argument("--archived", type=Path)
     a = p.parse_args()
-    run(a.folder, a.split, a.output, a.transfer, a.archived)
+    run(a.folder, a.split, a.output, a.transfer, a.workers, a.archived)
