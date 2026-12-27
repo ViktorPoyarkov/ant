@@ -17,6 +17,7 @@ research/n7/n73_brief/** -text whitespace=trailing-space,cr-at-eol
 research/n7/n74_brief/** -text whitespace=trailing-space,cr-at-eol
 research/n7/n75_brief/** -text whitespace=trailing-space,cr-at-eol
 research/n7/n76_brief/** -text whitespace=trailing-space,cr-at-eol
+research/n7/n76_action_audit/** -text whitespace=trailing-space,cr-at-eol
 results/n7/n73/** text eol=lf
 results/n7/n73/**/*.gz -text
 results/n7/n74/** text eol=lf

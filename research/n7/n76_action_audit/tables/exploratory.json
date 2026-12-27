@@ -1,0 +1,42 @@
+[
+  {
+    "witness_minus": "H",
+    "net_errors": -53,
+    "mean": -0.0008087158203125,
+    "lower": -0.0046234130859375,
+    "upper": 0.0030364990234375,
+    "better": 117,
+    "tie": 21,
+    "worse": 118
+  },
+  {
+    "witness_minus": "ordered",
+    "net_errors": -544,
+    "mean": -0.00830078125,
+    "lower": -0.010467529296875,
+    "upper": -0.0062255859375,
+    "better": 146,
+    "tie": 57,
+    "worse": 53
+  },
+  {
+    "witness_minus": "clash",
+    "net_errors": -183,
+    "mean": -0.0027923583984375,
+    "lower": -0.0044097900390625,
+    "upper": -0.0012664794921875,
+    "better": 82,
+    "tie": 122,
+    "worse": 52
+  },
+  {
+    "witness_minus": "cover",
+    "net_errors": -319,
+    "mean": -0.0048675537109375,
+    "lower": -0.007720947265625,
+    "upper": -0.001983642578125,
+    "better": 134,
+    "tie": 57,
+    "worse": 65
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "baseline": "d7188b4de67e951ecd8d547f295dbdd96e1d6edc",
+  "audit_zip_sha256": "adc052bc02c02ce5174b010a2cabd725aab3c2e22be2ced68174ea12ef3a6415",
+  "replays": [
+    "Windows",
+    "Ubuntu"
+  ],
+  "network_seed_range": [
+    976031000,
+    976031255
+  ],
+  "matched_noisy_groups": 2304,
+  "matched_noisy_probes_including_start": 73728,
+  "probes_in_paired_J": 65536,
+  "clean": {
+    "fork_uncompressed_sha256": "49f1ca8582c26e114652f8d5e4540fd13383fc74d948c2047a0d7e10a4515d68",
+    "fork_rows": 1032192,
+    "clean_seed_count": 256,
+    "clean_repeated_probes": 8192,
+    "clean_readings": [
+      "ordered",
+      "clash",
+      "cover",
+      "witness"
+    ],
+    "clean_false_at_threshold": 219,
+    "clean_active_cell_histogram": {
+      "12": 1,
+      "14": 36,
+      "15": 46,
+      "16": 173
+    }
+  },
+  "reproduced_tables_sha256": {
+    "by_network.csv": "00cf8993e0d19afb0cede360f2a1e86c30d9bc804715744078c0ee1f003c0413",
+    "by_step.csv": "f1ba64b4ccae2535afc55375344b58185f9a1bda2d7b2da27202040eb8dca12f",
+    "clean_first.csv": "8514597a3649ade11444a9f9dc9b588bd9db903848b1ad48dc8720946225803d",
+    "summary.json": "d28dfcb144481e1e6ed5f61649ca8ecec76cc85eeeb7e34f75b41dfc6a0dc3d2",
+    "exploratory.json": "71c8117e301fbda7719d0a925cb110185463538d2030ae2c7105955b08d1b0ce"
+  },
+  "windows_exploratory_serialization": {
+    "changed_crlf": 42,
+    "numeric_differences": 0
+  },
+  "project_tests": {
+    "Windows": {
+      "tests": 306,
+      "duration_seconds": 129.766,
+      "python": "3.12.14",
+      "passed": true
+    },
+    "Ubuntu": {
+      "tests": 306,
+      "duration_seconds": 174.503,
+      "python": "3.14.4",
+      "passed": true
+    }
+  }
+}

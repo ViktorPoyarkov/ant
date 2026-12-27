@@ -1,0 +1,52 @@
+{
+  "interpretation": "Post hoc fork reconstruction, no closed-loop rollout",
+  "networks": 256,
+  "arms": [
+    "H",
+    "ordered",
+    "clash",
+    "cover",
+    "witness"
+  ],
+  "scores": {
+    "H": {
+      "side_misses": 9222,
+      "zero_false": 3549,
+      "J": 0.1948699951171875,
+      "J_sign": 0.49908447265625
+    },
+    "ordered": {
+      "side_misses": 10895,
+      "zero_false": 2367,
+      "J": 0.202362060546875,
+      "J_sign": 0.377777099609375
+    },
+    "clash": {
+      "side_misses": 10407,
+      "zero_false": 2494,
+      "J": 0.1968536376953125,
+      "J_sign": 0.377777099609375
+    },
+    "cover": {
+      "side_misses": 9378,
+      "zero_false": 3659,
+      "J": 0.1989288330078125,
+      "J_sign": 0.377777099609375
+    },
+    "witness": {
+      "side_misses": 9979,
+      "zero_false": 2739,
+      "J": 0.194061279296875,
+      "J_sign": 0.377777099609375
+    }
+  },
+  "clean_zero1_false": 219,
+  "clean_equal": 256,
+  "clean_d9": {
+    "12": 1,
+    "14": 36,
+    "15": 46,
+    "16": 173
+  },
+  "clean_other": 0
+}
