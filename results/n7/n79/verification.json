@@ -1,0 +1,87 @@
+{
+  "common": {
+    "audit": {
+      "restored_sha256": "8b32667b13079dda77177c90cc1e897b17f38406545878dfd998fa76332bc308",
+      "split": "confirm",
+      "tables": {
+        "probes.csv.gz": {
+          "rows": 786432,
+          "sha256": "4310fdaefac1831a9d9042b9e795f65bb73f52a97a7f0000b54ed91a55125ed4"
+        },
+        "snapshots.jsonl.gz": {
+          "rows": 58368,
+          "sha256": "044caa7f70c523575250bfeaedf5ebe37d4bc2171db55a80fff3007e41d7e04c"
+        },
+        "states.csv.gz": {
+          "rows": 58368,
+          "sha256": "294e7fbf6e82a8d522945da471b0a81502959cb13e398995eaa552564780fc20"
+        },
+        "steps.csv.gz": {
+          "rows": 3604480,
+          "sha256": "0c617eff48204be92b243e235a3da14b6d29a3eecf5958407462589141dc7f1b"
+        },
+        "tapes.jsonl.gz": {
+          "rows": 256,
+          "sha256": "c779f585745f88e0ef3be8f70e1f7b933cb2cae710d466c235feaf93d6ddc92f"
+        },
+        "train.csv.gz": {
+          "rows": 65536,
+          "sha256": "757ba557f76f67ba64ca66d7e424760bda068484984aa1c9ea99865522672d96"
+        }
+      }
+    },
+    "inputs": "f05020747705c60ddfcbd893b6b469197a3803a01ac777cc25a7d7619fc86eb8",
+    "observer": {
+      "comparisons.csv": "e35c1c7f6555e2f61b34768c787d467be907a43f897aac1057c9445d5b143a49",
+      "thermal.csv": "fa05ef932cd17469733e704c64d28adb24b9fe42be0bd3ef5836678910af57df",
+      "thermal_totals.csv": "b40d60f94b94420c75eaa9ab852b0fbc03d279a8c41aeca6fa2d21e4583e9444",
+      "twins.csv": "0d098922aac8e830f37c9b129ceefcc14b49004c3029b1407940f93c7dcdaf96",
+      "twins_means.csv": "e98887799607dd22b50ff2e03659a193af423472603912c0e6247d903d904228"
+    }
+  },
+  "exact_cross_platform": true,
+  "interruption": "On Windows the analysis restarted from the completed raw journals. Network checkpoints and raw data were retained.",
+  "platforms": {
+    "Ubuntu": {
+      "analysis": "artifacts/n79-confirm-analysis-v1",
+      "archive_log_sha256": "240c519347a9d927e8a20748d4893d3bc6c75dd850d6ba8b7eabb1fa0c960492",
+      "archive_tests": 17,
+      "audit": "artifacts/n79-confirm-audit-v1.json",
+      "project_tests": 319,
+      "python": "3.12.16",
+      "system": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43"
+    },
+    "Windows": {
+      "analysis": "artifacts/n79-confirm-analysis-v2",
+      "archive_log_sha256": "ba51d1775baa7bb139c926ee448327155d4557420c00a67e8bc4a2d986940db2",
+      "archive_tests": 17,
+      "audit": "artifacts/n79-confirm-audit-v2.json",
+      "project_tests": 319,
+      "python": "3.12.14",
+      "system": "Windows-11-10.0.26300-SP0"
+    }
+  },
+  "published_sha256": {
+    "comparisons.csv": "e35c1c7f6555e2f61b34768c787d467be907a43f897aac1057c9445d5b143a49",
+    "paired_differences.csv.gz": "242ba82031f7f5e73198af7561fdfcc30a563375412621d07a7064b593f4a278",
+    "thermal.csv.gz": "5e5ad54cf40518e762255768664941cb96a226c740ba21ff8a57845acc79ce13",
+    "thermal_totals.csv": "b40d60f94b94420c75eaa9ab852b0fbc03d279a8c41aeca6fa2d21e4583e9444",
+    "twins.csv.gz": "59e71a1f391e89e6c200198300edd1020f1166d3b10f76ff9cf629714a32f0b3",
+    "twins_means.csv": "e98887799607dd22b50ff2e03659a193af423472603912c0e6247d903d904228"
+  },
+  "raw_path": "artifacts/n79-confirm-v1/raw",
+  "registration": "0769db85f54e6eaf43f87e820dc908fb0ebe330e",
+  "registration_sha256": "6042c3578078b3abf968e99e6093fccb6d03b71600e8e41753495bdec37100fb",
+  "retrospective": {
+    "fields": 12,
+    "rows": 262144,
+    "sha256": "21bfc8eb60b3c06227112abfc8269570b59c92f5d4fa63d737f971febc92975b"
+  },
+  "seed_range": [
+    979031000,
+    979031255
+  ],
+  "source_archive_sha256": "eea06fb79e1a4e057f233cf4ae12423293b733fc7c6c03b7b4591d26c5e4ea68",
+  "source_figure_sha256": "028cd1a99a9fa3a31025d550b9812019faa4f4632234cf0e83167bcd99f21a9e",
+  "source_task_sha256": "d412fcc612dddb932225e0d68bd9cd4b3f38e501d9c6b9ade366b020e90a8027"
+}
