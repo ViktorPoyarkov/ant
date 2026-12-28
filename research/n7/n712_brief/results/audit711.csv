@@ -1,0 +1,17 @@
+test,left,right,delta,upper,limit,below,equal,above,passed,published_match
+M1,swap.pay.all.cost,swap.pay_yoked.all.cost,-0.08960723876953125,-0.08194732666015625,-0.03,248,3,5,1,1
+M2,swap.pay.all.cost,swap.random.all.cost,-0.06430816650390625,-0.05413341522216797,0,216,0,40,1,1
+M3,swap.pay.all.cost,swap.never.all.cost,-0.139007568359375,-0.1297588348388672,0,255,0,1,1,1
+M4,swap.pay.all.cost,swap.pay_pool.all.cost,-0.11179637908935547,-0.10238075256347656,0,248,1,7,1,1
+R1,zero,swap.pay.before.net,-0.62249755859375,-0.58258056640625,-0.3,248,0,8,1,1
+R2,zero,swap.pay.late.net,-0.532470703125,-0.48272705078125,-0.3,233,3,20,1,1
+R3,swap.pay.late.cost,swap.pay_hold.late.cost,-0.2500877380371094,-0.23124313354492188,-0.05,249,1,6,1,1
+R4,swap.pay.after.cost,swap.no_lottery.after.cost,-0.10954856872558594,-0.09556961059570312,-0.03,228,3,25,1,1
+R5,swap.pay.after.cost,swap.budget.after.cost,-0.0755157470703125,-0.0656890869140625,-0.02,224,4,28,1,1
+G1,stable.pay.all.cost,stable.pay_yoked.all.cost,-0.12598419189453125,-0.11983489990234375,0,256,0,0,1,1
+G2,opposite.pay.all.cost,opposite.pay_yoked.all.cost,-0.0900726318359375,-0.082916259765625,0,252,0,4,1,1
+G3,weak.pay.all.cost,weak.pay_yoked.all.cost,-0.02126312255859375,-0.01692962646484375,0,206,8,42,1,1
+S1,off.pay.late.rate,stable.pay.late.rate,-0.616302490234375,-0.587646484375,-0.2,255,1,0,1,1
+S2,noise.pay.late.rate,stable.pay.late.rate,-0.626983642578125,-0.5982666015625,-0.2,254,2,0,1,1
+S3,off.pay.all.cost,off.never.all.cost,0.04189109802246094,0.0430908203125,0.07,0,0,256,1,1
+S4,noise.pay.all.cost,noise.never.all.cost,0.041736602783203125,0.043784141540527344,0.07,0,0,256,1,1
