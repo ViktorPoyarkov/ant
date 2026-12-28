@@ -1,6 +1,6 @@
 # ANT N7.10 · воспроизведение
 
-[Задание](../../research/n7/n710_brief/ANT_N710_RESEARCH_TASK.md) · [Протокол](../../research/n7/n710_brief/protocol.json) · [Регистрация](n710_registration.md)
+[Задание](../../research/n7/n710_brief/ANT_N710_RESEARCH_TASK.md) · [Протокол](../../research/n7/n710_brief/protocol.json) · [Регистрация](n710_registration.md) · [Отчёт](n710_results.md) · [Манифест проверки](../../results/n7/n710/verification.json)
 
 Нужен CPython 3.12. Эталон хранится в исходном `ANT_N710_CODEX.zip`. Из приложенного распакованного комплекта запустите `python -B verify.py --replay --workers 8`. Команда запускает 18 тестов, воспроизводит шесть журналов и пересчитывает 15 таблиц. Все шесть журналов сравниваются после распаковки.
 

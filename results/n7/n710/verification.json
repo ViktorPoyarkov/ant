@@ -1,0 +1,94 @@
+{
+  "archive_sha256": "ff2a650152dd5eb62c4f66346e860422e479619ed62b7aa11817f9dc256e1ed1",
+  "common": {
+    "audit": {
+      "restored_sha256": "4d2a8faa3667f223643ad90806bcf77256b6db8747065a7e320c860874e61571",
+      "split": "confirm",
+      "tables": {
+        "rooms.csv.gz": {
+          "rows": 720896,
+          "sha256": "c48c93be0f8e33a1b219d9ccbc77a3b15f3bb41b765fd2f1ffb37cbcea9a92b2"
+        },
+        "snapshots.jsonl.gz": {
+          "rows": 58368,
+          "sha256": "178325227a9718937a217e7e6a010ff9a98add94ebffdfa521a59a392a3b631c"
+        },
+        "states.csv.gz": {
+          "rows": 58368,
+          "sha256": "56d30d4a6961da3c3dcedfe031761af6bebc8c18e1604b07433de5bd8dbfc0fb"
+        },
+        "tapes.jsonl.gz": {
+          "rows": 256,
+          "sha256": "694d0fa612508789bdec9bf1eead8b24af3d8e5e3933297d425c9da02b2ec457"
+        },
+        "tests.csv.gz": {
+          "rows": 1441792,
+          "sha256": "4de22d287d3a28b3d9a9585e922e13296bb477174b7ea80b377adb40d4f89377"
+        },
+        "thermal.csv.gz": {
+          "rows": 2293760,
+          "sha256": "7d2e2c4a1690eb45f7f6f050aecd1d1273585cdd9c3d4b839c4418b1ba5f66a3"
+        }
+      }
+    },
+    "inputs": "5d5d713697b75fd110f69e7c98bd0778c6c8e6fa9e5a270c0f409e757800eb1b",
+    "observer": {
+      "comparisons.csv": "f9960edb8982462c2051c93521a1282d711b69796dfad99248f363bccf7ac23f",
+      "price.csv": "1252bd87333c34b9a94a1312122fc5c00dfbf5c5492782bc3960c93e6aa632bb",
+      "rooms.csv": "049a00bf92ab7f7dad011618f80eb447f34a0359e2eae55f3c490413ef001de0",
+      "rooms_means.csv": "1e3b3b3ac51c0a2dfaecd7b40bdd9948ea33839b0db72054f9561ee49c94b48a",
+      "subgroups.csv": "240b2eaebb108d9f1bc9f2980419ddee69335a1090f3ddb0d10259757ed0aaf1",
+      "test_means.csv": "4626119c621ee7bccee0be2e9df8cfceda8c4e2bbc6d990068a682d0170bf19d",
+      "tests.csv": "c2a9f6caf9358559a23f856ec3c49d1c23a35e0beb7b9487c7a3cf9987fc70bb",
+      "thermal.csv": "cb0fb68b896b6bf96c3fac070421ec013536baf2e6d86105403cd50998b8acac",
+      "thermal_means.csv": "832f854e02420738f2610ba7eef960aadc453dedd327db2cb634f15ecf8a91ac"
+    }
+  },
+  "exact_cross_platform": true,
+  "figure_sha256": "e89a049fa6655e0f94c94763278337962db21c19ba924a9d26aea982281302ee",
+  "platforms": {
+    "Ubuntu": {
+      "analysis": "artifacts/n710-confirm-analysis-v1",
+      "archive_log_sha256": "9af542d7361d99c332cec6c3efbb9bd8e29dc1fdf1f1b90d9e0327b3605529a1",
+      "archive_tests": 18,
+      "audit": "artifacts/n710-confirm-audit-v1.json",
+      "project_tests": 323,
+      "python": "3.12.16",
+      "system": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43"
+    },
+    "Windows": {
+      "analysis": "artifacts/n710-confirm-analysis-v1",
+      "archive_log_sha256": "e85d42ce09b94bee40046725ad210a2d6d46d84ddbdb0871ab2cc593751ac905",
+      "archive_tests": 18,
+      "audit": "artifacts/n710-confirm-audit-v1.json",
+      "project_tests": 323,
+      "python": "3.12.14",
+      "system": "Windows-11-10.0.26300-SP0"
+    }
+  },
+  "published_sha256": {
+    "comparisons.csv": "f9960edb8982462c2051c93521a1282d711b69796dfad99248f363bccf7ac23f",
+    "paired_differences.csv.gz": "bb4753bcb7311cf637648cd07520d33bb976dcb38e6ee2fed1b995b45f1e7851",
+    "price.csv": "1252bd87333c34b9a94a1312122fc5c00dfbf5c5492782bc3960c93e6aa632bb",
+    "rooms.csv.gz": "89b367a93d846022e66fae05a13635ea698908567a2776e634d82137bbf4f836",
+    "rooms_means.csv": "1e3b3b3ac51c0a2dfaecd7b40bdd9948ea33839b0db72054f9561ee49c94b48a",
+    "subgroups.csv": "240b2eaebb108d9f1bc9f2980419ddee69335a1090f3ddb0d10259757ed0aaf1",
+    "test_means.csv": "4626119c621ee7bccee0be2e9df8cfceda8c4e2bbc6d990068a682d0170bf19d",
+    "tests.csv.gz": "177e7a041311251767f517bfcb9119522232266599d8c544cb08494f7bbdd93d",
+    "thermal.csv.gz": "8c795e976b040319b93817c185ed1edf8e3aedd50f312f6fd01197a98e3fc538",
+    "thermal_means.csv": "832f854e02420738f2610ba7eef960aadc453dedd327db2cb634f15ecf8a91ac"
+  },
+  "raw_path": "artifacts/n710-confirm-v1/raw",
+  "registration": "3a3a2a9d873365e7b4a014e87927d179f1d70ccc",
+  "registration_sha256": "14ab2ec123061434cda7bd17716ee733cec8d5dc723818a433b401e833057550",
+  "retrospective": {
+    "fields": 16,
+    "rows": 524288,
+    "sha256": "1d665452fe15b56c611493921a210facfd2711edc4820882767f79980938e8e7"
+  },
+  "seed_range": [
+    979131000,
+    979131255
+  ],
+  "task_sha256": "42e6131fcb38bf4e747e48bebe595fb5d70ada809e4bf550e2716f8bbf481cde"
+}
