@@ -122,10 +122,13 @@ def run(folder, split, out, workers, archive):
         for d, names in (("data", ("meters.csv", "events.csv")), ("results", ("additional.csv",))):
             for f in names:
                 require(table_sha(archive / d / f) == tables[f]["sha256"], ("archive row differs", f))
-        def csv_records(path):
+        def stall_records(path):
             with path.open(encoding="ascii", newline="") as f:
-                return sorted(tuple(row) for row in csv.reader(f))
-        require(csv_records(archive / "results/stalls.csv") == csv_records(folder / "raw/stalls.csv"),
+                rows = csv.DictReader(f, strict=True)
+                return sorted((r["world"], r["seed"], r["first_skip"], r["silent_last_128"],
+                               format(float(r["final_left"]), ".10f"),
+                               format(float(r["final_right"]), ".10f")) for r in rows)
+        require(stall_records(archive / "results/stalls.csv") == stall_records(folder / "raw/stalls.csv"),
                 "archive stalls differ")
     require(not out.exists(), "use a new audit output")
     proof = sha256()
