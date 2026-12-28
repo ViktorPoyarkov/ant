@@ -1,0 +1,7 @@
+world,networks,absorbed_by_512,silent_385_512,first_step,median_step_after_switch,last_step
+swap,256,245,243,257,17,447
+stable,256,135,81,257,102,512
+noise,256,256,256,257,1.0,290
+weak,256,256,255,257,1.0,395
+opposite,256,245,243,257,17,447
+off,256,256,256,257,1.0,279

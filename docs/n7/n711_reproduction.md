@@ -1,6 +1,6 @@
 # ANT N7.11 · воспроизведение
 
-[Задание](../../research/n7/n711_brief/ANT_N711_RESEARCH_TASK.md) · [Протокол](../../research/n7/n711_brief/protocol.json) · [Регистрация](n711_registration.md)
+[Задание](../../research/n7/n711_brief/ANT_N711_RESEARCH_TASK.md) · [Протокол](../../research/n7/n711_brief/protocol.json) · [Регистрация](n711_registration.md) · [Отчёт](n711_results.md) · [Манифест проверки](../../results/n7/n711/verification.json)
 
 Нужен CPython 3.12. Для исходной серии распакуйте `ANT_N711_CODEX.zip` в `artifacts/n711-bundle` и выполните из этого каталога `python -B verify.py --replay --workers 8`. Команда сверяет манифест, запускает 20 тестов и второй контроллер на 196 608 шагах, затем заново собирает и сравнивает пять исходных журналов и десять таблиц.
 
