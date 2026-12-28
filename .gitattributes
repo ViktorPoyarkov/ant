@@ -21,6 +21,7 @@ research/n7/n76_action_audit/** -text whitespace=trailing-space,cr-at-eol
 research/n7/n77_brief/** -text whitespace=trailing-space,cr-at-eol
 research/n7/n78_brief/** -text whitespace=trailing-space,cr-at-eol
 research/n7/n79_brief/** -text whitespace=trailing-space,cr-at-eol
+research/n7/n710_brief/** -text whitespace=trailing-space,cr-at-eol
 results/n7/n73/** text eol=lf
 results/n7/n73/**/*.gz -text
 results/n7/n74/** text eol=lf
@@ -35,6 +36,8 @@ results/n7/n78/** text eol=lf
 results/n7/n78/**/*.gz -text -diff
 results/n7/n79/** text eol=lf
 results/n7/n79/**/*.gz -text -diff
+results/n7/n710/** text eol=lf
+results/n7/n710/**/*.gz -text -diff
 results/n7/**/*.json text eol=lf
 results/n7/*.html text eol=lf
 results/n7/*.svg text eol=lf

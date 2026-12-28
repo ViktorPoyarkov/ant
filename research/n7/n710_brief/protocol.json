@@ -1,0 +1,196 @@
+{
+  "status": "DEV-informed proposal, not registered",
+  "parent": "0b5aa358f4eb7ecb7a43ac2f6308e672d935459e",
+  "dev": [
+    973030000,
+    973030031
+  ],
+  "old": [
+    979031000,
+    979031255
+  ],
+  "proposed": [
+    979131000,
+    979131255
+  ],
+  "primary": "ask",
+  "baseline": "cut",
+  "half_support": 2,
+  "theta": 0.1,
+  "veto": -0.1,
+  "cell_cap": 8192,
+  "N": 256,
+  "alpha": 0.05,
+  "replicates": 40000,
+  "bootstrap_seed": 979132001,
+  "family": [
+    [
+      "W1",
+      "warm.shared.ask.danger",
+      "warm.block.ask.danger",
+      -0.2
+    ],
+    [
+      "W2",
+      "warm.shared.ask.danger",
+      "warm.shared.free.danger",
+      -0.2
+    ],
+    [
+      "W3",
+      "warm.block.free.danger",
+      "warm.block.ask.danger",
+      0.2
+    ],
+    [
+      "W4",
+      "warm.block.ask.safe",
+      "zero",
+      0.1
+    ],
+    [
+      "W5",
+      "warm.shared.ask.either",
+      "zero",
+      0.25
+    ],
+    [
+      "W6",
+      "warm.block.ask.cost",
+      "warm.block.shuffle.cost",
+      0
+    ],
+    [
+      "W7",
+      "warm.block.ask.cost",
+      "warm.block.free.cost",
+      0.1
+    ],
+    [
+      "W8",
+      "warm.both.ask.requested",
+      "warm.both.count.requested",
+      0
+    ],
+    [
+      "W9",
+      "warm.shared.ask.danger",
+      "warm.shared.blind.danger",
+      0
+    ],
+    [
+      "C1",
+      "cold.shared.ask.danger",
+      "cold.block.ask.danger",
+      -0.2
+    ],
+    [
+      "C2",
+      "cold.shared.ask.danger",
+      "cold.shared.free.danger",
+      -0.2
+    ],
+    [
+      "C3",
+      "cold.block.free.danger",
+      "cold.block.ask.danger",
+      0.2
+    ],
+    [
+      "C4",
+      "cold.block.ask.safe",
+      "zero",
+      0.1
+    ],
+    [
+      "C5",
+      "cold.shared.ask.either",
+      "zero",
+      0.25
+    ],
+    [
+      "C6",
+      "cold.block.ask.cost",
+      "cold.block.shuffle.cost",
+      0
+    ],
+    [
+      "C7",
+      "cold.block.ask.cost",
+      "cold.block.free.cost",
+      0.1
+    ],
+    [
+      "C8",
+      "cold.both.ask.requested",
+      "cold.both.count.requested",
+      0
+    ],
+    [
+      "C9",
+      "cold.shared.ask.danger",
+      "cold.shared.blind.danger",
+      0
+    ],
+    [
+      "T1",
+      "act_swap.ask.cost",
+      "act_swap.cut.cost",
+      0
+    ],
+    [
+      "T2",
+      "act_swap.ask.harms",
+      "act_swap.cut.harms",
+      0.03
+    ],
+    [
+      "T3",
+      "act_swap.repeat.cost",
+      "act_swap.scramble.cost",
+      0
+    ],
+    [
+      "T4",
+      "act_swap.ask.cost",
+      "act_swap.free.cost",
+      0
+    ],
+    [
+      "S1",
+      "stable.ask.cost",
+      "stable.cut.cost",
+      0.1
+    ],
+    [
+      "S2",
+      "wait_swap.ask.cost",
+      "wait_swap.cut.cost",
+      0.1
+    ],
+    [
+      "S3",
+      "neutral.ask.cost",
+      "neutral.cut.cost",
+      0.1
+    ],
+    [
+      "P1",
+      "orig.ask.cost",
+      "orig.cut.cost",
+      0
+    ],
+    [
+      "P2",
+      "orig.ask.cost",
+      "orig.sign.cost",
+      0
+    ],
+    [
+      "P3",
+      "orig.ask.harms",
+      "orig.cut.harms",
+      0.03
+    ]
+  ]
+}

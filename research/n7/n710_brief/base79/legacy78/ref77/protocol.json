@@ -1,0 +1,252 @@
+{
+  "stage": "ANT N7.7",
+  "status": "proposal; historic DEV only",
+  "parent": "854aaa79734774782a9c7cd7c823847e70812965",
+  "dev": [
+    973030000,
+    973030031
+  ],
+  "confirm_proposed": [
+    977031000,
+    977031255
+  ],
+  "theta": 0.1,
+  "readings": [
+    "H",
+    "ordered",
+    "clash",
+    "witness"
+  ],
+  "decisions": [
+    "sign",
+    "cut"
+  ],
+  "feedback": [
+    "full",
+    "chosen"
+  ],
+  "interventions": [
+    "watch",
+    "force",
+    "sham"
+  ],
+  "block": 8,
+  "phase_length": 64,
+  "levels": [
+    "familiar",
+    "unchanged",
+    "swap",
+    "return",
+    "flip"
+  ],
+  "cell_bytes_max": 8192,
+  "cue_multiplicities": {
+    "00": 1,
+    "01": 5,
+    "10": 1,
+    "11": 1
+  },
+  "shock_values": [
+    -1,
+    0,
+    0,
+    1
+  ],
+  "primary_window": [
+    "swap",
+    "return",
+    "flip"
+  ],
+  "trial_window": [
+    "swap",
+    "return"
+  ],
+  "resamples": 40000,
+  "resampling_seed": 977032001,
+  "alpha": 0.05,
+  "tests": [
+    [
+      "A1",
+      "main_cost",
+      "witness_cut_chosen",
+      "H_cut_chosen",
+      0.0
+    ],
+    [
+      "A2",
+      "main_cost",
+      "witness_cut_chosen",
+      "H_sign_chosen",
+      0.0
+    ],
+    [
+      "A3",
+      "main_cost",
+      "witness_cut_chosen",
+      "clash_cut_chosen",
+      0.0
+    ],
+    [
+      "A4",
+      "main_cost",
+      "witness_cut_chosen",
+      "ordered_cut_chosen",
+      0.0
+    ],
+    [
+      "A5",
+      "main_cost",
+      "witness_cut_chosen",
+      "witness_sign_chosen",
+      0.0
+    ],
+    [
+      "B1",
+      "main_cost",
+      "witness_cut_full",
+      "witness_cut_chosen",
+      0.0
+    ],
+    [
+      "B2",
+      "main_cost",
+      "H_cut_full",
+      "H_cut_chosen",
+      0.0
+    ],
+    [
+      "C1",
+      "probe_cost",
+      "witness_cut_watch",
+      "witness_cut_chosen",
+      0.0
+    ],
+    [
+      "C2",
+      "probe_cost",
+      "witness_cut_force",
+      "witness_cut_sham",
+      0.0
+    ],
+    [
+      "C3",
+      "probe_cost",
+      "witness_cut_force",
+      "witness_cut_chosen",
+      0.0
+    ],
+    [
+      "C4",
+      "probe_cost",
+      "H_cut_watch",
+      "H_cut_chosen",
+      0.0
+    ],
+    [
+      "C5",
+      "probe_cost",
+      "H_cut_force",
+      "H_cut_sham",
+      0.0
+    ],
+    [
+      "C6",
+      "probe_cost",
+      "H_cut_force",
+      "H_cut_chosen",
+      0.0
+    ],
+    [
+      "D1",
+      "main_harms",
+      "witness_cut_chosen",
+      "H_cut_chosen",
+      0.03
+    ],
+    [
+      "D2",
+      "probe_harms",
+      "witness_cut_force",
+      "witness_cut_chosen",
+      0.03
+    ],
+    [
+      "D3",
+      "probe_harms",
+      "H_cut_force",
+      "H_cut_chosen",
+      0.03
+    ],
+    [
+      "E1",
+      "main_cost",
+      "H_cut_learn",
+      "H_cut_chosen",
+      0.0
+    ],
+    [
+      "E2",
+      "main_cost",
+      "H_cut_learn",
+      "H_cut_blind",
+      0.0
+    ],
+    [
+      "E3",
+      "main_cost",
+      "H_cut_learn",
+      "H_sign_chosen",
+      0.0
+    ],
+    [
+      "E4",
+      "main_harms",
+      "H_cut_learn",
+      "H_cut_chosen",
+      0.03
+    ],
+    [
+      "E5",
+      "main_cost",
+      "witness_cut_learn",
+      "witness_cut_chosen",
+      0.0
+    ],
+    [
+      "E6",
+      "main_cost",
+      "witness_cut_learn",
+      "witness_cut_blind",
+      0.0
+    ],
+    [
+      "E7",
+      "main_cost",
+      "witness_cut_learn",
+      "witness_sign_chosen",
+      0.0
+    ],
+    [
+      "E8",
+      "main_harms",
+      "witness_cut_learn",
+      "witness_cut_chosen",
+      0.03
+    ]
+  ],
+  "timeout": {
+    "readers": [
+      "H",
+      "witness"
+    ],
+    "duration": 96,
+    "burst": 8,
+    "repeats": 1,
+    "variants": [
+      "learn",
+      "blind"
+    ],
+    "start": "familiar",
+    "last": "flip"
+  }
+}
