@@ -1,0 +1,17 @@
+id,left,right,boundary,delta,negative,equal,positive
+M1,swap.pay.all.cost,swap.pay_yoked.all.cost,-0.0300000000,-0.1040039062,32,0,0
+M2,swap.pay.all.cost,swap.random.all.cost,0,-0.0820541382,29,0,3
+M3,swap.pay.all.cost,swap.never.all.cost,0,-0.1553573608,32,0,0
+M4,swap.pay.all.cost,swap.pay_pool.all.cost,0,-0.1283035278,32,0,0
+R1,zero,swap.pay.before.net,-0.3000000000,-0.6892089844,32,0,0
+R2,zero,swap.pay.late.net,-0.3000000000,-0.5830078125,30,0,2
+R3,swap.pay.late.cost,swap.pay_hold.late.cost,-0.0500000000,-0.2660827637,31,0,1
+R4,swap.pay.after.cost,swap.no_lottery.after.cost,-0.0300000000,-0.1345062256,30,0,2
+R5,swap.pay.after.cost,swap.budget.after.cost,-0.0200000000,-0.0883789062,29,0,3
+G1,stable.pay.all.cost,stable.pay_yoked.all.cost,0,-0.1309204102,32,0,0
+G2,opposite.pay.all.cost,opposite.pay_yoked.all.cost,0,-0.1063232422,32,0,0
+G3,weak.pay.all.cost,weak.pay_yoked.all.cost,0,-0.0311279297,28,0,4
+S1,off.pay.late.rate,stable.pay.late.rate,-0.2000000000,-0.5683593750,32,0,0
+S2,noise.pay.late.rate,stable.pay.late.rate,-0.2000000000,-0.5778808594,32,0,0
+S3,off.pay.all.cost,off.never.all.cost,0.0700000000,0.0437011719,0,0,32
+S4,noise.pay.all.cost,noise.never.all.cost,0.0700000000,0.0455169678,0,0,32

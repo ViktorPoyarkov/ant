@@ -1,0 +1,9 @@
+world,arm,networks,probes,safe,altered_suffix,current_loss,later_loss,total_loss,later_commands,later_probes
+block,mask,256,1107,1016,1061,0,802,802,817,858
+block,zero,256,1107,1016,457,0,-120,-120,204,-29
+block,invert,256,1107,1016,499,0,405,405,-509,6
+block,skip,256,1107,1016,1074,-681,705,24,861,870
+shared,mask,256,1042,790,1026,0,0,0,764,880
+shared,zero,256,1042,790,675,0,0,0,-81,122
+shared,invert,256,1042,790,698,0,0,0,1547,180
+shared,skip,256,1042,790,1025,0,0,0,647,861

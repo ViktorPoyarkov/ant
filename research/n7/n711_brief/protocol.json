@@ -1,0 +1,29 @@
+{
+  "status":"DEV-informed proposal; independent preregistration still required",
+  "revision":"290411b29d860994448f8443bd8830f61842aa8d",
+  "baseline":"H, unchanged",
+  "candidate":"pay",
+  "past":[979131000,979131255],"dev":[973030000,973030031],
+  "proposed":[979231000,979231255],"replicates":40000,"rng":979232001,
+  "n":256,"alpha":0.05,"unit":4096,
+  "horizon":512,"price_in_eighths":1,"switch_after":256,
+  "windows":{"all":[1,512],"before":[129,256],"after":[257,512],"late":[385,512]},
+  "family":[
+    ["M1","swap.pay.all.cost","swap.pay_yoked.all.cost",-0.03],
+    ["M2","swap.pay.all.cost","swap.random.all.cost",0],
+    ["M3","swap.pay.all.cost","swap.never.all.cost",0],
+    ["M4","swap.pay.all.cost","swap.pay_pool.all.cost",0],
+    ["R1","zero","swap.pay.before.net",-0.3],
+    ["R2","zero","swap.pay.late.net",-0.3],
+    ["R3","swap.pay.late.cost","swap.pay_hold.late.cost",-0.05],
+    ["R4","swap.pay.after.cost","swap.no_lottery.after.cost",-0.03],
+    ["R5","swap.pay.after.cost","swap.budget.after.cost",-0.02],
+    ["G1","stable.pay.all.cost","stable.pay_yoked.all.cost",0],
+    ["G2","opposite.pay.all.cost","opposite.pay_yoked.all.cost",0],
+    ["G3","weak.pay.all.cost","weak.pay_yoked.all.cost",0],
+    ["S1","off.pay.late.rate","stable.pay.late.rate",-0.2],
+    ["S2","noise.pay.late.rate","stable.pay.late.rate",-0.2],
+    ["S3","off.pay.all.cost","off.never.all.cost",0.07],
+    ["S4","noise.pay.all.cost","noise.never.all.cost",0.07]
+  ]
+}
