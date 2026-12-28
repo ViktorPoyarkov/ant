@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1210" height="635" viewBox="0 0 1210 635" role="img">
+<title>ANT N7.12. Восстановление выбора датчика после смены ролей</title>
+<rect width="1210" height="635" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="73.0" y="61.0" text-anchor="start" fill="#274154" font-size="35" font-weight="bold">ANT N7.12 · Восстановление выбора датчика</text>
+<text x="73.0" y="96.0" text-anchor="start" fill="#274154" font-size="19" font-weight="normal">Мир swap, 256 сетей. Полезный датчик первым ходом, доля всех эпизодов в блоке.</text>
+<rect x="990.0" y="160" width="125.0" height="335" fill="#e1f0eb"/>
+<line x1="115.0" y1="495.0" x2="1115.0" y2="495.0" stroke="#ccdce1" />
+<text x="101.0" y="501.0" text-anchor="end" fill="#274154" font-size="19" font-weight="normal">0%</text>
+<line x1="115.0" y1="428.0" x2="1115.0" y2="428.0" stroke="#ccdce1" />
+<text x="101.0" y="434.0" text-anchor="end" fill="#274154" font-size="19" font-weight="normal">20%</text>
+<line x1="115.0" y1="361.0" x2="1115.0" y2="361.0" stroke="#ccdce1" />
+<text x="101.0" y="367.0" text-anchor="end" fill="#274154" font-size="19" font-weight="normal">40%</text>
+<line x1="115.0" y1="294.0" x2="1115.0" y2="294.0" stroke="#ccdce1" />
+<text x="101.0" y="300.0" text-anchor="end" fill="#274154" font-size="19" font-weight="normal">60%</text>
+<line x1="115.0" y1="227.0" x2="1115.0" y2="227.0" stroke="#ccdce1" />
+<text x="101.0" y="233.0" text-anchor="end" fill="#274154" font-size="19" font-weight="normal">80%</text>
+<line x1="115.0" y1="160.0" x2="1115.0" y2="160.0" stroke="#ccdce1" />
+<text x="101.0" y="166.0" text-anchor="end" fill="#274154" font-size="19" font-weight="normal">100%</text>
+<text x="115.0" y="524.0" text-anchor="middle" fill="#274154" font-size="19" font-weight="normal">0</text>
+<text x="240.0" y="524.0" text-anchor="middle" fill="#274154" font-size="19" font-weight="normal">256</text>
+<text x="365.0" y="524.0" text-anchor="middle" fill="#274154" font-size="19" font-weight="normal">512</text>
+<text x="490.0" y="524.0" text-anchor="middle" fill="#274154" font-size="19" font-weight="normal">768</text>
+<text x="615.0" y="524.0" text-anchor="middle" fill="#274154" font-size="19" font-weight="normal">1 024</text>
+<text x="740.0" y="524.0" text-anchor="middle" fill="#274154" font-size="19" font-weight="normal">1280</text>
+<text x="865.0" y="524.0" text-anchor="middle" fill="#274154" font-size="19" font-weight="normal">1536</text>
+<text x="990.0" y="524.0" text-anchor="middle" fill="#274154" font-size="19" font-weight="normal">1792</text>
+<text x="1115.0" y="524.0" text-anchor="middle" fill="#274154" font-size="19" font-weight="normal">2048</text>
+<line x1="615.0" y1="160.0" x2="615.0" y2="495.0" stroke="#284757" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="627.0" y="183.0" text-anchor="start" fill="#274154" font-size="19" font-weight="bold">Смена ролей</text>
+<text x="1052.5" y="183.0" text-anchor="middle" fill="#274154" font-size="19" font-weight="bold">Последние 256</text>
+<text x="615.0" y="558.0" text-anchor="middle" fill="#274154" font-size="19" font-weight="normal">Номер эпизода</text>
+<polyline points="130.6,447.4 161.9,442.1 193.1,410.7 224.4,385.5 255.6,363.7 286.9,342.1 318.1,311.6 349.4,279.4 380.6,264.9 411.9,251.9 443.1,250.6 474.4,237.8 505.6,237.6 536.9,219.6 568.1,214.7 599.4,219.9 630.6,492.8 661.9,493.4 693.1,493.7 724.4,493.7 755.6,493.7 786.9,494.6 818.1,495.0 849.4,495.0 880.6,495.0 911.9,495.0 943.1,495.0 974.4,495.0 1005.6,495.0 1036.9,495.0 1068.1,495.0 1099.4,495.0" fill="none" stroke="#ae492d" stroke-width="4" stroke-dasharray="9 6"/>
+<circle cx="130.6" cy="447.4" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="161.9" cy="442.1" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="193.1" cy="410.7" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="224.4" cy="385.5" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="255.6" cy="363.7" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="286.9" cy="342.1" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="318.1" cy="311.6" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="349.4" cy="279.4" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="380.6" cy="264.9" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="411.9" cy="251.9" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="443.1" cy="250.6" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="474.4" cy="237.8" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="505.6" cy="237.6" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="536.9" cy="219.6" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="568.1" cy="214.7" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="599.4" cy="219.9" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="630.6" cy="492.8" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="661.9" cy="493.4" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="693.1" cy="493.7" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="724.4" cy="493.7" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="755.6" cy="493.7" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="786.9" cy="494.6" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="818.1" cy="495.0" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="849.4" cy="495.0" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="880.6" cy="495.0" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="911.9" cy="495.0" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="943.1" cy="495.0" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="974.4" cy="495.0" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="1005.6" cy="495.0" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="1036.9" cy="495.0" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="1068.1" cy="495.0" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<circle cx="1099.4" cy="495.0" r="3.4" stroke="#ae492d" stroke-width="2" fill="white"/>
+<line x1="455.0" y1="597.0" x2="499.0" y2="597.0" stroke="#ae492d" stroke-width="4" stroke-dasharray="9 6"/>
+<text x="511.0" y="603.0" text-anchor="start" fill="#274154" font-size="19" font-weight="normal">Надбавка отключена после смены</text>
+<polyline points="130.6,447.4 161.9,442.1 193.1,410.7 224.4,385.5 255.6,363.7 286.9,342.1 318.1,311.6 349.4,279.4 380.6,264.9 411.9,251.9 443.1,250.6 474.4,237.8 505.6,237.6 536.9,219.6 568.1,214.7 599.4,219.9 630.6,472.9 661.9,459.0 693.1,438.1 724.4,423.1 755.6,409.1 786.9,388.5 818.1,371.8 849.4,350.3 880.6,324.4 911.9,312.6 943.1,296.7 974.4,290.7 1005.6,279.4 1036.9,265.0 1068.1,258.3 1099.4,252.1" fill="none" stroke="#007c70" stroke-width="4" />
+<circle cx="130.6" cy="447.4" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="161.9" cy="442.1" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="193.1" cy="410.7" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="224.4" cy="385.5" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="255.6" cy="363.7" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="286.9" cy="342.1" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="318.1" cy="311.6" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="349.4" cy="279.4" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="380.6" cy="264.9" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="411.9" cy="251.9" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="443.1" cy="250.6" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="474.4" cy="237.8" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="505.6" cy="237.6" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="536.9" cy="219.6" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="568.1" cy="214.7" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="599.4" cy="219.9" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="630.6" cy="472.9" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="661.9" cy="459.0" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="693.1" cy="438.1" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="724.4" cy="423.1" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="755.6" cy="409.1" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="786.9" cy="388.5" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="818.1" cy="371.8" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="849.4" cy="350.3" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="880.6" cy="324.4" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="911.9" cy="312.6" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="943.1" cy="296.7" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="974.4" cy="290.7" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="1005.6" cy="279.4" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="1036.9" cy="265.0" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="1068.1" cy="258.3" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<circle cx="1099.4" cy="252.1" r="3.4" stroke="#007c70" stroke-width="2" fill="white"/>
+<line x1="115.0" y1="597.0" x2="159.0" y2="597.0" stroke="#007c70" stroke-width="4" />
+<text x="171.0" y="603.0" text-anchor="start" fill="#274154" font-size="19" font-weight="normal">С надбавкой</text>
+</g>
+</svg>

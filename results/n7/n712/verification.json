@@ -1,0 +1,161 @@
+{
+  "experiment": "ANT N7.12",
+  "baseline_revision": "c96281eab156af19fc01d2492113e8c1f1895a75",
+  "baseline": "H",
+  "candidate": "joint",
+  "registration_revision": "c1344781cf511dc468299448c770cdca7ac9f2a2",
+  "registration_sha256": "971730b96246bf0ab4ac020b33435e6fc3fc5a717756f95fefdf1d480ff071b6",
+  "environments": {
+    "Windows": {
+      "python": "3.12.14",
+      "system": "Windows-11-10.0.26300-SP0"
+    },
+    "Ubuntu": {
+      "python": "3.12.16",
+      "system": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43"
+    }
+  },
+  "archive": {
+    "zip": "253e4f89259bdf21c4275cf863e3c64aaf3ee290e0c685517e5aa55999f45383",
+    "task": "3d45fc7e49af943a9447d100fb1eb2384d40ea9fddc72641f3f62ea28bd939cd",
+    "figure": "12f97c9745153ce6f800d38c18cc8469c210429c8db09e6cd223b795655d2de3",
+    "tests_each": 23,
+    "replayed_raw": 2,
+    "replayed_result_tables": 19,
+    "independent_episodes": 524288,
+    "independent_snapshots": 8192
+  },
+  "audit_n711": {
+    "networks": 256,
+    "branches": 5888,
+    "historical_steps": 3014656,
+    "windows": 5,
+    "counts_checked": 88320,
+    "comparisons": 16,
+    "sha256": "7cc499f338fc40c1ed45dfb01ca8ad54e2587c21d376f6fe38cd3eaeb8ab61e7"
+  },
+  "dev": {
+    "archive_match": 21,
+    "historical": {
+      "networks": 256,
+      "branches": 5888,
+      "historical_steps": 3014656,
+      "windows": 5,
+      "counts_checked": 88320,
+      "comparisons": 16,
+      "sha256": "7cc499f338fc40c1ed45dfb01ca8ad54e2587c21d376f6fe38cd3eaeb8ab61e7"
+    },
+    "audit": {
+      "split": "dev",
+      "journal": {
+        "blocks.csv.gz": {
+          "rows": 45056,
+          "sha256": "d20070b9d934b1edcbbb93f5411d26b0700b8421ded44172b290a894e4ec282d"
+        },
+        "decisions.csv.gz": {
+          "rows": 1408,
+          "sha256": "9b406e90632730ef1cdcb6c320f48080a5c673a9d7a2ad1afcafbbb7adbe3e88"
+        },
+        "settlement.csv.gz": {
+          "rows": 1408,
+          "sha256": "ce4aca070d8e9e64716bfafba72c24f03b273c9eb4029f6ab078ae00811d9825"
+        },
+        "snapshots.jsonl.gz": {
+          "rows": 45056,
+          "sha256": "5553f371e7e724847ea9bc5ed2dc37ffd80bba5def11bf8fb60a492a524a2b37"
+        },
+        "tapes.jsonl.gz": {
+          "rows": 256,
+          "sha256": "d16992dfc89506bf7e04da97e95457179d494085992c632aca87c7439a3c44bc"
+        }
+      },
+      "restored_sha256": "92905f4fa1f10dd5e73f9bfee65566d732301aba586b593e8fade7eb764eb720",
+      "restored_snapshots": 45056,
+      "episodes": 2883584,
+      "terminal_rows": 1536,
+      "terminal_sha256": "9946ab91dd06f5b2a517758b77a4dc0c2e3f12c76093670f1ffed97cbfdf11ba"
+    },
+    "score": "8060281d68be82bd08ea9efc99be33b9b04a9be4d286fcf18b479ef66d3f107b",
+    "summary": {
+      "by_network.csv.gz": "b3c39b345d67b0a93a8e36af4007a26b4ced741816e123416f334b981edba31f",
+      "criteria.csv": "8060281d68be82bd08ea9efc99be33b9b04a9be4d286fcf18b479ef66d3f107b",
+      "last_by_network.csv.gz": "1c66bbbe995940666e6837934066fcd408f11bec97256654075efe0a8d7857da",
+      "last_move.csv": "eb54d6be1a828202609524ea64a41d4a0134fcff8048f3a4f16526e73fdde43f",
+      "paired_differences.csv.gz": "d8da9ba478a72c6575ac7ad6895524811f114aebe9922ffbde0d3b1729922e1e",
+      "recovery.csv": "303e15643c23b4dc2a7438a3a087115a56292988669ed4696db94e5a1519b068",
+      "recovery.svg": "1015774dbd9ab960ebd4e9d24ed3b4f799be8825672ad52355b38cc66b837f29",
+      "windows.csv": "85f34c340ac2ad800720e310bf1052f5dfaa16ff7ce618c2fc179de58da0c8e7"
+    },
+    "run_revisions": {
+      "Windows": "c96281eab156af19fc01d2492113e8c1f1895a75",
+      "Ubuntu": "0b597667c499ba7a42d14a1025245665f80ffe02"
+    },
+    "resume_match_both": true,
+    "resumed_seed": 973030031
+  },
+  "project_tests_each": 330,
+  "confirmation": {
+    "split": "confirm",
+    "journal": {
+      "blocks.csv.gz": {
+        "rows": 360448,
+        "sha256": "5a73000befb0970fb43e23b9a96980b667d842b7e09a9435bec8ea85aef27b8e"
+      },
+      "decisions.csv.gz": {
+        "rows": 11264,
+        "sha256": "fe22dce8875acd1caa1f5cfa6680c6e34d44365604a88727eaf90fa95d06fa6e"
+      },
+      "settlement.csv.gz": {
+        "rows": 11264,
+        "sha256": "82a1b40aa510f5f58ff5ae7b00968af248824ad52dcb45388c1e12e0987e96b4"
+      },
+      "snapshots.jsonl.gz": {
+        "rows": 360448,
+        "sha256": "189541758d87cd44bf8ace1588555b883518e1ba8d72f9c67f78c202d7825420"
+      },
+      "tapes.jsonl.gz": {
+        "rows": 2048,
+        "sha256": "cd3b936c7aec9e7ea6ad0c222ee95ef01bbcf1e9eb50b7f7f2bec9f3a157c4cf"
+      }
+    },
+    "restored_sha256": "faba1424678de850cc7bfd6e46acc7305ceef4f20f2d472eb469333afdfe8a28",
+    "restored_snapshots": 360448,
+    "episodes": 23068672,
+    "terminal_rows": 12288,
+    "terminal_sha256": "008c95d33150d407d256a0cec98dc93521b628006ad14719e0d1ee070fded98a",
+    "base_cell_sha256": "085b05cc0a07b902b3f936a4e5bf88a9faa9d84761999b9504378d1ec734c70c",
+    "seed_first": 979331000,
+    "seed_last": 979331255,
+    "networks": 256,
+    "worlds": 8,
+    "branches_per_network": 44,
+    "decisions": 46137344,
+    "permanent_cell_bytes": 8192,
+    "passed": 16,
+    "total_criteria": 20,
+    "failed": [
+      "G2",
+      "S2",
+      "S4",
+      "S5"
+    ],
+    "outputs_sha256": {
+      "by_network.csv.gz": "3fd6556fb1b1291ef30063aa21bf28bc58504cc16946e446e7cd60de058fd1dc",
+      "criteria.csv": "ec6c63796125714680b540e009e0dd542fc4e5083680ae8f6c0bf07361c67770",
+      "last_by_network.csv.gz": "b0840f1d5ec024c2fa93a3d4ede4f649a4b998fcbdddd15e1a4c7d413767458c",
+      "last_move.csv": "94bbb09a377a2190563303ecf55092d267a6c51b44ed04e5b929d8a7db5a0075",
+      "paired_differences.csv.gz": "6edd146cc056fe67abd4d2ab797ddcbc3df72ea5bafdf5dc7e50b64bbffe8922",
+      "recovery.csv": "bc6bd5db459c55c791a0025bb64c0f35215aec4a23f906636bce79a65a736188",
+      "recovery.svg": "d8b68fa2c329e52f925e95f0d4fc252722d279ae04b986afbf8c8bb961f43a7c",
+      "windows.csv": "6088eccae7afc9c5e7565bd16cbc4e02c0d5971aaa4afc7e5979893d47f7d708"
+    },
+    "journal_hash_basis": "SHA-256 of the decompressed journal bytes",
+    "paths": {
+      "run": "artifacts/n712-confirm-v1",
+      "log": "artifacts/n712-confirm-v1.log",
+      "audit": "artifacts/n712-confirm-audit-v1.json",
+      "scores": "artifacts/n712-confirm-scores.csv",
+      "analysis": "artifacts/n712-confirm-analysis-v1"
+    }
+  }
+}

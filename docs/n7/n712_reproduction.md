@@ -1,6 +1,6 @@
 # ANT N7.12 · воспроизведение
 
-[Задание](../../research/n7/n712_brief/ANT_N712_RESEARCH_TASK.md) · [Протокол](../../research/n7/n712_brief/protocol.json) · [Регистрация](n712_registration.md)
+[Задание](../../research/n7/n712_brief/ANT_N712_RESEARCH_TASK.md) · [Протокол](../../research/n7/n712_brief/protocol.json) · [Регистрация](n712_registration.md) · [Отчёт](n712_results.md) · [Манифест проверки](../../results/n7/n712/verification.json)
 
 На Windows и Ubuntu нужен CPython 3.12. Полный комплект распакован отдельно в `artifacts/n712-bundle`. Из этого каталога команда `python -B verify.py --replay --workers 4` проверяет файлы, запускает 23 архивных теста и сравнивает две пары распакованных журналов и 19 пересчитанных таблиц. Независимая реализация пилота на словарях сверяет 524 288 эпизодов `joint` и 8 192 состояния. Код независимого оценщика и его протокол также лежат в `research/n7/n712_brief`.
 
