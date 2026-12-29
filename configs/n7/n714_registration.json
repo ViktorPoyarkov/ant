@@ -1,0 +1,1066 @@
+{
+  "stage": "ANT N7.14",
+  "status": "registered before opening the confirmation sample",
+  "parent": "40d7fbfbff959294d8f25f5c9c21f14b298a550a",
+  "implementation_revision": "f0d6e32c2083600f88161e6921ddc788de46b116",
+  "baseline": "H",
+  "candidate": "trial_by_first",
+  "engineering": "static50",
+  "inputs": {
+    "stage": "n714",
+    "split": "confirm",
+    "seeds": [
+      979531000,
+      979531001,
+      979531002,
+      979531003,
+      979531004,
+      979531005,
+      979531006,
+      979531007,
+      979531008,
+      979531009,
+      979531010,
+      979531011,
+      979531012,
+      979531013,
+      979531014,
+      979531015,
+      979531016,
+      979531017,
+      979531018,
+      979531019,
+      979531020,
+      979531021,
+      979531022,
+      979531023,
+      979531024,
+      979531025,
+      979531026,
+      979531027,
+      979531028,
+      979531029,
+      979531030,
+      979531031,
+      979531032,
+      979531033,
+      979531034,
+      979531035,
+      979531036,
+      979531037,
+      979531038,
+      979531039,
+      979531040,
+      979531041,
+      979531042,
+      979531043,
+      979531044,
+      979531045,
+      979531046,
+      979531047,
+      979531048,
+      979531049,
+      979531050,
+      979531051,
+      979531052,
+      979531053,
+      979531054,
+      979531055,
+      979531056,
+      979531057,
+      979531058,
+      979531059,
+      979531060,
+      979531061,
+      979531062,
+      979531063,
+      979531064,
+      979531065,
+      979531066,
+      979531067,
+      979531068,
+      979531069,
+      979531070,
+      979531071,
+      979531072,
+      979531073,
+      979531074,
+      979531075,
+      979531076,
+      979531077,
+      979531078,
+      979531079,
+      979531080,
+      979531081,
+      979531082,
+      979531083,
+      979531084,
+      979531085,
+      979531086,
+      979531087,
+      979531088,
+      979531089,
+      979531090,
+      979531091,
+      979531092,
+      979531093,
+      979531094,
+      979531095,
+      979531096,
+      979531097,
+      979531098,
+      979531099,
+      979531100,
+      979531101,
+      979531102,
+      979531103,
+      979531104,
+      979531105,
+      979531106,
+      979531107,
+      979531108,
+      979531109,
+      979531110,
+      979531111,
+      979531112,
+      979531113,
+      979531114,
+      979531115,
+      979531116,
+      979531117,
+      979531118,
+      979531119,
+      979531120,
+      979531121,
+      979531122,
+      979531123,
+      979531124,
+      979531125,
+      979531126,
+      979531127,
+      979531128,
+      979531129,
+      979531130,
+      979531131,
+      979531132,
+      979531133,
+      979531134,
+      979531135,
+      979531136,
+      979531137,
+      979531138,
+      979531139,
+      979531140,
+      979531141,
+      979531142,
+      979531143,
+      979531144,
+      979531145,
+      979531146,
+      979531147,
+      979531148,
+      979531149,
+      979531150,
+      979531151,
+      979531152,
+      979531153,
+      979531154,
+      979531155,
+      979531156,
+      979531157,
+      979531158,
+      979531159,
+      979531160,
+      979531161,
+      979531162,
+      979531163,
+      979531164,
+      979531165,
+      979531166,
+      979531167,
+      979531168,
+      979531169,
+      979531170,
+      979531171,
+      979531172,
+      979531173,
+      979531174,
+      979531175,
+      979531176,
+      979531177,
+      979531178,
+      979531179,
+      979531180,
+      979531181,
+      979531182,
+      979531183,
+      979531184,
+      979531185,
+      979531186,
+      979531187,
+      979531188,
+      979531189,
+      979531190,
+      979531191,
+      979531192,
+      979531193,
+      979531194,
+      979531195,
+      979531196,
+      979531197,
+      979531198,
+      979531199,
+      979531200,
+      979531201,
+      979531202,
+      979531203,
+      979531204,
+      979531205,
+      979531206,
+      979531207,
+      979531208,
+      979531209,
+      979531210,
+      979531211,
+      979531212,
+      979531213,
+      979531214,
+      979531215,
+      979531216,
+      979531217,
+      979531218,
+      979531219,
+      979531220,
+      979531221,
+      979531222,
+      979531223,
+      979531224,
+      979531225,
+      979531226,
+      979531227,
+      979531228,
+      979531229,
+      979531230,
+      979531231,
+      979531232,
+      979531233,
+      979531234,
+      979531235,
+      979531236,
+      979531237,
+      979531238,
+      979531239,
+      979531240,
+      979531241,
+      979531242,
+      979531243,
+      979531244,
+      979531245,
+      979531246,
+      979531247,
+      979531248,
+      979531249,
+      979531250,
+      979531251,
+      979531252,
+      979531253,
+      979531254,
+      979531255
+    ],
+    "wire_version": 1,
+    "base_cell_sha256": "085b05cc0a07b902b3f936a4e5bf88a9faa9d84761999b9504378d1ec734c70c",
+    "source": {
+      "n73": "c71e51e6090645d23e5875a9e774378910c0d43a2763f880986c006b09d7d162",
+      "n75": "0b2b3229e4184ec0d874ee9c6f12c0b27245dafb77b992a96aed7bc4805af902",
+      "n77": "b4f7fe3737d535175225f66e6245636df8358c7bde6ec2f1fe3df7f77d34c8c2",
+      "n78": "757bbd83d2dba31b0558418fdc958f233eb0e7afd6de8bbd9ebd95500721d661",
+      "n712": "ebcdeea6db4490522054058bc19cfd97c3dbaaa48ecab2c6269a20799890d388",
+      "n713": "2e4fa516e9e0e4ff8c0065f07943dcca85a4cb3a8b9391ce2ab375dac61efbfe",
+      "n714": "8dee2a82d2c480e82affdf027367cf3b8b1d873ebef758c2e1a2e61cec8120d2"
+    },
+    "reference": {
+      "analyse.py": "674cca2bec55be1bdefc096859dd98009cc563c142cbec0ff9975e4712002905",
+      "anchor.py": "ef97b18352673b2eed6e97c9a3d038e6f81e1999da32920d892a468f26f3144a",
+      "chart.py": "ebdbbd04e82a4fe3e13d841d0ca05797c1f862823efa8edecd6836b88dce80c5",
+      "common.py": "176a0dfbb3b6199a8d35e5321488e73b16ce27eb530da57a5de95dfeb848d8a9",
+      "decompose.py": "2a87be99e679acdf7f4ad670196bd61997ac6142a20177f9a4746d41739b7884",
+      "engine.cpp": "9a28c3319f5d59ac15f31b13a66bf54e5a13dd23f21e11b2aff5d155160614bd",
+      "extra_fork.py": "8b02dee36131b35fc74fa89c2a4e74eabaf3ee0ee505c38ea8dd3a527ac9e5a7",
+      "independent.py": "3037b02069bb501dd0b0b2594ef47152e1af026d3119e0a1fdd6bea64d6cc1d1",
+      "lab.py": "27448cafbeb366e41030bd44b8e9c44585166f67d9c35f9847e2e802095d7829",
+      "protocol.json": "acfafda50c2a763364f93faff239880a5e893afbd1e3059479a77038a05ae3a7",
+      "ref713/agent.py": "0f9dc239204dc199daded238bbb7a6f33662d3854eb22134e96e1435151e7155",
+      "ref713/dev.py": "3f71168baf44fef62c7757689f03a82ddb0ceed0256d45cf9f94e791e088add2",
+      "ref713/frozen/policy.py": "a2e242bbc627075ff5116e8394f4c0593ae54f54159bbb750bdaf794b0bfa59b",
+      "ref713/frozen/world.py": "74cf4f74e75d3a74fe4a0bf65d41b979d4b53dc10e0bf121ff97eaf32913435f",
+      "ref713/protocol.json": "16b2569d96d8338bd60a05d9715101f681992d322e9468865d392c9c300f2b84",
+      "retro.py": "0971c9e1f2a65880118f67ad000f94cb80e79ef7678570c54146fc885225cc3b",
+      "run.py": "d65746307f371fbed3045614d49cbe266da101ae882e10e52e2a74a9dd57f07a",
+      "score.py": "93679d0d338c2531d9d5c8095f42824cd9547d270c84d17e355a8092bff44e73",
+      "SHA256SUMS": "1cbb8113d92d1332cb649177097ab0ea09e661d2e994dfb0b95c54cf54c587b8",
+      "static.py": "d97f6f62d289b112f1e8545df3986bb63c23d38aa7eaaf8e289ab788403c9875",
+      "stress.cpp": "3d7816869fe2d8027d87f609a16c4ab83d3fac75365937102ef02ed3ed134cfa",
+      "stress.py": "da5245f722b9461ea100eb25c2d3b9bdfd5dddc3527b0bb20d8054aa910204ab",
+      "test_n714.py": "584c8956b19cdf7f7d1855d02976ad709615d80f95c0d5f4a50866dab026c0e1",
+      "verify.py": "5b4263014dd7a923fe6211f4ad156100603d921c1492b61c002a9b56e1b4a9ea"
+    }
+  },
+  "seed_check": {
+    "prior_history_and_manifests_checked": true,
+    "available": true
+  },
+  "worlds": [
+    "tri",
+    "remap",
+    "swap",
+    "weak",
+    "off",
+    "stable",
+    "motor",
+    "cross",
+    "noise",
+    "dear",
+    "shift",
+    "return",
+    "reverse"
+  ],
+  "modes": [
+    "trial_by_first",
+    "zero",
+    "one",
+    "half",
+    "coin",
+    "predict",
+    "trial",
+    "predict_by_first",
+    "schedule",
+    "inverse_predict",
+    "inverse_trial",
+    "hold",
+    "reverse_trial",
+    "no_clock",
+    "no_transfer",
+    "parts",
+    "static50"
+  ],
+  "bands": {
+    "tariffs": [
+      "stable",
+      "motor",
+      "cross"
+    ],
+    "changes": [
+      "shift",
+      "return",
+      "reverse"
+    ],
+    "six": [
+      "stable",
+      "motor",
+      "cross",
+      "shift",
+      "return",
+      "reverse"
+    ]
+  },
+  "windows": {
+    "full": [
+      0,
+      2048
+    ],
+    "early": [
+      0,
+      256
+    ],
+    "prior": [
+      768,
+      1024
+    ],
+    "shock": [
+      1024,
+      1088
+    ],
+    "late": [
+      1792,
+      2048
+    ]
+  },
+  "episodes": 2048,
+  "change_after": 1024,
+  "block_length": 64,
+  "packed_cell_bytes": 124,
+  "full_cell_bytes": 8192,
+  "trajectories_per_network": {
+    "engine": 182,
+    "legacy": 39
+  },
+  "interventions": {
+    "modes": [
+      "trial_by_first",
+      "zero",
+      "one",
+      "predict_by_first",
+      "static50",
+      "half"
+    ],
+    "script": "First natural S with risk 0 in tri, force S or W as second action once, trigger by episode 1760. No update to h in assigned episode. No exclusions.",
+    "last_allowed_episode": 1760,
+    "missing": "retain the network, mark dependent contrasts unavailable, preserve the 40-test correction"
+  },
+  "bootstrap": {
+    "draws": 40000,
+    "seed": 979532001,
+    "alpha": 0.05,
+    "rank": 39950,
+    "tail": 0.00125,
+    "sampling": "same paired whole-network resamples for all criteria",
+    "constant_caps": "as specified in the pinned score.py",
+    "decision": "strictly below the margin"
+  },
+  "family": [
+    [
+      "transfer",
+      "T1",
+      "motor.trial_by_first.full.loss",
+      "motor.parts.full.loss",
+      0.0
+    ],
+    [
+      "transfer",
+      "T2",
+      "cross.trial_by_first.full.loss",
+      "cross.parts.full.loss",
+      0.0
+    ],
+    [
+      "transfer",
+      "K3",
+      "motor.trial_by_first.full.loss",
+      "motor.no_transfer.full.loss",
+      0.03
+    ],
+    [
+      "transfer",
+      "K4",
+      "cross.trial_by_first.full.loss",
+      "cross.no_transfer.full.loss",
+      0.03
+    ],
+    [
+      "mechanism",
+      "A1",
+      "six.trial_by_first.full.loss",
+      "six.predict_by_first.full.loss",
+      0
+    ],
+    [
+      "mechanism",
+      "A2",
+      "six.trial_by_first.full.loss",
+      "six.coin.full.loss",
+      0
+    ],
+    [
+      "mechanism",
+      "A3",
+      "six.trial_by_first.full.loss",
+      "six.schedule.full.loss",
+      0
+    ],
+    [
+      "mechanism",
+      "A4",
+      "six.trial_by_first.full.loss",
+      "six.trial.full.loss",
+      0
+    ],
+    [
+      "mechanism",
+      "A5",
+      "six.trial_by_first.full.loss",
+      "six.half.full.loss",
+      0
+    ],
+    [
+      "mechanism",
+      "A6",
+      "six.trial_by_first.full.loss",
+      "six.static50.full.loss",
+      0
+    ],
+    [
+      "mechanism",
+      "A7",
+      "changes.trial_by_first.full.loss",
+      "changes.hold.full.loss",
+      0
+    ],
+    [
+      "mechanism",
+      "A8",
+      "zero",
+      "shadow.changes.trial_by_first.vs_first_perm",
+      0
+    ],
+    [
+      "mechanism",
+      "A9",
+      "shadow.six.trial_by_first.expected",
+      "shadow.six.predict_by_first.expected",
+      0
+    ],
+    [
+      "mechanism",
+      "A10",
+      "shadow.tariffs.trial_by_first.vs_first_perm",
+      "shadow.changes.trial_by_first.vs_first_perm",
+      0
+    ],
+    [
+      "retention",
+      "G1",
+      "stable.trial_by_first.full.loss",
+      "zero",
+      1.95
+    ],
+    [
+      "retention",
+      "G2",
+      "weak.trial_by_first.full.loss",
+      "zero",
+      2.0
+    ],
+    [
+      "retention",
+      "S1",
+      "noise.trial_by_first.full.loss",
+      "zero",
+      2.07
+    ],
+    [
+      "retention",
+      "S3",
+      "dear.trial_by_first.full.loss",
+      "zero",
+      2.07
+    ],
+    [
+      "retention",
+      "S2",
+      "off.trial_by_first.full.fee",
+      "zero",
+      0.07
+    ],
+    [
+      "retention",
+      "S4",
+      "tri.trial_by_first.late.terminal",
+      "zero",
+      0.1
+    ],
+    [
+      "retention",
+      "S5",
+      "remap.trial_by_first.late.terminal",
+      "zero",
+      0.1
+    ],
+    [
+      "retention",
+      "R1",
+      "tri.trial_by_first.full.loss",
+      "tri.parts.full.loss",
+      0.02
+    ],
+    [
+      "retention",
+      "R2",
+      "remap.trial_by_first.full.loss",
+      "remap.parts.full.loss",
+      0.02
+    ],
+    [
+      "retention",
+      "R3",
+      "swap.trial_by_first.full.loss",
+      "swap.parts.full.loss",
+      0.02
+    ],
+    [
+      "retention",
+      "R4",
+      "zero",
+      "swap.trial_by_first.late.net",
+      -0.35
+    ],
+    [
+      "retention",
+      "R5",
+      "swap.trial_by_first.late.loss",
+      "swap.parts.late.loss",
+      0.05
+    ],
+    [
+      "retention",
+      "R6",
+      "swap.trial_by_first.late.loss",
+      "swap.no_clock.late.loss",
+      -0.05
+    ],
+    [
+      "retention",
+      "R7",
+      "zero",
+      "tri.trial_by_first.late.chain",
+      -0.6
+    ],
+    [
+      "retention",
+      "F1",
+      "fork.trial_by_first",
+      "zero",
+      0.05
+    ],
+    [
+      "retention",
+      "F2",
+      "zero",
+      "fork.trial_by_first",
+      0.05
+    ],
+    [
+      "single_table",
+      "B1",
+      "motor.static50.full.loss",
+      "motor.no_transfer.full.loss",
+      0.03
+    ],
+    [
+      "single_table",
+      "B2",
+      "cross.static50.full.loss",
+      "cross.no_transfer.full.loss",
+      0.03
+    ],
+    [
+      "single_table",
+      "B3",
+      "six.static50.full.loss",
+      "six.parts.full.loss",
+      0
+    ],
+    [
+      "single_table",
+      "B4",
+      "six.static50.full.loss",
+      "six.trial_by_first.full.loss",
+      0
+    ],
+    [
+      "single_table",
+      "B5",
+      "off.static50.full.fee",
+      "zero",
+      0.07
+    ],
+    [
+      "single_table",
+      "B6",
+      "zero",
+      "swap.static50.late.net",
+      -0.35
+    ],
+    [
+      "single_table",
+      "B7",
+      "remap.static50.late.terminal",
+      "zero",
+      0.1
+    ],
+    [
+      "single_table",
+      "B8",
+      "fork.static50",
+      "zero",
+      0.05
+    ],
+    [
+      "single_table",
+      "B9",
+      "zero",
+      "fork.static50",
+      0.05
+    ],
+    [
+      "single_table",
+      "B10",
+      "swap.parts.late.net",
+      "swap.static50.late.net",
+      0.15
+    ]
+  ],
+  "block_decisions": "Each of mechanism, transfer, retention, single_table stands alone. Full controller claim requires all of mechanism, transfer, retention. No change to H.",
+  "controls": "schedule permutes routes in each 64 on primary, hold freezes confidence only, no_clock removes both age bonuses after 1024",
+  "sensitivity": "rare, rare_late, commit and same are descriptive. No substitution for trial_by_first",
+  "archive": {
+    "files": 50,
+    "outputs": 24,
+    "tests_per_host": 23,
+    "independent_dev_trajectories": 416,
+    "independent_dev_episodes": 851968,
+    "independent_dev_images": 13312
+  },
+  "attachments_sha256": {
+    "ANT_N714_CODEX.zip": "f2d8583c0f0aa1b34634654fd419f676a6b76ad5a8f2e618d055d4dce5ac4afc",
+    "ANT_N714_RESEARCH_TASK.md": "4f1dc795fa597e276ca186c95d6990af7069f847f31147e8f45e8c6b74c02f00",
+    "ANT_N714_RESULTS.png": "6adc1ac7f5ebac83430509fcfd200279dbe380cbb8a1ccb3bca20c64bdcefd05"
+  },
+  "runtime": {
+    "Windows": {
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "engine": "WSL GNU g++ 13.3.0",
+      "archive_WSL_python": "3.12.3",
+      "native_DLL_blocked_error": 4551,
+      "wsl_engine_sha256": "cdb8d8ede6791fc1a39cd0d34ae1643a659bb5dcba9b38d8376d0af0e713cf60"
+    },
+    "Ubuntu": {
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "engine": "Zig c++ 0.15.2"
+    }
+  },
+  "tool_sha256": {
+    "tools/n714_audit.py": "7566067195393c61930e0fcee333631f97ada088bb237c75432f0717a37bb68e",
+    "tools/n714_retro.py": "4b8d4cd0b5599453c255fa99238ae6d130757d35339fd89cb54f12212cb45a91",
+    "tools/n714_publish.py": "9b1f64cdcab5e272c72f72e96e15bf784d32e9dddb50b5f3d2d57fe623575353",
+    "tools/n714_independent.py": "9d1f43dc138b4b0a69871cd9891bc1cee895996b3adf8b80034f31342091c69c",
+    "tests/test_n714.py": "122ea8cc78f43217400c0620ceea4effb3d9ac5fb8b23f70581e5ce10a08e90c"
+  },
+  "pre_registration": {
+    "inputs": {
+      "stage": "n714",
+      "split": "dev",
+      "seeds": [
+        973030000,
+        973030001,
+        973030002,
+        973030003,
+        973030004,
+        973030005,
+        973030006,
+        973030007,
+        973030008,
+        973030009,
+        973030010,
+        973030011,
+        973030012,
+        973030013,
+        973030014,
+        973030015,
+        973030016,
+        973030017,
+        973030018,
+        973030019,
+        973030020,
+        973030021,
+        973030022,
+        973030023,
+        973030024,
+        973030025,
+        973030026,
+        973030027,
+        973030028,
+        973030029,
+        973030030,
+        973030031
+      ],
+      "wire_version": 1,
+      "base_cell_sha256": "085b05cc0a07b902b3f936a4e5bf88a9faa9d84761999b9504378d1ec734c70c",
+      "source": {
+        "n73": "c71e51e6090645d23e5875a9e774378910c0d43a2763f880986c006b09d7d162",
+        "n75": "0b2b3229e4184ec0d874ee9c6f12c0b27245dafb77b992a96aed7bc4805af902",
+        "n77": "b4f7fe3737d535175225f66e6245636df8358c7bde6ec2f1fe3df7f77d34c8c2",
+        "n78": "757bbd83d2dba31b0558418fdc958f233eb0e7afd6de8bbd9ebd95500721d661",
+        "n712": "ebcdeea6db4490522054058bc19cfd97c3dbaaa48ecab2c6269a20799890d388",
+        "n713": "2e4fa516e9e0e4ff8c0065f07943dcca85a4cb3a8b9391ce2ab375dac61efbfe",
+        "n714": "8dee2a82d2c480e82affdf027367cf3b8b1d873ebef758c2e1a2e61cec8120d2"
+      },
+      "reference": {
+        "analyse.py": "674cca2bec55be1bdefc096859dd98009cc563c142cbec0ff9975e4712002905",
+        "anchor.py": "ef97b18352673b2eed6e97c9a3d038e6f81e1999da32920d892a468f26f3144a",
+        "chart.py": "ebdbbd04e82a4fe3e13d841d0ca05797c1f862823efa8edecd6836b88dce80c5",
+        "common.py": "176a0dfbb3b6199a8d35e5321488e73b16ce27eb530da57a5de95dfeb848d8a9",
+        "decompose.py": "2a87be99e679acdf7f4ad670196bd61997ac6142a20177f9a4746d41739b7884",
+        "engine.cpp": "9a28c3319f5d59ac15f31b13a66bf54e5a13dd23f21e11b2aff5d155160614bd",
+        "extra_fork.py": "8b02dee36131b35fc74fa89c2a4e74eabaf3ee0ee505c38ea8dd3a527ac9e5a7",
+        "independent.py": "3037b02069bb501dd0b0b2594ef47152e1af026d3119e0a1fdd6bea64d6cc1d1",
+        "lab.py": "27448cafbeb366e41030bd44b8e9c44585166f67d9c35f9847e2e802095d7829",
+        "protocol.json": "acfafda50c2a763364f93faff239880a5e893afbd1e3059479a77038a05ae3a7",
+        "ref713/agent.py": "0f9dc239204dc199daded238bbb7a6f33662d3854eb22134e96e1435151e7155",
+        "ref713/dev.py": "3f71168baf44fef62c7757689f03a82ddb0ceed0256d45cf9f94e791e088add2",
+        "ref713/frozen/policy.py": "a2e242bbc627075ff5116e8394f4c0593ae54f54159bbb750bdaf794b0bfa59b",
+        "ref713/frozen/world.py": "74cf4f74e75d3a74fe4a0bf65d41b979d4b53dc10e0bf121ff97eaf32913435f",
+        "ref713/protocol.json": "16b2569d96d8338bd60a05d9715101f681992d322e9468865d392c9c300f2b84",
+        "retro.py": "0971c9e1f2a65880118f67ad000f94cb80e79ef7678570c54146fc885225cc3b",
+        "run.py": "d65746307f371fbed3045614d49cbe266da101ae882e10e52e2a74a9dd57f07a",
+        "score.py": "93679d0d338c2531d9d5c8095f42824cd9547d270c84d17e355a8092bff44e73",
+        "SHA256SUMS": "1cbb8113d92d1332cb649177097ab0ea09e661d2e994dfb0b95c54cf54c587b8",
+        "static.py": "d97f6f62d289b112f1e8545df3986bb63c23d38aa7eaaf8e289ab788403c9875",
+        "stress.cpp": "3d7816869fe2d8027d87f609a16c4ab83d3fac75365937102ef02ed3ed134cfa",
+        "stress.py": "da5245f722b9461ea100eb25c2d3b9bdfd5dddc3527b0bb20d8054aa910204ab",
+        "test_n714.py": "584c8956b19cdf7f7d1855d02976ad709615d80f95c0d5f4a50866dab026c0e1",
+        "verify.py": "5b4263014dd7a923fe6211f4ad156100603d921c1492b61c002a9b56e1b4a9ea"
+      }
+    },
+    "archive_tests": 23,
+    "project_tests": 338,
+    "replayed_archive_outputs": 24,
+    "independent_dev": "9c6bec2dbfae9a4b533050fa597ecf0640354ef2e0189036ef34291d4230404d",
+    "historical": {
+      "networks": 256,
+      "branches": 1536,
+      "episodes": 3145728,
+      "state_images": 49152,
+      "rows": 4608,
+      "criteria": 4,
+      "sha256": "776ba7e18292c1afb7dece1f8e37dc26ee54014e2e77c48f93527af8a6479d59"
+    },
+    "historical_csv": "f0eaba8c5ec6ff3b4e6e370d16dfda5288f19cef835648e407f12a9d867c023b",
+    "scores": "025ba7df3c655cdfefab31865779cd75f89f39d05457c8f5200b501b19ab55b4",
+    "audit": {
+      "split": "dev",
+      "tables": {
+        "data/trace.csv.gz": {
+          "rows": 5824,
+          "sha256": "068186b9f1b4931260d2ab70d15aa2ba5a5d8a48e0bfd692b23951c8c5e0ebad"
+        },
+        "data/windows.csv.gz": {
+          "rows": 29120,
+          "sha256": "208b512dd8c7010306bc2e3a9cbf22ca6377bc547b2f0ee34a763d90873c1acd"
+        },
+        "data/same_history.csv": {
+          "rows": 4160,
+          "sha256": "efdd78eec40ecc5780daf37a96a0d8304f5a504499ccb6d1d96be45077d5f565"
+        },
+        "data/fork.csv": {
+          "rows": 128,
+          "sha256": "af7aa3621387af1aca99641fa7eb2fd47bbe4363d6e7310b68c899fe4ea3a899"
+        },
+        "data/extra_fork.csv": {
+          "rows": 64,
+          "sha256": "7266f49b44fb4d4d035107acd483070e0b27b3c6f26ccf081d9709f149411970"
+        },
+        "results/anchors.csv": {
+          "rows": 3200,
+          "sha256": "0dede78764854a987b981aebb897ea4adfa8ec1ac121d39ba98611fa8cb0090b"
+        },
+        "results/static.csv": {
+          "rows": 3040,
+          "sha256": "1238d7903b06ca2e1359ec91d696de30892792e77f28800d02464e0f6fe0d7cc"
+        }
+      },
+      "journal_sha256": "1ba4b09dccac62878c58a2ce733fffff4f63029972db0aa5da01a99a65447d81",
+      "journals": [
+        {
+          "seed": 973030000,
+          "sha256": "52c7bead7b35e9eb2a01a9503be12bfe48d71b59db5f4383ebd9875db296755d",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030001,
+          "sha256": "82ad74a26ad217c8bc9e67011c9b984834cfe668544dc22b7e9be6cd9fd38da0",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030002,
+          "sha256": "dcc664c37ac239d1f077a786dbf191640374c0dcec263032ded1c3756f144833",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030003,
+          "sha256": "02663b517a2c1f6f6e4e8d2942f8462e3a197b2cfb12d2b392069d6d4f121003",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030004,
+          "sha256": "3e17bba3565d5383bfc9f9d23f24ce12c3684b05adf38091134a84cb76ede2a7",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030005,
+          "sha256": "ed7d7ce4d2d2cb450edd557d61cc5bce7da0a387f0ad880ce609452f75efc094",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030006,
+          "sha256": "b3a681ad73dcb4424246df4281741e543bc33d1d281f2f4b6b17989586489dd9",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030007,
+          "sha256": "0ba32c72e44e3b01501f59fac85e5f3f56984f1085ce356a53fef79dca016775",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030008,
+          "sha256": "90c6cfc23e6e9353b6cc1546af562f9c87747f729cda76b4f291667be3c534fe",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030009,
+          "sha256": "4e220b64add5175d06739f86803aa10f30217e7f61a5ea5b7e71b1dd12185896",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030010,
+          "sha256": "789faea3d9228d0f70bee804f5b511f3dd413de04e65ad05ac939d19fe72bb04",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030011,
+          "sha256": "012710cc906fbbe5d46e2d63034807803bd46f3d1b0522b793fbd3e4eb5778b5",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030012,
+          "sha256": "c093f109aa6d8f17679bc0106db3ca70c077a752c52b65e8200e90b4c63464e7",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030013,
+          "sha256": "3ab817e82084ee9d1d47ae8c47f73de82faa719275e6c780353dfc878a425c44",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030014,
+          "sha256": "75f41b3af2e54fb2ae5af097c2781d3a3b247689c39e59c719967816ce90d8e7",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030015,
+          "sha256": "6f30d9b851ee5305fa0f4238cacfaef57e5770fbed66822b99c3cca00b8e4335",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030016,
+          "sha256": "0e29685f4de3542709633f845baf798529c0045d67ace2c03562e0922c109133",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030017,
+          "sha256": "f498b73f7cba03beebfa38e6faf99792999935185179fe138237ab6f0bb9a47c",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030018,
+          "sha256": "d97eeeab831feac180aa66d66baeb8834b72e6b98788e76082cbfedec322858c",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030019,
+          "sha256": "949daedfa2d429d75c060a243e0b4911a89946d3c9211f251779b74155f46ef0",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030020,
+          "sha256": "eaa1c0c8ede7c2dd0c36a88d485ef517f47856c0444f009a3c1fbf7081188f09",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030021,
+          "sha256": "00c4818267de3e233b0dfd805ebf61d5401f9bc5deee30b3b586b35edb58cd5b",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030022,
+          "sha256": "e256baf84de03c655954c4a7b26e801833aecda837b726f7641a006a9428ab82",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030023,
+          "sha256": "002d2da85e93de9699d2956fa942907f8e55eb2f805dc5d7adc342b65d0b968f",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030024,
+          "sha256": "447b71d864b062e2332c29951ecb2c64ff7fe8d69624959c889fb1a7a298b598",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030025,
+          "sha256": "5ecf766a647e1a9ce114d458bd6f3fa2bf9843488aa5ed6d2269ee26fec6d8e4",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030026,
+          "sha256": "321811bccf73755ad2787adf7a40ba742024a1453b414cad99345b35b55895d4",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030027,
+          "sha256": "1d2018ff6c1c27f7a34427ab70a6515fd3413c4689a87e1cb3132077364cb416",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030028,
+          "sha256": "59360f94a08d9cd7719d66b84bef56eceecc1801209bf41387c6475bce9be208",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030029,
+          "sha256": "8da0486439f2a5c2f0e770952bfe4cae71f20feab9e93e04e1d0c53a5f75868b",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030030,
+          "sha256": "d27c5d25734030ba9f2ac5715791fcc5b3426d2bbc310b7b71895fbddc9d8d1c",
+          "bytes": 27656658
+        },
+        {
+          "seed": 973030031,
+          "sha256": "db7ba799b663294d8c53053daf5bb2b7372caa18c8b70f56dde0e3fcea93d4f3",
+          "bytes": 27656658
+        }
+      ],
+      "engine_trajectories": 5824,
+      "legacy_trajectories": 1248,
+      "episodes": 14483456,
+      "images": 238592,
+      "image_bytes": 1984,
+      "fork_pairs": 192,
+      "missing_forks": []
+    },
+    "export": {
+      "blocks.csv": "ce140f9f8e7c3105fcd6398635ddf548080e079fb29889d4ec883bcea7a51384",
+      "by_network.csv.gz": "a05d1dfdb9623667ebabd65829f2f5b812451aeb474ccc31db20d0ee5ca41cc4",
+      "common_history.csv": "c184b863b0abd17d7d420b7fc48559fd05ffcba9fe2fe5aaf53f0624e6c0023c",
+      "criteria.csv": "025ba7df3c655cdfefab31865779cd75f89f39d05457c8f5200b501b19ab55b4",
+      "extra_fork.csv": "7266f49b44fb4d4d035107acd483070e0b27b3c6f26ccf081d9709f149411970",
+      "fork.csv": "af7aa3621387af1aca99641fa7eb2fd47bbe4363d6e7310b68c899fe4ea3a899",
+      "intervention.csv": "b6c59a036fc1e6faf8d040642d1db4d34f937f65a87155d2035493e2e703cf29",
+      "paired_differences.csv.gz": "55da9df4f25f1fe5b56136ebf1618acf9ab5206270e208304ce11353cfeb8207",
+      "signs.csv": "31fcd58e4dd35076f5dd82b7f0fcb2ae5cd879dc6ea136484a406ba28b436b56",
+      "windows.csv": "9e6b6733d0a1499edc747201fc04315e5a7ef92a90ace3553dea8a5570f70f5e"
+    },
+    "revision": {
+      "Windows": "40d7fbfbff959294d8f25f5c9c21f14b298a550a",
+      "Ubuntu": "8faa5ced9568c8bfe199fd03d4996d3c6b067797"
+    },
+    "platform": {
+      "Windows": {
+        "python": "3.12.14",
+        "system": "Windows-11-10.0.26300-SP0",
+        "numpy": "2.3.5",
+        "accelerator": "WSL GNU C++17"
+      },
+      "Ubuntu": {
+        "python": "3.12.16",
+        "system": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+        "numpy": "2.3.5",
+        "accelerator": "local C++17"
+      }
+    },
+    "resumed_seed": 973030031
+  }
+}
