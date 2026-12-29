@@ -1,6 +1,6 @@
 # ANT N7.13 · воспроизведение
 
-[Задание](../../research/n7/n713_brief/ANT_N713_RESEARCH_TASK.md) · [Протокол](../../research/n7/n713_brief/protocol.json) · [Регистрация](n713_registration.md)
+[Задание](../../research/n7/n713_brief/ANT_N713_RESEARCH_TASK.md) · [Протокол](../../research/n7/n713_brief/protocol.json) · [Регистрация](n713_registration.md) · [Отчёт](n713_results.md) · [Манифест проверки](../../results/n7/n713/verification.json)
 
 Для прогона нужен CPython 3.12. Распакованный полный комплект лежит в `artifacts/n713-bundle`. Из этой папки `python -B verify.py --replay --workers 4` проверяет манифест, 26 тестов, исторические `audit`, `fork`, `locate`, `trigger`, рабочие таблицы и их оценки, два распакованных журнала и независимый контроллер. `python -B verify.py --screen` дополнительно воспроизводит пять предварительных серий на прежних данных через GNU g++ и C++17. Исходник оценщика и его зависимости доступны в `research/n7/n713_brief`.
 

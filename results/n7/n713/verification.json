@@ -1,0 +1,150 @@
+{
+  "experiment": "ANT N7.13",
+  "registration": "d8d41341d63cc6d4804750c10b5e744d06ddc4dd",
+  "parent": "6d2ac31a7fecaff3606eabaf91104be648a5a044",
+  "registration_sha256": "b01e78228157bd4070f4e1d7989f05fa05cd5d6324e70295d72c66f6fe346f2d",
+  "baseline": "H",
+  "candidate": "parts",
+  "environments": {
+    "Windows": {
+      "python": "3.12.14",
+      "system": "Windows-11-10.0.26300-SP0"
+    },
+    "Ubuntu": {
+      "python": "3.12.16",
+      "system": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43"
+    }
+  },
+  "project_tests_each": 334,
+  "archive": {
+    "files_sha256": 53,
+    "raw_artifacts_replayed": 2,
+    "result_tables_replayed": 16,
+    "tests_each": 26,
+    "independent_episodes": 786432,
+    "independent_states": 12288,
+    "cpp_screens": 5,
+    "screen_rows": 1992,
+    "screen_platform": "WSL, CPython 3.12.3, GNU g++ 13.3.0"
+  },
+  "attachments_sha256": {
+    "ANT_N713_CODEX.zip": "daa6c911305b601616ea0fa1a9d724a6e2b561bd71d8042545c8485b91194b8e",
+    "ANT_N713_RESEARCH_TASK.md": "40dc8506ec27c3d0ba9faa500ae4f089425d2a142f282f942de6706ddbf5af79",
+    "ANT_N713_RESULTS.png": "d22996f8a4452412882c1ea7a8e4bb3ba49f10990203270795da86e0eb473662"
+  },
+  "retrospective": {
+    "networks": 256,
+    "branches": 1280,
+    "episodes": 2621440,
+    "states": 40960,
+    "comparison_rows": 2560,
+    "sha256": "1e9df92fd109efb630a5e403b03234d8c12084e765aadd33494b36925cd53bfc"
+  },
+  "retrospective_files": {
+    "fork.csv": "20de3d8529f644a938827fa388ae36af05269f936dcf7e448f577445a29bd89f",
+    "locate.csv": "9881f51903c10da65ac20fc63b9c8069c28b7b924d93a9ad7d6d76423c75afb6",
+    "trigger.csv": "434c69c1c6eb7e48a1455f3475dce8d9453f8a3c115382caa78c2b5d885266a7",
+    "audit_networks.csv": "d6c0c09ed3a598b1739273b63f2f8e3821ecbc53f3c3d40e2e6de6f70da8c563"
+  },
+  "dev": {
+    "split": "dev",
+    "journals": {
+      "blocks.csv.gz": {
+        "rows": 75776,
+        "sha256": "5d2ac8d0bd9976003046c79f5171b623188d4bd3d562999b74012e8dc6662144"
+      },
+      "decisions.csv.gz": {
+        "rows": 2368,
+        "sha256": "04f9642fa3b667e0eb210efebe78bae8fdef0996f7d3bed2e6e19985486f483e"
+      },
+      "challenge.csv": {
+        "rows": 160,
+        "sha256": "d642ed755cf40fc36ecda5fe298c5ccbcd36bdf79cae1943d16b3c24e6d1abc0"
+      },
+      "snapshots.jsonl.gz": {
+        "rows": 75776,
+        "sha256": "c795973ccb83607ccae0547fcde26458bdc76bbf63b4701ac1c44b353f5f8f52"
+      },
+      "tapes.jsonl.gz": {
+        "rows": 384,
+        "sha256": "d3ab96c1f5f36bbf23307467e7fe99a0c5af19f7053f8e7435cefb15f52da16a"
+      },
+      "forks.jsonl.gz": {
+        "rows": 160,
+        "sha256": "9fed993adf2c73c0b227de700f29dda059d6f906526e4e8ee9f838faac1eef24"
+      }
+    },
+    "restored_sha256": "55867fb6a70bb3dd6e539618880f7aa603192f617f85436b936815b818c3e69a",
+    "episodes": 4849664,
+    "snapshots": 75776,
+    "fork_pairs": 160,
+    "missing": []
+  },
+  "restored_dev_seed": 973030031,
+  "confirmation": {
+    "split": "confirm",
+    "journals": {
+      "blocks.csv.gz": {
+        "rows": 606208,
+        "sha256": "47200ce369fb8764ec62d98df5709f28872db79451da030bbff6a17c540c3e5a"
+      },
+      "decisions.csv.gz": {
+        "rows": 18944,
+        "sha256": "483cfd11d30ae6ae6a3dccd2434fbfc69b75a2a5b206f68c12876b54620b1ae1"
+      },
+      "challenge.csv": {
+        "rows": 1280,
+        "sha256": "0841359a089473974cb7a47874d45b5c9303f8c83d97783d6370f86cf0f60aff"
+      },
+      "snapshots.jsonl.gz": {
+        "rows": 606208,
+        "sha256": "e514a667b9bf0691241294e3c4b40b378a510a70848b5d3a1111149b346ade47"
+      },
+      "tapes.jsonl.gz": {
+        "rows": 3072,
+        "sha256": "a525c2bb5084df298bf303310ef874a2bee53c76c64f0f5081ed8aab1b0ad9f7"
+      },
+      "forks.jsonl.gz": {
+        "rows": 1280,
+        "sha256": "acd751ed1e313220a2cdee57c3ac0344f6ee8d52da9de2276204d974b2651428"
+      }
+    },
+    "restored_sha256": "dda5f35d69ef5a073594dba4f52b0784b596e3405d8d49e7991a61f72b91d8c0",
+    "episodes": 38797312,
+    "snapshots": 606208,
+    "fork_pairs": 1280,
+    "missing": [],
+    "seed_first": 979431000,
+    "seed_last": 979431255,
+    "networks": 256,
+    "worlds": 12,
+    "branches_per_network": 74,
+    "decisions": 77594624,
+    "cell_bytes": 8192,
+    "base_cell_sha256": "085b05cc0a07b902b3f936a4e5bf88a9faa9d84761999b9504378d1ec734c70c",
+    "passed": 35,
+    "total": 37,
+    "failed": [
+      "K3",
+      "K4"
+    ],
+    "unavailable": [],
+    "outputs_sha256": {
+      "by_network.csv.gz": "acab75f36c372e89f20660f1217a7b2c10c7741d7e5b88bec4e6c00e4d432cf1",
+      "challenge.csv": "0841359a089473974cb7a47874d45b5c9303f8c83d97783d6370f86cf0f60aff",
+      "challenge.svg": "a5638f6f5fbc03c1725dffde7936e697516cc39430c0840ca7cdb991254964f3",
+      "challenge_summary.csv": "b0d6d857841a8c477e932add6911ccfc3ced6f82beae476818392389644a1ea1",
+      "criteria.csv": "942dbdc7bd53df333e07ea6d98b915a0f8ee6780d875c0a599611d8c79ee4532",
+      "paired_differences.csv.gz": "1260563dcfe767a41b747661c0ab0c773b9ab3c1a0877fb74ca5a6773a6f1a99",
+      "signs.csv": "8feb77844844af387ce4de5391ad830fdffa91179cbaef5379a682947bb98af8",
+      "windows.csv": "d57cb4a775b9f6c01351df1ea68c973cb3096078319abe89317cf81072858963"
+    },
+    "hashes": "decompressed bytes for gzip raw journals",
+    "paths": {
+      "run": "artifacts/n713-confirm-v1",
+      "score": "artifacts/n713-confirm-scores.csv",
+      "audit": "artifacts/n713-confirm-audit-v1.json",
+      "analysis": "artifacts/n713-confirm-analysis-v1"
+    }
+  }
+}
