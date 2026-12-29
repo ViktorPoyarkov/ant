@@ -1,0 +1,842 @@
+{
+  "stage": "ANT N7.13",
+  "status": "preregistered before opening the confirmation networks",
+  "parent": "6d2ac31a7fecaff3606eabaf91104be648a5a044",
+  "implementation_revision": "ad0902f7cc5c459b56dbdf3ec23f19c45b92e891",
+  "baseline": "H",
+  "candidate": "parts",
+  "reference": "joint",
+  "inputs": {
+    "stage": "n713",
+    "split": "confirm",
+    "seeds": [
+      979431000,
+      979431001,
+      979431002,
+      979431003,
+      979431004,
+      979431005,
+      979431006,
+      979431007,
+      979431008,
+      979431009,
+      979431010,
+      979431011,
+      979431012,
+      979431013,
+      979431014,
+      979431015,
+      979431016,
+      979431017,
+      979431018,
+      979431019,
+      979431020,
+      979431021,
+      979431022,
+      979431023,
+      979431024,
+      979431025,
+      979431026,
+      979431027,
+      979431028,
+      979431029,
+      979431030,
+      979431031,
+      979431032,
+      979431033,
+      979431034,
+      979431035,
+      979431036,
+      979431037,
+      979431038,
+      979431039,
+      979431040,
+      979431041,
+      979431042,
+      979431043,
+      979431044,
+      979431045,
+      979431046,
+      979431047,
+      979431048,
+      979431049,
+      979431050,
+      979431051,
+      979431052,
+      979431053,
+      979431054,
+      979431055,
+      979431056,
+      979431057,
+      979431058,
+      979431059,
+      979431060,
+      979431061,
+      979431062,
+      979431063,
+      979431064,
+      979431065,
+      979431066,
+      979431067,
+      979431068,
+      979431069,
+      979431070,
+      979431071,
+      979431072,
+      979431073,
+      979431074,
+      979431075,
+      979431076,
+      979431077,
+      979431078,
+      979431079,
+      979431080,
+      979431081,
+      979431082,
+      979431083,
+      979431084,
+      979431085,
+      979431086,
+      979431087,
+      979431088,
+      979431089,
+      979431090,
+      979431091,
+      979431092,
+      979431093,
+      979431094,
+      979431095,
+      979431096,
+      979431097,
+      979431098,
+      979431099,
+      979431100,
+      979431101,
+      979431102,
+      979431103,
+      979431104,
+      979431105,
+      979431106,
+      979431107,
+      979431108,
+      979431109,
+      979431110,
+      979431111,
+      979431112,
+      979431113,
+      979431114,
+      979431115,
+      979431116,
+      979431117,
+      979431118,
+      979431119,
+      979431120,
+      979431121,
+      979431122,
+      979431123,
+      979431124,
+      979431125,
+      979431126,
+      979431127,
+      979431128,
+      979431129,
+      979431130,
+      979431131,
+      979431132,
+      979431133,
+      979431134,
+      979431135,
+      979431136,
+      979431137,
+      979431138,
+      979431139,
+      979431140,
+      979431141,
+      979431142,
+      979431143,
+      979431144,
+      979431145,
+      979431146,
+      979431147,
+      979431148,
+      979431149,
+      979431150,
+      979431151,
+      979431152,
+      979431153,
+      979431154,
+      979431155,
+      979431156,
+      979431157,
+      979431158,
+      979431159,
+      979431160,
+      979431161,
+      979431162,
+      979431163,
+      979431164,
+      979431165,
+      979431166,
+      979431167,
+      979431168,
+      979431169,
+      979431170,
+      979431171,
+      979431172,
+      979431173,
+      979431174,
+      979431175,
+      979431176,
+      979431177,
+      979431178,
+      979431179,
+      979431180,
+      979431181,
+      979431182,
+      979431183,
+      979431184,
+      979431185,
+      979431186,
+      979431187,
+      979431188,
+      979431189,
+      979431190,
+      979431191,
+      979431192,
+      979431193,
+      979431194,
+      979431195,
+      979431196,
+      979431197,
+      979431198,
+      979431199,
+      979431200,
+      979431201,
+      979431202,
+      979431203,
+      979431204,
+      979431205,
+      979431206,
+      979431207,
+      979431208,
+      979431209,
+      979431210,
+      979431211,
+      979431212,
+      979431213,
+      979431214,
+      979431215,
+      979431216,
+      979431217,
+      979431218,
+      979431219,
+      979431220,
+      979431221,
+      979431222,
+      979431223,
+      979431224,
+      979431225,
+      979431226,
+      979431227,
+      979431228,
+      979431229,
+      979431230,
+      979431231,
+      979431232,
+      979431233,
+      979431234,
+      979431235,
+      979431236,
+      979431237,
+      979431238,
+      979431239,
+      979431240,
+      979431241,
+      979431242,
+      979431243,
+      979431244,
+      979431245,
+      979431246,
+      979431247,
+      979431248,
+      979431249,
+      979431250,
+      979431251,
+      979431252,
+      979431253,
+      979431254,
+      979431255
+    ],
+    "base_cell_sha256": "085b05cc0a07b902b3f936a4e5bf88a9faa9d84761999b9504378d1ec734c70c",
+    "source": {
+      "n73": "c71e51e6090645d23e5875a9e774378910c0d43a2763f880986c006b09d7d162",
+      "n75": "0b2b3229e4184ec0d874ee9c6f12c0b27245dafb77b992a96aed7bc4805af902",
+      "n77": "b4f7fe3737d535175225f66e6245636df8358c7bde6ec2f1fe3df7f77d34c8c2",
+      "n78": "757bbd83d2dba31b0558418fdc958f233eb0e7afd6de8bbd9ebd95500721d661",
+      "n712": "ebcdeea6db4490522054058bc19cfd97c3dbaaa48ecab2c6269a20799890d388",
+      "n713": "2e4fa516e9e0e4ff8c0065f07943dcca85a4cb3a8b9391ce2ab375dac61efbfe"
+    },
+    "reference": {
+      "protocol.json": "16b2569d96d8338bd60a05d9715101f681992d322e9468865d392c9c300f2b84",
+      "score.py": "dd1f3da79af1bc822158545e965d61ff711065c9ec5cb1ed283c73787a610ad4",
+      "analyse713.py": "894f4e893e6e7ecdaf173e1188f81878c5e6374bd24545263fcc03d599d42dbf",
+      "dev.py": "3f71168baf44fef62c7757689f03a82ddb0ceed0256d45cf9f94e791e088add2",
+      "agent.py": "0f9dc239204dc199daded238bbb7a6f33662d3854eb22134e96e1435151e7155",
+      "challenge.py": "be4d602f3e84307a3f4d2308edc82f222bb9292445bb12db996eff14b3388c48",
+      "SHA256SUMS": "9bd93df6c03c1aba1ae9664ae26eb98e08d22e93cbb9f1071e7db668fe5d726b",
+      "frozen/analyse.py": "1729ef51c668c68585eda9f3c8e5cdb1c2e4cbad280731eee0df4cbdd61e2ff1",
+      "frozen/pilot.py": "6b7f6af1fb4f2df4f886f8a5100532b666b05d467225066fd2b5838a1e1304e0",
+      "frozen/policy.py": "a2e242bbc627075ff5116e8394f4c0593ae54f54159bbb750bdaf794b0bfa59b",
+      "frozen/protocol.json": "84c35b839dfd4c3d9fb65f0ffb69962c6ad721faf0b35a1cbcaa5ef9afaa55e8",
+      "frozen/world.py": "74cf4f74e75d3a74fe4a0bf65d41b979d4b53dc10e0bf121ff97eaf32913435f"
+    }
+  },
+  "seed_check": {
+    "prior_history_and_manifests_checked": true,
+    "available": true
+  },
+  "arms": {
+    "tri": [
+      "parts",
+      "joint",
+      "tempo",
+      "no_transfer",
+      "no_common",
+      "no_shrink",
+      "transfer_only",
+      "old_rates",
+      "now",
+      "local",
+      "slow"
+    ],
+    "swap": [
+      "parts",
+      "joint",
+      "tempo",
+      "no_transfer",
+      "no_common",
+      "no_shrink",
+      "transfer_only",
+      "old_rates",
+      "yoked",
+      "hold",
+      "no_clock",
+      "epsilon",
+      "slow"
+    ],
+    "remap": [
+      "parts",
+      "joint",
+      "tempo",
+      "no_transfer",
+      "no_common",
+      "no_shrink",
+      "transfer_only",
+      "old_rates",
+      "hold",
+      "slow"
+    ],
+    "weak": [
+      "parts",
+      "joint",
+      "tempo",
+      "no_transfer",
+      "no_common",
+      "no_shrink",
+      "transfer_only",
+      "old_rates",
+      "slow"
+    ],
+    "off": [
+      "parts",
+      "joint",
+      "tempo",
+      "no_transfer",
+      "no_common",
+      "no_shrink",
+      "transfer_only",
+      "old_rates",
+      "slow"
+    ],
+    "stable": [
+      "parts",
+      "joint"
+    ],
+    "noise": [
+      "parts",
+      "joint"
+    ],
+    "dear": [
+      "parts",
+      "joint"
+    ],
+    "motor": [
+      "parts",
+      "joint",
+      "no_transfer",
+      "tempo"
+    ],
+    "cross": [
+      "parts",
+      "joint",
+      "no_transfer",
+      "tempo"
+    ],
+    "off_noise": [
+      "parts",
+      "joint",
+      "no_transfer",
+      "free_start"
+    ],
+    "flat": [
+      "parts",
+      "joint",
+      "no_transfer",
+      "free_start"
+    ]
+  },
+  "branches": 74,
+  "steps": 2048,
+  "block": 64,
+  "change_after": 1024,
+  "windows": {
+    "full": [
+      1,
+      2048
+    ],
+    "prior": [
+      769,
+      1024
+    ],
+    "shock": [
+      1025,
+      1088
+    ],
+    "late": [
+      1793,
+      2048
+    ]
+  },
+  "mechanism": {
+    "first_div": 12,
+    "second_div": 8,
+    "first_bonus": 12,
+    "second_bonus": 2,
+    "transfer": "last delayed r1 indexed by token",
+    "common_div": 16,
+    "shrink_div": 64
+  },
+  "cell_bytes": 8192,
+  "buffer_bytes": 124,
+  "tariffs": {
+    "base_price8": 1,
+    "dear_price8": 5,
+    "motor_latch_price8": 2,
+    "cross_second_sensor_price8": 0,
+    "cross_second_other_price8": 1
+  },
+  "intervention": {
+    "arms": [
+      "joint",
+      "parts",
+      "tempo",
+      "no_transfer",
+      "transfer_only"
+    ],
+    "rule": "First natural S in a safe tri episode, force S vs W once in second position then follow each policy. Missing/late trigger (t>1760) invalidates the fork family, no exclusions.",
+    "last_valid_episode": 1760,
+    "horizon": 2048,
+    "unavailable": "keep network and mark F1-F3 unavailable; retain 37-comparison correction"
+  },
+  "bootstrap": {
+    "unit": 16384,
+    "alpha": 0.05,
+    "replicates": 40000,
+    "seed": 979432001,
+    "rank": 39946,
+    "tail": 0.0013513513513513514,
+    "constant_caps": {
+      "loss": 3.25,
+      "D7 and F3": 2,
+      "other": 1
+    },
+    "decision": "strict upper < limit, all 37 required"
+  },
+  "family": [
+    [
+      "U1",
+      "tri.parts.full.loss",
+      "tri.now.full.loss",
+      -0.1
+    ],
+    [
+      "U2",
+      "tri.parts.full.loss",
+      "tri.parts.full.shadow",
+      -0.15
+    ],
+    [
+      "U3",
+      "tri.parts.full.loss",
+      "tri.local.full.loss",
+      -0.05
+    ],
+    [
+      "U4",
+      "zero",
+      "tri.parts.late.chain",
+      -0.6
+    ],
+    [
+      "U5",
+      "tri.parts.full.loss",
+      "two",
+      -0.1
+    ],
+    [
+      "R1",
+      "swap.parts.full.loss",
+      "swap.yoked.full.loss",
+      -0.1
+    ],
+    [
+      "R2",
+      "swap.parts.full.loss",
+      "swap.epsilon.full.loss",
+      0.0
+    ],
+    [
+      "R3",
+      "zero",
+      "swap.parts.prior.net",
+      -0.4
+    ],
+    [
+      "R4",
+      "zero",
+      "swap.parts.late.net",
+      -0.35
+    ],
+    [
+      "R5",
+      "swap.parts.late.loss",
+      "swap.hold.late.loss",
+      -0.1
+    ],
+    [
+      "R6",
+      "swap.parts.late.loss",
+      "swap.no_clock.late.loss",
+      -0.05
+    ],
+    [
+      "R7",
+      "remap.parts.late.loss",
+      "remap.hold.late.loss",
+      -0.1
+    ],
+    [
+      "R8",
+      "zero",
+      "remap.parts.late.chain",
+      -0.3
+    ],
+    [
+      "G1",
+      "stable.parts.full.loss",
+      "two",
+      -0.05
+    ],
+    [
+      "G2",
+      "weak.parts.full.loss",
+      "two",
+      0.0
+    ],
+    [
+      "S1",
+      "noise.parts.full.loss",
+      "two",
+      0.07
+    ],
+    [
+      "S2",
+      "off.parts.full.loss",
+      "off.parts.full.wait",
+      0.07
+    ],
+    [
+      "S3",
+      "dear.parts.full.loss",
+      "two",
+      0.07
+    ],
+    [
+      "S4",
+      "tri.parts.late.second",
+      "zero",
+      0.1
+    ],
+    [
+      "S5",
+      "remap.parts.late.second",
+      "zero",
+      0.1
+    ],
+    [
+      "D1",
+      "tri.parts.late.second",
+      "tri.joint.late.second",
+      -0.05
+    ],
+    [
+      "D2",
+      "remap.parts.late.second",
+      "remap.joint.late.second",
+      -0.2
+    ],
+    [
+      "D3",
+      "weak.parts.full.loss",
+      "weak.joint.full.loss",
+      -0.01
+    ],
+    [
+      "D4",
+      "off.parts.full.loss",
+      "off.joint.full.loss",
+      -0.01
+    ],
+    [
+      "D5",
+      "swap.parts.full.loss",
+      "swap.joint.full.loss",
+      0.02
+    ],
+    [
+      "D6",
+      "swap.parts.late.loss",
+      "swap.joint.late.loss",
+      0.05
+    ],
+    [
+      "D7",
+      "swap.joint.late.net",
+      "swap.parts.late.net",
+      0.15
+    ],
+    [
+      "M1",
+      "remap.parts.late.second",
+      "remap.no_transfer.late.second",
+      -0.1
+    ],
+    [
+      "M2",
+      "off.parts.full.loss",
+      "off.no_transfer.full.loss",
+      -0.005
+    ],
+    [
+      "M3",
+      "remap.parts.late.second",
+      "remap.tempo.late.second",
+      -0.2
+    ],
+    [
+      "F1",
+      "fork.parts",
+      "zero",
+      0.05
+    ],
+    [
+      "F2",
+      "zero",
+      "fork.parts",
+      0.05
+    ],
+    [
+      "F3",
+      "fork.parts",
+      "fork.joint",
+      -0.2
+    ],
+    [
+      "K1",
+      "motor.parts.full.loss",
+      "motor.joint.full.loss",
+      0.03
+    ],
+    [
+      "K2",
+      "cross.parts.full.loss",
+      "cross.joint.full.loss",
+      0.03
+    ],
+    [
+      "K3",
+      "motor.parts.full.loss",
+      "motor.no_transfer.full.loss",
+      0.03
+    ],
+    [
+      "K4",
+      "cross.parts.full.loss",
+      "cross.no_transfer.full.loss",
+      0.03
+    ]
+  ],
+  "project_tests_each": 334,
+  "attachments_sha256": {
+    "ANT_N713_CODEX.zip": "daa6c911305b601616ea0fa1a9d724a6e2b561bd71d8042545c8485b91194b8e",
+    "ANT_N713_RESEARCH_TASK.md": "40dc8506ec27c3d0ba9faa500ae4f089425d2a142f282f942de6706ddbf5af79",
+    "ANT_N713_RESULTS.png": "d22996f8a4452412882c1ea7a8e4bb3ba49f10990203270795da86e0eb473662"
+  },
+  "tools_sha256": {
+    "tools/n713_audit.py": "b1ae32228453801c0add59931d0bb641b9a44dd9d93b8cecaa7768b4b4fe82bf",
+    "tools/n713_retro.py": "24a6ff86f8874a8e6ec74f19afb070f109510d5a87db7a9e92b2aa7b65e0321b",
+    "tools/n713_publish.py": "5821236f5a8cd319f39f293a3c8935d6f22d4b483b55a1806339fd1e6a69efac",
+    "tools/n713_chart.py": "ab37f78614ce645e0b41541c239654093c2ebf0d9b5a18f749bdd152bcd4c449",
+    "tests/test_n713.py": "c277e2a985ca91f8e0c7feaf6d3813297efa48bde74b7a8546451e6cba0d3c69"
+  },
+  "runtime": {
+    "Windows": "CPython 3.12.14",
+    "Ubuntu": "CPython 3.12.16"
+  },
+  "archive": {
+    "files_sha256": 53,
+    "raw_artifacts_replayed": 2,
+    "result_tables_replayed": 16,
+    "tests_each": 26,
+    "independent_episodes": 786432,
+    "independent_states": 12288,
+    "cpp_screens": 5,
+    "screen_rows": 1992,
+    "screen_platform": "WSL, CPython 3.12.3, GNU g++ 13.3.0"
+  },
+  "pre_registration": {
+    "archive_files": 18,
+    "archive_tests": 26,
+    "project_tests": 334,
+    "historical": {
+      "networks": 256,
+      "branches": 1280,
+      "episodes": 2621440,
+      "states": 40960,
+      "comparison_rows": 2560,
+      "sha256": "1e9df92fd109efb630a5e403b03234d8c12084e765aadd33494b36925cd53bfc"
+    },
+    "retro_csv_sha256": "d6c0c09ed3a598b1739273b63f2f8e3821ecbc53f3c3d40e2e6de6f70da8c563",
+    "scores": "b89c6a705e8c4756c9c1340d8bae7e786c85401c76954124e6bb8122d3c224f3",
+    "dev_audit": {
+      "split": "dev",
+      "journals": {
+        "blocks.csv.gz": {
+          "rows": 75776,
+          "sha256": "5d2ac8d0bd9976003046c79f5171b623188d4bd3d562999b74012e8dc6662144"
+        },
+        "decisions.csv.gz": {
+          "rows": 2368,
+          "sha256": "04f9642fa3b667e0eb210efebe78bae8fdef0996f7d3bed2e6e19985486f483e"
+        },
+        "challenge.csv": {
+          "rows": 160,
+          "sha256": "d642ed755cf40fc36ecda5fe298c5ccbcd36bdf79cae1943d16b3c24e6d1abc0"
+        },
+        "snapshots.jsonl.gz": {
+          "rows": 75776,
+          "sha256": "c795973ccb83607ccae0547fcde26458bdc76bbf63b4701ac1c44b353f5f8f52"
+        },
+        "tapes.jsonl.gz": {
+          "rows": 384,
+          "sha256": "d3ab96c1f5f36bbf23307467e7fe99a0c5af19f7053f8e7435cefb15f52da16a"
+        },
+        "forks.jsonl.gz": {
+          "rows": 160,
+          "sha256": "9fed993adf2c73c0b227de700f29dda059d6f906526e4e8ee9f838faac1eef24"
+        }
+      },
+      "restored_sha256": "55867fb6a70bb3dd6e539618880f7aa603192f617f85436b936815b818c3e69a",
+      "episodes": 4849664,
+      "snapshots": 75776,
+      "fork_pairs": 160,
+      "missing": []
+    },
+    "dev_inputs": {
+      "stage": "n713",
+      "split": "dev",
+      "seeds": [
+        973030000,
+        973030001,
+        973030002,
+        973030003,
+        973030004,
+        973030005,
+        973030006,
+        973030007,
+        973030008,
+        973030009,
+        973030010,
+        973030011,
+        973030012,
+        973030013,
+        973030014,
+        973030015,
+        973030016,
+        973030017,
+        973030018,
+        973030019,
+        973030020,
+        973030021,
+        973030022,
+        973030023,
+        973030024,
+        973030025,
+        973030026,
+        973030027,
+        973030028,
+        973030029,
+        973030030,
+        973030031
+      ],
+      "base_cell_sha256": "085b05cc0a07b902b3f936a4e5bf88a9faa9d84761999b9504378d1ec734c70c",
+      "source": {
+        "n73": "c71e51e6090645d23e5875a9e774378910c0d43a2763f880986c006b09d7d162",
+        "n75": "0b2b3229e4184ec0d874ee9c6f12c0b27245dafb77b992a96aed7bc4805af902",
+        "n77": "b4f7fe3737d535175225f66e6245636df8358c7bde6ec2f1fe3df7f77d34c8c2",
+        "n78": "757bbd83d2dba31b0558418fdc958f233eb0e7afd6de8bbd9ebd95500721d661",
+        "n712": "ebcdeea6db4490522054058bc19cfd97c3dbaaa48ecab2c6269a20799890d388",
+        "n713": "2e4fa516e9e0e4ff8c0065f07943dcca85a4cb3a8b9391ce2ab375dac61efbfe"
+      },
+      "reference": {
+        "protocol.json": "16b2569d96d8338bd60a05d9715101f681992d322e9468865d392c9c300f2b84",
+        "score.py": "dd1f3da79af1bc822158545e965d61ff711065c9ec5cb1ed283c73787a610ad4",
+        "analyse713.py": "894f4e893e6e7ecdaf173e1188f81878c5e6374bd24545263fcc03d599d42dbf",
+        "dev.py": "3f71168baf44fef62c7757689f03a82ddb0ceed0256d45cf9f94e791e088add2",
+        "agent.py": "0f9dc239204dc199daded238bbb7a6f33662d3854eb22134e96e1435151e7155",
+        "challenge.py": "be4d602f3e84307a3f4d2308edc82f222bb9292445bb12db996eff14b3388c48",
+        "SHA256SUMS": "9bd93df6c03c1aba1ae9664ae26eb98e08d22e93cbb9f1071e7db668fe5d726b",
+        "frozen/analyse.py": "1729ef51c668c68585eda9f3c8e5cdb1c2e4cbad280731eee0df4cbdd61e2ff1",
+        "frozen/pilot.py": "6b7f6af1fb4f2df4f886f8a5100532b666b05d467225066fd2b5838a1e1304e0",
+        "frozen/policy.py": "a2e242bbc627075ff5116e8394f4c0593ae54f54159bbb750bdaf794b0bfa59b",
+        "frozen/protocol.json": "84c35b839dfd4c3d9fb65f0ffb69962c6ad721faf0b35a1cbcaa5ef9afaa55e8",
+        "frozen/world.py": "74cf4f74e75d3a74fe4a0bf65d41b979d4b53dc10e0bf121ff97eaf32913435f"
+      }
+    },
+    "export": {
+      "by_network.csv.gz": "bed5096d13b45070b00a3941a6a6edf30c5a831b5cb2174a792a81f51bd94187",
+      "challenge.csv": "d642ed755cf40fc36ecda5fe298c5ccbcd36bdf79cae1943d16b3c24e6d1abc0",
+      "challenge.svg": "db2fcc87f2cc178526f9dd0d332dcf68c5ecb26f13678aaf3fc026652db454ce",
+      "challenge_summary.csv": "4616505edaa67e6886b95ca0ff77658ba492ff340026c2c7cb4611963e1e8fea",
+      "criteria.csv": "b89c6a705e8c4756c9c1340d8bae7e786c85401c76954124e6bb8122d3c224f3",
+      "paired_differences.csv.gz": "43e304063e101d03f4d7c57b60f9ca074f64ea5bc689b6dd60843e9c3151e203",
+      "signs.csv": "d40f2b624f365144b71aba14d1517c294300a7bcc8266884bcd8e20be01bdf35",
+      "windows.csv": "9dd3c12928809f2be47cadeeac803d1e0a5b305383ce0a09a924d89937eb2617"
+    },
+    "dev_revisions": {
+      "Windows": "6d2ac31a7fecaff3606eabaf91104be648a5a044",
+      "Ubuntu": "6a125cc48487171450fd89d51868d93e614ab1d3"
+    },
+    "resumed_seed": 973030031
+  }
+}
