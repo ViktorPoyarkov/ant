@@ -1,0 +1,5 @@
+id,world,ref,mean,upper,below,equal,above
+K1,motor,joint,0.0130288601,0.0220267773,108,0,148
+K2,cross,joint,-0.0678350925,-0.0594985485,244,0,12
+K3,motor,no_transfer,0.0482003689,0.0553064346,17,1,238
+K4,cross,no_transfer,0.0269877911,0.0313949585,34,0,222
