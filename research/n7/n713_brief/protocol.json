@@ -1,0 +1,381 @@
+{
+  "label": "N7.13",
+  "status": "informed by DEV, proposed, not registered",
+  "parent": "6d2ac31a7fecaff3606eabaf91104be648a5a044",
+  "baseline": "H unchanged",
+  "reference": "joint",
+  "candidate": "parts",
+  "published": [
+    979331000,
+    979331255
+  ],
+  "dev": [
+    973030000,
+    973030031
+  ],
+  "proposed": [
+    979431000,
+    979431255
+  ],
+  "size": 256,
+  "episodes": 2048,
+  "change_after": 1024,
+  "memory": 124,
+  "scaling": 16384,
+  "replicates": 40000,
+  "rng": 979432001,
+  "alpha": 0.05,
+  "mechanism": {
+    "first_div": 12,
+    "second_div": 8,
+    "first_bonus": 12,
+    "second_bonus": 2,
+    "transfer": "last delayed r1 indexed by token",
+    "common_div": 16,
+    "shrink_div": 64
+  },
+  "arms": {
+    "tri": [
+      "parts",
+      "joint",
+      "tempo",
+      "no_transfer",
+      "no_common",
+      "no_shrink",
+      "transfer_only",
+      "old_rates",
+      "now",
+      "local",
+      "slow"
+    ],
+    "swap": [
+      "parts",
+      "joint",
+      "tempo",
+      "no_transfer",
+      "no_common",
+      "no_shrink",
+      "transfer_only",
+      "old_rates",
+      "yoked",
+      "hold",
+      "no_clock",
+      "epsilon",
+      "slow"
+    ],
+    "remap": [
+      "parts",
+      "joint",
+      "tempo",
+      "no_transfer",
+      "no_common",
+      "no_shrink",
+      "transfer_only",
+      "old_rates",
+      "hold",
+      "slow"
+    ],
+    "weak": [
+      "parts",
+      "joint",
+      "tempo",
+      "no_transfer",
+      "no_common",
+      "no_shrink",
+      "transfer_only",
+      "old_rates",
+      "slow"
+    ],
+    "off": [
+      "parts",
+      "joint",
+      "tempo",
+      "no_transfer",
+      "no_common",
+      "no_shrink",
+      "transfer_only",
+      "old_rates",
+      "slow"
+    ],
+    "stable": [
+      "parts",
+      "joint"
+    ],
+    "noise": [
+      "parts",
+      "joint"
+    ],
+    "dear": [
+      "parts",
+      "joint"
+    ],
+    "motor": [
+      "parts",
+      "joint",
+      "no_transfer",
+      "tempo"
+    ],
+    "cross": [
+      "parts",
+      "joint",
+      "no_transfer",
+      "tempo"
+    ],
+    "off_noise": [
+      "parts",
+      "joint",
+      "no_transfer",
+      "free_start"
+    ],
+    "flat": [
+      "parts",
+      "joint",
+      "no_transfer",
+      "free_start"
+    ]
+  },
+  "windows": {
+    "full": [
+      1,
+      2048
+    ],
+    "prior": [
+      769,
+      1024
+    ],
+    "shock": [
+      1025,
+      1088
+    ],
+    "late": [
+      1793,
+      2048
+    ]
+  },
+  "fork": "First natural S in a safe tri episode, force S vs W once in second position then follow each policy. Missing/late trigger (t>1760) invalidates the fork family, no exclusions.",
+  "family": [
+    [
+      "U1",
+      "tri.parts.full.loss",
+      "tri.now.full.loss",
+      -0.1
+    ],
+    [
+      "U2",
+      "tri.parts.full.loss",
+      "tri.parts.full.shadow",
+      -0.15
+    ],
+    [
+      "U3",
+      "tri.parts.full.loss",
+      "tri.local.full.loss",
+      -0.05
+    ],
+    [
+      "U4",
+      "zero",
+      "tri.parts.late.chain",
+      -0.6
+    ],
+    [
+      "U5",
+      "tri.parts.full.loss",
+      "two",
+      -0.1
+    ],
+    [
+      "R1",
+      "swap.parts.full.loss",
+      "swap.yoked.full.loss",
+      -0.1
+    ],
+    [
+      "R2",
+      "swap.parts.full.loss",
+      "swap.epsilon.full.loss",
+      0.0
+    ],
+    [
+      "R3",
+      "zero",
+      "swap.parts.prior.net",
+      -0.4
+    ],
+    [
+      "R4",
+      "zero",
+      "swap.parts.late.net",
+      -0.35
+    ],
+    [
+      "R5",
+      "swap.parts.late.loss",
+      "swap.hold.late.loss",
+      -0.1
+    ],
+    [
+      "R6",
+      "swap.parts.late.loss",
+      "swap.no_clock.late.loss",
+      -0.05
+    ],
+    [
+      "R7",
+      "remap.parts.late.loss",
+      "remap.hold.late.loss",
+      -0.1
+    ],
+    [
+      "R8",
+      "zero",
+      "remap.parts.late.chain",
+      -0.3
+    ],
+    [
+      "G1",
+      "stable.parts.full.loss",
+      "two",
+      -0.05
+    ],
+    [
+      "G2",
+      "weak.parts.full.loss",
+      "two",
+      0.0
+    ],
+    [
+      "S1",
+      "noise.parts.full.loss",
+      "two",
+      0.07
+    ],
+    [
+      "S2",
+      "off.parts.full.loss",
+      "off.parts.full.wait",
+      0.07
+    ],
+    [
+      "S3",
+      "dear.parts.full.loss",
+      "two",
+      0.07
+    ],
+    [
+      "S4",
+      "tri.parts.late.second",
+      "zero",
+      0.1
+    ],
+    [
+      "S5",
+      "remap.parts.late.second",
+      "zero",
+      0.1
+    ],
+    [
+      "D1",
+      "tri.parts.late.second",
+      "tri.joint.late.second",
+      -0.05
+    ],
+    [
+      "D2",
+      "remap.parts.late.second",
+      "remap.joint.late.second",
+      -0.2
+    ],
+    [
+      "D3",
+      "weak.parts.full.loss",
+      "weak.joint.full.loss",
+      -0.01
+    ],
+    [
+      "D4",
+      "off.parts.full.loss",
+      "off.joint.full.loss",
+      -0.01
+    ],
+    [
+      "D5",
+      "swap.parts.full.loss",
+      "swap.joint.full.loss",
+      0.02
+    ],
+    [
+      "D6",
+      "swap.parts.late.loss",
+      "swap.joint.late.loss",
+      0.05
+    ],
+    [
+      "D7",
+      "swap.joint.late.net",
+      "swap.parts.late.net",
+      0.15
+    ],
+    [
+      "M1",
+      "remap.parts.late.second",
+      "remap.no_transfer.late.second",
+      -0.1
+    ],
+    [
+      "M2",
+      "off.parts.full.loss",
+      "off.no_transfer.full.loss",
+      -0.005
+    ],
+    [
+      "M3",
+      "remap.parts.late.second",
+      "remap.tempo.late.second",
+      -0.2
+    ],
+    [
+      "F1",
+      "fork.parts",
+      "zero",
+      0.05
+    ],
+    [
+      "F2",
+      "zero",
+      "fork.parts",
+      0.05
+    ],
+    [
+      "F3",
+      "fork.parts",
+      "fork.joint",
+      -0.2
+    ],
+    [
+      "K1",
+      "motor.parts.full.loss",
+      "motor.joint.full.loss",
+      0.03
+    ],
+    [
+      "K2",
+      "cross.parts.full.loss",
+      "cross.joint.full.loss",
+      0.03
+    ],
+    [
+      "K3",
+      "motor.parts.full.loss",
+      "motor.no_transfer.full.loss",
+      0.03
+    ],
+    [
+      "K4",
+      "cross.parts.full.loss",
+      "cross.no_transfer.full.loss",
+      0.03
+    ]
+  ],
+  "history": "K3/K4 added after DEV inspection. All thresholds are proposals for an unseen batch."
+}

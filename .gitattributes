@@ -44,6 +44,9 @@ results/n7/n711/**/*.gz -text -diff
 research/n7/n712_brief/** -text
 results/n7/n712/** text eol=lf
 results/n7/n712/**/*.gz -text -diff
+research/n7/n713_brief/** -text
+results/n7/n713/** text eol=lf
+results/n7/n713/**/*.gz -text -diff
 results/n7/**/*.json text eol=lf
 results/n7/*.html text eol=lf
 results/n7/*.svg text eol=lf
