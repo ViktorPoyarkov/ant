@@ -1,0 +1,5 @@
+block,total,passed,failed,unavailable
+transfer,4,3,1,0
+mechanism,10,5,5,0
+retention,16,14,2,0
+single_table,10,9,1,0

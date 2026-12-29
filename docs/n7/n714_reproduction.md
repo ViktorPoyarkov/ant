@@ -1,6 +1,6 @@
 # ANT N7.14 · воспроизведение
 
-[Задание](../../research/n7/n714_brief/ANT_N714_RESEARCH_TASK.md) · [Протокол](../../research/n7/n714_brief/protocol.json) · [Регистрация](n714_registration.md)
+[Задание](../../research/n7/n714_brief/ANT_N714_RESEARCH_TASK.md) · [Протокол](../../research/n7/n714_brief/protocol.json) · [Регистрация](n714_registration.md) · [Отчёт](n714_results.md) · [Манифест проверки](../../results/n7/n714/verification.json)
 
 Полный распакованный архив лежит в `artifacts/n714-bundle`. `python -B verify.py --replay --workers 4` из этой папки проверяет 50 файлов по SHA-256, запускает 23 теста и пересчитывает 24 файла. Требуются CPython 3.12, NumPy 2.3.5 и C++17. Полный архивный повтор проведён на сервере Ubuntu и в WSL на машине Windows. Отдельная команда `python -B artifacts/n714-bundle/independent.py artifacts/n714-bundle/data artifacts/n714-native-independent.csv --workers 5` из корня ANT проверяет пилот в нативном Python Windows без C++.
 
