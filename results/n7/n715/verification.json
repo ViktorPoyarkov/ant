@@ -1,0 +1,195 @@
+{
+  "registration": "2159564eb8f30db231058ddf7769b44e5c4ba19b",
+  "networks": 256,
+  "project_tests": {
+    "windows_native": 338,
+    "ubuntu": 338
+  },
+  "archive_pilot": {
+    "platforms": [
+      "windows_wsl",
+      "ubuntu"
+    ],
+    "tests_each": 25,
+    "files_each": 26,
+    "windows_native_independent_trajectories": 1920,
+    "plot_ubuntu_pixel_match": true
+  },
+  "fresh_input_tables": {
+    "trace.csv.gz": {
+      "rows": 64512,
+      "sha256": "66e1e4c6f4379a5f0bd624beb00ec143bc17d6edc3f2652caf3552b0544adf2d"
+    },
+    "windows.csv.gz": {
+      "rows": 311808,
+      "sha256": "564a735aed78d4869cb1b243a03e1c04b9369f59735b4e887515e8478d703933"
+    },
+    "pairs.csv": {
+      "rows": 1280,
+      "sha256": "89b22d0fe0068053ad1607f4e61dcb9826a19b7a9132261579841f539281e117"
+    },
+    "forks.csv.gz": {
+      "rows": 6910580,
+      "sha256": "c191d13c69c84e0a3bd5ce337c4e582a9866cfd8decb6ed38e418d087c77f512"
+    },
+    "quiet_trace.csv.gz": {
+      "rows": 75264,
+      "sha256": "1e199b17639c689deb2dfad54208e43eebfb26caa8ffd222852e2dc87e114c40"
+    },
+    "quiet_windows.csv.gz": {
+      "rows": 361984,
+      "sha256": "ee52b8a5d036dae1968f0171d095e78cffd235b7cdff2ffff62bfad617ed30f1"
+    },
+    "quiet_pairs.csv": {
+      "rows": 1280,
+      "sha256": "3217b054842b3a1ad5de92168934e1d3fa2f2ba8e138fd20707bd9369c98e34b"
+    },
+    "switch.csv": {
+      "rows": 9216,
+      "sha256": "c2a3cb8498de977b2cb3606bd3380d972f8c2859ceeeb8b7b4a4159806a1813b"
+    },
+    "phases.csv": {
+      "rows": 4096,
+      "sha256": "0abf9cfc48f1972ac01020be8f6fa6f8ec204ac16cd97c0d96e2b27351c43a80"
+    },
+    "hybrids.csv": {
+      "rows": 98304,
+      "sha256": "b5729a51a22888b478c5551ba6e40aff85c0b20190ed011625662ac0074d0c9a"
+    },
+    "independent.csv": {
+      "rows": 9984,
+      "sha256": "2d62daa3bfc9469a7b3756ec09b82cf773b6d83df43ff8a3bb84a08396647fa6"
+    },
+    "costcheck.csv": {
+      "rows": 5376,
+      "sha256": "b213cc380be84cc39d35394d6b2592357546b04dbe3637d8bc391e1e08901554"
+    }
+  },
+  "trajectories": 139776,
+  "distinct_trajectories": 130560,
+  "signed_restorations": 4472832,
+  "restoration_bytes": 1984,
+  "missing_assignments": [],
+  "result_comparison": {
+    "behavior_repair_128.csv": "LF normalized",
+    "behavior_repair_256.csv": "LF normalized",
+    "behavior_repair_32.csv": "LF normalized",
+    "behavior_storm_repair_128.csv": "LF normalized",
+    "behavior_storm_repair_256.csv": "LF normalized",
+    "behavior_storm_repair_32.csv": "LF normalized",
+    "behavior_wake_128.csv": "LF normalized",
+    "behavior_wake_256.csv": "LF normalized",
+    "behavior_wake_32.csv": "LF normalized",
+    "components.csv": "identical",
+    "decisions.csv": "identical"
+  },
+  "native_windows_audit": {
+    "primary_trajectories": 15360,
+    "primary_restorations": 491520,
+    "full_journals_checked": 139776
+  },
+  "raw": {
+    "windows_and_wsl": "artifacts/n715-confirm-v1",
+    "ubuntu": "~/research/ANT/artifacts/n715-confirm-v1"
+  },
+  "output_hashes": {
+    "behavior_repair_128.csv": "39d320e639fc3f719624d840578dda1f035ef94ab6d101f480c28689f1df034d",
+    "behavior_repair_256.csv": "ff10269c0917d2f7698f262a6cd56612030a52fe6eced5f12c558e08a0afe67e",
+    "behavior_repair_32.csv": "c62ae066252a527c8412e96de44cb7cbcddcc4395fd03f42eae48ba179e109cc",
+    "behavior_storm_repair_128.csv": "158de16cd636a92569a63f347cca7350dd3d6ad7defff5b9af12e54c93e80cc2",
+    "behavior_storm_repair_256.csv": "309933a97dacb40a08f3d923b29545e600bcfe9cf4f3c43fcaf4603cb9175fa7",
+    "behavior_storm_repair_32.csv": "6179aadb770b4997b828dfd21a5a75b24d3a81a3f7015fe48f457680c4eb25c5",
+    "behavior_wake_128.csv": "760088658479a847378f428a11cec95b05c3b56b1cda95af871aec92f7ed92f5",
+    "behavior_wake_256.csv": "fc994ba698f2dee88e243dfd29fcea00fd631c448022dac9164dbd46900664c2",
+    "behavior_wake_32.csv": "3beaa8816885e6af20fd87fc3ac98a40039a3ee53b97e8ee818b55e7ef84336b",
+    "components.csv": "89138d0ee6c98dde101df6eb1d164cff76aabff0d831cc3079a31d3de42a8da7",
+    "decisions.csv": "19df4c8bb8703c1f14c1f1c28d26a0d121295a2c98030bdbf81e2934dce56ecc"
+  },
+  "published_csv_sha256": {
+    "behavior.csv": "efc72d56617db1c05e7b477bd68953096c08d3a6cc9e4006aedb98afe170d9d4",
+    "behavior_differences.csv": "59564aea6bb88a8ae5d192d720a2411143d42798985de059b27ce73ad3ade245",
+    "components.csv": "89138d0ee6c98dde101df6eb1d164cff76aabff0d831cc3079a31d3de42a8da7",
+    "decisions.csv": "19df4c8bb8703c1f14c1f1c28d26a0d121295a2c98030bdbf81e2934dce56ecc"
+  },
+  "decisions": {
+    "A": {
+      "pass": [],
+      "fail": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7"
+      ]
+    },
+    "Q": {
+      "pass": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "fail": []
+    },
+    "P": {
+      "pass": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "fail": [
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ]
+    },
+    "R": {
+      "pass": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R6",
+        "R7",
+        "R9",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18"
+      ],
+      "fail": [
+        "R5",
+        "R8"
+      ]
+    },
+    "H": {
+      "pass": [
+        "H1"
+      ],
+      "fail": [
+        "H2",
+        "H3",
+        "H4",
+        "H5"
+      ]
+    },
+    "M": {
+      "pass": [],
+      "fail": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    }
+  }
+}
