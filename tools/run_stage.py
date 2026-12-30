@@ -12,9 +12,19 @@ def run_stage(name, log_path, command):
     log_path.parent.mkdir(parents=True, exist_ok=True)
     with log_path.open("xb") as log:
         try:
-            code = subprocess.run(
-                command, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT
-            ).returncode
+            # Some cross-platform launchers reopen redirected file handles.
+            # The parent owns the log file and drains a single output pipe.
+            with subprocess.Popen(command, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                                  stderr=subprocess.STDOUT) as process:
+                try:
+                    while chunk := process.stdout.read1(65536):
+                        log.write(chunk)
+                        log.flush()
+                    code = process.wait()
+                except KeyboardInterrupt:
+                    process.kill()
+                    process.wait()
+                    raise
         except OSError as error:
             log.write(f"{error}\n".encode("utf-8", errors="backslashreplace"))
             code = 127

@@ -1,0 +1,215 @@
+{
+  "registration": "dc41c86ede0f0fc47598d88156acd7b48324cf8c",
+  "networks": 256,
+  "seeds": [
+    979731000,
+    979731255
+  ],
+  "inputs": {
+    "tables": {
+      "windows.csv": {
+        "rows": 397824,
+        "sha256": "02a2f95969cbc6517bc3d850ec95d5104127bbe726d13720b9a051ed4bfe4eb6"
+      },
+      "paths.csv.gz": {
+        "rows": 97280,
+        "sha256": "28c82ce56b199d16e63230bed687048e1d0d04652a4d2b649c3ca41901b81ff8"
+      },
+      "frozen.csv": {
+        "rows": 21504,
+        "sha256": "77101bd941a0109cab8d887223803308ea05419bfa3783f69f7525a6df9c36d2"
+      }
+    },
+    "snapshots": 3112960
+  },
+  "repeated_scores": {
+    "windows_native": true,
+    "ubuntu": true
+  },
+  "differences": {
+    "assay_means.csv": {
+      "different_cells": 0,
+      "max_absolute_difference": 0.0,
+      "first_difference": null
+    },
+    "policy_means.csv": {
+      "different_cells": 0,
+      "max_absolute_difference": 0.0,
+      "first_difference": null
+    },
+    "freeze_means.csv": {
+      "different_cells": 0,
+      "max_absolute_difference": 0.0,
+      "first_difference": null
+    },
+    "decisions.csv": {
+      "different_cells": 1,
+      "max_absolute_difference": 3e-18,
+      "first_difference": {
+        "line": 41,
+        "field": "upper",
+        "windows": "0.027270608478122287",
+        "ubuntu": "0.02727060847812229"
+      }
+    }
+  },
+  "matched_decisions": 81,
+  "native_python": {
+    "mode": "confirm",
+    "seeds": [
+      979731000,
+      979731001,
+      979731002,
+      979731003,
+      979731252,
+      979731253,
+      979731254,
+      979731255
+    ],
+    "paths": 48,
+    "snapshots": 1536,
+    "episodes": 98304
+  },
+  "blocks": {
+    "D": {
+      "passed": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8"
+      ],
+      "failed": []
+    },
+    "X": {
+      "passed": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5",
+        "X6"
+      ],
+      "failed": []
+    },
+    "C": {
+      "passed": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C7"
+      ],
+      "failed": [
+        "C5",
+        "C6"
+      ]
+    },
+    "F": {
+      "passed": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "failed": []
+    },
+    "L": {
+      "passed": [
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5",
+        "L6",
+        "L7",
+        "L8",
+        "L9"
+      ],
+      "failed": []
+    },
+    "B": {
+      "passed": [
+        "B1",
+        "B4",
+        "B7",
+        "B8",
+        "B9"
+      ],
+      "failed": [
+        "B2",
+        "B3",
+        "B5",
+        "B6",
+        "B10",
+        "B11",
+        "B12",
+        "B13",
+        "B14",
+        "B15"
+      ]
+    },
+    "V": {
+      "passed": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "V7",
+        "V8",
+        "V9",
+        "V10",
+        "V11",
+        "V12",
+        "V13",
+        "V14"
+      ],
+      "failed": []
+    },
+    "S": {
+      "passed": [
+        "S1",
+        "S3",
+        "S4",
+        "S6",
+        "S7",
+        "S8",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "failed": [
+        "S2",
+        "S5",
+        "S9",
+        "S10",
+        "S14"
+      ]
+    }
+  },
+  "tests": {
+    "windows_project": 338,
+    "ubuntu_project": 338,
+    "wsl_archive": 24,
+    "ubuntu_archive": 24
+  },
+  "raw_locations": {
+    "windows_wsl": "artifacts/n716-confirm-v1",
+    "ubuntu": "~/research/ANT/artifacts/n716-confirm-v1"
+  },
+  "published_csv_sha256": {
+    "assay_means.csv": "5ecaeb46673f323bb365958d4996a1dfcea669067d929b0fc324b7a2837e5f7e",
+    "decisions.csv": "642107427e81bd2fecbe574c2210ab6890751fafbe66cd076ab99bd5b9093892",
+    "freeze_means.csv": "d974d571f4c1d645ca14ae63b5a8ca08937e449afbf58a4a47c52d44ef0cd968",
+    "policy_means.csv": "c94c4d2fc457b2807b1717f9789b325b90529beb74c532c6e875c47debf87500"
+  }
+}
