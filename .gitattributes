@@ -50,6 +50,10 @@ results/n7/n713/**/*.gz -text -diff
 research/n7/n714_brief/** -text
 results/n7/n714/** text eol=lf
 results/n7/n714/**/*.gz -text -diff
+ant/n715/** text eol=lf
+research/n7/n715_brief/** -text
+results/n7/n715/** text eol=lf
+results/n7/n715/**/*.gz -text -diff
 results/n7/**/*.json text eol=lf
 results/n7/*.html text eol=lf
 results/n7/*.svg text eol=lf
