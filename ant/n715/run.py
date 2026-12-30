@@ -75,8 +75,9 @@ def table(rows, fields=None):
 
 def replay(seed, original, extra, ids):
     ref = {(w, m): (tape, code, state) for _, w, m, tape, _, state, code, _ in (*original, *extra)
-           if m in ("rise", "quiet", "free_only")}
-    return independent.test_one((seed, ref), ids=ids), costcheck.worker((seed, ref), ids=ids)
+           if m in ("rise", "quiet")}
+    selective = {w: (tape, code, state) for _, w, m, tape, _, state, code, _ in extra if m == "free_only"}
+    return independent.test_one((seed, ref), ids=ids), costcheck.worker((seed, selective), ids=ids)
 
 
 def check_interventions(seed, switches, phase_rows, hybrids):
@@ -202,9 +203,14 @@ def run(split, out, workers):
             libraries = (compile_lib(work), branch.build(work), mix.build(work))
             worker = partial(generate, out=out, ids=ids, libraries=libraries)
             with ProcessPoolExecutor(workers) as pool:
-                futures = [pool.submit(worker, seed) for seed in pending]
+                futures = {pool.submit(worker, seed): seed for seed in pending}
                 for result in as_completed(futures):
-                    print("Saved", result.result(), flush=True)
+                    try:
+                        print("Saved", result.result(), flush=True)
+                    except Exception:
+                        print("Failed", futures[result], flush=True)
+                        pool.shutdown(wait=True, cancel_futures=True)
+                        raise
     export(out, ids)
     print("Ten inputs and two independent replays exported", flush=True)
 

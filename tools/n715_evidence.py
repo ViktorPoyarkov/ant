@@ -3,8 +3,8 @@
 import argparse
 from concurrent.futures import ProcessPoolExecutor
 from functools import partial
+import gzip
 from hashlib import sha256
-import json
 from pathlib import Path
 import shutil
 import subprocess
@@ -18,7 +18,6 @@ from ant.n77.experiment import table_sha
 from ant.n715 import behavior, mix, quiet, score, study
 from ant.n715.run import INPUTS, VERIFICATION, checkpoint, compare_table, guarded, replay, table
 from ant.n715.worlds import N, STR, need
-import gzip
 
 
 def verify_ledger(out, seed, value):
