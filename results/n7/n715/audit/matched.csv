@@ -1,0 +1,7 @@
+world,pre,n,identical_journals,identical_states,quiet_probes_first256
+repair,static50,256,0,0,2762
+repair,quiet,256,0,0,3842
+repair,free_only,256,0,0,4059
+storm_repair,static50,256,256,256,0
+storm_repair,quiet,256,256,256,0
+storm_repair,free_only,256,256,256,0
