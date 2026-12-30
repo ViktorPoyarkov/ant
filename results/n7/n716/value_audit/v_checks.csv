@@ -1,0 +1,15 @@
+id,left,right,limit,mean,lower,equal,higher,upper,passed
+V1,policy.main.value.full.loss,policy.main.shift_value.full.loss,0,-0.005975431866115997,164,0,92,-0.0024975935618082755,1
+V2,policy.main.value.full.loss,policy.main.quiet.full.loss,0,-0.004889117346869576,159,0,97,-0.00131228235032824,1
+V3,policy.main.value.full.loss,policy.main.static50.full.loss,0,-0.008730570475260418,186,0,70,-0.005473136901855464,1
+V4,policy.storm.value.full.loss,policy.storm.quiet.full.loss,0.02,-0.009224653244018555,148,0,108,0.0008776187896728516,1
+V5,policy.repair.value.early.loss,policy.repair.quiet.early.loss,0.05,-0.00698089599609375,137,0,119,0.029598236083984375,1
+V6,policy.storm_repair.value.early.loss,policy.storm_repair.quiet.early.loss,0.05,0.005405426025390625,126,0,130,0.036762237548828125,1
+V7,policy.recover.value.early.loss,policy.recover.quiet.early.loss,0.05,0.001361846923828125,130,0,126,0.03162384033203125,1
+V8,policy.weather_off.value.full.loss,policy.weather_off.quiet.full.loss,0.02,0.0011627674102783203,126,1,129,0.004775524139404297,1
+V9,policy.swap.value.full.loss,policy.swap.quiet.full.loss,0.02,-0.004680156707763672,138,0,118,0.010419368743896484,1
+V10,policy.remap.value.full.loss,policy.remap.quiet.full.loss,0.02,-0.007936954498291016,160,0,96,-0.0014081001281738281,1
+V11,policy.weak.value.full.loss,policy.weak.quiet.full.loss,0.02,-0.013747215270996094,157,0,99,-0.004988431930541992,1
+V12,policy.motor.value.full.loss,policy.motor.quiet.full.loss,0.03,-0.0073490142822265625,164,0,92,-0.0028460025787353516,1
+V13,policy.cross.value.full.loss,policy.cross.quiet.full.loss,0.03,-0.010199308395385742,184,0,72,-0.005654096603393555,1
+V14,policy.off.value.full.fee,0,0.07,0.0644228458404541,0,0,256,0.06672072410583496,1
