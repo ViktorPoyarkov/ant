@@ -1,0 +1,157 @@
+{
+  "registration": "054e4dfd3d4d84fe758dc0372b5e26e08a9374bc",
+  "networks": 256,
+  "outcome": 4,
+  "inputs": {
+    "tables": {
+      "windows.csv.gz": {
+        "rows": 326400,
+        "sha256": "4fafe895f531efaa34064d6ca67887d5f6289bdb127cccdfac61f1c4388c36da"
+      },
+      "traces.csv.gz": {
+        "rows": 86272,
+        "sha256": "0865cf1356a5d4d2f460f31ed1defc2dd64096c9e13d1a9cf70c9ce719ce59f5"
+      }
+    },
+    "episodes": 176685056,
+    "snapshots": 2070528
+  },
+  "blocks": {
+    "S": {
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "failed": []
+    },
+    "U": {
+      "passed": [
+        "U1",
+        "U2",
+        "U3",
+        "U4",
+        "U5",
+        "U6",
+        "U7"
+      ],
+      "failed": []
+    },
+    "R": {
+      "passed": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ],
+      "failed": []
+    },
+    "M": {
+      "passed": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "failed": []
+    },
+    "T": {
+      "passed": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "failed": []
+    },
+    "K": {
+      "passed": [
+        "K1",
+        "K4",
+        "K5",
+        "K6",
+        "K7",
+        "K8",
+        "K9",
+        "K10",
+        "K11"
+      ],
+      "failed": [
+        "K2",
+        "K3"
+      ]
+    },
+    "A": {
+      "passed": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A6"
+      ],
+      "failed": [
+        "A5"
+      ]
+    }
+  },
+  "matched_decisions": 52,
+  "independent_python": {
+    "windows_native": 3328,
+    "ubuntu": 3328,
+    "snapshots_each": 106496
+  },
+  "repeated_scores": {
+    "windows_native": true,
+    "ubuntu": true
+  },
+  "numerical_differences": 9,
+  "max_absolute_difference": 1.6e-16,
+  "prior_audit": {
+    "trajectories": 256,
+    "warm_post_end_counts": 3,
+    "matching_summary_fields": [
+      "choice",
+      "orders",
+      "fees8",
+      "loss8"
+    ],
+    "journal_and_snapshot_match": true
+  },
+  "raw_locations": {
+    "windows_wsl": "artifacts/n719-confirm-v1",
+    "ubuntu": "~/research/ANT/artifacts/n719-confirm-v1"
+  },
+  "published_csv_sha256": {
+    "decisions.csv": "aa58e63ad1e269a0455b03d4e2db6d5e6cc44c7d8307a72c6ab9f64fb7f40d85",
+    "loss_and_cost.csv": "7ee06936a9d3dfbc85bce60cb197443163ef1317bbf1c7458cc53ed25fb09e2f",
+    "means.csv": "a306456f3631711f17b1f37cbc3c272eeee0a2b9ed5f028280d1e1186c24274a",
+    "platform_differences.csv": "5c51be5d5d45dbc733b019c33dca0358909acefe7e2734c341ed62f65f4140c2"
+  },
+  "score_sha256": {
+    "windows_native": {
+      "decisions.csv": "64a0b4ca3ab4e83201a55479fca01b02b188b4794e4874fb0cbd6e2631742395",
+      "means.csv": "a306456f3631711f17b1f37cbc3c272eeee0a2b9ed5f028280d1e1186c24274a"
+    },
+    "windows_wsl": {
+      "decisions.csv": "aa58e63ad1e269a0455b03d4e2db6d5e6cc44c7d8307a72c6ab9f64fb7f40d85",
+      "means.csv": "a306456f3631711f17b1f37cbc3c272eeee0a2b9ed5f028280d1e1186c24274a"
+    },
+    "ubuntu": {
+      "decisions.csv": "aa58e63ad1e269a0455b03d4e2db6d5e6cc44c7d8307a72c6ab9f64fb7f40d85",
+      "means.csv": "a306456f3631711f17b1f37cbc3c272eeee0a2b9ed5f028280d1e1186c24274a"
+    }
+  }
+}
