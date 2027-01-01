@@ -64,6 +64,10 @@ ant/n717/** text eol=lf
 research/n7/n717_brief/** -text
 results/n7/n717/** text eol=lf
 results/n7/n717/**/*.gz -text -diff
+ant/n718/** text eol=lf
+research/n7/n718_brief/** -text
+results/n7/n718/** text eol=lf
+results/n7/n718/**/*.gz -text -diff
 results/n7/**/*.json text eol=lf
 results/n7/*.html text eol=lf
 results/n7/*.svg text eol=lf
