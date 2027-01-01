@@ -1,0 +1,140 @@
+{
+  "registration": "40313cd0978e7ace73ef2c3fda9c3eeedb8f1a5d",
+  "networks": 256,
+  "inputs": {
+    "tables": {
+      "rows.csv": {
+        "rows": 36864,
+        "sha256": "9ab8b95177e02cc9f71a752169be53d9db302fa913f65ecb71f59da844c80f76"
+      },
+      "traces.csv.gz": {
+        "rows": 36864,
+        "sha256": "963ad54945b96c60acf0731e5c86bf5b5e928c042d3e514af62dfb3ae7d0160e"
+      }
+    },
+    "episodes": 75497472,
+    "snapshots": 1179648
+  },
+  "blocks": {
+    "D": {
+      "passed": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7"
+      ],
+      "failed": []
+    },
+    "P": {
+      "passed": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "failed": []
+    },
+    "T": {
+      "passed": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "failed": []
+    },
+    "F": {
+      "passed": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "failed": []
+    },
+    "B": {
+      "passed": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5"
+      ],
+      "failed": []
+    },
+    "C": {
+      "passed": [
+        "C3",
+        "C4"
+      ],
+      "failed": [
+        "C1",
+        "C2",
+        "C5",
+        "C6"
+      ]
+    },
+    "R": {
+      "passed": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "failed": [
+        "R3"
+      ]
+    },
+    "K": {
+      "passed": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5",
+        "K6",
+        "K7",
+        "K9",
+        "K10"
+      ],
+      "failed": [
+        "K8"
+      ]
+    }
+  },
+  "matched_decisions": 51,
+  "independent_python": {
+    "windows_native": 5120,
+    "ubuntu": 5120,
+    "snapshots_each": 163840
+  },
+  "repeated_scores": {
+    "windows_native": true,
+    "ubuntu": true
+  },
+  "numerical_differences": 0,
+  "max_absolute_difference": 0.0,
+  "prior_audit": {
+    "trajectories": 3072,
+    "calibration_rows": 2304,
+    "calibration_fields": 8
+  },
+  "raw_locations": {
+    "windows_wsl": "artifacts/n718-confirm-v1",
+    "ubuntu": "~/research/ANT/artifacts/n718-confirm-v1"
+  },
+  "published_csv_sha256": {
+    "decisions.csv": "ef4bd9b0ff76027087de5f5a6d9490beadaac39abdb27743fc5e10bcf2824273",
+    "loss_and_cost.csv": "23f725f6b8bd754faa12188b9c31e642a7402397a78301c294ce81e59bf5bec9",
+    "means.csv": "a5481c21b92002a7a38d899fa18bd8c34eff02e25663d236bcf31e84b1eada6e"
+  }
+}
